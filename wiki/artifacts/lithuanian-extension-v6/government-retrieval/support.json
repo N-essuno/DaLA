@@ -1,0 +1,158 @@
+{
+  "status": "targeted CPU corpus diagnostic; not representative production proportions or model audited",
+  "selected_paragraphs": 2400,
+  "retrievable_paragraphs": {
+    "government": 72708
+  },
+  "counts": {
+    "source_source_morphology_conflict": 1683,
+    "source_nonprose_or_quotation": 1653,
+    "eligible_sentences": 832,
+    "source_length": 2089,
+    "source_fragment_or_format": 873,
+    "source_no_main_subject": 864,
+    "source_no_finite_main_verb": 241,
+    "source_source_nominal_agreement_conflict": 102,
+    "source_source_dictionary_unknown": 670,
+    "source_source_extraction_risk": 82,
+    "source_standalone_subordinate": 12,
+    "source_truncated_initial_reference": 5,
+    "source_punctuation_spacing": 17,
+    "parse_rejected": 1
+  },
+  "families": {
+    "spelling": {
+      "pairs": 15,
+      "sentences": 13,
+      "documents": 12,
+      "lemmas": [
+        "jaunuolis",
+        "muziejus",
+        "pirmas",
+        "reikėti",
+        "skirti",
+        "sritis",
+        "ypatingai"
+      ],
+      "controllers": [
+        "atvejis",
+        "bulvė",
+        "dalis",
+        "draugiškas",
+        "kolonija",
+        "neviliojas",
+        "parama",
+        "pasiekti",
+        "ratas",
+        "specializuotis",
+        "statistika",
+        "tinklas",
+        "trūkumas",
+        "vadovauti"
+      ],
+      "splits": {
+        "train": 12,
+        "validation": 0,
+        "test": 1
+      }
+    },
+    "verb_governed_case": {
+      "pairs": 4,
+      "sentences": 4,
+      "documents": 4,
+      "lemmas": [
+        "grupė",
+        "liuteronas",
+        "sutartis",
+        "tarnyba"
+      ],
+      "controllers": [
+        "laukti",
+        "priklausyti",
+        "vadovauti"
+      ],
+      "splits": {
+        "train": 3,
+        "validation": 0,
+        "test": 1
+      }
+    },
+    "verb_number_agreement": {
+      "pairs": 10,
+      "sentences": 10,
+      "documents": 10,
+      "lemmas": [
+        "būti",
+        "galėti",
+        "laukti",
+        "norėti",
+        "suprasti",
+        "turėti"
+      ],
+      "controllers": [
+        "aiškus",
+        "dėkingti",
+        "galėti",
+        "norėti",
+        "suprasti",
+        "turėti",
+        "vienas"
+      ],
+      "splits": {
+        "train": 8,
+        "validation": 1,
+        "test": 1
+      }
+    },
+    "verb_person_agreement": {
+      "pairs": 124,
+      "sentences": 38,
+      "documents": 38,
+      "lemmas": [
+        "būti",
+        "dirbti",
+        "galėti",
+        "geisti",
+        "laukti",
+        "manyti",
+        "norėti",
+        "suprasti",
+        "turėti"
+      ],
+      "controllers": [
+        "aiškus",
+        "deginti",
+        "derinti",
+        "diletantas",
+        "draugiškas",
+        "dėkingti",
+        "galėti",
+        "išsiaiškinti",
+        "išsidėti",
+        "jaunimas",
+        "jėga",
+        "manyti",
+        "nauda",
+        "neviliojas",
+        "norėti",
+        "nusikaltėliai",
+        "nuspręsti",
+        "pasirinkti",
+        "priklausyti",
+        "principas",
+        "reikšti",
+        "simbolis",
+        "suprasti",
+        "sūnai",
+        "talpinti",
+        "turėti",
+        "veikti"
+      ],
+      "splits": {
+        "train": 30,
+        "validation": 5,
+        "test": 3
+      }
+    }
+  }
+}

@@ -11,6 +11,9 @@ from ..profiles import resource
 
 
 def permits(rule, edit):
+    if rule.get("operator")=="contextual_mapping":
+        from ..contextual_mappings import permits as licensed
+        return licensed(rule,edit)
     if rule.get('operator') == 'character_edit':
         return edit.replacement.lower() in replacements(edit.original, rule)
     if rule.get('operator') == 'dictionary_mapping':
@@ -218,9 +221,16 @@ class DutchPack:
                         and self.noun_articles.get(h.lower_) == 'het' and h.morph.get('Gender') == ['Neut']
                         and not any(c.dep_.split(':')[0] in {'conj', 'cc', 'compound'} for c in h.children)):
                     add('adjective_inflection', t, [det, h])
-            if t.lower_ == 'dat' and t.pos_ == 'PRON' and t.dep_ in {'nsubj', 'obj'} and h.dep_ == 'acl:relcl':
+            relative_relations={'nsubj'} if self.grammar.get('relative_subject_only') else {'nsubj','obj'}
+            if self.grammar.get('relative_allow_passive'):relative_relations.add('nsubj:pass')
+            if t.lower_ == 'dat' and t.pos_ == 'PRON' and t.dep_ in relative_relations and h.dep_ == 'acl:relcl':
                 antecedent = h.head
-                if (antecedent.pos_ == 'NOUN' and not antecedent.ent_type_ and t.i == antecedent.i+1
+                adjacent_relative=t.i==antecedent.i+1 or (self.grammar.get('relative_optional_comma')
+                    and t.i==antecedent.i+2 and sent.doc[t.i-1].text==',')
+                unique_subject=not self.grammar.get('relative_subject_only') or (
+                    len([c for c in h.children if c.dep_.split(':')[0]=='nsubj'])==1
+                    and not any(c.dep_.split(':')[0] in {'conj','cc','csubj'} for c in h.children))
+                if (antecedent.pos_ == 'NOUN' and not antecedent.ent_type_ and adjacent_relative and unique_subject
                         and antecedent.lower_ in self.grammar.get('relative_inanimate_nouns', [])
                         and antecedent.morph.get('Number') == ['Sing']
                         and self.noun_articles.get(antecedent.lower_) == 'het'
@@ -241,4 +251,6 @@ class DutchPack:
                         continue
                     out.append(Corruption(rule['id'], 'spelling', t.idx-sent.start_char,
                                           t.idx-sent.start_char+len(t.text), t.text, replacement, (t.i,)))
+        from ..contextual_mappings import candidates as extra_candidates
+        out.extend(extra_candidates(sent,book,"nl"))
         return out

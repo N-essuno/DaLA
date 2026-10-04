@@ -1,0 +1,787 @@
+{
+  "language": "lb",
+  "source_url": "https://download.data.public.lu/resources/letzebuerger-online-dictionnaire-raw-data/20191118-132251/2019-11-14-lod-opendata.tar.gz",
+  "source_sha256": "3e450fa805b4acd22dd20d3bff0fb50667fe4600ece5dcdb8c65125e2e3965d9",
+  "license": "CC0-1.0",
+  "namespaces": {
+    "l": "http://www.lod.lu/"
+  },
+  "item_tag": "{http://www.lod.lu/}ITEM",
+  "lemma_path": "l:ARTICLE/l:ITEM-ADRESSE",
+  "id_path": "l:META",
+  "id_attribute": "{http://www.lod.lu/}ID",
+  "variant_separator": "\\s*/\\s*",
+  "groups": [
+    {
+      "pos": "NOUN",
+      "condition": {
+        "path": ".//l:CAT-GRAM-SUBST",
+        "attribute": "{http://www.lod.lu/}C-G-SUBST",
+        "values": [
+          "SUBST",
+          null
+        ]
+      },
+      "item_features": {
+        "Gender": {
+          "path": ".//l:GENRE",
+          "attribute": "{http://www.lod.lu/}GEN",
+          "values": {
+            "M": "Masc",
+            "F": "Fem",
+            "N": "Neut",
+            "MN": "Masc,Neut",
+            "MF": "Masc,Fem",
+            "FN": "Fem,Neut"
+          }
+        }
+      },
+      "forms": [
+        {
+          "path": "l:ARTICLE/l:ITEM-ADRESSE",
+          "features": {
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": ".//l:FORME-PLURIEL",
+          "features": {
+            "Number": "Plur"
+          }
+        }
+      ]
+    },
+    {
+      "pos": "ADJ",
+      "condition": {
+        "path": ".//l:CAT-GRAM-ADJ",
+        "attribute": "{http://www.lod.lu/}C-G-ADJ",
+        "values": [
+          "ADJ",
+          null
+        ]
+      },
+      "forms": [
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:M/l:NOM",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Nom",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:M/l:AKK",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Acc",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:M/l:DAT",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Dat",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:M/l:GEN",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Gen",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:W/l:NOM",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Nom",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:W/l:AKK",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Acc",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:W/l:DAT",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Dat",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:W/l:GEN",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Gen",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:S/l:NOM",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Nom",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:S/l:AKK",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Acc",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:S/l:DAT",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Dat",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:SINGULIER/l:S/l:GEN",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Sing",
+            "Case": "Gen",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:PLURIEL/l:MWS/l:NOM",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Plur",
+            "Case": "Nom"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:PLURIEL/l:MWS/l:AKK",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Plur",
+            "Case": "Acc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:PLURIEL/l:MWS/l:DAT",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Plur",
+            "Case": "Dat"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:POSITIV/l:PLURIEL/l:MWS/l:GEN",
+          "features": {
+            "Degree": "Pos",
+            "Number": "Plur",
+            "Case": "Gen"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:M/l:NOM",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Nom",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:M/l:AKK",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Acc",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:M/l:DAT",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Dat",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:M/l:GEN",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Gen",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:W/l:NOM",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Nom",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:W/l:AKK",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Acc",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:W/l:DAT",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Dat",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:W/l:GEN",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Gen",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:S/l:NOM",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Nom",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:S/l:AKK",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Acc",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:S/l:DAT",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Dat",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:SINGULIER/l:S/l:GEN",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Sing",
+            "Case": "Gen",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:PLURIEL/l:MWS/l:NOM",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Plur",
+            "Case": "Nom"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:PLURIEL/l:MWS/l:AKK",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Plur",
+            "Case": "Acc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:PLURIEL/l:MWS/l:DAT",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Plur",
+            "Case": "Dat"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:KOMPARATIV/l:PLURIEL/l:MWS/l:GEN",
+          "features": {
+            "Degree": "Cmp",
+            "Number": "Plur",
+            "Case": "Gen"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:M/l:NOM",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Nom",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:M/l:AKK",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Acc",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:M/l:DAT",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Dat",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:M/l:GEN",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Gen",
+            "Gender": "Masc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:W/l:NOM",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Nom",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:W/l:AKK",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Acc",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:W/l:DAT",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Dat",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:W/l:GEN",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Gen",
+            "Gender": "Fem"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:S/l:NOM",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Nom",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:S/l:AKK",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Acc",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:S/l:DAT",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Dat",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:SINGULIER/l:S/l:GEN",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Sing",
+            "Case": "Gen",
+            "Gender": "Neut"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:PLURIEL/l:MWS/l:NOM",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Plur",
+            "Case": "Nom"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:PLURIEL/l:MWS/l:AKK",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Plur",
+            "Case": "Acc"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:PLURIEL/l:MWS/l:DAT",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Plur",
+            "Case": "Dat"
+          }
+        },
+        {
+          "path": "l:FLX-ADJ/l:DEKL/l:SUPERLATIV/l:PLURIEL/l:MWS/l:GEN",
+          "features": {
+            "Degree": "Sup",
+            "Number": "Plur",
+            "Case": "Gen"
+          }
+        }
+      ]
+    },
+    {
+      "pos": "VERB",
+      "condition": {
+        "path": ".//l:CAT-GRAM-VRB",
+        "attribute": "{http://www.lod.lu/}C-G-VRB",
+        "values": [
+          "VRB",
+          "VRB-DE-MODALITE",
+          null
+        ]
+      },
+      "forms": [
+        {
+          "path": "l:FLX-VRB/l:INFINITIF",
+          "features": {
+            "VerbForm": "Inf"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:PART-PASS",
+          "features": {
+            "VerbForm": "Part",
+            "Tense": "Past"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P1",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "1",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P2",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "2",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P3",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "3",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P4",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "1",
+            "Number": "Plur"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P5",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "2",
+            "Number": "Plur"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P6",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "3",
+            "Number": "Plur"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P1",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "1",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P2",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "2",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P3",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "3",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P4",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "1",
+            "Number": "Plur"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P5",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "2",
+            "Number": "Plur"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P6",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "3",
+            "Number": "Plur"
+          }
+        }
+      ]
+    },
+    {
+      "pos": "AUX",
+      "condition": {
+        "path": ".//l:CAT-GRAM-VRB",
+        "attribute": "{http://www.lod.lu/}C-G-VRB",
+        "values": [
+          "VRB-AUXILIAIRE"
+        ]
+      },
+      "forms": [
+        {
+          "path": "l:FLX-VRB/l:INFINITIF",
+          "features": {
+            "VerbForm": "Inf"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:PART-PASS",
+          "features": {
+            "VerbForm": "Part",
+            "Tense": "Past"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P1",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "1",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P2",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "2",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P3",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "3",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P4",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "1",
+            "Number": "Plur"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P5",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "2",
+            "Number": "Plur"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:PRESENT/l:P6",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Pres",
+            "Person": "3",
+            "Number": "Plur"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P1",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "1",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P2",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "2",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P3",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "3",
+            "Number": "Sing"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P4",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "1",
+            "Number": "Plur"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P5",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "2",
+            "Number": "Plur"
+          }
+        },
+        {
+          "path": "l:FLX-VRB/l:INDICATIF/l:IMPARFAIT/l:P6",
+          "features": {
+            "Mood": "Ind",
+            "VerbForm": "Fin",
+            "Tense": "Past",
+            "Person": "3",
+            "Number": "Plur"
+          }
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Exact CAT-GRAM category elements with missing optional subtype attributes are accepted for their own POS; explicitly foreign subtypes remain excluded. XML schema marks subtype optional; no feature values are invented.",
+    "Multiword and separable-verb forms excluded, never split into guessed paradigms.",
+    "Syncretism and unknown-feature ambiguity remain compiler/runtime vetoes.",
+    "Native parser and source-context validation still required."
+  ],
+  "schema_sha256": "610ab3e0701d632f55233227f692f0b9e933e9a7b45912184368ee8ad000bf85"
+}

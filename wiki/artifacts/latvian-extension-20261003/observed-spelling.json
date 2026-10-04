@@ -1,0 +1,439 @@
+{
+  "language": "lv",
+  "scope": "official UD training only; no held-out annotations",
+  "path": "/work/mimir/DaLA/la_output/resources/european/lv/lv_lvtb-ud-train.conllu",
+  "sha256": "652ffbcdffe806dd59c8b2bb377888b58e6d6a0517087228d725b349dc84212d",
+  "revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+  "url": "https://github.com/UniversalDependencies/UD_Latvian-LVTB",
+  "entries": [
+    {
+      "correct": "cepeškrāsnī",
+      "incorrect": "cepeškāsnī",
+      "source_sentence": "a-c59-p120s3",
+      "source_token": "7",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "delete_internal"
+    },
+    {
+      "correct": "parādās",
+      "incorrect": "paradās",
+      "source_sentence": "a-c60-p12s1",
+      "source_token": "8",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "turējos",
+      "incorrect": "turēos",
+      "source_sentence": "a-d198-p150s9",
+      "source_token": "2",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "delete_internal"
+    },
+    {
+      "correct": "apspriesta",
+      "incorrect": "apriesta",
+      "source_sentence": "a-p10081-p1s1",
+      "source_token": "12",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "lexical_other"
+    },
+    {
+      "correct": "jāiztīra",
+      "incorrect": "jāiztīrīa",
+      "source_sentence": "a-p10081-p1s5",
+      "source_token": "7",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "insert_character"
+    },
+    {
+      "correct": "sanākušie",
+      "incorrect": "sanākušajie",
+      "source_sentence": "a-p10200-p3s1",
+      "source_token": "15",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "lexical_other"
+    },
+    {
+      "correct": "regulāri",
+      "incorrect": "regulāti",
+      "source_sentence": "a-p13237-p10s1",
+      "source_token": "9",
+      "allowed_pos": [
+        "ADV"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "apgraizīšanas",
+      "incorrect": "apgraizīšnas",
+      "source_sentence": "a-p13274-p7s4",
+      "source_token": "4",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "delete_internal"
+    },
+    {
+      "correct": "saliek",
+      "incorrect": "salaiek",
+      "source_sentence": "a-p13279-p10s1",
+      "source_token": "5",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "insert_character"
+    },
+    {
+      "correct": "pēkšņi",
+      "incorrect": "pēķšņi",
+      "source_sentence": "a-p13564-p1s14",
+      "source_token": "5",
+      "allowed_pos": [
+        "ADV"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "jāatdod",
+      "incorrect": "jāatdot",
+      "source_sentence": "a-p13889-p4s1",
+      "source_token": "18",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "marginalizē",
+      "incorrect": "marģinalizē",
+      "source_sentence": "a-p143-p16s10",
+      "source_token": "15",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "apvainojumiem",
+      "incorrect": "apvainojiem",
+      "source_sentence": "a-p3297-p9s9",
+      "source_token": "18",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "lexical_other"
+    },
+    {
+      "correct": "būvdarbu",
+      "incorrect": "bvdarbu",
+      "source_sentence": "a-p3755-p11s2",
+      "source_token": "6",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "delete_internal"
+    },
+    {
+      "correct": "autortiesību",
+      "incorrect": "aulortiesību",
+      "source_sentence": "a-p3762-p14s5",
+      "source_token": "33",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "tālāk",
+      "incorrect": "lālāk",
+      "source_sentence": "a-p3762-p14s5",
+      "source_token": "37",
+      "allowed_pos": [
+        "ADV"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "bibliotēka",
+      "incorrect": "bībliotēka",
+      "source_sentence": "a-p3762-p15s1",
+      "source_token": "12",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "tradicionālos",
+      "incorrect": "tradieionālos",
+      "source_sentence": "a-p3762-p16s1",
+      "source_token": "13",
+      "allowed_pos": [
+        "ADJ"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "bibliotēka",
+      "incorrect": "bibliolēka",
+      "source_sentence": "a-p3762-p38s1",
+      "source_token": "11",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "ielika",
+      "incorrect": "lelika",
+      "source_sentence": "a-p3762-p38s6",
+      "source_token": "1",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "bibliotēkā",
+      "incorrect": "biblīotēkā",
+      "source_sentence": "a-p3762-p69s1",
+      "source_token": "8",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "kāpums",
+      "incorrect": "kāpus",
+      "source_sentence": "a-p3769-p8s3",
+      "source_token": "17",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "delete_internal"
+    },
+    {
+      "correct": "apsēžas",
+      "incorrect": "apsēžās",
+      "source_sentence": "a-p5341-p3s1",
+      "source_token": "7",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "nobrīnījos",
+      "incorrect": "nobrīnijos",
+      "source_sentence": "a-p5341-p3s3",
+      "source_token": "3",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "aizbīdījos",
+      "incorrect": "aizbīdijos",
+      "source_sentence": "a-p5341-p3s13",
+      "source_token": "2",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "paredzētajā",
+      "incorrect": "paradzētajā",
+      "source_sentence": "a-p5341-p3s13",
+      "source_token": "8",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "atmiņas",
+      "incorrect": "atminās",
+      "source_sentence": "a-p5636-p2s2",
+      "source_token": "3",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "lexical_other"
+    },
+    {
+      "correct": "saulesbrilles",
+      "incorrect": "saulesbriles",
+      "source_sentence": "a-p5711-p6s1",
+      "source_token": "7",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "delete_doubled_consonant"
+    },
+    {
+      "correct": "tīkamāko",
+      "incorrect": "tīkamako",
+      "source_sentence": "a-p5711-p6s3",
+      "source_token": "12",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "apvienojums",
+      "incorrect": "pavienojums",
+      "source_sentence": "a-p6822-p2s1",
+      "source_token": "8",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "transpose_internal"
+    },
+    {
+      "correct": "jāzina",
+      "incorrect": "kāzina",
+      "source_sentence": "a-p7189-p11s6",
+      "source_token": "18",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "vārdiem",
+      "incorrect": "vārdem",
+      "source_sentence": "a-p7862-p2s4",
+      "source_token": "4",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "delete_internal"
+    },
+    {
+      "correct": "tūkstošiem",
+      "incorrect": "tūkstošiiem",
+      "source_sentence": "a-p956-p2s1",
+      "source_token": "24",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "insert_character"
+    },
+    {
+      "correct": "tādējādi",
+      "incorrect": "tādejādi",
+      "source_sentence": "a-z102-p234s4",
+      "source_token": "12",
+      "allowed_pos": [
+        "ADV"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "pieļaujamās",
+      "incorrect": "piejaujamās",
+      "source_sentence": "a-z29-p10s1",
+      "source_token": "11",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "nenozīmē",
+      "incorrect": "nenozīme",
+      "source_sentence": "a-z29-p37s5",
+      "source_token": "13",
+      "allowed_pos": [
+        "VERB"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "paaudžu",
+      "incorrect": "paaudņu",
+      "source_sentence": "a-z89-p27s2",
+      "source_token": "8",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    },
+    {
+      "correct": "robežas",
+      "incorrect": "robeņas",
+      "source_sentence": "a-z89-p27s3",
+      "source_token": "17",
+      "allowed_pos": [
+        "NOUN"
+      ],
+      "evidence_kind": "ud_train_explicit_spelling_correction",
+      "mechanism": "substitute_character"
+    }
+  ],
+  "license": "CC BY-SA 4.0",
+  "screening": {
+    "incorrect_is_accepted_word": 156,
+    "not_lowercase_single_word": 25,
+    "eligible": 38,
+    "not_local_spelling": 6,
+    "length_or_identity": 7,
+    "correct_not_recognized": 6,
+    "ambiguous_correction": 1,
+    "already_present": 1
+  }
+}

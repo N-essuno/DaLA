@@ -1,0 +1,156 @@
+{
+  "language": "be",
+  "candidates_sha256": "d99e6560c0c697572d3069ca87b17cc849048561452c960482be06e887f450ec",
+  "evidence_kind": "published_curated_spelling_examples",
+  "accepted": [
+    {
+      "correct": "чэрствы",
+      "incorrect": "чорствы"
+    },
+    {
+      "correct": "дрывасек",
+      "incorrect": "дрэвасек"
+    },
+    {
+      "correct": "ушчыльніць",
+      "incorrect": "усчыльніць"
+    },
+    {
+      "correct": "счарсцвець",
+      "incorrect": "шчарсцвець"
+    },
+    {
+      "correct": "наводдаль",
+      "incorrect": "наоддаль"
+    },
+    {
+      "correct": "імглісты",
+      "incorrect": "мглісты"
+    },
+    {
+      "correct": "вудачка",
+      "incorrect": "удачка"
+    },
+    {
+      "correct": "пчаліны",
+      "incorrect": "пчалінны"
+    },
+    {
+      "correct": "французскі",
+      "incorrect": "французкі"
+    },
+    {
+      "correct": "каталіцкі",
+      "incorrect": "каталічскі"
+    },
+    {
+      "correct": "добрушскі",
+      "incorrect": "добрускі"
+    },
+    {
+      "correct": "афіцыянт",
+      "incorrect": "афіцыант"
+    },
+    {
+      "correct": "абветраны",
+      "incorrect": "абветранны"
+    },
+    {
+      "correct": "рэкардсмен",
+      "incorrect": "рэкарцмен"
+    },
+    {
+      "correct": "расчасаць",
+      "incorrect": "рашчасаць"
+    },
+    {
+      "correct": "бясколерны",
+      "incorrect": "бязколерны"
+    },
+    {
+      "correct": "адкласці",
+      "incorrect": "аткласці"
+    },
+    {
+      "correct": "грузчык",
+      "incorrect": "грушчык"
+    },
+    {
+      "correct": "глытаць",
+      "incorrect": "глатаць"
+    },
+    {
+      "correct": "павук",
+      "incorrect": "паук"
+    },
+    {
+      "correct": "збягаць",
+      "incorrect": "сбягаць"
+    },
+    {
+      "correct": "бясшумна",
+      "incorrect": "бесшумна"
+    },
+    {
+      "correct": "пацвярджэнне",
+      "incorrect": "пацверджанне"
+    },
+    {
+      "correct": "пацвярджэння",
+      "incorrect": "пацверджання"
+    },
+    {
+      "correct": "пацвярджэнню",
+      "incorrect": "пацверджанню"
+    },
+    {
+      "correct": "пацвярджэннем",
+      "incorrect": "пацверджаннем"
+    },
+    {
+      "correct": "пацвярджэнні",
+      "incorrect": "пацверджанні"
+    },
+    {
+      "correct": "пацвярджэнняў",
+      "incorrect": "пацверджанняў"
+    },
+    {
+      "correct": "пацвярджэнням",
+      "incorrect": "пацверджанням"
+    },
+    {
+      "correct": "пацвярджэннямі",
+      "incorrect": "пацверджаннямі"
+    },
+    {
+      "correct": "пацвярджэннях",
+      "incorrect": "пацверджаннях"
+    }
+  ],
+  "rejected": [
+    {
+      "correct": "ушчынаць",
+      "incorrect": "усчынаць",
+      "source": "textbook:section13",
+      "source_url": "https://dokumen.pub/304b37342bf2d7758df5f6af0e2bbc71.html",
+      "source_sha256": "fec7abbf78648a457c42d458a6b9681653b536dee1c824dbdaf6066baa9e3405",
+      "evidence_kind": "published_curated_spelling_examples",
+      "scope": "Printed exercise distractor; agent-selected correction screened by native dictionary; not an observed error frequency",
+      "reason": "correct dictionary unknown or incorrect dictionary/native lexicon recognized"
+    },
+    {
+      "correct": "крэпасны",
+      "incorrect": "крапасны",
+      "source": "grade9:p196",
+      "source_url": "https://padruchnik.com/books/id01774s/book_0.pdf",
+      "source_sha256": "3a9e296b7629b2aef743024cd98e7d9d0189439139501eac38a526e46ec08cb3",
+      "evidence_kind": "published_curated_spelling_examples",
+      "scope": "Printed exercise distractor; agent-selected correction screened by native dictionary; not an observed error frequency",
+      "reason": "correct dictionary unknown or incorrect dictionary/native lexicon recognized"
+    }
+  ],
+  "agent_review": "Explicit orthographic exercise distractors plus reviewed yakanye replacements. Excluded lexical preferences, old/classical-standard soft-sign changes, personal names, compounds, spacing and ambiguous corrections. Counts include nine inflections of one yakanye family; not nine independent patterns.",
+  "human_linguistic_validation": false,
+  "source_license": "Textbook examples used as local research evidence; no blanket upstream redistribution license assumed."
+}

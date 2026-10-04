@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "pilot_max_sentences": 3000,
+      "name": "UD_Slovenian-SSJ",
+      "language": "sl",
+      "path": "/work/mimir/DaLA/la_output/resources/european/sl/sl_ssj-ud-train.conllu",
+      "revision": "fc96cf7f12cd56ce32c178a456a1d823816ec752",
+      "sha256": "c6991732aaecf8d6346bb10e154898093337ad93c6f029c0bd7c55ba94957243",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Slovenian-SSJ/fc96cf7f12cd56ce32c178a456a1d823816ec752/sl_ssj-ud-train.conllu",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

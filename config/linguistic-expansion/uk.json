@@ -1,0 +1,99 @@
+{
+  "language": "uk",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "verb_governed_case",
+      "suffix": "v2_dative_recipient",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Dat"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "дякувати",
+        "подякувати",
+        "допомагати",
+        "допомогти",
+        "заважати",
+        "телефонувати",
+        "зателефонувати",
+        "сприяти",
+        "загрожувати"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "dative_recipient": {
+      "language": "uk",
+      "url": "https://nncpig.pdmu.edu.ua/storage/resources/files/WXcqHard4rkIrMrUOHk4zj1hCzR7cik8eABZIsdp.pdf",
+      "scope": "PDF pages 4–5: dative recipient verbs; only listed lemmas and explicit separate subject, no preposition or coordination."
+    },
+    "nominal_subject_agreement": {
+      "language": "uk",
+      "url": "https://universaldependencies.org/uk/feat/Person.html",
+      "additional_urls": [
+        "https://universaldependencies.org/uk/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    }
+  }
+}

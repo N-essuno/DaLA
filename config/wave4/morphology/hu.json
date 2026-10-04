@@ -1,0 +1,174 @@
+{
+  "language": "hu",
+  "resource": "hun",
+  "files": [
+    "hun"
+  ],
+  "tags": {
+    "N": {
+      "pos": "NOUN"
+    },
+    "ADJ": {
+      "pos": "ADJ"
+    },
+    "V": {
+      "pos": "VERB"
+    },
+    "V.PTCP": {
+      "pos": "VERB",
+      "VerbForm": "Part"
+    },
+    "V.CVB": {
+      "pos": "VERB",
+      "VerbForm": "Conv"
+    },
+    "V.MSDR": {
+      "pos": "VERB",
+      "VerbForm": "Vnoun"
+    },
+    "NFIN": {
+      "VerbForm": "Inf"
+    },
+    "SG": {
+      "Number": "Sing"
+    },
+    "PL": {
+      "Number": "Plur"
+    },
+    "1": {
+      "Person": "1"
+    },
+    "2": {
+      "Person": "2"
+    },
+    "3": {
+      "Person": "3"
+    },
+    "IND": {
+      "Mood": "Ind"
+    },
+    "COND": {
+      "Mood": "Cnd"
+    },
+    "SBJV": {
+      "Mood": "Sub"
+    },
+    "PRS": {
+      "Tense": "Pres"
+    },
+    "PST": {
+      "Tense": "Past"
+    },
+    "FUT": {
+      "Tense": "Fut"
+    },
+    "DEF": {
+      "Definite": "Def"
+    },
+    "INDF": {
+      "Definite": "Ind"
+    },
+    "NOM": {
+      "Case": "Nom"
+    },
+    "ACC": {
+      "Case": "Acc"
+    },
+    "DAT": {
+      "Case": "Dat"
+    },
+    "INS": {
+      "Case": "Ins"
+    },
+    "PRP": {
+      "Case": "Cau"
+    },
+    "TRANS": {
+      "Case": "Tra"
+    },
+    "TERM": {
+      "Case": "Ter"
+    },
+    "FRML": {
+      "Case": "Ess"
+    },
+    "IN+ESS": {
+      "Case": "Ine"
+    },
+    "ON+ESS": {
+      "Case": "Sup"
+    },
+    "AT+ESS": {
+      "Case": "Ade"
+    },
+    "IN+ALL": {
+      "Case": "Ill"
+    },
+    "ON+ALL": {
+      "Case": "Sub"
+    },
+    "AT+ALL": {
+      "Case": "All"
+    },
+    "IN+ABL": {
+      "Case": "Ela"
+    },
+    "ON+ABL": {
+      "Case": "Del"
+    },
+    "AT+ABL": {
+      "Case": "Abl"
+    },
+    "PSS1S": {
+      "Person[psor]": "1",
+      "Number[psor]": "Sing"
+    },
+    "PSS1P": {
+      "Person[psor]": "1",
+      "Number[psor]": "Plur"
+    },
+    "PSS2S": {
+      "Person[psor]": "2",
+      "Number[psor]": "Sing"
+    },
+    "PSS2P": {
+      "Person[psor]": "2",
+      "Number[psor]": "Plur"
+    },
+    "PSS3S": {
+      "Person[psor]": "3",
+      "Number[psor]": "Sing"
+    },
+    "PSS3P": {
+      "Person[psor]": "3",
+      "Number[psor]": "Plur"
+    }
+  },
+  "conditions": [
+    {
+      "all": [
+        "V"
+      ],
+      "none": [
+        "NFIN",
+        "V.PTCP",
+        "V.CVB",
+        "V.MSDR"
+      ],
+      "set": {
+        "VerbForm": "Fin"
+      }
+    }
+  ],
+  "defaults": {
+    "ADJ": {
+      "Degree": "Pos"
+    }
+  },
+  "scope": "Native UD training lemmas only; unknown tags remain ambiguity vetoes; normative dictionary screening mandatory",
+  "references": [
+    "https://github.com/unimorph/hun",
+    "https://universaldependencies.org/hu/index.html",
+    "https://unimorph.github.io/doc/unimorph-schema.pdf"
+  ]
+}

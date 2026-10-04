@@ -1,0 +1,21 @@
+{
+  "at": "2026-10-02T09:54:57.612331+00:00",
+  "command": "/tmp/dala-six-venv/bin/python -m unittest discover -s tests -q",
+  "tests_run": 246,
+  "passed": 240,
+  "skipped": 6,
+  "skip_reason": "SciPy-dependent tests unavailable in parser environment",
+  "git_diff_check": "passed",
+  "human_linguistic_validation": false,
+  "model_audit": "deferred",
+  "inventory": "la_output/v2/linguistic-expansion-v8/inventory-expanded.json",
+  "input_sha256": {
+    "dala/language_packs/morphology.py": "d0bc440bd44d33a4c776eb4dd3b9f5ba5754fabfe13b3f136f318b15d1ba5ea1",
+    "dala/contextual_mappings.py": "6c6aac46d072bfa04a6cf44f87346ee1eda6a1195ef848e9905aaa2d5b26ccae",
+    "scripts/expand_linguistic_inputs.py": "e003f46631f58369ec98e4bbcb7afe1ba071c8199483ce6abf1bc6e2df96e2fd",
+    "scripts/prepare_nynorsk_spelling.py": "cd24bfe20c69d555194af3df91ae475dd20cf2139fee94aab14ac00d90035a8f",
+    "scripts/find_linguistic_opportunities.py": "d26cc21f2cd748f0bff646f106c79431517b91757cd599fc64caffed0884e022",
+    "config/coverage_v2.json": "0e7c8730c46f8f6f3763430b1ba33c43d7254e49d4aabe05589d67430667b3dc",
+    "tests/test_linguistic_expansion.py": "bc2103fa76bee08bd150ed770d8d5e148e2a6ba8ac6245b20e7bf38a5a792a47"
+  }
+}

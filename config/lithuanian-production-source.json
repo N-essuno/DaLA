@@ -1,0 +1,13 @@
+{
+  "language": "lt",
+  "format": "wikipedia_parquet",
+  "name": "Wikipedia_lt",
+  "dataset": "wikimedia/wikipedia:lt",
+  "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "file": "20231101.lt/train-00000-of-00001.parquet",
+  "parquet_sha256": "ea5d0fc4e8d742ff8300dbb3607ba6f84a45ee8ac243cec8b6ea14746fda2f4b",
+  "receipt": "sources/lt-wikipedia.json",
+  "license": "CC-BY-SA-3.0; GFDL",
+  "min_chars": 600,
+  "max_chars": 60000
+}

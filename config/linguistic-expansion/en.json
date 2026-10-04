@@ -1,0 +1,200 @@
+{
+  "language": "en",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [],
+  "sources": {
+    "pronoun_case_evidence": {
+      "language": "en",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/pronouns-personal-i-me-you-he-it-etc",
+      "scope": "Uncoordinated object pronouns under explicit prepositions; exclude comparative conjunctions, dislocation and ellipsis"
+    },
+    "article_evidence": {
+      "language": "en",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the",
+      "scope": "Sound-based indefinite article, closed unambiguous next-word list; no initialism or dialect-dependent h words"
+    },
+    "possessive_slot_evidence": {
+      "language": "en",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/possessive-pronouns",
+      "scope": "Possessive pronouns cannot replace determiners before an overt noun; reject elliptical and independent uses."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "en_v2_prepositional_pronoun",
+      "language": "en",
+      "family": "preposition_case",
+      "operator": "contextual_mapping",
+      "context": "adposition_pronoun",
+      "pos": [
+        "PRON"
+      ],
+      "mappings": {
+        "me": [
+          "i"
+        ],
+        "him": [
+          "he"
+        ],
+        "her": [
+          "she"
+        ],
+        "us": [
+          "we"
+        ],
+        "them": [
+          "they"
+        ]
+      },
+      "controllers": [
+        "with",
+        "without",
+        "from",
+        "for"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending",
+      "fixed_case": {
+        "i": "I"
+      }
+    },
+    {
+      "id": "en_v2_subject_pronoun",
+      "language": "en",
+      "family": "pronoun_case",
+      "operator": "contextual_mapping",
+      "context": "subject_case",
+      "pos": [
+        "PRON"
+      ],
+      "mappings": {
+        "i": [
+          "me"
+        ],
+        "he": [
+          "him"
+        ],
+        "she": [
+          "her"
+        ],
+        "we": [
+          "us"
+        ],
+        "they": [
+          "them"
+        ]
+      },
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending",
+      "intrinsically_capitalized_sources": [
+        "i"
+      ]
+    },
+    {
+      "id": "en_v2_article_a",
+      "language": "en",
+      "family": "article_onset",
+      "operator": "contextual_mapping",
+      "context": "article_onset",
+      "pos": [
+        "DET"
+      ],
+      "mappings": {
+        "a": [
+          "an"
+        ]
+      },
+      "following_words": [
+        "university",
+        "unicorn",
+        "uniform",
+        "unique",
+        "useful",
+        "european",
+        "one"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "en_v2_article_an",
+      "language": "en",
+      "family": "article_onset",
+      "operator": "contextual_mapping",
+      "context": "article_onset",
+      "pos": [
+        "DET"
+      ],
+      "mappings": {
+        "an": [
+          "a"
+        ]
+      },
+      "following_words": [
+        "apple",
+        "orange",
+        "egg",
+        "idea",
+        "example",
+        "animal",
+        "elephant",
+        "hour",
+        "honest",
+        "honour",
+        "honor"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "en_v2_possessive_slot",
+      "family": "possessive_agreement",
+      "context": "possessive_slot",
+      "pos": [
+        "DET",
+        "PRON"
+      ],
+      "relations": [
+        "poss",
+        "det",
+        "nmod:poss"
+      ],
+      "mappings": {
+        "my": [
+          "mine"
+        ],
+        "your": [
+          "yours"
+        ],
+        "her": [
+          "hers"
+        ],
+        "our": [
+          "ours"
+        ],
+        "their": [
+          "theirs"
+        ]
+      },
+      "language": "en",
+      "operator": "contextual_mapping",
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    }
+  ]
+}

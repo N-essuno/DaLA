@@ -1,0 +1,38 @@
+{
+  "da": {
+    "assigned": 44,
+    "live": 44,
+    "affinity": 320,
+    "identity_matches": true
+  },
+  "en": {
+    "assigned": 32,
+    "live": 0,
+    "affinity": 320,
+    "identity_matches": true
+  },
+  "nl": {
+    "assigned": 160,
+    "live": 160,
+    "affinity": 320,
+    "identity_matches": true
+  },
+  "is": {
+    "assigned": 50,
+    "live": 50,
+    "affinity": 320,
+    "identity_matches": true
+  },
+  "cs": {
+    "assigned": 12,
+    "live": 12,
+    "affinity": 320,
+    "identity_matches": true
+  },
+  "uk": {
+    "assigned": 22,
+    "live": 22,
+    "affinity": 320,
+    "identity_matches": true
+  }
+}

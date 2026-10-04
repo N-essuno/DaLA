@@ -1,0 +1,74 @@
+[
+  {
+    "correct": "αλλεργία",
+    "incorrect": "αλεργία",
+    "source_entry": 1,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "γενέθλια",
+    "incorrect": "γεννέθλια",
+    "source_entry": 2,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "συγκεκριμένος",
+    "incorrect": "συγκεκριμμένος",
+    "source_entry": 3,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "εισιτήριο",
+    "incorrect": "εισητήριο",
+    "source_entry": 4,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "επεισόδιο",
+    "incorrect": "επισόδειο",
+    "source_entry": 5,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "επηρεάζω",
+    "incorrect": "επιρρεάζω",
+    "source_entry": 6,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "καμένος",
+    "incorrect": "καμμένος",
+    "source_entry": 7,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "κατάλυμα",
+    "incorrect": "κατάλυμμα",
+    "source_entry": 8,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "παλιννόστηση",
+    "incorrect": "παλινόστηση",
+    "source_entry": 9,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "προσάρτηση",
+    "incorrect": "προσάρτιση",
+    "source_entry": 10,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "συνδυασμός",
+    "incorrect": "συνδιασμός",
+    "source_entry": 11,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  },
+  {
+    "correct": "αμνηστία",
+    "incorrect": "αμνηστεία",
+    "source_entry": 12,
+    "evidence_kind": "authored_reference_spelling_pairs"
+  }
+]

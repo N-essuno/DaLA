@@ -295,3 +295,296 @@ receipts and the DFM12 completion summary are copied into
 `artifacts/european-release/`. HRM-Text integration changes belong to its separate
 repository and are not included in this DaLA commit; that worktree also contains
 unrelated uncommitted DFM12 framework and training changes.
+
+## 2026-10-02 — Assess coverage across all 21 languages
+
+Compared the HRM-Text training-error report with DaLA configurations and released
+rule inventories. Added [the coverage assessment](pages/language-coverage-assessment.md),
+reproducible summary script and checksum-bound JSON/CSV evidence. Distinguished
+observed lexical mappings, character mechanisms and linguistic families;
+quantified spelling concentration and scarce grammar contexts. Included four
+Dutch targeted grammar labels omitted by the report's generic allowlist, while
+retaining Danish får/for as a separate real-word confusion.
+
+Agent recommendations prioritize recovery of rare grammar, broader syntax,
+attested spelling, source diversity and independent review over bulk generation
+or generic random fallback. Automatic checks confirmed all 21 summaries and
+matched the twelve newer languages' observed rule IDs, grammar-family sets and
+spelling operators to released inventories. No new linguistic sample or native
+review was performed; no generation configuration or published data changed.
+
+## 2026-10-02 — Coverage-controlled v2 implementation and preservation
+
+Implemented shared composition, strict isolated/composed audit admission, joint
+selection, split views and independently validated exports with 50% clean
+controls. All 21 languages have CPU pilot evidence: 43,112 candidates and 41,883
+local-screen passes, not model-audited v2 releases. Preserved existing files and
+added exact parent retention/import with provenance and no inherited approval.
+See [v2 implementation and limits](pages/coverage-v2.md). Language evidence
+expansion, source expansion, restored model audits and full-scale validation
+remain unfinished. No new HF upload or live DFM replacement.
+
+## 2026-10-02 — Language-specific linguistic expansion
+
+Compiled separate expanded books for all 21 languages, with 8,327 additional
+lexical spelling mappings, guarded case/mood/pronoun/article/word-order contexts,
+and Greek/Estonian orthographic generators. Shared execution, separate language
+evidence. Fixed whitespace-token licensing and English fallback precedence.
+Rejected a mislabeled Nynorsk resource containing Sámi examples. Model audits
+remain deferred; no new releases or uploads. See
+[linguistic expansion](pages/linguistic-expansion-v2.md) for the per-language
+overview, receipts, evidence limitations and source-yield validation run.
+
+The uniform 21-language source pilot and targeted opportunity pilot both completed
+without subprocess errors (76,794 and 69,061 candidate rows respectively,
+including retained parents). Targeted grammar retrieval preserves source splits
+and restricts held-out supplementation to fixed challenge documents. Added
+Finnish quantity/gemination spelling with primary-study support, and refined
+Romanian subjunctive licensing with independently checked noun-subject number.
+Romanian remains thin, especially held out. Latest combined inventory is
+`la_output/v2/linguistic-expansion-v5/inventory-expanded.json`; 235 automatic tests
+pass and six are skipped. These are implementation/yield results, not audited
+linguistic quality or proof of final representativeness.
+
+## 2026-10-02T09:54:57.612331+00:00 — Priority linguistic gaps implemented
+
+Expanded Nynorsk lexical input from 2 to 21 dictionary-screened examples using
+Nynorsk-labelled sections of a pinned learner study; Bokmål is a veto only.
+Added Romanian object-relative marker omission and Ukrainian verb-governed
+dative with explicit-subject safeguards, then independently sourced German
+and Polish inputs for the shared engine. New coverage taxonomy is v2.3; the
+50% clean-control requirement and old datasets are preserved.
+
+Completed five-language source pilots plus a Nynorsk spelling pilot and German
+perfect-clause refinement. New Romanian/Ukrainian/Polish grammar has support
+in all inherited splits; German remains sparse and is not declared solved.
+Nynorsk lexical pilot has 187/169/156 distinct source sentences and 14/11/13
+distinct mappings. Automatic checks: 240 passed, six dependency skips.
+Agent inspection is separately recorded and flags one questionable existing
+Nynorsk source; no human linguistic validation, model audit or upload occurred.
+See [implementation and remaining queue](pages/priority-language-gaps.md) and
+[verification](artifacts/linguistic-expansion-20261002/priority-gaps/verification.json).
+
+## 2026-10-02 — All-language main-gap expansion
+
+Expanded all 21 language inputs using the shared pipeline: noun-subject verb-person contexts for 15 inflecting languages; English possessives, Dutch d/t noun/pronoun contexts, French homophones/elision, Nordic obligatory word boundaries, further case government, Greek explicit paradigms, Romanian non-diacritic evidence, and Estonian unanimous Tartu L2 lexical corrections. Excluded unsafe Danish v2 rules; legacy inputs and old pairs remain preserved. Two complete all-language corpus passes plus targeted follow-ups yield 386,699 distinct unaudited candidates. Every language has at least five grammar families and four spelling mechanisms with at least five distinct source sentences in each inherited split; rare secondary families remain explicitly reported. Final inputs are pinned in the v19 inventory. 257 tests pass, zero skipped; diff whitespace checks pass. No audit or upload. See [all-language implementation and measurements](pages/all-language-gap-closure.md).
+
+## 2026-10-02T21:29:18.593607+00:00 — Sparse grammar families and sourced spelling
+
+Expanded language-owned case government, adjective agreement, subordinate mood and verb-number inputs; fixed shared contraction offsets and finite/infinitive lexical vetoes. Finnish/Estonian/Greek/Nynorsk screened spelling additions are now 142/222/75/36. Pinned the mixed v26 inventory, preserved old pairs and 50% clean controls, and retained superseded diagnostic files with explicit non-promotion warnings. Focused candidates cover every targeted family in all splits; depth remains limited for some rare families. 268 automatic tests passed, zero skipped. Agent inspection is separate from human validation; model audit remains deferred. See [evidence and limitations](pages/sparse-family-expansion.md).
+
+## 2026-10-03T03:59:14.056577+00:00 — Government depth and known source/parser risks
+
+Expanded German/Finnish/Estonian governors to 14/26/12, with new Finnish elative/illative and Estonian allative patterns. Added conservative Faroese predicative agreement and six attested Nynorsk spellings (42 total screened additions). Fixed reproduced source/subject risks, protected title-like adjective phrases, and pinned five known-risk source quarantines without deleting old records. Measured newly generated support excluding retained historical pairs and current exclusions. Shared sharded CPU generation preserves document/split assignments; initial absent-language launcher failures are explicitly reconciled. 273 tests passed; human validation absent and model auditing deferred. See [details](pages/government-depth-and-source-risks.md).
+
+## 2026-10-03 — Additional-only v2 release contract
+
+User chose new pairs only, prioritizing previously unused originals before
+reusing v1 originals. Recorded cross-release clean-control uniqueness and kept
+50% clean controls: selection must decouple controls from corruption pairs and
+report insufficient unique-control capacity rather than repeat controls. Actual
+published-v1 indexes and generation/selection/export enforcement remain to be
+implemented; current pilots are not compliant release artifacts. Documentation
+change only, no linguistic validation, generation, audit or upload. See
+[release contract](pages/coverage-v2.md).
+
+## 2026-10-03 — Clean-control shortage must not cap v2 pairs
+
+User clarified that 50% clean controls is a target, not a hard minimum. If unused
+clean sentences are exhausted, continue generating qualifying additional pairs,
+never duplicate clean controls, and report actual clean fractions per language,
+task and split. This supersedes the preceding strict-ratio size limitation.
+Runtime policy, selection/export and validation still need the additional-only
+implementation; this entry records the decision, not completed enforcement.
+
+## 2026-10-03 — Additional-only v2 implementation and CPU launch
+
+Implemented normalized immutable published-v1 indexes, fresh-first CPU generation
+with deferred historical originals, shared isolated/composed checks, independent
+unique clean-control pools, checker retry preservation, repeated-original
+selection and variable-clean-ratio export validation. Added document-backed
+Danish sources and explicit generator-only grammar-screening evidence pending
+GPU audit. Separate user-requested agents delivered Latvian and Lithuanian
+inputs/source pilots: Latvian38 and Lithuanian10 observed spelling mappings,
+11 grammar rules/9 families plus3 spelling generators each. Both share the
+generic pipeline. Launched23 languages with6 workers each (138 maximum);
+285 automatic tests passed, zero skipped. No human validation, GPU audit or
+upload. See [campaign/evidence](pages/additional-v2-production.md).
+
+## 2026-10-03T05:47:39.407789+00:00 — Baltic production paused for main-gap expansion
+
+Per user instruction, stopped only Latvian and Lithuanian process trees while
+preserving their candidate databases and checkpoints. Other21 languages continue.
+Separate language agents are improving case government, observed/productive
+spelling and source support for finite agreement before new versioned Baltic
+inputs are launched. No old resources or candidates were deleted.
+
+## 2026-10-03 — Slow-language CPU expansion and revised Baltic launch
+
+Allocated128 additional workers across ro/nl/pt-PT/is/da/en/el; preserved checkpoints and measured before/after throughput. Six show sustained gains; Dutch remains limited by slow ordered batches. Revised LV/LT inputs launched separately with6 workers each after corpus diagnostics and294 passing automatic tests. Original Baltic outputs preserved; no GPU audit. [Allocation and measurements](pages/additional-v2-production.md#cpu-allocation-and-measured-scaling-2026-10-03).
+
+## 2026-10-03 — Dutch scheduler and JVM overhead repair
+
+Replaced ordered batch barriers with a bounded completion queue. Inspected JVM thread dump:111 GC/G1 threads consumed most sampled CPU. Resumed only Dutch with34 workers, a4GiB serial-GC JVM limited tooneCPU, and all20,844 checkpointed candidates preserved. Strict runner-only identity migration recorded; linguistic code and checking retained.297 automatic tests passed; identical sampled checker matches, but no per-request latency improvement demonstrated. [Diagnosis and measurements](pages/additional-v2-production.md#dutch-throughput-repair-2026-10-03).
+
+## 2026-10-03 — Bottlenecks beyond Dutch inspected
+
+Confirmed remaining old batch scheduling, oversized Java thread pools with lower sampled GC cost than Dutch, and significant Bokmål/Faroese quota/split bottlenecks. Recorded measurements and limitations; no restarts or resource changes. [Evidence](pages/additional-v2-production.md#other-language-bottleneck-inspection-2026-10-03).
+
+## 2026-10-03T08:05:37.443692+00:00 — All-language scheduling and missing-family repair
+
+Rolled the bounded scheduler and constrained JVMs to all23 languages, preserved checkpoints, prioritized Faroese training sources and added family diagnostics. Repaired phrase-level lexical screening and explicitly recorded selected English/Dutch generator-only admissions pending GPU audit. Targeted Czech source retrieval and English guarded deletion supplement restore additional families.304 automatic tests passed. No GPU audit/human validation/upload. [Details and evidence](pages/campaign-throughput-and-family-repair.md).
+
+## 2026-10-03T08:12:16.067349+00:00 — Faroese growth authorized; final sparse-family retrievals
+
+Raised Faroese’s exploratory target from88,233 to478,930 pairs while retaining training priority and quality/identity requirements. Retrieved fresh real-source Bokmål negation-order and Icelandic government examples; queued exact source chunks in versioned restarts without weakening guards. [Evidence](pages/campaign-throughput-and-family-repair.md).
+
+## 2026-10-03T08:22:33.328901+00:00 — Missing-family recovery confirmed; Bokmål test priority
+
+All13 former language/family zeroes now have CPU-screened candidates; breadth remains a separate requirement. Bokmål test-first traversal cut its volume deficit from30,654 to about6k in under5minutes. Faroese retains its expanded target and training priority; duplicate resource loading is removed in its pinned v6 runtime.306 automatic tests passed. [Evidence](pages/campaign-throughput-and-family-repair.md).
+
+## 2026-10-03T08:42:05.373640+00:00 — Additional64 CPU workers
+
+Rescaled Faroese, French, Ukrainian, Dutch, Czech and Romanian, bringing the configured total to330 workers. Existing checkpoints, runtime/input identities and priorities were preserved; all six identities checked automatically. JVM limits remain unchanged. [Allocation and measurement evidence](pages/campaign-throughput-and-family-repair.md#additional-cpu-allocation).
+
+## 2026-10-03T09:01:09.421686+00:00 — English transport repair and CPU reservation
+
+Measured a local checker keep-alive delay and deployed connection-close transport to English with exact identity migration;16 full response comparisons matched and36 relevant tests passed. Portuguese generation is finished and serial audit export continues. Released its30-worker allocation and added18 workers across Dutch/French/Ukrainian/Italian for318 active generation workers. Enforced320-logical-CPU affinity across DaLA, reserving64 logical CPUs on32 physical cores. [Evidence](pages/campaign-throughput-and-family-repair.md#english-transport-repair-and-reserved-cpu-capacity).
+
+## 2026-10-03T09:06:45.735282+00:00 — English transport follow-up verified
+
+Production exposed stale pooled sockets after header-only close requests. Explicit connection-pool closure removed probe failures (0/80 versus20/80); final client responses matched16/16 reference comparisons. English now measured17.77/18 CPU equivalents after warmup. All other resource allocations and the64-logical-CPU reservation remain in place. [Details](pages/campaign-throughput-and-family-repair.md#english-transport-repair-and-reserved-cpu-capacity).
+
+## 2026-10-03T09:37:52.386518+00:00 — Enforce coverage-only candidates
+
+Replaced scarcity-only ranking in filled scopes with hard family eligibility before composition and checking. Skip completed scopes and irrelevant source checks/control production; refresh committed coverage state in workers and checker retries.43 automatic tests passed. Deploying exact per-language runtime migrations with checkpoints and CPU affinity preserved. [Implementation and evidence](pages/campaign-throughput-and-family-repair.md#strict-coverage-only-generation).
+
+Coverage-only rollout completed for all21 still-generating languages. Exact identities and startup health checked; live inspection found only requested deficient families generated for Finnish/Bokmål/Latvian/Spanish, and all26 new retained pairs passed per-scope family eligibility inspection. Finished Faroese preserved and its22-worker allocation released.
+
+## 2026-10-03T09:44:39.525894+00:00 — Reallocate up to320 client workers
+
+Released Finnish's6-worker allocation after generation finished (serial export continues). Used30 available slots for Dutch+16, English+8 and Romanian+6, bringing assigned client workers to320. Kept the320-logical-CPU affinity constraint,64 reserved logical CPUs, coverage-only filtering and all checkpoints. [Allocation and evidence](pages/campaign-throughput-and-family-repair.md#reallocation-up-to-the-client-worker-limit).
+
+## 2026-10-03T10:21:12.839365+00:00 — Resolve identified coverage stalls
+
+Recovered15 of20 listed stalled family/split cells using targeted, unchanged source paragraphs and removal of Bokmål's test-first bias. Waived five Catalan doubling floors because they demand heavy repetition of one lexical item; actual counts remain unchanged. Added identity-pinned, validated waiver support and explicit status accounting.44 automatic tests passed; no GPU/human validation. [Decisions and evidence](pages/stalled-coverage-resolution.md).
+
+- 2026-10-03T10:53:39.592767+00:00: Reviewed 91 new stalled family/split cells; targeted same-source paragraphs and identity-pinned explicit waivers preserve raw counts and checker requirements. Reassigned 52 released Romanian/Estonian clients within the 320-worker cap. See [stalled coverage resolution](pages/stalled-coverage-resolution.md) and its second-review evidence. Operational checks and agent assessment only; GPU audit remains pending.
+
+  Second-review result: 32 recovered / 59 waived among 91 stalled cells, plus two uneconomic training spelling floors waived. No active zero-progress coverage cell remains in the observation window; slow nonzero tails remain required.
+
+- 2026-10-03T11:12:07.880591+00:00: Applied user-authorized six-hour coverage-tail cutoff: 49 explicit additional per-split waivers, unchanged observed counts and quality guards. Reassigned 31 released clients from Spanish/Latvian/Polish/Lithuanian to Danish/Dutch/Icelandic/French; retained 320-client cap. Automatic identity/count/affinity checks passed; no GPU audit or human validation. See [coverage resolution](pages/stalled-coverage-resolution.md).
+
+- 2026-10-03T11:22:42.445421+00:00: Measured a complete five-minute coverage window as explicitly requested; waived 59 cells with zero progress or >6h projections without altering observed counts or quality guards. Reassigned 41 released Bokmål/Nynorsk/Catalan/Italian workers to German/Swedish/French/Dutch within 320. Volume shortfalls retained; short-window nonfinite ETAs reported honestly. See [coverage resolution](pages/stalled-coverage-resolution.md).
+
+  Swedish subsequently entered export with volume quotas filled; reassigned another 14 clients to Dutch/German (55 slots redistributed total, 320 assigned). Latest 264.9-core sample precedes those final two restarts.
+
+- 2026-10-03T11:36:19.318538+00:00: Reviewed last 15.4 minutes of actual coverage progress; waived one Dutch training demonstrative-agreement floor (475/1000, +20, 6.75h projection), preserving counts/quality. All 320 slots occupied; no released pool to redistribute. Volume/coverage ETAs kept distinct. See [coverage resolution](pages/stalled-coverage-resolution.md).
+
+  German/French subsequently fulfilled effective requirements; Greek exhausted source traversal with one 87/100 spelling cell. Reassigned their 78 released workers to Dutch/Danish/Icelandic/English, remaining at 320 assigned and preserving exporters.
+
+- 2026-10-03T11:58:28.546660+00:00: Began all eleven fourth-wave DaLA v2 inputs through shared compiler/checker code. Added fail-closed coverage admission, corpus probes, external dictionary inputs, Serbian Latin resource correction and opt-in caseless Persian source filtering. 21 automatic tests passed. No new language admitted yet; native grammar/spelling gaps remain. Reserved Czech’s 12 released slots for preparation. See [fourth-wave DaLA](pages/fourth-wave-dala.md).
+
+- 2026-10-03: Continued all-34-language CPU objective; parameterized existing lexical expansion, added explicit source-notation and Persian annotation defaults, 30 automatic checks passed. Started immutable lexical coverage probes; added rolling per-cell monitoring and reassigned finished Icelandic workers. See [fourth-wave DaLA](pages/fourth-wave-dala.md).
+
+- 2026-10-03: Added Hungarian native object/possessor constraints and sourced Slovenian/Persian spelling reviews; 75 regression checks passed. Started nine canonical Wikipedia coverage probes. Danish joined English/Icelandic in CPU export; redistributed its clients within the fixed 320 budget. See [wave4 evidence](pages/fourth-wave-dala.md).
+
+- 2026-10-03: Continued 34-language CPU goal; recovered exact isolated legacy policies after refused nl/uk restarts; added first-release empty exclusion indices with v1-bypass guards, HU52/SK49 sourced spelling, Persian native morphology alignment, explicit attested-only assembler mode, guarded Bulgarian relative agreement, and pinned Slovak lexical evidence. Fourth-wave admission still pending; automatic checks and agent inspection are not human validation. See [fourth-wave DaLA](pages/fourth-wave-dala.md).
+
+- 2026-10-03: Continued 34-language CPU campaign; froze six candidate probe runtimes, repaired Croatian/Serbian auxiliary subparadigm mixing, documented measured Slovenian/Croatian/Hungarian coverage and remaining wave4 blockers. Added provenance-preserving Serbian script rendering and closed-paradigm completeness checks. Automatic tests and agent inspection remain distinct from native validation; no new admission or GPU audit claimed.
+
+- 2026-10-03: Ukrainian CPU generation completed and export started; redistributed its 44 workers to Dutch (308 + 12 preparation). Added 49 sourced Serbian spelling mappings and Persian guarded direct-object-marker corruption; started provenance-preserving Serbian script pilot and queued automatic negative guards.
+
+- 2026-10-03: Negative native-example probes found/fixed a shared syncretic nominal replacement bypass; refreshed admission measurements required. Added exact-deduplicated sharded probes, five meaningful Persian grammar families, 10k-document Persian/Serbian pools, and CC0 LOD conversion yielding 38,819 native analyses. 66 focused automatic tests passed; no new-language production admission yet.
+
+2026-10-03: Continued all-34 CPU goal. Dutch308 (~285 core equivalents), ten frozen admission probe clients plus bounded safety/Albanian preparation within320. Added textless morphology opt-in, native Albanian noun/demonstrative inputs and guarded linking-article operator; 53 linguistic tests and textless regression passed. Recorded measured HR/SK breadth and source-quality/collective-agreement findings; no automatic linguistic-validation claim.
+
+2026-10-03: Croatian CPU admitted and production started (64workers,165419 source documents), known bad originals explicitly excluded. Dutch244 recovered from checker startup collision with exact identity migration and per-port locks;12 checker tests passed. Slovenian safety-harness ambiguity corrected,31 probes pass; old failure retained.
+
+2026-10-03: Diagnosed Hungarian valid-word spelling candidates, added native-morphology spelling veto and checksum-pinned native Hunspell backend, launched six-language admission-v3 remeasurement. Persian live diagnostics exposed SPACE-child and marker-POS mismatches; corrected guards/data and constrained written imperfective joiners, pending new bundle and coverage.
+
+- 2026-10-03: Continued wave4 admission: Persian v23 and Albanian v24 expanded live measurements; 57 Albanian curated nonword mappings; postverbal object guard test; Serbian script safety cases; Dutch/Croatian production monitoring. See [fourth-wave DaLA](pages/fourth-wave-dala.md).
+
+- 2026-10-03: Started full-source Slovenian CPU production at32 clients; reduced Croatian to32, kept Dutch244. Added31 screened Belarusian curated spellings and native safety cases; Slovak collective-head exclusion and56 passing linguistic tests; diagnosed remaining Persian mood/object sparsity and prepared targeted-source retrieval.
+
+- 2026-10-03T16:31:57.746962+00:00 — Wave4: HU/SK admitted and launched16 clients each; BG/BE admitted after native samples/negative checks; SQ parser adjective guard tightened with native POS attestations; FA mood and SR spelling support still below admission floors. Bosnian Apertium conversion and3 tests complete;61 combined checks pass. No GPU audit or native human validation.
+
+- 2026-10-03T16:45:09.451597+00:00 — BG/BE production launched8 clients each; SL reduced16; exact-source HU/SK spelling-tail replay started. Bosnian54 native textbook spelling mappings screened; syntax admission still pending. All data remain CPU candidates.
+
+- 2026-10-03T17:05:29.303227+00:00 — Continued all34 CPU campaign: source-targeted SL/BG/BE tail recovery; HU optional spelling-tail resolutions after exhaustive replay; SQ v30 remeasurement; SR nine grammar/five spelling support and34 negative probes. Diagnosed LB native XML optional subtype omission, revised recipe; bounded parser remains diagnostic.
+
+- 2026-10-03T17:31:26.554848+00:00 — Slovenian CPU-complete958764 candidates, four documented optional spelling-tail shortfalls; Serbian admitted and launched16 workers from SL. All34 objective remains active,24 CPU-complete. SQv32 context extension tested; BS/LB syntax diagnostics still too sparse and unadmitted.
+
+- 2026-10-03T17:41:48.022375+00:00 — Dutch generation pool filled,244 workers released and rebalanced to SR/BG/BE/HU/SK;304production+16preparation cap. SQv5 eight-client remeasurement after capitalized-source retrieval fix. LB independent-feature syncretism guard added with regression test;72 focused checks passed.
+
+- 2026-10-03: Continued all34-language CPU campaign; NL and HU finalized, BG
+  finalizing. Added explicit diagnostic native bounded-parser integration and
+  pinned LB/BS source preparations; live coverage probes remain unadmitted pending
+  breadth/reference evidence.72 focused automatic tests pass. See fourth-wave page.
+
+- 2026-10-03:29/34 CPU languages complete; BE secondary spelling tails closed
+  after two source replays. SR192 continues; four languages remain in preparation.
+  Persian active/passive lemma contamination caught during inspection and repaired
+  before admission. Expanded LB conditional orthography/native contexts and BS
+  bounded diagnostics; retained all failed/superseded evidence and documented limits.
+
+- 2026-10-03: Completed Bosnian and Albanian expanded live breadth probes;
+  documented native textbook-reference annotation limits and source quarantines.
+  Added native Luxembourgish dative article government, started24-client admission
+  measurement, and passed23 focused checks. Serbian restarted128 clients with
+  4,018 lexically-screened spelling opportunities; optional lexical_other tail
+  resolution preserved with evidence. All work remains CPU preparation/generation.
+- 2026-10-03: Bosnian admitted and production launched48 clients. Albanian fifth
+  form gate remains strict; native documented genitive readings added and fresh
+ 24-client probe started. Luxembourgish passes numerical breadth but final agent
+  review found apostrophe spacing risk; fixed all DET targets and restarted32-client
+  measurement. Serbian test-tail opportunity exhaustion recorded explicitly.
+- 2026-10-03: Diagnosed BS shared-filesystem SQLite reader locks (109pairs/s,
+  3.1cores/48workers). Added local verified prior copy and per-sentence atomic
+  coverage notifications; durable state remains SQLite.17 focused tests passed;
+  restarted same48-worker BS workload to measure the operational change.
+- 2026-10-03: BS full-source CPU pass ended70,619 candidates; preserved unresolved
+  actual split floors in source-exhaustion.json. FA/LB admitted and launched;
+  FA increased192workers using released BS capacity.31/34 CPU-complete, with
+  source-limited outcomes explicitly separated from target-sized completion.
+- 2026-10-03: All34 language inputs now admitted/completed; SQ192+FA128 use320
+  clients. FA's latest sample2,881pairs/s/125.3cores after cache/read-path changes.
+  Added native-provenanced targeted grammar retrieval with strict identity/marker
+  tests to prepare coverage-tail recovery. No GPU audit or upload.
+- 2026-10-03: Closed all 34 CPU outputs after full traversal of exported pair,
+  control and pending streams: 29,825,111 candidate pairs and 5,386,200 controls;
+  no within-language duplicate controls or pending checker rows. All 11 wave-four
+  packs passed frozen admission with empty prior-release indexes. Recorded actual
+  family/split shortfalls, BS/LB/SQ source exhaustion, FA production-tail exceptions,
+  and necessary balanced-size ceilings in pages/v2-cpu-completion.md and its JSON
+  artifact. Candidate supply does not guarantee target-sized balanced releases.
+  LV/LT export verification used their configured Baltic output paths after an
+  initial verification script assumed the standard output folder; both passed.
+  GPU audit, accepted selection and upload remain pending; no human linguistic
+  validation is claimed. Generation allocation is zero.
+- 2026-10-03: Reopened Dutch/Persian after user request to repair realized grammar
+  coverage. Implemented reviewed-rule checker abstention handling for Dutch,
+  nominal agreement and stricter relative licensing; Persian perfect participles,
+  demonstrative-object marking, modal mood and native finite-tag repair. Preserved
+  existing pools; prepared combined v1/v2 exclusion indexes and per-family-only
+  recovery goals. 38 tests and 16 real-parser probes passed. Started 128 clients
+  per language in frozen grammar-recovery-runtime-v1; audit remains pending.
+  Evidence and limits: pages/dutch-persian-grammar-recovery.md.
+- 2026-10-03: Persian v7 extends to seven corpus-observed grammar families,
+  adding present-perfect and formal-future contexts; 12 parser probes passed.
+  Full auxiliary opportunity retrieval queued 258,779 exact source paragraphs.
+  Pure-category accounting tightened the old Persian pre-audit size ceiling to
+  44,032; raised targeted grammar supply budgets accordingly. Recovery runs use
+  128 Dutch + 190 Persian clients, reserving two workers for all-language category
+  accounting. Added read-only stall reporting and completion-triggered worker
+  transfer/export verification. The other 32 pools remain candidate-audit-ready.
+
+- 2026-10-04: Recorded final Dutch/Persian supplemental exports and all-34 auditable
+  pool manifest: 30,021,970 candidate pairs + 5,548,818 controls. Generation workers
+  released; GPU audit pending. Preserved explicit unmet family targets and separate
+  original pools. Counts are CPU candidates, not linguistic certification.
+- 2026-10-04: Commit preparation updated six older test fixtures to provide the
+  lexical-attestation set and replacement surface required by current guards; no
+  production guard was relaxed. Full tests directory: 412 passed, 9 subtests
+  passed. Staged whitespace check passed. Generated corpora/runtime outputs remain
+  ignored; source, language inputs, tests, and durable wiki evidence are tracked.

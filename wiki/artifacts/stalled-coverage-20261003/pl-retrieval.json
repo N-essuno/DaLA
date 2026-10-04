@@ -1,0 +1,36 @@
+{
+  "language": "pl",
+  "seconds": 31.565398931503296,
+  "stop_reason": "retrieval_budget_filled",
+  "counts": {
+    "chunks_scanned": 114515,
+    "already_processed": 3423
+  },
+  "matching_chunks": {
+    "train/representative|grammar.verb_governed_case": 7448,
+    "validation/representative|grammar.verb_governed_case": 468,
+    "train/representative|grammar.pronoun_case": 2629,
+    "validation/challenge|grammar.verb_governed_case": 498,
+    "test/representative|grammar.verb_governed_case": 487,
+    "test/challenge|grammar.verb_governed_case": 480,
+    "test/challenge|grammar.pronoun_case": 151,
+    "validation/challenge|grammar.pronoun_case": 157,
+    "validation/representative|grammar.pronoun_case": 171,
+    "test/representative|grammar.pronoun_case": 172
+  },
+  "selected_chunks": {
+    "train/representative|grammar.pronoun_case": 100,
+    "train/representative|grammar.verb_governed_case": 115,
+    "validation/challenge|grammar.pronoun_case": 100,
+    "test/representative|grammar.verb_governed_case": 113,
+    "validation/challenge|grammar.verb_governed_case": 110,
+    "validation/representative|grammar.verb_governed_case": 108,
+    "test/challenge|grammar.verb_governed_case": 108,
+    "test/challenge|grammar.pronoun_case": 100,
+    "test/representative|grammar.pronoun_case": 100,
+    "validation/representative|grammar.pronoun_case": 100
+  },
+  "unique_selected_chunks": 953,
+  "per_cell_budget": 100,
+  "quality": "Unmodified source chunks; retrieval hints only, not grammatical validation"
+}

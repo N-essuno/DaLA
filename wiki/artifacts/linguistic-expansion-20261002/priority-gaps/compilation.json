@@ -1,0 +1,1318 @@
+[
+  {
+    "language": "nn",
+    "parent_rulebook": "/work/mimir/DaLA/la_output/resources/multilingual/nn/rules.json.gz",
+    "parent_sha256": "3d2ef9ea3a9764959759d9687ac1c0fa861e11aa559aa2b71572a4b784e8d6b2",
+    "new_rulebook_sha256": "9893cf01804b2088d1a5b00011fa98e47a531bac01c950f7f1ebf1f75ea8ec5c",
+    "grammar": [],
+    "contextual_rules": [
+      {
+        "id": "nn_v2_prepositional_pronoun",
+        "family": "preposition_case",
+        "mappings": 4
+      },
+      {
+        "id": "nn_v2_finite_negation_order",
+        "family": "finite_verb_placement",
+        "mappings": 0
+      }
+    ],
+    "spelling_mappings": 21,
+    "spelling_generators": [],
+    "spelling_mechanisms": {
+      "substitute_character": 7,
+      "lexical_other": 3,
+      "insert_character": 6,
+      "delete_internal": 2,
+      "duplicate_consonant": 1,
+      "delete_doubled_consonant": 2
+    },
+    "spelling_screen": {
+      "eligible": 21,
+      "incorrect_is_accepted_word": 24,
+      "length_or_identity": 4,
+      "cross_standard_veto": 2
+    },
+    "spelling_examples": [
+      {
+        "correct": "kven",
+        "incorrect": "kvem",
+        "source_entry": "explicit lexical example",
+        "allowed_pos": [
+          "PRON"
+        ],
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "korleis",
+        "incorrect": "kvissleis",
+        "source_entry": "explicit lexical example",
+        "max_edit_distance": 5,
+        "allowed_pos": [
+          "ADV"
+        ],
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "soverommet",
+        "incorrect": "såverommet",
+        "source_pdf_page": 62,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "luktar",
+        "incorrect": "loktar",
+        "source_pdf_page": 62,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "gjekk",
+        "incorrect": "gjikk",
+        "source_pdf_page": 62,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "dysleksi",
+        "incorrect": "disleksi",
+        "source_pdf_page": 62,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "straumen",
+        "incorrect": "strøymen",
+        "source_pdf_page": 63,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "reknar",
+        "incorrect": "reiknar",
+        "source_pdf_page": 64,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "insert_character"
+      },
+      {
+        "correct": "rekne",
+        "incorrect": "reikne",
+        "source_pdf_page": 64,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "insert_character"
+      },
+      {
+        "correct": "utfordringane",
+        "incorrect": "utfordringne",
+        "source_pdf_page": 64,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "delete_internal"
+      },
+      {
+        "correct": "situasjonen",
+        "incorrect": "sitasjonen",
+        "source_pdf_page": 64,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "delete_internal"
+      },
+      {
+        "correct": "peddig",
+        "incorrect": "peddik",
+        "source_pdf_page": 66,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "peddigen",
+        "incorrect": "peddiken",
+        "source_pdf_page": 66,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "peddigane",
+        "incorrect": "peddikene",
+        "source_pdf_page": 66,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "albumet",
+        "incorrect": "albummet",
+        "source_pdf_page": 67,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "duplicate_consonant"
+      },
+      {
+        "correct": "innsida",
+        "incorrect": "insida",
+        "source_pdf_page": 67,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "delete_doubled_consonant"
+      },
+      {
+        "correct": "glitter",
+        "incorrect": "gliter",
+        "source_pdf_page": 67,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "delete_doubled_consonant"
+      },
+      {
+        "correct": "køyrde",
+        "incorrect": "kjøyrde",
+        "source_pdf_page": 68,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "insert_character"
+      },
+      {
+        "correct": "gynge",
+        "incorrect": "gjynge",
+        "source_pdf_page": 68,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "insert_character"
+      },
+      {
+        "correct": "gøyme",
+        "incorrect": "gjøyme",
+        "source_pdf_page": 68,
+        "source": "Støfring 2019, orthographic examples explicitly marked nn.",
+        "evidence_kind": "reported_nynorsk_learner_error",
+        "sources": [
+          "https://hdl.handle.net/11250/2605894"
+        ],
+        "mechanism": "insert_character"
+      }
+    ],
+    "human_validation": false,
+    "model_audit": "deferred"
+  },
+  {
+    "language": "ro",
+    "parent_rulebook": "/work/mimir/DaLA/la_output/resources/european-expansion/coverage_v5/ro/rules.json.gz",
+    "parent_sha256": "fe9dc09b23eab92ea1b35155330943554b9add0cb1d7f5fd9b18c598879f8826",
+    "new_rulebook_sha256": "747638e483d37934ce85144936c5b98d4031ca755f03c08c5abd6b5c9db04311",
+    "grammar": [
+      {
+        "id": "ro_subordinate_mood_v2_required_subjunctive",
+        "family": "subordinate_mood",
+        "active": true,
+        "mappings": 2,
+        "source_forms": 2
+      },
+      {
+        "id": "ro_subordinate_mood_v2_explicit_third_person_subjunctive",
+        "family": "subordinate_mood",
+        "active": true,
+        "mappings": 177,
+        "source_forms": 135
+      }
+    ],
+    "contextual_rules": [
+      {
+        "id": "ro_v2_relative_object_marker",
+        "family": "relative_object_marker",
+        "mappings": 0
+      }
+    ],
+    "spelling_mappings": 3409,
+    "spelling_generators": [],
+    "spelling_mechanisms": {
+      "substitute_character": 2496,
+      "lexical_other": 902,
+      "delete_internal": 5,
+      "transpose_internal": 6
+    },
+    "spelling_screen": {
+      "not_lowercase_single_word": 5984,
+      "eligible": 3409,
+      "length_or_identity": 26,
+      "incorrect_is_accepted_word": 76,
+      "correct_not_recognized": 26,
+      "not_local_spelling": 199
+    },
+    "spelling_examples": [
+      {
+        "correct": "abandonați",
+        "incorrect": "abandonati",
+        "source_entry": 3,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "abilitățile",
+        "incorrect": "abilitatile",
+        "source_entry": 5,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "absorbția",
+        "incorrect": "absortia",
+        "source_entry": 7,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "absorbție",
+        "incorrect": "absortie",
+        "source_entry": 9,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "abțin",
+        "incorrect": "abtin",
+        "source_entry": 11,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "abține",
+        "incorrect": "abtine",
+        "source_entry": 13,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "abținere",
+        "incorrect": "abtinere",
+        "source_entry": 15,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "abținerea",
+        "incorrect": "abtinerea",
+        "source_entry": 17,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "acasă",
+        "incorrect": "acasa",
+        "source_entry": 19,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accelerați",
+        "incorrect": "accelerati",
+        "source_entry": 21,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accelerația",
+        "incorrect": "acceleratia",
+        "source_entry": 23,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accelerație",
+        "incorrect": "acceleratie",
+        "source_entry": 25,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "acceptați",
+        "incorrect": "acceptati",
+        "source_entry": 27,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accepți",
+        "incorrect": "accepti",
+        "source_entry": 29,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accesări",
+        "incorrect": "accesari",
+        "source_entry": 31,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accesările",
+        "incorrect": "accesarile",
+        "source_entry": 33,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "aceeași",
+        "incorrect": "aceasi",
+        "source_entry": 35,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "aceeași",
+        "incorrect": "aceeasi",
+        "source_entry": 37,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "aceiași",
+        "incorrect": "aceiasi",
+        "source_entry": 39,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "același",
+        "incorrect": "acelasi",
+        "source_entry": 41,
+        "mechanism": "substitute_character"
+      }
+    ],
+    "human_validation": false,
+    "model_audit": "deferred"
+  },
+  {
+    "language": "uk",
+    "parent_rulebook": "/work/mimir/DaLA/la_output/resources/european-expansion/coverage_v5/uk/rules.json.gz",
+    "parent_sha256": "fbaac0783e03888df50c4e3e32d62fda9834a1b78910675380144bd8d90a093b",
+    "new_rulebook_sha256": "db73499d59c67976c6a9795781d1b4164c3a23563c31e0642b0e84e3589f3183",
+    "grammar": [
+      {
+        "id": "uk_verb_governed_case_v2_dative_recipient",
+        "family": "verb_governed_case",
+        "active": true,
+        "mappings": 1305,
+        "source_forms": 1304
+      }
+    ],
+    "contextual_rules": [],
+    "spelling_mappings": 1112,
+    "spelling_generators": [],
+    "spelling_mechanisms": {
+      "substitute_character": 507,
+      "insert_character": 120,
+      "delete_internal": 207,
+      "duplicate_consonant": 76,
+      "delete_doubled_consonant": 22,
+      "transpose_internal": 42,
+      "lexical_other": 138
+    },
+    "spelling_screen": {
+      "length_or_identity": 149,
+      "not_lowercase_single_word": 1913,
+      "ambiguous_correction": 17,
+      "incorrect_is_accepted_word": 402,
+      "eligible": 1112,
+      "already_present": 2,
+      "correct_not_recognized": 35,
+      "not_local_spelling": 53
+    },
+    "spelling_examples": [
+      {
+        "error_type": "Spelling",
+        "observed_error": "ганок",
+        "observed_correction": "ґанок",
+        "distinct_document_support": 6,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0815.a1.ann",
+            "document_id": "0815",
+            "start": 665,
+            "end": 670
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1007.a1.ann",
+            "document_id": "1007",
+            "start": 391,
+            "end": 396
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1286.a1.ann",
+            "document_id": "1286",
+            "start": 301,
+            "end": 306
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "ґанок",
+        "incorrect": "ганок",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "можно",
+        "observed_correction": "можна",
+        "distinct_document_support": 5,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0000.a1.ann",
+            "document_id": "0000",
+            "start": 638,
+            "end": 643
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0000.a1.ann",
+            "document_id": "0000",
+            "start": 5060,
+            "end": 5065
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0482.a1.ann",
+            "document_id": "0482",
+            "start": 2501,
+            "end": 2506
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "можна",
+        "incorrect": "можно",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "ганку",
+        "observed_correction": "ґанку",
+        "distinct_document_support": 4,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0815.a1.ann",
+            "document_id": "0815",
+            "start": 908,
+            "end": 913
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1286.a1.ann",
+            "document_id": "1286",
+            "start": 292,
+            "end": 297
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1461.a1.ann",
+            "document_id": "1461",
+            "start": 522,
+            "end": 527
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "ґанку",
+        "incorrect": "ганку",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "шось",
+        "observed_correction": "щось",
+        "distinct_document_support": 4,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0292.a1.ann",
+            "document_id": "0292",
+            "start": 494,
+            "end": 498
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0496.a1.ann",
+            "document_id": "0496",
+            "start": 1265,
+            "end": 1269
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0649.a1.ann",
+            "document_id": "0649",
+            "start": 788,
+            "end": 792
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "щось",
+        "incorrect": "шось",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "дригом",
+        "observed_correction": "дриґом",
+        "distinct_document_support": 3,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0644.a1.ann",
+            "document_id": "0644",
+            "start": 1479,
+            "end": 1485
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0716.a1.ann",
+            "document_id": "0716",
+            "start": 549,
+            "end": 555
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1244.a1.ann",
+            "document_id": "1244",
+            "start": 421,
+            "end": 427
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "дриґом",
+        "incorrect": "дригом",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "зворотнього",
+        "observed_correction": "зворотного",
+        "distinct_document_support": 3,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0259.a1.ann",
+            "document_id": "0259",
+            "start": 469,
+            "end": 480
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0502.a1.ann",
+            "document_id": "0502",
+            "start": 805,
+            "end": 816
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0508.a1.ann",
+            "document_id": "0508",
+            "start": 3268,
+            "end": 3279
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "зворотного",
+        "incorrect": "зворотнього",
+        "mechanism": "insert_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "штані",
+        "observed_correction": "штани",
+        "distinct_document_support": 3,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0256.a1.ann",
+            "document_id": "0256",
+            "start": 6833,
+            "end": 6838
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1412.a1.ann",
+            "document_id": "1412",
+            "start": 134,
+            "end": 139
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1572.a1.ann",
+            "document_id": "1572",
+            "start": 134,
+            "end": 139
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "штани",
+        "incorrect": "штані",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "якшо",
+        "observed_correction": "якщо",
+        "distinct_document_support": 3,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0292.a1.ann",
+            "document_id": "0292",
+            "start": 483,
+            "end": 487
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0649.a1.ann",
+            "document_id": "0649",
+            "start": 305,
+            "end": 309
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1333.a1.ann",
+            "document_id": "1333",
+            "start": 671,
+            "end": 675
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "якщо",
+        "incorrect": "якшо",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "абсотютно",
+        "observed_correction": "абсолютно",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0386.a1.ann",
+            "document_id": "0386",
+            "start": 543,
+            "end": 552
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0491.a1.ann",
+            "document_id": "0491",
+            "start": 543,
+            "end": 552
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "абсолютно",
+        "incorrect": "абсотютно",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "арестований",
+        "observed_correction": "арештований",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1194.a1.ann",
+            "document_id": "1194",
+            "start": 85,
+            "end": 96
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1838.a1.ann",
+            "document_id": "1838",
+            "start": 390,
+            "end": 401
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "арештований",
+        "incorrect": "арестований",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "блеснула",
+        "observed_correction": "блиснула",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1412.a1.ann",
+            "document_id": "1412",
+            "start": 552,
+            "end": 560
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1572.a1.ann",
+            "document_id": "1572",
+            "start": 552,
+            "end": 560
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "блиснула",
+        "incorrect": "блеснула",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "блідний",
+        "observed_correction": "блідий",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1571.a1.ann",
+            "document_id": "1571",
+            "start": 787,
+            "end": 794
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1771.a1.ann",
+            "document_id": "1771",
+            "start": 863,
+            "end": 870
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "блідий",
+        "incorrect": "блідний",
+        "mechanism": "insert_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "відповід",
+        "observed_correction": "відповів",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0099.a1.ann",
+            "document_id": "0099",
+            "start": 350,
+            "end": 358
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1120.a1.ann",
+            "document_id": "1120",
+            "start": 544,
+            "end": 552
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "відповів",
+        "incorrect": "відповід",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "грунтується",
+        "observed_correction": "ґрунтується",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0641.a1.ann",
+            "document_id": "0641",
+            "start": 359,
+            "end": 370
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0762.a1.ann",
+            "document_id": "0762",
+            "start": 1746,
+            "end": 1757
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "ґрунтується",
+        "incorrect": "грунтується",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "двохзубу",
+        "observed_correction": "двозубу",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1412.a1.ann",
+            "document_id": "1412",
+            "start": 700,
+            "end": 708
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1572.a1.ann",
+            "document_id": "1572",
+            "start": 700,
+            "end": 708
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "двозубу",
+        "incorrect": "двохзубу",
+        "mechanism": "insert_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "долярів",
+        "observed_correction": "доларів",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0343.a1.ann",
+            "document_id": "0343",
+            "start": 717,
+            "end": 724
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1398.a1.ann",
+            "document_id": "1398",
+            "start": 372,
+            "end": 379
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "доларів",
+        "incorrect": "долярів",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "допомогають",
+        "observed_correction": "допомагають",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0226.a1.ann",
+            "document_id": "0226",
+            "start": 770,
+            "end": 781
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/0492.a1.ann",
+            "document_id": "0492",
+            "start": 2515,
+            "end": 2526
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "допомагають",
+        "incorrect": "допомогають",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "завичаючи",
+        "observed_correction": "зависаючи",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1417.a1.ann",
+            "document_id": "1417",
+            "start": 858,
+            "end": 867
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1592.a1.ann",
+            "document_id": "1592",
+            "start": 858,
+            "end": 867
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "зависаючи",
+        "incorrect": "завичаючи",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "заломав",
+        "observed_correction": "заламав",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1155.a1.ann",
+            "document_id": "1155",
+            "start": 271,
+            "end": 278
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1329.a1.ann",
+            "document_id": "1329",
+            "start": 187,
+            "end": 194
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "заламав",
+        "incorrect": "заломав",
+        "mechanism": "substitute_character"
+      },
+      {
+        "error_type": "Spelling",
+        "observed_error": "замигкотіла",
+        "observed_correction": "замиготіла",
+        "distinct_document_support": 2,
+        "evidence_locations": [
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1073.a1.ann",
+            "document_id": "1073",
+            "start": 626,
+            "end": 637
+          },
+          {
+            "file": "/work/mimir/DaLA/la_output/resources/european-expansion/evidence/ua-gec/data/gec-only/train/annotated/1414.a1.ann",
+            "document_id": "1414",
+            "start": 626,
+            "end": 637
+          }
+        ],
+        "status": "unreviewed_evidence_not_a_rule",
+        "correct": "замиготіла",
+        "incorrect": "замигкотіла",
+        "mechanism": "insert_character"
+      }
+    ],
+    "human_validation": false,
+    "model_audit": "deferred"
+  },
+  {
+    "language": "de",
+    "parent_rulebook": "/work/mimir/DaLA/la_output/resources/european-expansion/orthography_v2/de/rules.json.gz",
+    "parent_sha256": "122359a351d74c702941b1dd95d14b811671c080d238cabb7c95ef8e137c48be",
+    "new_rulebook_sha256": "123164a0f70828d14d62b15877a6a9ec151466fdbe88d75aa821d5b969bd6fa9",
+    "grammar": [
+      {
+        "id": "de_verb_governed_case_v2_dative_recipient",
+        "family": "verb_governed_case",
+        "active": true,
+        "mappings": 699,
+        "source_forms": 688
+      }
+    ],
+    "contextual_rules": [
+      {
+        "id": "de_v2_finite_negation_order",
+        "family": "finite_verb_placement",
+        "mappings": 0
+      }
+    ],
+    "spelling_mappings": 88,
+    "spelling_generators": [],
+    "spelling_mechanisms": {
+      "substitute_character": 8,
+      "transpose_internal": 40,
+      "delete_internal": 15,
+      "delete_doubled_consonant": 11,
+      "lexical_other": 6,
+      "insert_character": 6,
+      "duplicate_consonant": 2
+    },
+    "spelling_screen": {
+      "not_lowercase_single_word": 1708,
+      "eligible": 88,
+      "length_or_identity": 11,
+      "not_local_spelling": 3,
+      "already_present": 2,
+      "incorrect_is_accepted_word": 2
+    },
+    "spelling_examples": [
+      {
+        "correct": "adäquat",
+        "incorrect": "adequat",
+        "source_entry": 16,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "andere",
+        "incorrect": "adnere",
+        "source_entry": 17,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "anderen",
+        "incorrect": "adneren",
+        "source_entry": 18,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "anderes",
+        "incorrect": "adneres",
+        "source_entry": 19,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "anders",
+        "incorrect": "adners",
+        "source_entry": 20,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "ähnlich",
+        "incorrect": "änlich",
+        "source_entry": 24,
+        "mechanism": "delete_internal"
+      },
+      {
+        "correct": "arbeite",
+        "incorrect": "arbiete",
+        "source_entry": 29,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "arbeiten",
+        "incorrect": "arbieten",
+        "source_entry": 30,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "arbeitest",
+        "incorrect": "arbietest",
+        "source_entry": 31,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "arbeitet",
+        "incorrect": "arbietet",
+        "source_entry": 32,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "bereits",
+        "incorrect": "beerits",
+        "source_entry": 37,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "bekannt",
+        "incorrect": "bekant",
+        "source_entry": 38,
+        "mechanism": "delete_doubled_consonant"
+      },
+      {
+        "correct": "bekanntes",
+        "incorrect": "bekantes",
+        "source_entry": 41,
+        "mechanism": "delete_doubled_consonant"
+      },
+      {
+        "correct": "bereits",
+        "incorrect": "bereis",
+        "source_entry": 43,
+        "mechanism": "delete_internal"
+      },
+      {
+        "correct": "bereits",
+        "incorrect": "beries",
+        "source_entry": 44,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "bereits",
+        "incorrect": "beriets",
+        "source_entry": 45,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "dachte",
+        "incorrect": "dachet",
+        "source_entry": 53,
+        "mechanism": "transpose_internal"
+      },
+      {
+        "correct": "dämlich",
+        "incorrect": "dähmlich",
+        "source_entry": 54,
+        "mechanism": "insert_character"
+      },
+      {
+        "correct": "dasselbe",
+        "incorrect": "daselbe",
+        "source_entry": 55,
+        "mechanism": "delete_doubled_consonant"
+      },
+      {
+        "correct": "dies",
+        "incorrect": "deis",
+        "source_entry": 58,
+        "mechanism": "transpose_internal"
+      }
+    ],
+    "human_validation": false,
+    "model_audit": "deferred"
+  },
+  {
+    "language": "pl",
+    "parent_rulebook": "/work/mimir/DaLA/la_output/resources/multilingual/pl/rules.json.gz",
+    "parent_sha256": "7edf29500eebacf6ad69680652028816f9d0ce1950fa3009083154eee1165518",
+    "new_rulebook_sha256": "a6154ba9a6c5125df1ae25e7ed7d12a65ed3fd60583887327255457675a571b6",
+    "grammar": [
+      {
+        "id": "pl_verb_governed_case_v2_dative_recipient",
+        "family": "verb_governed_case",
+        "active": true,
+        "mappings": 15777,
+        "source_forms": 15284
+      }
+    ],
+    "contextual_rules": [],
+    "spelling_mappings": 238,
+    "spelling_generators": [],
+    "spelling_mechanisms": {
+      "substitute_character": 152,
+      "insert_character": 9,
+      "lexical_other": 42,
+      "delete_internal": 21,
+      "transpose_internal": 14
+    },
+    "spelling_screen": {
+      "not_lowercase_single_word": 1767,
+      "eligible": 238,
+      "not_local_spelling": 13,
+      "incorrect_is_accepted_word": 24,
+      "length_or_identity": 11,
+      "correct_not_recognized": 1
+    },
+    "spelling_examples": [
+      {
+        "correct": "absorpcja",
+        "incorrect": "absorbcja",
+        "source_entry": 18,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "absorpcji",
+        "incorrect": "absorbcji",
+        "source_entry": 19,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "alei",
+        "incorrect": "aleji",
+        "source_entry": 21,
+        "mechanism": "insert_character"
+      },
+      {
+        "correct": "alternatywna",
+        "incorrect": "alternatywana",
+        "source_entry": 22,
+        "mechanism": "insert_character"
+      },
+      {
+        "correct": "bądź",
+        "incorrect": "bądx",
+        "source_entry": 23,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "będą",
+        "incorrect": "będa",
+        "source_entry": 24,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "bądź",
+        "incorrect": "badź",
+        "source_entry": 25,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "bądź",
+        "incorrect": "badz",
+        "source_entry": 26,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "będę",
+        "incorrect": "bedę",
+        "source_entry": 27,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "będę",
+        "incorrect": "bede",
+        "source_entry": 28,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "będzie",
+        "incorrect": "bedzie",
+        "source_entry": 29,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "będziecie",
+        "incorrect": "bedziecie",
+        "source_entry": 30,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "będziemy",
+        "incorrect": "bedziemy",
+        "source_entry": 31,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "będziesz",
+        "incorrect": "bedziesz",
+        "source_entry": 32,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "bierze",
+        "incorrect": "bieże",
+        "source_entry": 33,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "biegł",
+        "incorrect": "biegnął",
+        "source_entry": 34,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "biegła",
+        "incorrect": "biegnęła",
+        "source_entry": 35,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "biegło",
+        "incorrect": "biegnęło",
+        "source_entry": 36,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "biegli",
+        "incorrect": "biegnęli",
+        "source_entry": 37,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "bieżąco",
+        "incorrect": "bierząco",
+        "source_entry": 38,
+        "mechanism": "lexical_other"
+      }
+    ],
+    "human_validation": false,
+    "model_audit": "deferred"
+  }
+]

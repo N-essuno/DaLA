@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "paragraphs": 235142,
+    "characters": 89144434,
+    "sittings": 403
+  },
+  "archive_sha256": "e3583511836dc453fd129bd4cedff47ce5c383c9f3712f4477912ddc3b1b6e78",
+  "archive_url": "https://opus.nlpl.eu/legacy/download.php?f=Europarl/v8/raw/lv.zip",
+  "source_order": [
+    "Europarl_lv",
+    "Wikipedia_lv"
+  ]
+}

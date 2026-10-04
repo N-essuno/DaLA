@@ -1,0 +1,543 @@
+{
+  "language": "hu",
+  "name": "Hungarian",
+  "treebank": "Hungarian-Szeged",
+  "dictionary": "hu",
+  "grammar": [
+    {
+      "family": "verb_number_agreement",
+      "context": "finite_agreement",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "én",
+        "te",
+        "ő",
+        "mi",
+        "ti",
+        "ők"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "context": "finite_agreement",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "én",
+        "te",
+        "ő",
+        "mi",
+        "ti",
+        "ők"
+      ]
+    },
+    {
+      "family": "determiner_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "required_features": {
+        "PronType": [
+          "Dem"
+        ]
+      },
+      "supporting_articles": [
+        "a",
+        "az"
+      ],
+      "excluded_head_relations": [
+        "nmod:att"
+      ]
+    },
+    {
+      "family": "determiner_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "required_features": {
+        "PronType": [
+          "Dem"
+        ]
+      },
+      "supporting_articles": [
+        "a",
+        "az"
+      ],
+      "excluded_head_relations": [
+        "nmod:att"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "native_nominal_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      },
+      "constraint_evidence": {
+        "language": "hu",
+        "url": "https://universaldependencies.org/hu/dep/nsubj.html",
+        "scope": "Explicit uncoordinated common noun establishes third person; preserve all other verb features. No implicit subject inference."
+      }
+    },
+    {
+      "family": "object_definiteness",
+      "context": "explicit_object_definiteness",
+      "feature": "Definite",
+      "pos": [
+        "VERB"
+      ],
+      "from_values": [
+        "Def"
+      ],
+      "to_values": [
+        "Ind"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ]
+      },
+      "object_case": [
+        "Acc"
+      ],
+      "articles": [
+        "a",
+        "az"
+      ],
+      "reject_object_dependents": [
+        "conj",
+        "cc",
+        "acl",
+        "appos",
+        "nmod",
+        "nummod"
+      ],
+      "reject_clause_dependents": [
+        "conj",
+        "cc",
+        "ccomp",
+        "xcomp",
+        "csubj"
+      ],
+      "constraint_evidence": {
+        "language": "hu",
+        "url": "https://universaldependencies.org/hu/feat/Definite.html"
+      }
+    },
+    {
+      "family": "possessor_agreement",
+      "context": "explicit_nominal_possessor",
+      "feature": "Person[psor]",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "possessor_relations": [
+        "nmod:att"
+      ],
+      "possessor_cases": [
+        [
+          "Nom"
+        ],
+        [
+          "Dat"
+        ]
+      ],
+      "reject_possessor_dependents": [
+        "conj",
+        "cc",
+        "appos",
+        "acl",
+        "nmod",
+        "nummod"
+      ],
+      "constraint_evidence": {
+        "language": "hu",
+        "url": "https://universaldependencies.org/hu/feat/Person-psor.html"
+      }
+    },
+    {
+      "family": "verb_governed_case",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "Acc"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "ad",
+        "ajánl",
+        "alakít",
+        "bírál",
+        "csinál",
+        "elvet",
+        "fogad",
+        "folytat",
+        "hagy",
+        "hall",
+        "használ",
+        "hoz",
+        "ismer",
+        "jelent",
+        "kap",
+        "kedvel",
+        "keres",
+        "kezd",
+        "kezel",
+        "komponál",
+        "kér",
+        "kíván",
+        "követ",
+        "közöl",
+        "küld",
+        "lát",
+        "mond",
+        "mutat",
+        "nevez",
+        "nyit",
+        "néz",
+        "okoz",
+        "olvas",
+        "oszt",
+        "rendel",
+        "szeret",
+        "szervez",
+        "szorgalmaz",
+        "szállít",
+        "talál",
+        "tart",
+        "teremt",
+        "tervez",
+        "tesz",
+        "támogat",
+        "tölt",
+        "vesz",
+        "választ",
+        "vállal",
+        "vált",
+        "vár",
+        "zár",
+        "állít",
+        "élvez",
+        "épít",
+        "ért",
+        "ír"
+      ],
+      "constraint_evidence": {
+        "language": "hu",
+        "url": "https://universaldependencies.org/hu/dep/obj.html",
+        "scope": "Native training-attested transitive controllers, agent-reviewed for ordinary accusative direct objects. Accusative→nominative only, with separate overt subject; complex and ambiguous clauses excluded."
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "suffix": "native_nominal_number",
+      "context": "nominal_subject_number",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sing",
+        "Plur"
+      ],
+      "to_values": [
+        "Sing",
+        "Plur"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Person": [
+          "3"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      },
+      "constraint_evidence": {
+        "language": "hu",
+        "url": "https://universaldependencies.org/hu/dep/nsubj.html",
+        "scope": "Explicit uncoordinated common noun establishes third person; preserve all other verb features. No implicit subject inference."
+      }
+    }
+  ],
+  "spelling": [
+    {
+      "operation": "delete_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcdfghjklmnpqrstvwxyz"
+    },
+    {
+      "operation": "transpose_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcdfghjklmnpqrstvwxyz"
+    },
+    {
+      "operation": "substitute_character",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcdfghjklmnpqrstvwxyz",
+      "substitutions": {
+        "a": [
+          "á"
+        ],
+        "á": [
+          "a"
+        ],
+        "e": [
+          "é"
+        ],
+        "é": [
+          "e"
+        ],
+        "i": [
+          "í"
+        ],
+        "í": [
+          "i"
+        ],
+        "o": [
+          "ó",
+          "ö",
+          "ő"
+        ],
+        "ó": [
+          "o",
+          "ö",
+          "ő"
+        ],
+        "ö": [
+          "o",
+          "ó",
+          "ő"
+        ],
+        "ő": [
+          "o",
+          "ó",
+          "ö"
+        ],
+        "u": [
+          "ú",
+          "ü",
+          "ű"
+        ],
+        "ú": [
+          "u",
+          "ü",
+          "ű"
+        ],
+        "ü": [
+          "u",
+          "ú",
+          "ű"
+        ],
+        "ű": [
+          "u",
+          "ú",
+          "ü"
+        ]
+      }
+    },
+    {
+      "operation": "duplicate_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcdfghjklmnpqrstvwxyz"
+    },
+    {
+      "operation": "delete_doubled_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcdfghjklmnpqrstvwxyz"
+    }
+  ],
+  "compiler_options": {
+    "preserve_all_features": true,
+    "ignore_gender_animacy_features": []
+  },
+  "prompts": {
+    "acceptability": "Is this sentence grammatically correct and correctly spelled in Hungarian? Reply only yes or no.",
+    "correction": "Correct grammatical and spelling errors in this Hungarian sentence. Return correct input unchanged. Preserve language, meaning and style. Return only the sentence."
+  },
+  "release_policy": {
+    "status": "blocked_until_coverage_gate",
+    "production_target_pairs": 478930,
+    "require_audit_per_family": true
+  },
+  "source_risk_patterns": [
+    "\\.\\.\\.|…"
+  ],
+  "morphology_options": {
+    "source_nominal_pos": [
+      "DET"
+    ],
+    "source_nominal_relations": [
+      "det"
+    ]
+  },
+  "production_parser": {
+    "language": "hu",
+    "processors": {
+      "tokenize": "szeged",
+      "pos": "szeged_nocharlm",
+      "lemma": "szeged_nocharlm",
+      "depparse": "szeged_nocharlm"
+    }
+  },
+  "evidence": {
+    "grammar": "https://universaldependencies.org/hu/",
+    "spelling": "Synthetic language-alphabet constrained operations; not claimed as observed errors. Language-specific evidence and corpus validation remain admission requirements."
+  },
+  "wave": 4,
+  "prior_release_policy": "none_first_release_v2",
+  "admission_status": "unvalidated",
+  "limitations": [
+    "No linguistic validation yet. Rule definitions and inventory counts cannot establish coverage.",
+    "No test/development treebank data may be mined.",
+    "No cross-language parser/dictionary/rule fallback."
+  ],
+  "lexical_backend": {
+    "backend": "hunspell_native",
+    "library": "/work/mimir/DaLA/la_output/resources/wave4/hunspell-native/root/usr/lib/x86_64-linux-gnu/libhunspell-1.7.so.0.0.1",
+    "sha256": "584ee3630f81b2c103df2a6a47c4f7ea220ac09a7c1e1c8b7c3195d2e72340fb",
+    "version": "1.7.2+really1.7.2-10build3",
+    "receipt": "/work/mimir/DaLA/la_output/resources/wave4/hunspell-native/receipt.json"
+  }
+}

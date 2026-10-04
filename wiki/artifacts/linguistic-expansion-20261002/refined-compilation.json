@@ -1,0 +1,277 @@
+[
+  {
+    "language": "fi",
+    "parent_rulebook": "/work/mimir/DaLA/la_output/resources/european-expansion/coverage_v5/fi/rules.json.gz",
+    "parent_sha256": "e269272fde79b44e87b5a63e6ef8818b8e21999edcca0abf6a2fcfc087b165e3",
+    "new_rulebook_sha256": "8cc610fdc75f79c892b3307199fd78a14e77a5aff9173aa4228433957028391b",
+    "grammar": [
+      {
+        "id": "fi_preposition_case_v2_partitive",
+        "family": "preposition_case",
+        "active": true,
+        "mappings": 6837,
+        "source_forms": 6742
+      },
+      {
+        "id": "fi_preposition_case_v2_genitive",
+        "family": "preposition_case",
+        "active": true,
+        "mappings": 6831,
+        "source_forms": 6764
+      }
+    ],
+    "contextual_rules": [],
+    "spelling_mappings": 11,
+    "spelling_generators": [
+      "fi_v2_quantity_confusions"
+    ],
+    "spelling_mechanisms": {
+      "delete_doubled_consonant": 2,
+      "substitute_character": 5,
+      "insert_character": 1,
+      "duplicate_consonant": 3
+    },
+    "spelling_screen": {
+      "eligible": 11,
+      "not_lowercase_single_word": 206,
+      "not_local_spelling": 9
+    },
+    "spelling_examples": [
+      {
+        "correct": "aiemmin",
+        "incorrect": "aiemin",
+        "source_entry": 1,
+        "mechanism": "delete_doubled_consonant"
+      },
+      {
+        "correct": "edempänä",
+        "incorrect": "edenpänä",
+        "source_entry": 22,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "enää",
+        "incorrect": "enään",
+        "source_entry": 36,
+        "mechanism": "insert_character"
+      },
+      {
+        "correct": "molemmissa",
+        "incorrect": "molempissa",
+        "source_entry": 135,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "monesti",
+        "incorrect": "monasti",
+        "source_entry": 136,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "päällekkäin",
+        "incorrect": "päälekkäin",
+        "source_entry": 158,
+        "mechanism": "delete_doubled_consonant"
+      },
+      {
+        "correct": "rakkaimpamme",
+        "incorrect": "rakkainpamme",
+        "source_entry": 161,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "sydämellinen",
+        "incorrect": "sydämmellinen",
+        "source_entry": 188,
+        "mechanism": "duplicate_consonant"
+      },
+      {
+        "correct": "sydämellisesti",
+        "incorrect": "sydämmellisesti",
+        "source_entry": 189,
+        "mechanism": "duplicate_consonant"
+      },
+      {
+        "correct": "sydämelliset",
+        "incorrect": "sydämmelliset",
+        "source_entry": 190,
+        "mechanism": "duplicate_consonant"
+      },
+      {
+        "correct": "tällainen",
+        "incorrect": "tälläinen",
+        "source_entry": 194,
+        "mechanism": "substitute_character"
+      }
+    ],
+    "human_validation": false,
+    "model_audit": "deferred",
+    "receipt_path": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v5/fi/expansion.json",
+    "receipt_sha256": "8bbf3a06aa2ec8c282f163a7909b4b740eff29e1eb06c21f826393fbdf2fc4c8"
+  },
+  {
+    "language": "ro",
+    "parent_rulebook": "/work/mimir/DaLA/la_output/resources/european-expansion/coverage_v5/ro/rules.json.gz",
+    "parent_sha256": "fe9dc09b23eab92ea1b35155330943554b9add0cb1d7f5fd9b18c598879f8826",
+    "new_rulebook_sha256": "bb01158777c65eeebf310e3bac072ae1f14362a85e42d664e305d975016dc4b9",
+    "grammar": [
+      {
+        "id": "ro_subordinate_mood_v2_required_subjunctive",
+        "family": "subordinate_mood",
+        "active": true,
+        "mappings": 2,
+        "source_forms": 2
+      },
+      {
+        "id": "ro_subordinate_mood_v2_explicit_third_person_subjunctive",
+        "family": "subordinate_mood",
+        "active": true,
+        "mappings": 177,
+        "source_forms": 135
+      }
+    ],
+    "contextual_rules": [],
+    "spelling_mappings": 3409,
+    "spelling_generators": [],
+    "spelling_mechanisms": {
+      "substitute_character": 2496,
+      "lexical_other": 902,
+      "delete_internal": 5,
+      "transpose_internal": 6
+    },
+    "spelling_screen": {
+      "not_lowercase_single_word": 5984,
+      "eligible": 3409,
+      "length_or_identity": 26,
+      "incorrect_is_accepted_word": 76,
+      "correct_not_recognized": 26,
+      "not_local_spelling": 199
+    },
+    "spelling_examples": [
+      {
+        "correct": "abandonați",
+        "incorrect": "abandonati",
+        "source_entry": 3,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "abilitățile",
+        "incorrect": "abilitatile",
+        "source_entry": 5,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "absorbția",
+        "incorrect": "absortia",
+        "source_entry": 7,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "absorbție",
+        "incorrect": "absortie",
+        "source_entry": 9,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "abțin",
+        "incorrect": "abtin",
+        "source_entry": 11,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "abține",
+        "incorrect": "abtine",
+        "source_entry": 13,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "abținere",
+        "incorrect": "abtinere",
+        "source_entry": 15,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "abținerea",
+        "incorrect": "abtinerea",
+        "source_entry": 17,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "acasă",
+        "incorrect": "acasa",
+        "source_entry": 19,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accelerați",
+        "incorrect": "accelerati",
+        "source_entry": 21,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accelerația",
+        "incorrect": "acceleratia",
+        "source_entry": 23,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accelerație",
+        "incorrect": "acceleratie",
+        "source_entry": 25,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "acceptați",
+        "incorrect": "acceptati",
+        "source_entry": 27,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accepți",
+        "incorrect": "accepti",
+        "source_entry": 29,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accesări",
+        "incorrect": "accesari",
+        "source_entry": 31,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "accesările",
+        "incorrect": "accesarile",
+        "source_entry": 33,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "aceeași",
+        "incorrect": "aceasi",
+        "source_entry": 35,
+        "mechanism": "lexical_other"
+      },
+      {
+        "correct": "aceeași",
+        "incorrect": "aceeasi",
+        "source_entry": 37,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "aceiași",
+        "incorrect": "aceiasi",
+        "source_entry": 39,
+        "mechanism": "substitute_character"
+      },
+      {
+        "correct": "același",
+        "incorrect": "acelasi",
+        "source_entry": 41,
+        "mechanism": "substitute_character"
+      }
+    ],
+    "human_validation": false,
+    "model_audit": "deferred",
+    "receipt_path": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v5/ro/expansion.json",
+    "receipt_sha256": "ea2a424e28ef86c30ccb1270b07115094c86309edba8b67be71851334d92ea8e"
+  }
+]

@@ -6,6 +6,16 @@ from types import SimpleNamespace
 from spacy.tokens import Doc
 
 
+def source_text(token):
+    """Offsets on surface wrappers always index the unexpanded source."""
+    return token.owner.source_text if isinstance(token, SurfaceToken) else token.doc.text
+
+
+def syntax_tokens(token):
+    """Keep wrappers (and their head identities) when traversing a parse."""
+    return token.owner.tokens if isinstance(token, SurfaceToken) else token.doc
+
+
 class SurfaceToken:
     def __init__(self, token, owner, span, protected):
         self.token, self.owner = token, owner
@@ -30,6 +40,7 @@ class SurfaceToken:
 
 class SurfaceSentence:
     def __init__(self, text, sentence, vocab, token_base):
+        self.source_text = text
         self.pre_rejection = getattr(sentence, "dala_rejection", None)
         self.start_char = sentence.tokens[0].start_char
         self.end_char = sentence.tokens[-1].end_char

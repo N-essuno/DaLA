@@ -1,0 +1,426 @@
+{
+  "language": "fi",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "preposition_case",
+      "suffix": "v2_partitive",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "Par"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controllers": [
+        "ilman",
+        "ennen"
+      ],
+      "marker_order": "before",
+      "required_features": {
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "v2_genitive",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "Gen"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controllers": [
+        "kanssa",
+        "takia",
+        "vuoksi",
+        "jälkeen"
+      ],
+      "marker_order": "after",
+      "required_features": {
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      },
+      "lexically_recover_missing": {
+        "Polarity": "Pos"
+      }
+    },
+    {
+      "family": "verb_governed_case",
+      "suffix": "v2_lexical_government",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Par"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "rakastaa",
+        "inhota",
+        "auttaa",
+        "odottaa",
+        "pelätä",
+        "ajatella",
+        "etsiä",
+        "katsoa",
+        "kuunnella",
+        "arvostaa",
+        "ihailla",
+        "loukata",
+        "vihata",
+        "miettiä",
+        "heiluttaa",
+        "halata",
+        "jatkaa",
+        "tarkoittaa",
+        "haastatella",
+        "kuulustella"
+      ],
+      "excluded_clause_relations": [
+        "xcomp",
+        "ccomp"
+      ],
+      "required_subject_case": "Nom",
+      "required_features": {
+        "Number": [
+          "Sing"
+        ]
+      },
+      "required_controller_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "Voice": [
+          "Act"
+        ]
+      }
+    },
+    {
+      "family": "verb_governed_case",
+      "suffix": "v4_ela_government",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Ela"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "riippua",
+        "koostua",
+        "johtua"
+      ],
+      "excluded_clause_relations": [
+        "xcomp",
+        "ccomp"
+      ],
+      "required_subject_case": "Nom",
+      "required_controller_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "Voice": [
+          "Act"
+        ]
+      }
+    },
+    {
+      "family": "verb_governed_case",
+      "suffix": "v4_ill_government",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Ill"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "osallistua",
+        "keskittyä",
+        "tutustua"
+      ],
+      "excluded_clause_relations": [
+        "xcomp",
+        "ccomp"
+      ],
+      "required_subject_case": "Nom",
+      "required_controller_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "Voice": [
+          "Act"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "grammar_evidence": {
+      "language": "fi",
+      "url": "https://jkorpela.fi/finnish/Prepositions_and_postpositions.html",
+      "scope": "Fixed partitive/genitive adpositions only; no case-alternating spatial adpositions or quantity constructions"
+    },
+    "quantity_evidence": {
+      "language": "fi",
+      "url": "https://link.springer.com/article/10.1007/s11145-021-10217-7",
+      "scope": "Finnish consonant quantity spelling is an experimentally observed difficulty in early spelling; mechanism evidence, not borrowed test items or adult error-frequency estimates."
+    },
+    "quantity_orthography": {
+      "language": "fi",
+      "url": "https://jkorpela.fi/finnish/long.html",
+      "scope": "Short versus long vowels and single versus double consonants. Independent dictionary rejects valid quantity minimal pairs and accepted loanword variants; diphthongs and ng protected."
+    },
+    "nominal_subject_agreement": {
+      "language": "fi",
+      "url": "https://universaldependencies.org/fi/feat/Person.html",
+      "additional_urls": [
+        "https://universaldependencies.org/fi/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    },
+    "lexical_government": {
+      "language": "fi",
+      "url": "https://uusikielemme.fi/finnish-grammar/syntax/rections/partitive-verbs-partitiiviverbit-list",
+      "scope": "Explicit verb-specific case government; no adposition, separate subject mandatory, reject coordination and quantity phrases. Not generalized from another language. Resultative and clausal complements excluded; ordinary finite nominative subject required.",
+      "additional_urls": [
+        "https://uusikielemme.fi/finnish-grammar/syntax/rections/so-called-partitive-verbs-not-always-partitive"
+      ]
+    },
+    "v3_government": {
+      "language": "fi",
+      "url": "https://uusikielemme.fi/finnish-grammar/syntax/rections/partitive-verbs-partitiiviverbit-list",
+      "scope": "Explicit lexical government; preserve separate overt subject. Finnish: singular object to nominative only with overt nominative subject and active indicative controller; no resultative complement."
+    },
+    "expanded_government": {
+      "language": "fi",
+      "url": "https://kielitoimistonohjepankki.fi/ohje/objekti-han-luki-kirjaa-kirjan-milloin-partitiivi-milloin-ei/",
+      "scope": "Additional individually documented governors; existing finiteness, separate subject, case, ambiguity and complement restrictions retained."
+    },
+    "additional_case_patterns": {
+      "language": "fi",
+      "url": "https://www.jkorpela.fi/rektio/taulukko.html",
+      "additional_urls": [
+        "https://kielikello.fi/sanapakinaa/"
+      ],
+      "scope": "Language-owned lexical governors for additional case contrasts, preserving separate overt subject, finite clause and no adposition/coordination constraints. Alternative governed cases are not swapped with one another."
+    }
+  },
+  "spelling_generators": [
+    {
+      "operation": "substitute_grapheme",
+      "suffix": "v2_quantity_confusions",
+      "min_length": 5,
+      "max_length": 24,
+      "unicode_letters": true,
+      "substitutions": {
+        "a": [
+          "aa"
+        ],
+        "aa": [
+          "a"
+        ],
+        "e": [
+          "ee"
+        ],
+        "ee": [
+          "e"
+        ],
+        "i": [
+          "ii"
+        ],
+        "ii": [
+          "i"
+        ],
+        "o": [
+          "oo"
+        ],
+        "oo": [
+          "o"
+        ],
+        "u": [
+          "uu"
+        ],
+        "uu": [
+          "u"
+        ],
+        "y": [
+          "yy"
+        ],
+        "yy": [
+          "y"
+        ],
+        "ä": [
+          "ää"
+        ],
+        "ää": [
+          "ä"
+        ],
+        "ö": [
+          "öö"
+        ],
+        "öö": [
+          "ö"
+        ],
+        "k": [
+          "kk"
+        ],
+        "kk": [
+          "k"
+        ],
+        "p": [
+          "pp"
+        ],
+        "pp": [
+          "p"
+        ],
+        "t": [
+          "tt"
+        ],
+        "tt": [
+          "t"
+        ],
+        "l": [
+          "ll"
+        ],
+        "ll": [
+          "l"
+        ],
+        "m": [
+          "mm"
+        ],
+        "mm": [
+          "m"
+        ],
+        "n": [
+          "nn"
+        ],
+        "nn": [
+          "n"
+        ],
+        "r": [
+          "rr"
+        ],
+        "rr": [
+          "r"
+        ],
+        "s": [
+          "ss"
+        ],
+        "ss": [
+          "s"
+        ]
+      },
+      "protected_graphemes": [
+        "ai",
+        "ei",
+        "oi",
+        "ui",
+        "yi",
+        "äi",
+        "öi",
+        "au",
+        "eu",
+        "iu",
+        "ou",
+        "ey",
+        "äy",
+        "öy",
+        "ie",
+        "uo",
+        "yö",
+        "ng"
+      ]
+    }
+  ]
+}

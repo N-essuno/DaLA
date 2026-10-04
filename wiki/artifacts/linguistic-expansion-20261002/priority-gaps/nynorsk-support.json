@@ -1,0 +1,17 @@
+{
+  "train": {
+    "originals": 187,
+    "mappings": 14,
+    "mechanisms": 6
+  },
+  "validation": {
+    "originals": 169,
+    "mappings": 11,
+    "mechanisms": 5
+  },
+  "test": {
+    "originals": 156,
+    "mappings": 13,
+    "mechanisms": 6
+  }
+}

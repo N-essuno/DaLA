@@ -1,0 +1,542 @@
+{
+  "status": {
+    "language": "nl",
+    "stage": "ready_for_gpu_audit",
+    "complete": true,
+    "elapsed_seconds": 3229.7672941684723,
+    "workers": 318,
+    "counts": {
+      "sentences": 79524169,
+      "source_length": 37002630,
+      "deferred_old_original": 1176542,
+      "source_no_main_subject": 2405834,
+      "source_fragment_or_format": 12753820,
+      "source_source_extraction_risk": 7091239,
+      "coverage_no_required_edit": 11841470,
+      "source_no_finite_main_verb": 258021,
+      "source_quotation_or_ellipsis": 887628,
+      "completed_fresh": 664156,
+      "source_no_verbal_root": 2569083,
+      "source_missing_subordinate_finite_verb": 435132,
+      "source_source_number_disagreement": 163472,
+      "source_nonprose": 1738883,
+      "source_standalone_subordinate_clause": 470262,
+      "prior_text_split_conflict": 395961,
+      "quarantined_document_chunks": 198756,
+      "source_boilerplate": 4318,
+      "available_family:grammar.subject_verb_agreement": 132755,
+      "checker_source_error": 25449,
+      "available_family:grammar.adjective_inflection": 18385,
+      "available_family:grammar.demonstrative_agreement": 121286,
+      "available_family:grammar.pronoun_case": 20701,
+      "source_audited_source_exclusion": 93,
+      "source_source_pronoun_disagreement": 1562,
+      "available_family:grammar.possessive_agreement": 8409,
+      "generated": 323705,
+      "generated_family:grammar.possessive_agreement": 8135,
+      "screened_family:grammar.possessive_agreement": 8135,
+      "local_pass": 323678,
+      "generated_family:grammar.subject_verb_agreement": 127781,
+      "screened_family:grammar.subject_verb_agreement": 127781,
+      "generated_family:grammar.demonstrative_agreement": 121370,
+      "screened_family:grammar.demonstrative_agreement": 121370,
+      "source_punctuation_spacing": 33732,
+      "available_family:grammar.verb_dt": 24388,
+      "generated_family:grammar.verb_dt": 22545,
+      "screened_family:grammar.verb_dt": 22545,
+      "retained_pairs": 155937,
+      "unique_clean_candidates": 129139,
+      "available_family:grammar.relative_pronoun_agreement": 6410,
+      "generated_family:grammar.pronoun_case": 22427,
+      "screened_family:grammar.pronoun_case": 22427,
+      "generated_family:grammar.adjective_inflection": 20862,
+      "screened_family:grammar.adjective_inflection": 20862,
+      "generated_family:grammar.relative_pronoun_agreement": 6083,
+      "screened_family:grammar.relative_pronoun_agreement": 6056,
+      "duplicate_new_pair": 15370,
+      "available_family:grammar.preposition_case": 9719,
+      "generated_family:grammar.preposition_case": 10274,
+      "screened_family:grammar.preposition_case": 10274,
+      "source_known_misspelling": 938,
+      "source_fragment_risk": 557,
+      "cross_scope_text": 4209,
+      "pool_quota_surplus": 437,
+      "coverage_skip_obsolete_candidate": 116,
+      "completed_fallback": 807338,
+      "excluded_v1_pair": 27
+    },
+    "pair_targets": {
+      "train/representative": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "validation/representative": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "validation/challenge": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "test/representative": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "test/challenge": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      }
+    },
+    "retained_by_error_count": {
+      "train/representative": {
+        "1": 116672,
+        "2": 7841,
+        "3": 349,
+        "4": 14,
+        "5": 1,
+        "6": 0
+      },
+      "validation/representative": {
+        "1": 7328,
+        "2": 439,
+        "3": 19,
+        "4": 1,
+        "5": 0,
+        "6": 0
+      },
+      "validation/challenge": {
+        "1": 7297,
+        "2": 440,
+        "3": 20,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "test/representative": {
+        "1": 7245,
+        "2": 477,
+        "3": 21,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "test/challenge": {
+        "1": 7301,
+        "2": 449,
+        "3": 22,
+        "4": 1,
+        "5": 0,
+        "6": 0
+      }
+    },
+    "families": {
+      "train/representative": {
+        "grammar.adjective_inflection": 8002,
+        "grammar.demonstrative_agreement": 48006,
+        "grammar.possessive_agreement": 4000,
+        "grammar.preposition_case": 4000,
+        "grammar.pronoun_case": 8003,
+        "grammar.relative_pronoun_agreement": 2905,
+        "grammar.subject_verb_agreement": 48000,
+        "grammar.verb_dt": 8000
+      },
+      "validation/representative": {
+        "grammar.adjective_inflection": 500,
+        "grammar.demonstrative_agreement": 3001,
+        "grammar.possessive_agreement": 250,
+        "grammar.preposition_case": 250,
+        "grammar.pronoun_case": 500,
+        "grammar.relative_pronoun_agreement": 123,
+        "grammar.subject_verb_agreement": 3000,
+        "grammar.verb_dt": 500
+      },
+      "validation/challenge": {
+        "grammar.adjective_inflection": 500,
+        "grammar.demonstrative_agreement": 3000,
+        "grammar.possessive_agreement": 250,
+        "grammar.preposition_case": 250,
+        "grammar.pronoun_case": 505,
+        "grammar.relative_pronoun_agreement": 80,
+        "grammar.subject_verb_agreement": 3000,
+        "grammar.verb_dt": 500
+      },
+      "test/representative": {
+        "grammar.adjective_inflection": 500,
+        "grammar.demonstrative_agreement": 3001,
+        "grammar.possessive_agreement": 250,
+        "grammar.preposition_case": 250,
+        "grammar.pronoun_case": 510,
+        "grammar.relative_pronoun_agreement": 112,
+        "grammar.subject_verb_agreement": 3000,
+        "grammar.verb_dt": 500
+      },
+      "test/challenge": {
+        "grammar.adjective_inflection": 500,
+        "grammar.demonstrative_agreement": 3001,
+        "grammar.possessive_agreement": 250,
+        "grammar.preposition_case": 250,
+        "grammar.pronoun_case": 515,
+        "grammar.relative_pronoun_agreement": 114,
+        "grammar.subject_verb_agreement": 3000,
+        "grammar.verb_dt": 500
+      }
+    },
+    "coverage_waivers": [],
+    "coverage_requirements_met": false,
+    "family_recovery_targets": {
+      "train/representative": {
+        "grammar.demonstrative_agreement": 48000,
+        "grammar.subject_verb_agreement": 48000,
+        "grammar.adjective_inflection": 8000,
+        "grammar.possessive_agreement": 4000,
+        "grammar.relative_pronoun_agreement": 4000,
+        "grammar.verb_dt": 8000,
+        "grammar.pronoun_case": 8000,
+        "grammar.preposition_case": 4000
+      },
+      "validation/representative": {
+        "grammar.demonstrative_agreement": 3000,
+        "grammar.subject_verb_agreement": 3000,
+        "grammar.adjective_inflection": 500,
+        "grammar.possessive_agreement": 250,
+        "grammar.relative_pronoun_agreement": 250,
+        "grammar.verb_dt": 500,
+        "grammar.pronoun_case": 500,
+        "grammar.preposition_case": 250
+      },
+      "validation/challenge": {
+        "grammar.demonstrative_agreement": 3000,
+        "grammar.subject_verb_agreement": 3000,
+        "grammar.adjective_inflection": 500,
+        "grammar.possessive_agreement": 250,
+        "grammar.relative_pronoun_agreement": 250,
+        "grammar.verb_dt": 500,
+        "grammar.pronoun_case": 500,
+        "grammar.preposition_case": 250
+      },
+      "test/representative": {
+        "grammar.demonstrative_agreement": 3000,
+        "grammar.subject_verb_agreement": 3000,
+        "grammar.adjective_inflection": 500,
+        "grammar.possessive_agreement": 250,
+        "grammar.relative_pronoun_agreement": 250,
+        "grammar.verb_dt": 500,
+        "grammar.pronoun_case": 500,
+        "grammar.preposition_case": 250
+      },
+      "test/challenge": {
+        "grammar.demonstrative_agreement": 3000,
+        "grammar.subject_verb_agreement": 3000,
+        "grammar.adjective_inflection": 500,
+        "grammar.possessive_agreement": 250,
+        "grammar.relative_pronoun_agreement": 250,
+        "grammar.verb_dt": 500,
+        "grammar.pronoun_case": 500,
+        "grammar.preposition_case": 250
+      }
+    },
+    "observed_family_floors_met": false,
+    "gpu_audit": "not_started",
+    "quality": "local_screening_only_not_accepted",
+    "prior_index_sha256": "f29185e4cf052a431bf18d93f1c749649225458d918062c9d12bea31a99da558"
+  },
+  "breadth": {
+    "language": "nl",
+    "counts": {
+      "pairs": 137888,
+      "pairs:train/representative": 112107,
+      "with_grammar": 137888,
+      "pairs:test/representative": 6502,
+      "pairs:validation/challenge": 6269,
+      "pairs:test/challenge": 6600,
+      "pairs:validation/representative": 6410,
+      "controls": 114360,
+      "controls:train/representative": 92626,
+      "controls:validation/representative": 5464,
+      "controls:validation/challenge": 5281,
+      "controls:test/representative": 5454,
+      "controls:test/challenge": 5535
+    },
+    "duplicate_clean_controls": 0,
+    "pending_checker_rows": 0,
+    "unique_originals": 114551,
+    "source_documents": 35287,
+    "families": {
+      "all": {
+        "grammar.adjective_inflection": {
+          "pairs": 9046,
+          "unique_originals": 7282,
+          "unique_original_forms": 694
+        },
+        "grammar.demonstrative_agreement": {
+          "pairs": 52011,
+          "unique_originals": 45918,
+          "unique_original_forms": 3
+        },
+        "grammar.possessive_agreement": {
+          "pairs": 4420,
+          "unique_originals": 4146,
+          "unique_original_forms": 2
+        },
+        "grammar.preposition_case": {
+          "pairs": 4550,
+          "unique_originals": 4001,
+          "unique_original_forms": 4
+        },
+        "grammar.pronoun_case": {
+          "pairs": 8512,
+          "unique_originals": 6914,
+          "unique_original_forms": 3
+        },
+        "grammar.relative_pronoun_agreement": {
+          "pairs": 3002,
+          "unique_originals": 2929,
+          "unique_original_forms": 1
+        },
+        "grammar.subject_verb_agreement": {
+          "pairs": 53804,
+          "unique_originals": 48877,
+          "unique_original_forms": 1141
+        },
+        "grammar.verb_dt": {
+          "pairs": 9145,
+          "unique_originals": 8841,
+          "unique_original_forms": 18
+        }
+      },
+      "test/challenge": {
+        "grammar.adjective_inflection": {
+          "pairs": 441,
+          "unique_originals": 360,
+          "unique_original_forms": 137
+        },
+        "grammar.demonstrative_agreement": {
+          "pairs": 2507,
+          "unique_originals": 2236,
+          "unique_original_forms": 3
+        },
+        "grammar.possessive_agreement": {
+          "pairs": 226,
+          "unique_originals": 201,
+          "unique_original_forms": 2
+        },
+        "grammar.preposition_case": {
+          "pairs": 210,
+          "unique_originals": 174,
+          "unique_original_forms": 4
+        },
+        "grammar.pronoun_case": {
+          "pairs": 424,
+          "unique_originals": 346,
+          "unique_original_forms": 3
+        },
+        "grammar.relative_pronoun_agreement": {
+          "pairs": 90,
+          "unique_originals": 85,
+          "unique_original_forms": 1
+        },
+        "grammar.subject_verb_agreement": {
+          "pairs": 2583,
+          "unique_originals": 2391,
+          "unique_original_forms": 336
+        },
+        "grammar.verb_dt": {
+          "pairs": 428,
+          "unique_originals": 410,
+          "unique_original_forms": 15
+        }
+      },
+      "test/representative": {
+        "grammar.adjective_inflection": {
+          "pairs": 423,
+          "unique_originals": 347,
+          "unique_original_forms": 137
+        },
+        "grammar.demonstrative_agreement": {
+          "pairs": 2428,
+          "unique_originals": 2160,
+          "unique_original_forms": 3
+        },
+        "grammar.possessive_agreement": {
+          "pairs": 208,
+          "unique_originals": 189,
+          "unique_original_forms": 2
+        },
+        "grammar.preposition_case": {
+          "pairs": 209,
+          "unique_originals": 182,
+          "unique_original_forms": 4
+        },
+        "grammar.pronoun_case": {
+          "pairs": 437,
+          "unique_originals": 352,
+          "unique_original_forms": 3
+        },
+        "grammar.relative_pronoun_agreement": {
+          "pairs": 84,
+          "unique_originals": 83,
+          "unique_original_forms": 1
+        },
+        "grammar.subject_verb_agreement": {
+          "pairs": 2583,
+          "unique_originals": 2370,
+          "unique_original_forms": 338
+        },
+        "grammar.verb_dt": {
+          "pairs": 434,
+          "unique_originals": 426,
+          "unique_original_forms": 12
+        }
+      },
+      "train/representative": {
+        "grammar.adjective_inflection": {
+          "pairs": 7363,
+          "unique_originals": 5903,
+          "unique_original_forms": 637
+        },
+        "grammar.demonstrative_agreement": {
+          "pairs": 42338,
+          "unique_originals": 37276,
+          "unique_original_forms": 3
+        },
+        "grammar.possessive_agreement": {
+          "pairs": 3562,
+          "unique_originals": 3349,
+          "unique_original_forms": 2
+        },
+        "grammar.preposition_case": {
+          "pairs": 3713,
+          "unique_originals": 3273,
+          "unique_original_forms": 4
+        },
+        "grammar.pronoun_case": {
+          "pairs": 6872,
+          "unique_originals": 5588,
+          "unique_original_forms": 3
+        },
+        "grammar.relative_pronoun_agreement": {
+          "pairs": 2657,
+          "unique_originals": 2595,
+          "unique_original_forms": 1
+        },
+        "grammar.subject_verb_agreement": {
+          "pairs": 43622,
+          "unique_originals": 39514,
+          "unique_original_forms": 1034
+        },
+        "grammar.verb_dt": {
+          "pairs": 7425,
+          "unique_originals": 7163,
+          "unique_original_forms": 18
+        }
+      },
+      "validation/challenge": {
+        "grammar.adjective_inflection": {
+          "pairs": 408,
+          "unique_originals": 341,
+          "unique_original_forms": 142
+        },
+        "grammar.demonstrative_agreement": {
+          "pairs": 2333,
+          "unique_originals": 2086,
+          "unique_original_forms": 3
+        },
+        "grammar.possessive_agreement": {
+          "pairs": 210,
+          "unique_originals": 202,
+          "unique_original_forms": 2
+        },
+        "grammar.preposition_case": {
+          "pairs": 208,
+          "unique_originals": 184,
+          "unique_original_forms": 4
+        },
+        "grammar.pronoun_case": {
+          "pairs": 390,
+          "unique_originals": 311,
+          "unique_original_forms": 3
+        },
+        "grammar.relative_pronoun_agreement": {
+          "pairs": 66,
+          "unique_originals": 65,
+          "unique_original_forms": 1
+        },
+        "grammar.subject_verb_agreement": {
+          "pairs": 2501,
+          "unique_originals": 2289,
+          "unique_original_forms": 326
+        },
+        "grammar.verb_dt": {
+          "pairs": 421,
+          "unique_originals": 411,
+          "unique_original_forms": 12
+        }
+      },
+      "validation/representative": {
+        "grammar.adjective_inflection": {
+          "pairs": 411,
+          "unique_originals": 331,
+          "unique_original_forms": 133
+        },
+        "grammar.demonstrative_agreement": {
+          "pairs": 2405,
+          "unique_originals": 2160,
+          "unique_original_forms": 3
+        },
+        "grammar.possessive_agreement": {
+          "pairs": 214,
+          "unique_originals": 205,
+          "unique_original_forms": 2
+        },
+        "grammar.preposition_case": {
+          "pairs": 210,
+          "unique_originals": 188,
+          "unique_original_forms": 4
+        },
+        "grammar.pronoun_case": {
+          "pairs": 389,
+          "unique_originals": 317,
+          "unique_original_forms": 3
+        },
+        "grammar.relative_pronoun_agreement": {
+          "pairs": 105,
+          "unique_originals": 101,
+          "unique_original_forms": 1
+        },
+        "grammar.subject_verb_agreement": {
+          "pairs": 2515,
+          "unique_originals": 2313,
+          "unique_original_forms": 333
+        },
+        "grammar.verb_dt": {
+          "pairs": 437,
+          "unique_originals": 431,
+          "unique_original_forms": 12
+        }
+      }
+    },
+    "validation": "Full gzip/JSON traversal, language and original/document-scope checks. Counts measure exported CPU candidates, not GPU acceptance or native human validation."
+  },
+  "coverage_satisfied": false,
+  "note": "CPU supplemental pool only; original parent preserved. Unmet targets remain explicit. GPU audit and balanced selection pending."
+}

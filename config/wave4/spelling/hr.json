@@ -1,0 +1,273 @@
+{
+  "language": "hr",
+  "candidates_sha256": "ae13227f714378bd3be1dfc48511993178946a89148fac30fed4066bc962213f",
+  "accepted": [
+    {
+      "correct": "rješenje",
+      "incorrect": "riješenje"
+    },
+    {
+      "correct": "znači",
+      "incorrect": "znaći"
+    },
+    {
+      "correct": "uvijek",
+      "incorrect": "uvjek"
+    },
+    {
+      "correct": "način",
+      "incorrect": "nacin"
+    },
+    {
+      "correct": "mogućnosti",
+      "incorrect": "mogučnosti"
+    },
+    {
+      "correct": "mogućnost",
+      "incorrect": "mogučnost"
+    },
+    {
+      "correct": "servera",
+      "incorrect": "serevra"
+    },
+    {
+      "correct": "promijeniti",
+      "incorrect": "promjeniti"
+    },
+    {
+      "correct": "primijetio",
+      "incorrect": "primjetio"
+    },
+    {
+      "correct": "način",
+      "incorrect": "naćin"
+    },
+    {
+      "correct": "registracije",
+      "incorrect": "registarcije"
+    },
+    {
+      "correct": "većina",
+      "incorrect": "večina"
+    },
+    {
+      "correct": "registracija",
+      "incorrect": "registarcija"
+    },
+    {
+      "correct": "primijeniti",
+      "incorrect": "primjeniti"
+    },
+    {
+      "correct": "obavještavamo",
+      "incorrect": "obaviještavamo"
+    },
+    {
+      "correct": "primijetiti",
+      "incorrect": "primjetiti"
+    },
+    {
+      "correct": "pregled",
+      "incorrect": "preged"
+    },
+    {
+      "correct": "pozdrav",
+      "incorrect": "pozdarv"
+    },
+    {
+      "correct": "primijetili",
+      "incorrect": "primjetili"
+    },
+    {
+      "correct": "zahtijevaju",
+      "incorrect": "zahtjevaju"
+    },
+    {
+      "correct": "moguće",
+      "incorrect": "moguče"
+    },
+    {
+      "correct": "slučaju",
+      "incorrect": "slucaju"
+    },
+    {
+      "correct": "poslije",
+      "incorrect": "poslje"
+    },
+    {
+      "correct": "donijeti",
+      "incorrect": "donjeti"
+    },
+    {
+      "correct": "tijekom",
+      "incorrect": "tjekom"
+    },
+    {
+      "correct": "dijete",
+      "incorrect": "djete"
+    },
+    {
+      "correct": "registraciju",
+      "incorrect": "registarciju"
+    },
+    {
+      "correct": "zahvaljujem",
+      "incorrect": "zahavljujem"
+    },
+    {
+      "correct": "inače",
+      "incorrect": "inaće"
+    },
+    {
+      "correct": "riješiti",
+      "incorrect": "rješiti"
+    },
+    {
+      "correct": "plaćanja",
+      "incorrect": "plačanja"
+    },
+    {
+      "correct": "namijenjen",
+      "incorrect": "namjenjen"
+    },
+    {
+      "correct": "uspjeli",
+      "incorrect": "uspijeli"
+    },
+    {
+      "correct": "mijenja",
+      "incorrect": "mjenja"
+    },
+    {
+      "correct": "pregled",
+      "incorrect": "pregeld"
+    },
+    {
+      "correct": "štitnjače",
+      "incorrect": "štitnajče"
+    },
+    {
+      "correct": "mijenjati",
+      "incorrect": "mjenjati"
+    },
+    {
+      "correct": "podrazumijeva",
+      "incorrect": "podrazumjeva"
+    },
+    {
+      "correct": "uvjetima",
+      "incorrect": "uvijetima"
+    },
+    {
+      "correct": "domena",
+      "incorrect": "doemna"
+    },
+    {
+      "correct": "slučaju",
+      "incorrect": "slućaju"
+    },
+    {
+      "correct": "prosljeđujem",
+      "incorrect": "proslijeđujem"
+    },
+    {
+      "correct": "podijeliti",
+      "incorrect": "podjeliti"
+    },
+    {
+      "correct": "čovjek",
+      "incorrect": "čovijek"
+    },
+    {
+      "correct": "sprječava",
+      "incorrect": "spriječava"
+    },
+    {
+      "correct": "uvjeti",
+      "incorrect": "uvijeti"
+    },
+    {
+      "correct": "priča",
+      "incorrect": "prića"
+    },
+    {
+      "correct": "svakako",
+      "incorrect": "svakao"
+    },
+    {
+      "correct": "riječ",
+      "incorrect": "rijeć"
+    },
+    {
+      "correct": "dijelove",
+      "incorrect": "djelove"
+    },
+    {
+      "correct": "prenijeti",
+      "incorrect": "prenjeti"
+    },
+    {
+      "correct": "uspjeh",
+      "incorrect": "uspijeh"
+    },
+    {
+      "correct": "riječi",
+      "incorrect": "rijeći"
+    },
+    {
+      "correct": "uopće",
+      "incorrect": "uopce"
+    },
+    {
+      "correct": "potrebno",
+      "incorrect": "potrbno"
+    },
+    {
+      "correct": "međutim",
+      "incorrect": "medutim"
+    },
+    {
+      "correct": "život",
+      "incorrect": "zivot"
+    },
+    {
+      "correct": "teško",
+      "incorrect": "tesko"
+    }
+  ],
+  "evidence_kind": "observed_correction_agent_reviewed_nonword",
+  "source_receipts": [
+    {
+      "url": "https://ispravi.me/confusion/data/substitution-examples.txt",
+      "sha256": "8282a1276da6a0aec9234eacef9d43abc44aabb1cd1618b5ef93b52f374157ba",
+      "path": "la_output/resources/wave4/spelling/ispravime/substitution-examples.json"
+    },
+    {
+      "url": "https://ispravi.me/confusion/data/transposition-examples.txt",
+      "sha256": "0a18d691b4c5e5e1797c9cda1e50eb254c70242057e565af4b65585b303e0f6d",
+      "path": "la_output/resources/wave4/spelling/ispravime/transposition-examples.json"
+    },
+    {
+      "url": "https://ispravi.me/confusion/data/insertion-before-examples.txt",
+      "sha256": "2c46f3cb02ba16d0a48a295d360709a26ce4fa95862a2e7c1a5be80be53aae28",
+      "path": "la_output/resources/wave4/spelling/ispravime/insertion-before-examples.json"
+    },
+    {
+      "url": "https://ispravi.me/confusion/data/insertion-after-examples.txt",
+      "sha256": "2fcaccd96d85eed4a6a31682f0c166a3a0a0b1ce4ef00b240214eb46c072b36f",
+      "path": "la_output/resources/wave4/spelling/ispravime/insertion-after-examples.json"
+    },
+    {
+      "url": "https://ispravi.me/confusion/data/deletion-before-examples.txt",
+      "sha256": "b8c1d5bb865b42bedd0f0c65606ff9287ad0ef2cd7c76e72a462bbab5a6b7157",
+      "path": "la_output/resources/wave4/spelling/ispravime/deletion-before-examples.json"
+    },
+    {
+      "url": "https://ispravi.me/confusion/data/deletion-after-examples.txt",
+      "sha256": "7d62bbaa79a9fe03a113149e5cf5a109b157dc7333b8ba3ed41a8271de432c41",
+      "path": "la_output/resources/wave4/spelling/ispravime/deletion-after-examples.json"
+    }
+  ],
+  "license": "Dataset described as CC-BY-NC-SA-4.0; retain restriction pending release review",
+  "review": "Agent-selected recurrent native Croatian service corrections; exclude real-word alternatives, standard/dialect substitutions, names, register, abbreviations. Dictionary rejects each erroneous form. Not native human linguistic validation."
+}

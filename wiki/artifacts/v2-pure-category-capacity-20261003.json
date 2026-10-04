@@ -1,0 +1,346 @@
+{
+  "source": "wiki/artifacts/v2-cpu-completion-20261003.json",
+  "languages": {
+    "da": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/da",
+      "counts": {
+        "spelling_only": 119403,
+        "grammar_only": 643766,
+        "mixed": 195877
+      },
+      "pure_category_size_ceiling": 358208,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "en": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/en",
+      "counts": {
+        "spelling_only": 793997,
+        "grammar_only": 90882,
+        "mixed": 74570
+      },
+      "pure_category_size_ceiling": 272640,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "nl": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/nl",
+      "counts": {
+        "spelling_only": 776238,
+        "mixed": 43448,
+        "grammar_only": 45310
+      },
+      "pure_category_size_ceiling": 135904,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "nb": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/nb",
+      "counts": {
+        "spelling_only": 516337,
+        "grammar_only": 124902,
+        "mixed": 167861
+      },
+      "pure_category_size_ceiling": 374688,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "sv": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sv",
+      "counts": {
+        "spelling_only": 571628,
+        "mixed": 196626,
+        "grammar_only": 173178
+      },
+      "pure_category_size_ceiling": 519520,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "nn": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/nn",
+      "counts": {
+        "spelling_only": 602343,
+        "mixed": 167268,
+        "grammar_only": 97248
+      },
+      "pure_category_size_ceiling": 291744,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "is": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/is",
+      "counts": {
+        "spelling_only": 612016,
+        "grammar_only": 139478,
+        "mixed": 188452
+      },
+      "pure_category_size_ceiling": 418432,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "fo": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fo",
+      "counts": {
+        "spelling_only": 555383,
+        "grammar_only": 93873,
+        "mixed": 147792
+      },
+      "pure_category_size_ceiling": 281600,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "de": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/de",
+      "counts": {
+        "spelling_only": 623463,
+        "mixed": 180915,
+        "grammar_only": 131024
+      },
+      "pure_category_size_ceiling": 393056,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "pl": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/pl",
+      "counts": {
+        "grammar_only": 250294,
+        "spelling_only": 513851,
+        "mixed": 194367
+      },
+      "pure_category_size_ceiling": 750880,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "fr": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fr",
+      "counts": {
+        "spelling_only": 647384,
+        "mixed": 157680,
+        "grammar_only": 118498
+      },
+      "pure_category_size_ceiling": 355488,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "es": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/es",
+      "counts": {
+        "mixed": 199841,
+        "grammar_only": 271517,
+        "spelling_only": 447376
+      },
+      "pure_category_size_ceiling": 814528,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "it": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/it",
+      "counts": {
+        "spelling_only": 524992,
+        "grammar_only": 224744,
+        "mixed": 198665
+      },
+      "pure_category_size_ceiling": 674208,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "cs": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/cs",
+      "counts": {
+        "spelling_only": 654732,
+        "grammar_only": 126786,
+        "mixed": 166248
+      },
+      "pure_category_size_ceiling": 380352,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "pt-PT": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/pt-PT",
+      "counts": {
+        "spelling_only": 507651,
+        "mixed": 154574,
+        "grammar_only": 100630
+      },
+      "pure_category_size_ceiling": 301888,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "fi": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fi",
+      "counts": {
+        "spelling_only": 745484,
+        "mixed": 120634,
+        "grammar_only": 71650
+      },
+      "pure_category_size_ceiling": 214944,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "et": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/et",
+      "counts": {
+        "spelling_only": 759526,
+        "mixed": 122153,
+        "grammar_only": 62868
+      },
+      "pure_category_size_ceiling": 188576,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "ca": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/ca",
+      "counts": {
+        "spelling_only": 474876,
+        "grammar_only": 261656,
+        "mixed": 204162
+      },
+      "pure_category_size_ceiling": 784960,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "el": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/el",
+      "counts": {
+        "mixed": 192253,
+        "spelling_only": 577496,
+        "grammar_only": 175019
+      },
+      "pure_category_size_ceiling": 525056,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "ro": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/ro",
+      "counts": {
+        "mixed": 143809,
+        "spelling_only": 713835,
+        "grammar_only": 96229
+      },
+      "pure_category_size_ceiling": 288672,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "uk": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/uk",
+      "counts": {
+        "spelling_only": 741893,
+        "mixed": 112136,
+        "grammar_only": 82602
+      },
+      "pure_category_size_ceiling": 247776,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "lv": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-baltic-v2/lv",
+      "counts": {
+        "spelling_only": 646728,
+        "mixed": 176728,
+        "grammar_only": 135481
+      },
+      "pure_category_size_ceiling": 406432,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "lt": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-baltic-v2/lt",
+      "counts": {
+        "spelling_only": 741543,
+        "grammar_only": 76368,
+        "mixed": 140152
+      },
+      "pure_category_size_ceiling": 229088,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "hr": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/hr",
+      "counts": {
+        "spelling_only": 739647,
+        "mixed": 136905,
+        "grammar_only": 82009
+      },
+      "pure_category_size_ceiling": 246016,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "sl": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sl",
+      "counts": {
+        "spelling_only": 695323,
+        "grammar_only": 105094,
+        "mixed": 158347
+      },
+      "pure_category_size_ceiling": 315264,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "hu": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/hu",
+      "counts": {
+        "spelling_only": 860170,
+        "mixed": 64016,
+        "grammar_only": 33674
+      },
+      "pure_category_size_ceiling": 100992,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "sk": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sk",
+      "counts": {
+        "spelling_only": 621632,
+        "mixed": 178115,
+        "grammar_only": 158113
+      },
+      "pure_category_size_ceiling": 474336,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "bg": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/bg",
+      "counts": {
+        "spelling_only": 766163,
+        "mixed": 132149,
+        "grammar_only": 59759
+      },
+      "pure_category_size_ceiling": 179264,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "be": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/be",
+      "counts": {
+        "spelling_only": 737041,
+        "mixed": 141014,
+        "grammar_only": 79945
+      },
+      "pure_category_size_ceiling": 239808,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "bs": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/bs",
+      "counts": {
+        "spelling_only": 56617,
+        "mixed": 7241,
+        "grammar_only": 6761
+      },
+      "pure_category_size_ceiling": 20256,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "sr": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sr",
+      "counts": {
+        "spelling_only": 802261,
+        "grammar_only": 52329,
+        "mixed": 105090
+      },
+      "pure_category_size_ceiling": 156960,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "lb": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/lb",
+      "counts": {
+        "spelling_only": 30869,
+        "grammar_only": 10495,
+        "mixed": 4902
+      },
+      "pure_category_size_ceiling": 31456,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "fa": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fa",
+      "counts": {
+        "spelling_only": 907293,
+        "mixed": 37705,
+        "grammar_only": 14687
+      },
+      "pure_category_size_ceiling": 44032,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    },
+    "sq": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sq",
+      "counts": {
+        "spelling_only": 819685,
+        "mixed": 74627,
+        "grammar_only": 37044
+      },
+      "pure_category_size_ceiling": 111104,
+      "note": "Necessary pre-audit upper bound only; family caps, geometry, splits and audit rejections can reduce it further."
+    }
+  },
+  "complete": true
+}

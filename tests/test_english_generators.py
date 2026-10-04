@@ -73,6 +73,15 @@ class GeneratorTests(unittest.TestCase):
                      'The boys are reading and she writes books.']:
             self.assertFalse([e for e in candidates(next(self.nlp(text).sents),self.book['rules']) if e.corruption_type=='word_deletion'])
 
+    def test_v2_progressive_supplement_is_opt_in_and_keeps_guards(self):
+        profile=copy.deepcopy(self.profile)
+        profile['selection']['supplement_progressive_deletion']=True
+        pack=EnglishPack(profile);pack.load_rulebook(resource(profile,'rulebook'))
+        sent=next(self.nlp('The boys are reading books in the quiet room.').sents)
+        self.assertTrue(any(e.corruption_type=='word_deletion' for e in pack.candidates(sent,self.book)))
+        sent=next(self.nlp('The boys are reading and she writes books.').sents)
+        self.assertFalse(any(e.corruption_type=='word_deletion' for e in pack.candidates(sent,self.book)))
+
     def test_article_swap_has_boundaries_and_exact_inverse(self):
         sent=next(self.nlp('They put the box on the floor in the room.').sents)
         edits=[e for e in candidates(sent,self.book['rules']) if e.corruption_type=='word_swap']

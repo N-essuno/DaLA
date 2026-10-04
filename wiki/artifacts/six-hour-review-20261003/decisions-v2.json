@@ -1,0 +1,24 @@
+{
+  "fr": [
+    {
+      "scope": "test/representative",
+      "family": "grammar.subordinate_mood",
+      "observed": 19,
+      "nominal_floor": 100,
+      "recent_gain": 16,
+      "window_hours": 1.204310569498274,
+      "eta_hours": 6.096822258085012
+    }
+  ],
+  "it": [
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.subordinate_mood",
+      "observed": 20,
+      "nominal_floor": 100,
+      "recent_gain": 16,
+      "window_hours": 1.204310569498274,
+      "eta_hours": 6.02155284749137
+    }
+  ]
+}

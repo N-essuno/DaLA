@@ -1,0 +1,203 @@
+{
+  "language": "lb",
+  "candidates_sha256": "0bf6dffc8169d45a0f1379da0125e2f5c2895badcdc219ab592ce92f31febb37",
+  "accepted": [
+    {
+      "correct": "ëmmer",
+      "incorrect": "emmer"
+    },
+    {
+      "correct": "nëmmen",
+      "incorrect": "nemmen"
+    },
+    {
+      "correct": "weess",
+      "incorrect": "wees"
+    },
+    {
+      "correct": "gemaach",
+      "incorrect": "gemach"
+    },
+    {
+      "correct": "bëssen",
+      "incorrect": "bessen"
+    },
+    {
+      "correct": "gesinn",
+      "incorrect": "gesin"
+    },
+    {
+      "correct": "kréien",
+      "incorrect": "kreien"
+    },
+    {
+      "correct": "wëssen",
+      "incorrect": "wessen"
+    },
+    {
+      "correct": "wënschen",
+      "incorrect": "wenschen"
+    },
+    {
+      "correct": "sécher",
+      "incorrect": "secher"
+    },
+    {
+      "correct": "duerch",
+      "incorrect": "durch"
+    },
+    {
+      "correct": "mécht",
+      "incorrect": "mecht"
+    },
+    {
+      "correct": "bréngen",
+      "incorrect": "brengen"
+    },
+    {
+      "correct": "laang",
+      "incorrect": "lang"
+    },
+    {
+      "correct": "geschwënn",
+      "incorrect": "geschwenn"
+    },
+    {
+      "correct": "villmools",
+      "incorrect": "villmols"
+    },
+    {
+      "correct": "fäerdeg",
+      "incorrect": "färdeg"
+    },
+    {
+      "correct": "méiglech",
+      "incorrect": "meiglech"
+    },
+    {
+      "correct": "näischt",
+      "incorrect": "naischt"
+    },
+    {
+      "correct": "natierlech",
+      "incorrect": "natirlech"
+    },
+    {
+      "correct": "freeën",
+      "incorrect": "freen"
+    },
+    {
+      "correct": "geschwat",
+      "incorrect": "geschwaat"
+    },
+    {
+      "correct": "bestëmmt",
+      "incorrect": "bestemmt"
+    },
+    {
+      "correct": "geschéckt",
+      "incorrect": "gescheckt"
+    },
+    {
+      "correct": "loossen",
+      "incorrect": "lossen"
+    },
+    {
+      "correct": "gëschter",
+      "incorrect": "geschter"
+    },
+    {
+      "correct": "hëllefen",
+      "incorrect": "hellefen"
+    },
+    {
+      "correct": "éischten",
+      "incorrect": "eischten"
+    },
+    {
+      "correct": "halen",
+      "incorrect": "haalen"
+    },
+    {
+      "correct": "gefrot",
+      "incorrect": "gefroot"
+    },
+    {
+      "correct": "lafen",
+      "incorrect": "laafen"
+    },
+    {
+      "correct": "deemools",
+      "incorrect": "deemols"
+    },
+    {
+      "correct": "drénken",
+      "incorrect": "drenken"
+    },
+    {
+      "correct": "wierklech",
+      "incorrect": "wirklech"
+    },
+    {
+      "correct": "wéini",
+      "incorrect": "weini"
+    },
+    {
+      "correct": "stinn",
+      "incorrect": "stin"
+    },
+    {
+      "correct": "schwätzen",
+      "incorrect": "schwetzen"
+    },
+    {
+      "correct": "éischter",
+      "incorrect": "eischter"
+    },
+    {
+      "correct": "séier",
+      "incorrect": "seier"
+    },
+    {
+      "correct": "bréngt",
+      "incorrect": "brengt"
+    },
+    {
+      "correct": "gesat",
+      "incorrect": "gesaat"
+    },
+    {
+      "correct": "maachen",
+      "incorrect": "machen"
+    },
+    {
+      "correct": "zeréck",
+      "incorrect": "zereck"
+    },
+    {
+      "correct": "schéin",
+      "incorrect": "schein"
+    },
+    {
+      "correct": "schéinen",
+      "incorrect": "scheinen"
+    },
+    {
+      "correct": "schéint",
+      "incorrect": "scheint"
+    }
+  ],
+  "evidence_kind": "expert_curated_spelling_examples",
+  "source_receipts": [
+    {
+      "language": "lb",
+      "locale": "lb-LU",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/lb-LU/DocumentList.xml",
+      "sha256": "c17e78ce8831ab4c9805f89a9520ebabba793c6865668c093eb37e2aa6ee7f92",
+      "evidence_kind": "expert_curated_spelling_examples",
+      "license": "MPL-2.0 / applicable LibreOffice source licensing"
+    }
+  ],
+  "review": "Agent-reviewed curated native autocorrections: spelling only; exclude names, capitalization, reform/variant choices, abbreviations, grammar and real-word alternatives. Not naturally observed frequencies or human linguistic validation."
+}

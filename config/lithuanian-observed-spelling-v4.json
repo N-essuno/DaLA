@@ -1,0 +1,98 @@
+{
+  "language": "lt",
+  "source": {
+    "url": "https://portalcris.vdu.lt/server/api/core/bitstreams/a8731ab1-5437-4fd2-947e-a36eaf6db055/content",
+    "author": "Marija Karkockaitė",
+    "title": "Amerikos lietuvių rašytinė kalba: laiškų analizė",
+    "year": 2020,
+    "page": 44,
+    "scope": "Contemporary electronic letters R1/R2 only; later historical handwritten respondents excluded"
+  },
+  "pairs": [
+    {
+      "correct": "patarėjai",
+      "incorrect": "patarejiai"
+    },
+    {
+      "correct": "balsuotojų",
+      "incorrect": "balsuotojiu"
+    },
+    {
+      "correct": "tinklalapį",
+      "incorrect": "tinklialapi"
+    },
+    {
+      "correct": "užėjus",
+      "incorrect": "uzeijus"
+    },
+    {
+      "correct": "svečiams",
+      "incorrect": "sveiciams"
+    },
+    {
+      "correct": "supainioja",
+      "incorrect": "supainiuoja"
+    },
+    {
+      "correct": "muziejų",
+      "incorrect": "muzeju"
+    },
+    {
+      "correct": "snyguriuoja",
+      "incorrect": "sniguliouja"
+    },
+    {
+      "correct": "atvažiuos",
+      "incorrect": "atvazious"
+    },
+    {
+      "correct": "jaunuolio",
+      "incorrect": "jaunolio"
+    },
+    {
+      "correct": "praėjo",
+      "incorrect": "praeijo"
+    },
+    {
+      "correct": "nuėjau",
+      "incorrect": "nueijau"
+    },
+    {
+      "correct": "baruose",
+      "incorrect": "barose"
+    },
+    {
+      "correct": "filmuoja",
+      "incorrect": "filmoja"
+    },
+    {
+      "correct": "skrydis",
+      "incorrect": "skridis"
+    },
+    {
+      "correct": "nežinia",
+      "incorrect": "nezine"
+    },
+    {
+      "correct": "reikia",
+      "incorrect": "reike"
+    },
+    {
+      "correct": "pravažiuoju",
+      "incorrect": "pravaziouju"
+    },
+    {
+      "correct": "melodijas",
+      "incorrect": "meliodijas"
+    },
+    {
+      "correct": "srityse",
+      "incorrect": "srytyse"
+    },
+    {
+      "correct": "olimpinio",
+      "incorrect": "olympinio"
+    }
+  ],
+  "review": "agent transcription of published corrections; exact forms only, runtime independent dictionary veto; no new human review"
+}

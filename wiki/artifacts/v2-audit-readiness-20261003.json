@@ -1,0 +1,203 @@
+{
+  "at": "2026-10-03T21:38:08.583820+00:00",
+  "ready": {
+    "da": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/da",
+      "candidate_pairs": 959046,
+      "clean_controls": 738335,
+      "balanced_size_below_nominal": true
+    },
+    "en": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/en",
+      "candidate_pairs": 959449,
+      "clean_controls": 117922,
+      "balanced_size_below_nominal": false
+    },
+    "nb": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/nb",
+      "candidate_pairs": 809100,
+      "clean_controls": 173358,
+      "balanced_size_below_nominal": false
+    },
+    "nn": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/nn",
+      "candidate_pairs": 866859,
+      "clean_controls": 152214,
+      "balanced_size_below_nominal": false
+    },
+    "sv": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sv",
+      "candidate_pairs": 941432,
+      "clean_controls": 72965,
+      "balanced_size_below_nominal": false
+    },
+    "is": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/is",
+      "candidate_pairs": 939946,
+      "clean_controls": 191768,
+      "balanced_size_below_nominal": false
+    },
+    "fo": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fo",
+      "candidate_pairs": 797048,
+      "clean_controls": 20282,
+      "balanced_size_below_nominal": false
+    },
+    "pl": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/pl",
+      "candidate_pairs": 958512,
+      "clean_controls": 74103,
+      "balanced_size_below_nominal": false
+    },
+    "de": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/de",
+      "candidate_pairs": 935402,
+      "clean_controls": 286340,
+      "balanced_size_below_nominal": false
+    },
+    "fr": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fr",
+      "candidate_pairs": 923562,
+      "clean_controls": 122844,
+      "balanced_size_below_nominal": false
+    },
+    "es": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/es",
+      "candidate_pairs": 918734,
+      "clean_controls": 149618,
+      "balanced_size_below_nominal": false
+    },
+    "it": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/it",
+      "candidate_pairs": 948401,
+      "clean_controls": 141052,
+      "balanced_size_below_nominal": false
+    },
+    "cs": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/cs",
+      "candidate_pairs": 947766,
+      "clean_controls": 121239,
+      "balanced_size_below_nominal": false
+    },
+    "pt-PT": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/pt-PT",
+      "candidate_pairs": 762855,
+      "clean_controls": 21582,
+      "balanced_size_below_nominal": false
+    },
+    "fi": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fi",
+      "candidate_pairs": 937768,
+      "clean_controls": 219398,
+      "balanced_size_below_nominal": false
+    },
+    "et": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/et",
+      "candidate_pairs": 944547,
+      "clean_controls": 222613,
+      "balanced_size_below_nominal": false
+    },
+    "ca": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/ca",
+      "candidate_pairs": 940694,
+      "clean_controls": 119492,
+      "balanced_size_below_nominal": false
+    },
+    "el": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/el",
+      "candidate_pairs": 944768,
+      "clean_controls": 114161,
+      "balanced_size_below_nominal": false
+    },
+    "ro": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/ro",
+      "candidate_pairs": 953873,
+      "clean_controls": 85696,
+      "balanced_size_below_nominal": false
+    },
+    "uk": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/uk",
+      "candidate_pairs": 936631,
+      "clean_controls": 155232,
+      "balanced_size_below_nominal": false
+    },
+    "lv": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-baltic-v2/lv",
+      "candidate_pairs": 958937,
+      "clean_controls": 145116,
+      "balanced_size_below_nominal": false
+    },
+    "lt": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-baltic-v2/lt",
+      "candidate_pairs": 958063,
+      "clean_controls": 88146,
+      "balanced_size_below_nominal": false
+    },
+    "hr": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/hr",
+      "candidate_pairs": 958561,
+      "clean_controls": 184869,
+      "balanced_size_below_nominal": false
+    },
+    "sl": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sl",
+      "candidate_pairs": 958764,
+      "clean_controls": 179531,
+      "balanced_size_below_nominal": false
+    },
+    "hu": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/hu",
+      "candidate_pairs": 957860,
+      "clean_controls": 176392,
+      "balanced_size_below_nominal": true
+    },
+    "sk": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sk",
+      "candidate_pairs": 957860,
+      "clean_controls": 111307,
+      "balanced_size_below_nominal": false
+    },
+    "bg": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/bg",
+      "candidate_pairs": 958071,
+      "clean_controls": 174322,
+      "balanced_size_below_nominal": false
+    },
+    "be": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/be",
+      "candidate_pairs": 958000,
+      "clean_controls": 179669,
+      "balanced_size_below_nominal": false
+    },
+    "sr": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sr",
+      "candidate_pairs": 959680,
+      "clean_controls": 391171,
+      "balanced_size_below_nominal": true
+    },
+    "bs": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/bs",
+      "candidate_pairs": 70619,
+      "clean_controls": 11299,
+      "balanced_size_below_nominal": true
+    },
+    "lb": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/lb",
+      "candidate_pairs": 46266,
+      "clean_controls": 6315,
+      "balanced_size_below_nominal": true
+    },
+    "sq": {
+      "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sq",
+      "candidate_pairs": 931356,
+      "clean_controls": 98772,
+      "balanced_size_below_nominal": true
+    }
+  },
+  "wait_for_recovery": [
+    "nl",
+    "fa"
+  ],
+  "meaning": "CPU candidates ready for GPU evaluation; not accepted or certified target-sized balanced releases",
+  "gpu_audit_started": false
+}

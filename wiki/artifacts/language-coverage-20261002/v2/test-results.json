@@ -1,0 +1,15 @@
+{
+  "focused": {
+    "command": "python -m unittest discover -s tests -p test_coverage_v2.py",
+    "tests": 23,
+    "passed": true
+  },
+  "full": {
+    "command": "/tmp/dala-six-venv/bin/python -m unittest discover -s tests",
+    "tests": 228,
+    "skipped": 6,
+    "passed": true
+  },
+  "skip_reason": "SciPy unavailable in parser environment; focused suite runs solver tests in HRM environment",
+  "human_linguistic_validation": false
+}

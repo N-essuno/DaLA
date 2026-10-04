@@ -1,0 +1,46 @@
+{
+  "fi": {
+    "seconds_since_restart": 168.11409902572632,
+    "generated_families": {
+      "spelling.lexical_other": 19
+    },
+    "new_retained_pairs_checked": 18,
+    "all_new_pair_edits_needed_in_their_scope": true,
+    "skipped_complete_documents": 2986,
+    "sentences_without_required_edit": 4059,
+    "generated_candidates": 19
+  },
+  "nb": {
+    "seconds_since_restart": 163.73725366592407,
+    "generated_families": {
+      "grammar.finite_verb_placement": 5
+    },
+    "new_retained_pairs_checked": 5,
+    "all_new_pair_edits_needed_in_their_scope": true,
+    "skipped_complete_documents": 0,
+    "sentences_without_required_edit": 5323,
+    "generated_candidates": 5
+  },
+  "lv": {
+    "seconds_since_restart": 160.0580620765686,
+    "generated_families": {
+      "grammar.verb_governed_case": 2
+    },
+    "new_retained_pairs_checked": 2,
+    "all_new_pair_edits_needed_in_their_scope": true,
+    "skipped_complete_documents": 404,
+    "sentences_without_required_edit": 3793,
+    "generated_candidates": 2
+  },
+  "es": {
+    "seconds_since_restart": 156.13337111473083,
+    "generated_families": {
+      "grammar.subordinate_mood": 1
+    },
+    "new_retained_pairs_checked": 1,
+    "all_new_pair_edits_needed_in_their_scope": true,
+    "skipped_complete_documents": 1530,
+    "sentences_without_required_edit": 2415,
+    "generated_candidates": 1
+  }
+}

@@ -1,0 +1,964 @@
+[
+  {
+    "language": "de",
+    "groups": [
+      {
+        "split": "test",
+        "family": "grammar.verb_governed_case",
+        "sentences": 28,
+        "documents": 26,
+        "edits": 9,
+        "rules": [
+          "de_verb_governed_case_v2_dative_recipient",
+          "de_verb_governed_case_v3_governed_determiner"
+        ]
+      },
+      {
+        "split": "train",
+        "family": "grammar.verb_governed_case",
+        "sentences": 129,
+        "documents": 126,
+        "edits": 13,
+        "rules": [
+          "de_verb_governed_case_v2_dative_recipient",
+          "de_verb_governed_case_v3_governed_determiner"
+        ]
+      },
+      {
+        "split": "validation",
+        "family": "grammar.verb_governed_case",
+        "sentences": 23,
+        "documents": 22,
+        "edits": 9,
+        "rules": [
+          "de_verb_governed_case_v2_dative_recipient",
+          "de_verb_governed_case_v3_governed_determiner"
+        ]
+      }
+    ],
+    "rule_support": [
+      {
+        "split": "test",
+        "rule_id": "de_verb_governed_case_v2_dative_recipient",
+        "sentences": 12
+      },
+      {
+        "split": "test",
+        "rule_id": "de_verb_governed_case_v3_governed_determiner",
+        "sentences": 16
+      },
+      {
+        "split": "train",
+        "rule_id": "de_verb_governed_case_v2_dative_recipient",
+        "sentences": 63
+      },
+      {
+        "split": "train",
+        "rule_id": "de_verb_governed_case_v3_governed_determiner",
+        "sentences": 66
+      },
+      {
+        "split": "validation",
+        "rule_id": "de_verb_governed_case_v2_dative_recipient",
+        "sentences": 8
+      },
+      {
+        "split": "validation",
+        "rule_id": "de_verb_governed_case_v3_governed_determiner",
+        "sentences": 15
+      }
+    ]
+  },
+  {
+    "language": "fi",
+    "groups": [
+      {
+        "split": "test",
+        "family": "grammar.verb_governed_case",
+        "sentences": 87,
+        "documents": 74,
+        "edits": 53,
+        "rules": [
+          "fi_verb_governed_case_v2_lexical_government",
+          "fi_verb_governed_case_v4_ela_government",
+          "fi_verb_governed_case_v4_ill_government"
+        ]
+      },
+      {
+        "split": "train",
+        "family": "grammar.verb_governed_case",
+        "sentences": 663,
+        "documents": 610,
+        "edits": 295,
+        "rules": [
+          "fi_verb_governed_case_v2_lexical_government",
+          "fi_verb_governed_case_v4_ela_government",
+          "fi_verb_governed_case_v4_ill_government"
+        ]
+      },
+      {
+        "split": "validation",
+        "family": "grammar.verb_governed_case",
+        "sentences": 46,
+        "documents": 45,
+        "edits": 39,
+        "rules": [
+          "fi_verb_governed_case_v2_lexical_government",
+          "fi_verb_governed_case_v4_ela_government",
+          "fi_verb_governed_case_v4_ill_government"
+        ]
+      }
+    ],
+    "rule_support": [
+      {
+        "split": "test",
+        "rule_id": "fi_verb_governed_case_v2_lexical_government",
+        "sentences": 30
+      },
+      {
+        "split": "test",
+        "rule_id": "fi_verb_governed_case_v4_ela_government",
+        "sentences": 24
+      },
+      {
+        "split": "test",
+        "rule_id": "fi_verb_governed_case_v4_ill_government",
+        "sentences": 33
+      },
+      {
+        "split": "train",
+        "rule_id": "fi_verb_governed_case_v2_lexical_government",
+        "sentences": 191
+      },
+      {
+        "split": "train",
+        "rule_id": "fi_verb_governed_case_v4_ela_government",
+        "sentences": 225
+      },
+      {
+        "split": "train",
+        "rule_id": "fi_verb_governed_case_v4_ill_government",
+        "sentences": 248
+      },
+      {
+        "split": "validation",
+        "rule_id": "fi_verb_governed_case_v2_lexical_government",
+        "sentences": 23
+      },
+      {
+        "split": "validation",
+        "rule_id": "fi_verb_governed_case_v4_ela_government",
+        "sentences": 7
+      },
+      {
+        "split": "validation",
+        "rule_id": "fi_verb_governed_case_v4_ill_government",
+        "sentences": 16
+      }
+    ]
+  },
+  {
+    "language": "et",
+    "groups": [
+      {
+        "split": "test",
+        "family": "grammar.verb_governed_case",
+        "sentences": 26,
+        "documents": 25,
+        "edits": 23,
+        "rules": [
+          "et_verb_governed_case_v2_lexical_government",
+          "et_verb_governed_case_v4_all_government"
+        ]
+      },
+      {
+        "split": "train",
+        "family": "grammar.verb_governed_case",
+        "sentences": 411,
+        "documents": 393,
+        "edits": 133,
+        "rules": [
+          "et_verb_governed_case_v2_lexical_government",
+          "et_verb_governed_case_v4_all_government"
+        ]
+      },
+      {
+        "split": "validation",
+        "family": "grammar.verb_governed_case",
+        "sentences": 24,
+        "documents": 23,
+        "edits": 21,
+        "rules": [
+          "et_verb_governed_case_v2_lexical_government",
+          "et_verb_governed_case_v4_all_government"
+        ]
+      }
+    ],
+    "rule_support": [
+      {
+        "split": "test",
+        "rule_id": "et_verb_governed_case_v2_lexical_government",
+        "sentences": 11
+      },
+      {
+        "split": "test",
+        "rule_id": "et_verb_governed_case_v4_all_government",
+        "sentences": 15
+      },
+      {
+        "split": "train",
+        "rule_id": "et_verb_governed_case_v2_lexical_government",
+        "sentences": 148
+      },
+      {
+        "split": "train",
+        "rule_id": "et_verb_governed_case_v4_all_government",
+        "sentences": 263
+      },
+      {
+        "split": "validation",
+        "rule_id": "et_verb_governed_case_v2_lexical_government",
+        "sentences": 9
+      },
+      {
+        "split": "validation",
+        "rule_id": "et_verb_governed_case_v4_all_government",
+        "sentences": 15
+      }
+    ]
+  },
+  {
+    "language": "fo",
+    "groups": [
+      {
+        "split": "test",
+        "family": "grammar.adjective_definite",
+        "sentences": 25,
+        "documents": 25,
+        "edits": 26,
+        "rules": [
+          "fo_adjective_definite_ud",
+          "fo_adjective_definite_v3_lexically_disambiguated"
+        ]
+      },
+      {
+        "split": "test",
+        "family": "grammar.adjective_gender",
+        "sentences": 37,
+        "documents": 37,
+        "edits": 32,
+        "rules": [
+          "fo_adjective_gender_ud",
+          "fo_adjective_gender_v3_lexically_disambiguated",
+          "fo_adjective_gender_v4_predicative"
+        ]
+      },
+      {
+        "split": "test",
+        "family": "grammar.adjective_number",
+        "sentences": 16,
+        "documents": 16,
+        "edits": 12,
+        "rules": [
+          "fo_adjective_number_ud",
+          "fo_adjective_number_v3_lexically_disambiguated",
+          "fo_adjective_number_v4_predicative"
+        ]
+      },
+      {
+        "split": "train",
+        "family": "grammar.adjective_definite",
+        "sentences": 23,
+        "documents": 23,
+        "edits": 27,
+        "rules": [
+          "fo_adjective_definite_ud",
+          "fo_adjective_definite_v3_lexically_disambiguated"
+        ]
+      },
+      {
+        "split": "train",
+        "family": "grammar.adjective_gender",
+        "sentences": 46,
+        "documents": 46,
+        "edits": 41,
+        "rules": [
+          "fo_adjective_gender_ud",
+          "fo_adjective_gender_v3_lexically_disambiguated",
+          "fo_adjective_gender_v4_predicative"
+        ]
+      },
+      {
+        "split": "train",
+        "family": "grammar.adjective_number",
+        "sentences": 23,
+        "documents": 23,
+        "edits": 18,
+        "rules": [
+          "fo_adjective_number_ud",
+          "fo_adjective_number_v3_lexically_disambiguated",
+          "fo_adjective_number_v4_predicative"
+        ]
+      },
+      {
+        "split": "validation",
+        "family": "grammar.adjective_definite",
+        "sentences": 20,
+        "documents": 20,
+        "edits": 19,
+        "rules": [
+          "fo_adjective_definite_ud",
+          "fo_adjective_definite_v3_lexically_disambiguated"
+        ]
+      },
+      {
+        "split": "validation",
+        "family": "grammar.adjective_gender",
+        "sentences": 50,
+        "documents": 49,
+        "edits": 42,
+        "rules": [
+          "fo_adjective_gender_ud",
+          "fo_adjective_gender_v3_lexically_disambiguated",
+          "fo_adjective_gender_v4_predicative"
+        ]
+      },
+      {
+        "split": "validation",
+        "family": "grammar.adjective_number",
+        "sentences": 20,
+        "documents": 20,
+        "edits": 13,
+        "rules": [
+          "fo_adjective_number_ud",
+          "fo_adjective_number_v3_lexically_disambiguated",
+          "fo_adjective_number_v4_predicative"
+        ]
+      }
+    ],
+    "rule_support": [
+      {
+        "split": "test",
+        "rule_id": "fo_adjective_definite_ud",
+        "sentences": 22
+      },
+      {
+        "split": "test",
+        "rule_id": "fo_adjective_definite_v3_lexically_disambiguated",
+        "sentences": 3
+      },
+      {
+        "split": "test",
+        "rule_id": "fo_adjective_gender_ud",
+        "sentences": 22
+      },
+      {
+        "split": "test",
+        "rule_id": "fo_adjective_gender_v3_lexically_disambiguated",
+        "sentences": 15
+      },
+      {
+        "split": "test",
+        "rule_id": "fo_adjective_gender_v4_predicative",
+        "sentences": 1
+      },
+      {
+        "split": "test",
+        "rule_id": "fo_adjective_number_ud",
+        "sentences": 11
+      },
+      {
+        "split": "test",
+        "rule_id": "fo_adjective_number_v3_lexically_disambiguated",
+        "sentences": 3
+      },
+      {
+        "split": "test",
+        "rule_id": "fo_adjective_number_v4_predicative",
+        "sentences": 2
+      },
+      {
+        "split": "train",
+        "rule_id": "fo_adjective_definite_ud",
+        "sentences": 22
+      },
+      {
+        "split": "train",
+        "rule_id": "fo_adjective_definite_v3_lexically_disambiguated",
+        "sentences": 3
+      },
+      {
+        "split": "train",
+        "rule_id": "fo_adjective_gender_ud",
+        "sentences": 21
+      },
+      {
+        "split": "train",
+        "rule_id": "fo_adjective_gender_v3_lexically_disambiguated",
+        "sentences": 25
+      },
+      {
+        "split": "train",
+        "rule_id": "fo_adjective_gender_v4_predicative",
+        "sentences": 2
+      },
+      {
+        "split": "train",
+        "rule_id": "fo_adjective_number_ud",
+        "sentences": 9
+      },
+      {
+        "split": "train",
+        "rule_id": "fo_adjective_number_v3_lexically_disambiguated",
+        "sentences": 12
+      },
+      {
+        "split": "train",
+        "rule_id": "fo_adjective_number_v4_predicative",
+        "sentences": 2
+      },
+      {
+        "split": "validation",
+        "rule_id": "fo_adjective_definite_ud",
+        "sentences": 19
+      },
+      {
+        "split": "validation",
+        "rule_id": "fo_adjective_definite_v3_lexically_disambiguated",
+        "sentences": 2
+      },
+      {
+        "split": "validation",
+        "rule_id": "fo_adjective_gender_ud",
+        "sentences": 27
+      },
+      {
+        "split": "validation",
+        "rule_id": "fo_adjective_gender_v3_lexically_disambiguated",
+        "sentences": 25
+      },
+      {
+        "split": "validation",
+        "rule_id": "fo_adjective_gender_v4_predicative",
+        "sentences": 1
+      },
+      {
+        "split": "validation",
+        "rule_id": "fo_adjective_number_ud",
+        "sentences": 7
+      },
+      {
+        "split": "validation",
+        "rule_id": "fo_adjective_number_v3_lexically_disambiguated",
+        "sentences": 12
+      },
+      {
+        "split": "validation",
+        "rule_id": "fo_adjective_number_v4_predicative",
+        "sentences": 1
+      }
+    ]
+  },
+  {
+    "language": "nn",
+    "groups": [
+      {
+        "split": "test",
+        "family": "observed_spelling",
+        "sentences": 561,
+        "documents": 339,
+        "edits": 23,
+        "rules": [
+          "nn_v2_curated_spelling_02cc08217671",
+          "nn_v2_curated_spelling_038ce7cf2be0",
+          "nn_v2_curated_spelling_30b048a9056f",
+          "nn_v2_curated_spelling_30f461132faf",
+          "nn_v2_curated_spelling_33b256db2c2c",
+          "nn_v2_curated_spelling_3a3bec9ad0d0",
+          "nn_v2_curated_spelling_3ccb33dc4b46",
+          "nn_v2_curated_spelling_697a85a1439e",
+          "nn_v2_curated_spelling_7330864b0bd2",
+          "nn_v2_curated_spelling_772f9e87f0de",
+          "nn_v2_curated_spelling_7cb2f51ec82c",
+          "nn_v2_curated_spelling_8347846bc140",
+          "nn_v2_curated_spelling_898e7c251d2f",
+          "nn_v2_curated_spelling_8990a1b0260a",
+          "nn_v2_curated_spelling_8ee4f8d7e825",
+          "nn_v2_curated_spelling_9470a5d3714d",
+          "nn_v2_curated_spelling_a679f6c2d6cf",
+          "nn_v2_curated_spelling_b09bcb6c5c0d",
+          "nn_v2_curated_spelling_b0a5cb48b026",
+          "nn_v2_curated_spelling_b471e5505afb",
+          "nn_v2_curated_spelling_bb61e9965171",
+          "nn_v2_curated_spelling_facab344e44d",
+          "nn_v2_curated_spelling_fb6891beeba6"
+        ]
+      },
+      {
+        "split": "train",
+        "family": "observed_spelling",
+        "sentences": 1444,
+        "documents": 1179,
+        "edits": 32,
+        "rules": [
+          "nn_v2_curated_spelling_02cc08217671",
+          "nn_v2_curated_spelling_038ce7cf2be0",
+          "nn_v2_curated_spelling_095b9ebdf077",
+          "nn_v2_curated_spelling_191b35953202",
+          "nn_v2_curated_spelling_30b048a9056f",
+          "nn_v2_curated_spelling_30f461132faf",
+          "nn_v2_curated_spelling_3255e7f38209",
+          "nn_v2_curated_spelling_33b256db2c2c",
+          "nn_v2_curated_spelling_355b13ee16c0",
+          "nn_v2_curated_spelling_3a3bec9ad0d0",
+          "nn_v2_curated_spelling_3ccb33dc4b46",
+          "nn_v2_curated_spelling_3e87321894ea",
+          "nn_v2_curated_spelling_491b47cd3db9",
+          "nn_v2_curated_spelling_697a85a1439e",
+          "nn_v2_curated_spelling_7330864b0bd2",
+          "nn_v2_curated_spelling_772f9e87f0de",
+          "nn_v2_curated_spelling_7cb2f51ec82c",
+          "nn_v2_curated_spelling_8347846bc140",
+          "nn_v2_curated_spelling_898e7c251d2f",
+          "nn_v2_curated_spelling_8990a1b0260a",
+          "nn_v2_curated_spelling_8ee4f8d7e825",
+          "nn_v2_curated_spelling_9470a5d3714d",
+          "nn_v2_curated_spelling_a679f6c2d6cf",
+          "nn_v2_curated_spelling_afcb38471069",
+          "nn_v2_curated_spelling_b09bcb6c5c0d",
+          "nn_v2_curated_spelling_b0a5cb48b026",
+          "nn_v2_curated_spelling_b471e5505afb",
+          "nn_v2_curated_spelling_bb61e9965171",
+          "nn_v2_curated_spelling_c26c51c977e8",
+          "nn_v2_curated_spelling_facab344e44d",
+          "nn_v2_curated_spelling_fb0ac661a63c",
+          "nn_v2_curated_spelling_fb6891beeba6"
+        ]
+      },
+      {
+        "split": "validation",
+        "family": "observed_spelling",
+        "sentences": 611,
+        "documents": 363,
+        "edits": 23,
+        "rules": [
+          "nn_v2_curated_spelling_02cc08217671",
+          "nn_v2_curated_spelling_038ce7cf2be0",
+          "nn_v2_curated_spelling_2ef39560ae21",
+          "nn_v2_curated_spelling_30f461132faf",
+          "nn_v2_curated_spelling_3255e7f38209",
+          "nn_v2_curated_spelling_33b256db2c2c",
+          "nn_v2_curated_spelling_3a3bec9ad0d0",
+          "nn_v2_curated_spelling_3ccb33dc4b46",
+          "nn_v2_curated_spelling_491b47cd3db9",
+          "nn_v2_curated_spelling_697a85a1439e",
+          "nn_v2_curated_spelling_772f9e87f0de",
+          "nn_v2_curated_spelling_7cb2f51ec82c",
+          "nn_v2_curated_spelling_8347846bc140",
+          "nn_v2_curated_spelling_8990a1b0260a",
+          "nn_v2_curated_spelling_8ee4f8d7e825",
+          "nn_v2_curated_spelling_9470a5d3714d",
+          "nn_v2_curated_spelling_a679f6c2d6cf",
+          "nn_v2_curated_spelling_a8f0f15366e3",
+          "nn_v2_curated_spelling_afcb38471069",
+          "nn_v2_curated_spelling_b09bcb6c5c0d",
+          "nn_v2_curated_spelling_facab344e44d",
+          "nn_v2_curated_spelling_fb0ac661a63c",
+          "nn_v2_curated_spelling_fb6891beeba6"
+        ]
+      }
+    ],
+    "rule_support": [
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_02cc08217671",
+        "sentences": 51
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_038ce7cf2be0",
+        "sentences": 21
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_30b048a9056f",
+        "sentences": 1
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_30f461132faf",
+        "sentences": 13
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_33b256db2c2c",
+        "sentences": 2
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_3a3bec9ad0d0",
+        "sentences": 2
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_3ccb33dc4b46",
+        "sentences": 47
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_697a85a1439e",
+        "sentences": 84
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_7330864b0bd2",
+        "sentences": 2
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_772f9e87f0de",
+        "sentences": 80
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_7cb2f51ec82c",
+        "sentences": 3
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_8347846bc140",
+        "sentences": 42
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_898e7c251d2f",
+        "sentences": 1
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_8990a1b0260a",
+        "sentences": 82
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_8ee4f8d7e825",
+        "sentences": 12
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_9470a5d3714d",
+        "sentences": 30
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_a679f6c2d6cf",
+        "sentences": 7
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_b09bcb6c5c0d",
+        "sentences": 57
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_b0a5cb48b026",
+        "sentences": 1
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_b471e5505afb",
+        "sentences": 2
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_bb61e9965171",
+        "sentences": 1
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_facab344e44d",
+        "sentences": 3
+      },
+      {
+        "split": "test",
+        "rule_id": "nn_v2_curated_spelling_fb6891beeba6",
+        "sentences": 32
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_02cc08217671",
+        "sentences": 80
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_038ce7cf2be0",
+        "sentences": 80
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_095b9ebdf077",
+        "sentences": 4
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_191b35953202",
+        "sentences": 4
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_30b048a9056f",
+        "sentences": 2
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_30f461132faf",
+        "sentences": 79
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_3255e7f38209",
+        "sentences": 9
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_33b256db2c2c",
+        "sentences": 63
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_355b13ee16c0",
+        "sentences": 4
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_3a3bec9ad0d0",
+        "sentences": 34
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_3ccb33dc4b46",
+        "sentences": 75
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_3e87321894ea",
+        "sentences": 3
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_491b47cd3db9",
+        "sentences": 54
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_697a85a1439e",
+        "sentences": 98
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_7330864b0bd2",
+        "sentences": 11
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_772f9e87f0de",
+        "sentences": 92
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_7cb2f51ec82c",
+        "sentences": 50
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_8347846bc140",
+        "sentences": 79
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_898e7c251d2f",
+        "sentences": 50
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_8990a1b0260a",
+        "sentences": 82
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_8ee4f8d7e825",
+        "sentences": 79
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_9470a5d3714d",
+        "sentences": 81
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_a679f6c2d6cf",
+        "sentences": 80
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_afcb38471069",
+        "sentences": 3
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_b09bcb6c5c0d",
+        "sentences": 85
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_b0a5cb48b026",
+        "sentences": 11
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_b471e5505afb",
+        "sentences": 17
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_bb61e9965171",
+        "sentences": 7
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_c26c51c977e8",
+        "sentences": 25
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_facab344e44d",
+        "sentences": 63
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_fb0ac661a63c",
+        "sentences": 6
+      },
+      {
+        "split": "train",
+        "rule_id": "nn_v2_curated_spelling_fb6891beeba6",
+        "sentences": 80
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_02cc08217671",
+        "sentences": 77
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_038ce7cf2be0",
+        "sentences": 31
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_2ef39560ae21",
+        "sentences": 1
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_30f461132faf",
+        "sentences": 8
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_3255e7f38209",
+        "sentences": 2
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_33b256db2c2c",
+        "sentences": 3
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_3a3bec9ad0d0",
+        "sentences": 4
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_3ccb33dc4b46",
+        "sentences": 51
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_491b47cd3db9",
+        "sentences": 3
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_697a85a1439e",
+        "sentences": 82
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_772f9e87f0de",
+        "sentences": 84
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_7cb2f51ec82c",
+        "sentences": 3
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_8347846bc140",
+        "sentences": 36
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_8990a1b0260a",
+        "sentences": 80
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_8ee4f8d7e825",
+        "sentences": 16
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_9470a5d3714d",
+        "sentences": 34
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_a679f6c2d6cf",
+        "sentences": 1
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_a8f0f15366e3",
+        "sentences": 1
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_afcb38471069",
+        "sentences": 1
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_b09bcb6c5c0d",
+        "sentences": 80
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_facab344e44d",
+        "sentences": 7
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_fb0ac661a63c",
+        "sentences": 2
+      },
+      {
+        "split": "validation",
+        "rule_id": "nn_v2_curated_spelling_fb6891beeba6",
+        "sentences": 28
+      }
+    ]
+  }
+]

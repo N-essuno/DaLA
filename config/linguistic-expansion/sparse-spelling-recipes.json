@@ -1,0 +1,85 @@
+[
+  {
+    "language": "fi",
+    "seed": {
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/fi-curated-pairs.json",
+      "sha256": "49511ad94c4e1568db4a9544a72dd57b0dcef8756f08e44c25692a89609a43b7"
+    },
+    "sources": [
+      {
+        "format": "typo_tsv",
+        "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/fi-giella-typos.tsv",
+        "sha256": "8ebb234cfb504d5521bde64cd93fbc3b68859b1ff99597d9560002705027f978",
+        "source": "https://github.com/giellalt/lang-fin/blob/95147e5db41375c579213d321033e4f04969259a/tools/spellcheckers/test/typos.tsv",
+        "evidence_kind": "authored_finnish_speller_test_correction",
+        "exclude_incorrect": [
+          "rakuunakykmentin",
+          "rannolla",
+          "saanaat",
+          "suuniteltu",
+          "tipahdakkaan",
+          "tyypillsesti",
+          "varastunut",
+          "yrittään"
+        ]
+      }
+    ]
+  },
+  {
+    "language": "el",
+    "seed": {
+      "path": "/work/mimir/DaLA/config/linguistic-expansion/el-spelling-pairs.json",
+      "sha256": "34cbb9b9dcb39e612a8a9c60856b6adc16c8002e1876e7f752cbf50a08ed68bc"
+    },
+    "sources": [
+      {
+        "format": "paired_annotator_xlsx",
+        "files": [
+          {
+            "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/elerrant/GNC-GNC_annotator_A.xlsx",
+            "sha256": "bad720d131f6930b71f03a2c28b2e0065c4ee5aa6f97551677c8855de691980d"
+          },
+          {
+            "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/elerrant/GNC-GNC_annotator_B.xlsx",
+            "sha256": "c9be2bb35c999ec30c1029820b2760b5f40d5570ee115a3367551046f3fb74c8"
+          }
+        ],
+        "source": "https://github.com/katkorre/elerrant/tree/129590896d6a422aa9e8c7c3dc3cc9c70c4f89da/GNC",
+        "error_types": [
+          "SPELL",
+          "ACC"
+        ],
+        "evidence_kind": "two_annotator_spelling_correction"
+      }
+    ]
+  },
+  {
+    "language": "nn",
+    "seed": {
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-research-pairs.json",
+      "sha256": "c276ecc88f8967c92a1278b0981b536949d28850fc02d7c66ad1e8684f620a15"
+    },
+    "sources": [
+      {
+        "format": "tagged_pdf_pairs",
+        "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-stofring-2019.pdf",
+        "sha256": "d3552b14a99c23b8b9f068d7894af04ace8806018698b30c0b69dead4a0a2f8d",
+        "start_page": 70,
+        "pattern": "([^\\W\\d_]+)\\s*\\(nn\\.\\s*([^\\W\\d_]+)\\)",
+        "source": "https://hdl.handle.net/11250/2605894",
+        "evidence_kind": "reported_nynorsk_nonword_or_inflection_candidate"
+      },
+      {
+        "format": "json_pairs",
+        "path": "/work/mimir/DaLA/config/linguistic-expansion/nn-additional-spelling-pairs.json",
+        "sha256": "db2937665d6df4ef35ea9714e483ec35b5cfd249e16967830ec641cdaada184f",
+        "evidence_files": [
+          {
+            "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-eiksund-2020.pdf",
+            "sha256": "efb8e67b870d7a9db70a73420393654c61e40209b5e81ed3849ee2e11d27b054"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "language": "en",
+  "review_type": "agent inspection; not native validation",
+  "reviews": [
+    {
+      "sentence_sha256": "55257b159307b03fda7654f79b77efa510e19c866b706358500cab1956e75cda",
+      "original": "I don’t care this is my brother whom I am tarnishing his name.",
+      "judgment": "reject",
+      "reason": "The relative construction whom ... his name duplicates the possessive role; unsuitable as a correct written-English target.",
+      "evidence_pair_id": "000b2fee05db4768a8cb5a48732636e4",
+      "split": "train"
+    }
+  ]
+}

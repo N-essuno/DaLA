@@ -1,0 +1,374 @@
+{
+  "project": "Language-isolated spelling evidence sources",
+  "scope": "Per-file pinned curated or corpus evidence; see evidence_kind and split restrictions. Independently accepted source and rejected target required.",
+  "files": [
+    {
+      "language": "da",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/da.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/da/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "9108945a592bc976fa2c41dcced4bc4642b6d7e963e897fa4272ccc207f5ed9e"
+    },
+    {
+      "language": "en-US",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/en-US.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/en-US/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "e7e3591f3809c0d6dd118a4806882aaab6816766e8d1c09bfddd42a170ceddf3"
+    },
+    {
+      "language": "nl",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/nl.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/nl/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "8039f3a082f0f6fdb2fd70737418897f637cb29662c99c43da67d3e9c0c22e1d"
+    },
+    {
+      "language": "sv",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/sv.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/sv/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "92082e0b48b90d1bf695dd8d5009f60ff34cb344c867e4b7da68ced61c1c308e"
+    },
+    {
+      "language": "pl",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/pl.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/pl/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "835f5d9d4cf01934be3a90439a2b0334a1e97f87a23f0e9f89c033960aef7a22"
+    },
+    {
+      "language": "de",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/de.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/de/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "83a1a1e44f932ac76b528a9af3559a60284f3ec6e734cb7b5888b5440788dd22"
+    },
+    {
+      "language": "fr",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/fr.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/fr/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "5f71fd88244e39ebe9dad02c02288de88c344236c8b6fb7b75c58d0b028cbd1c"
+    },
+    {
+      "language": "es",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/es.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/es/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "0aea1c71bf13392bbc2cd08174c12e57f94e9977132775accf688b1a816896fb"
+    },
+    {
+      "language": "it",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/it.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/it/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "a023ce3b8c490674bc0eab04789e3f4a8ec87c5dbb86db06ef89a0f29fc3a0e6"
+    },
+    {
+      "language": "cs",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/cs.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/cs/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "c4af738208484b673cb8529dd4f5e82b4c3faad13876003af15baaa4442cf6f5"
+    },
+    {
+      "language": "pt-PT",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/pt-PT.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/pt-PT/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "f94e7990ec6feada29fe1384c76cd427bc1af3452358477ab02df6e5d4e57f50"
+    },
+    {
+      "language": "ca",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/ca.xml",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/ca/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "5bdd0701a3ff1daf1750b99e9a988cb37437f9c06e3a3ac789384e4c6fa98c73"
+    },
+    {
+      "language": "ro",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/ro-combined-pairs.json",
+      "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/ro/DocumentList.xml",
+      "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+      "sha256": "c0086aa9b466eca3317defeb08c6e69e385c59a4ff4f8007985f47e703da0fb4",
+      "format": "json_pairs",
+      "evidence_kind": "authored_and_observed_romanian_spelling",
+      "parent_source": {
+        "language": "ro",
+        "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/libreoffice/ro.xml",
+        "url": "https://raw.githubusercontent.com/LibreOffice/core/4f3909125e153f15585f50c854adac68fd6b3cce/extras/source/autocorr/lang/ro/DocumentList.xml",
+        "revision": "4f3909125e153f15585f50c854adac68fd6b3cce",
+        "sha256": "6aadccd2d11df3f12178d9a9a25a7b76ec2da9cefc1bb460a26f94c233118d1f"
+      },
+      "additional_source": "Romanian Academy/CNA 2008 PDF page 2; named entities, real-word errors and ambiguous/multiple corrections excluded"
+    },
+    {
+      "language": "fi",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/fi-reproducible-pairs.json",
+      "sha256": "0af0d6e02e709ae324e96d706caf60e1ff982944ac6793d5b3421278d5b9271d",
+      "format": "json_pairs",
+      "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/fi-giella-typos.tsv",
+      "raw_sha256": "8ebb234cfb504d5521bde64cd93fbc3b68859b1ff99597d9560002705027f978",
+      "revision": "95147e5db41375c579213d321033e4f04969259a",
+      "url": "https://github.com/giellalt/lang-fin/blob/95147e5db41375c579213d321033e4f04969259a/tools/spellcheckers/test/typos.tsv",
+      "license": "GPL-3.0-or-later; prior sources retain their own licenses",
+      "parent_source": {
+        "language": "fi",
+        "format": "json_pairs",
+        "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/fi-curated-pairs.json",
+        "sha256": "49511ad94c4e1568db4a9544a72dd57b0dcef8756f08e44c25692a89609a43b7",
+        "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/fi-fi.xml",
+        "raw_sha256": "6c594ef8e043fb32ba7cc23339c901bb202fdfa1342c879cc8c9997f1ff4f4fa",
+        "revision": "ad9d89ef20680cbdb572894bd3e40b84573666f2",
+        "url": "https://github.com/voikko/corevoikko/blob/ad9d89ef20680cbdb572894bd3e40b84573666f2/voikko-fi/vocabulary/autocorrect/fi.xml",
+        "license": "GPL-3.0-or-later per repository LICENSE; voikko-fi/COPYING also includes GPL-2.0 text",
+        "scope": "Authored correction lexicon / software regression examples; not a held-out learner benchmark; do not use this resource as independent evaluation"
+      },
+      "evidence_kind": "authored_finnish_spelling_corrections_not_frequency",
+      "scope": "Pinned Finnish test correction list; eight visibly faulty or ambiguous source-target pairs excluded before dictionary screening. Rule development only, not independent evaluation.",
+      "preparation_recipe": {
+        "language": "fi",
+        "seed": {
+          "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/fi-curated-pairs.json",
+          "sha256": "49511ad94c4e1568db4a9544a72dd57b0dcef8756f08e44c25692a89609a43b7"
+        },
+        "sources": [
+          {
+            "format": "typo_tsv",
+            "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/fi-giella-typos.tsv",
+            "sha256": "8ebb234cfb504d5521bde64cd93fbc3b68859b1ff99597d9560002705027f978",
+            "source": "https://github.com/giellalt/lang-fin/blob/95147e5db41375c579213d321033e4f04969259a/tools/spellcheckers/test/typos.tsv",
+            "evidence_kind": "authored_finnish_speller_test_correction",
+            "exclude_incorrect": [
+              "rakuunakykmentin",
+              "rannolla",
+              "saanaat",
+              "suuniteltu",
+              "tipahdakkaan",
+              "tyypillsesti",
+              "varastunut",
+              "yrittään"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "language": "nb",
+      "format": "json_pairs",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nb-curated-pairs.json",
+      "sha256": "1435822c2b3122fbeb4aff7258c62e53ddacaa848bf71ae9c5b0c42b701e473f",
+      "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nb-typos.tsv",
+      "raw_sha256": "54112cb80dde8c96dd7edadc56f2e3c841f9a6b9dcf4522068c1acad4c8388aa",
+      "revision": "05e7729eb3d43e6caa94ff9c8222c78a12e97e7c",
+      "url": "https://github.com/giellalt/lang-nob/blob/05e7729eb3d43e6caa94ff9c8222c78a12e97e7c/tools/spellcheckers/test/typos.tsv",
+      "license": "GPL-3.0-or-later",
+      "scope": "Authored correction lexicon / software regression examples; not a held-out learner benchmark; do not use this resource as independent evaluation"
+    },
+    {
+      "language": "fo",
+      "format": "json_pairs",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/fo-curated-pairs.json",
+      "sha256": "7e937336ac9bb7197cd2f7dc6d6a920c52bc4e3ad3b7a9e11daa9310d2470ce5",
+      "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/fo-typos.tsv",
+      "raw_sha256": "a928ed2046f8a7b92087530cddb25939ac842c10ecdbaadcd04584f26f89f1df",
+      "revision": "7a756420eda87cd24fa24b17bf1e8d7049028ab2",
+      "url": "https://github.com/giellalt/lang-fao/blob/7a756420eda87cd24fa24b17bf1e8d7049028ab2/tools/spellcheckers/test/typos.tsv",
+      "license": "GPL-3.0-or-later",
+      "scope": "Authored correction lexicon / software regression examples; not a held-out learner benchmark; do not use this resource as independent evaluation"
+    },
+    {
+      "language": "is",
+      "format": "json_pairs",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/is-observed-pairs.json",
+      "sha256": "23c90a00621ea9e5cb15c6be8e4f2816977ceecb8c39ba98bf5cf7bea9f97727",
+      "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/iceec-allErrors.tsv",
+      "raw_sha256": "a3353645f23957bfc1ede07dff757872502178f5e2be2f44802d99212d10ce7e",
+      "revision": "85279da197ede40ab3d49e44b37d159964d30bad",
+      "url": "https://github.com/antonkarl/iceErrorCorpus/blob/85279da197ede40ab3d49e44b37d159964d30bad/allErrors.tsv",
+      "license": "CC-BY-4.0",
+      "evidence_kind": "observed_spelling_train_partition",
+      "scope": "Orthography typo/nonword only; >=2 distinct training documents; writer-grouped deterministic 80/20 evidence partition, assigned before inspecting errors; not an upstream official split",
+      "partition_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/iceec-partitions.json",
+      "partition_sha256": "2820434a7996d32b95f47d912c6f0e5008b55f4c728e54cd1cbb0a22e94a9422"
+    },
+    {
+      "language": "uk",
+      "format": "json_pairs",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/uk-observed-pairs.json",
+      "sha256": "a067262f4af3f74e34237ee862c1d14612ec9c0a14d43143f6fd8a5896886c91",
+      "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/uk-training-patterns.json",
+      "raw_sha256": "476a71e9508edf5f0634182c6f19cbc20b80b5d261b86e5a53c20c7e13082786",
+      "url": "https://github.com/grammarly/ua-gec",
+      "license": "CC-BY-4.0",
+      "revision": "4757f72f192c4a41e4c8fb1d9690a948f87cf6d6",
+      "evidence_kind": "observed_spelling_official_train",
+      "scope": "Pinned UA-GEC; official gec-only/train spelling annotations; exact lexical edits can have one document, support retained; no fluency or test data"
+    },
+    {
+      "language": "nn",
+      "format": "json_pairs",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-reproducible-pairs-v27.json",
+      "sha256": "ae2f9156b2e6eab536017b6d19ce874d1f40679d5fc74bf25bf574caef8dfb53",
+      "parent_source": {
+        "language": "nn",
+        "format": "json_pairs",
+        "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-research-pairs.json",
+        "sha256": "c276ecc88f8967c92a1278b0981b536949d28850fc02d7c66ad1e8684f620a15",
+        "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-stofring-2019.pdf",
+        "raw_sha256": "d3552b14a99c23b8b9f068d7894af04ace8806018698b30c0b69dead4a0a2f8d",
+        "url": "https://hdl.handle.net/11250/2605894",
+        "public_file_endpoint": "https://api.nva.unit.no/publication/01990e780d2c-b76443ee-638a-4508-9a24-a41805899a6a/filelink/c650de81-9629-468a-9337-83d3bbc4e142",
+        "license": "CC-BY-4.0 (NVA OpenFile metadata); prior two educator examples retain their attribution",
+        "evidence_kind": "published_nynorsk_learner_error_examples",
+        "prior_source": {
+          "language": "nn",
+          "format": "json_pairs",
+          "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-curated-pairs.json",
+          "sha256": "89a358c77d9ee38a4250f1113d4bd03be546b28e4ee3987bce3ef7ea52cb8008",
+          "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nynorsksenteret-2024.html",
+          "raw_sha256": "aad81159b8ce348d2f631dc57fd05131b598103aa3b111a0ab30719661baf0e4",
+          "url": "https://nynorsksenteret.no/blogg/nynorskkompetane-pa-veg",
+          "evidence_kind": "language_educator_reported_errors",
+          "scope": "Two explicit Nynorsk examples. Exact word-level mappings only; exclude lexical conversion and the separate inflectional example. Not a frequency estimate.",
+          "license": "Public educational article; two factual lexical examples with attribution, no article text exported"
+        },
+        "scope": "Nynorsk-labelled orthography examples only, PDF pages 62–69; not whole pupil texts or Bokmål examples; no frequency estimates",
+        "veto_profile": "nb"
+      },
+      "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-romarheim-2021.pdf",
+      "raw_sha256": "9c743451c217c7961069e3635d873c010b1fc7e8d1c4db00acbed72828853178",
+      "url": "https://hdl.handle.net/11250/2780780",
+      "license": "Romarheim 2021 and Støfring 2019 CC-BY-4.0 (NVA OpenFile metadata); localization examples retain attribution",
+      "evidence_kind": "published_nynorsk_observed_nonword_candidates",
+      "veto_profile": "nb",
+      "scope": "Retain prior Nynorsk-labelled pairs; extend explicit Støfring nn. examples and isolated Romarheim error tokens. No Bokmål-labelled examples or whole pupil texts. Ambiguous and accepted forms rejected by compilation.",
+      "preparation_recipe": {
+        "language": "nn",
+        "seed": {
+          "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-research-pairs.json",
+          "sha256": "c276ecc88f8967c92a1278b0981b536949d28850fc02d7c66ad1e8684f620a15"
+        },
+        "sources": [
+          {
+            "format": "tagged_pdf_pairs",
+            "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-stofring-2019.pdf",
+            "sha256": "d3552b14a99c23b8b9f068d7894af04ace8806018698b30c0b69dead4a0a2f8d",
+            "start_page": 70,
+            "pattern": "([^\\W\\d_]+)\\s*\\(nn\\.\\s*([^\\W\\d_]+)\\)",
+            "source": "https://hdl.handle.net/11250/2605894",
+            "evidence_kind": "reported_nynorsk_nonword_or_inflection_candidate"
+          },
+          {
+            "format": "json_pairs",
+            "path": "/work/mimir/DaLA/config/linguistic-expansion/nn-additional-spelling-pairs.json",
+            "sha256": "db2937665d6df4ef35ea9714e483ec35b5cfd249e16967830ec641cdaada184f",
+            "evidence_files": [
+              {
+                "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/nn-eiksund-2020.pdf",
+                "sha256": "efb8e67b870d7a9db70a73420393654c61e40209b5e81ed3849ee2e11d27b054"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "language": "el",
+      "format": "json_pairs",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/el-reproducible-pairs.json",
+      "sha256": "b3d8b8bb5e4edc83e3e9fef5432925c4b81061fdbc47b8c9736cc6cf04c19ed4",
+      "parent_source": {
+        "language": "el",
+        "path": "/work/mimir/DaLA/config/linguistic-expansion/el-spelling-pairs.json",
+        "sha256": "34cbb9b9dcb39e612a8a9c60856b6adc16c8002e1876e7f752cbf50a08ed68bc",
+        "url": "https://media.public.gr/Books-PDF/9789605663261-0788086.pdf",
+        "format": "json_pairs",
+        "evidence_kind": "authored_reference_spelling_pairs",
+        "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/el-spelling-reference.pdf",
+        "raw_sha256": "06895e899146d949f131ed7308f7d4dacedd25a8f62d28d5c3bbe73a43a7d5da",
+        "license": "Reference facts only; do not redistribute reference text; retain attribution",
+        "note": "Anagnostopoulou and Bousouni-Gkesoura, published sample pp31–37; selected unambiguous single-word pairs"
+      },
+      "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/elerrant/GNC-GNC_annotator_A.xlsx",
+      "raw_sha256": "bad720d131f6930b71f03a2c28b2e0065c4ee5aa6f97551677c8855de691980d",
+      "raw_files": [
+        {
+          "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/elerrant/GNC-GNC_annotator_A.xlsx",
+          "sha256": "bad720d131f6930b71f03a2c28b2e0065c4ee5aa6f97551677c8855de691980d"
+        },
+        {
+          "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/elerrant/GNC-GNC_annotator_B.xlsx",
+          "sha256": "c9be2bb35c999ec30c1029820b2760b5f40d5570ee115a3367551046f3fb74c8"
+        }
+      ],
+      "revision": "129590896d6a422aa9e8c7c3dc3cc9c70c4f89da",
+      "url": "https://github.com/katkorre/elerrant/tree/129590896d6a422aa9e8c7c3dc3cc9c70c4f89da/GNC",
+      "license": "Pinned repository MIT (Copyright Katerina Korre 2021); retain original corpus attribution",
+      "evidence_kind": "two_annotator_greek_spelling_corrections_and_prior_reference",
+      "scope": "GNC SPELL/ACC rows agreed by both human annotators; isolated single-token corrections only. Unsplit published corpus reserved for rule development, never independent evaluation; no GWE edits, no gated GLCII, no synthetic Soundex data.",
+      "preparation_recipe": {
+        "language": "el",
+        "seed": {
+          "path": "/work/mimir/DaLA/config/linguistic-expansion/el-spelling-pairs.json",
+          "sha256": "34cbb9b9dcb39e612a8a9c60856b6adc16c8002e1876e7f752cbf50a08ed68bc"
+        },
+        "sources": [
+          {
+            "format": "paired_annotator_xlsx",
+            "files": [
+              {
+                "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/elerrant/GNC-GNC_annotator_A.xlsx",
+                "sha256": "bad720d131f6930b71f03a2c28b2e0065c4ee5aa6f97551677c8855de691980d"
+              },
+              {
+                "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/elerrant/GNC-GNC_annotator_B.xlsx",
+                "sha256": "c9be2bb35c999ec30c1029820b2760b5f40d5570ee115a3367551046f3fb74c8"
+              }
+            ],
+            "source": "https://github.com/katkorre/elerrant/tree/129590896d6a422aa9e8c7c3dc3cc9c70c4f89da/GNC",
+            "error_types": [
+              "SPELL",
+              "ACC"
+            ],
+            "evidence_kind": "two_annotator_spelling_correction"
+          }
+        ]
+      }
+    },
+    {
+      "language": "et",
+      "path": "la_output/resources/linguistic-expansion/et-reproducible-pairs.json",
+      "sha256": "a5cf0ded8af2d74f621017c0c3acd3462c2b292db2b115f2a148413243efe74e",
+      "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/et-tartu-l2-parallel.txt",
+      "raw_sha256": "f26d80edd0fb6129653557b223a104556bc9b6675e8cb4d244e16673934f8f97",
+      "revision": "336473caaebcf592fad9ca924960d024e5dd70f2",
+      "format": "json_pairs",
+      "parent_source": {
+        "language": "et",
+        "path": "/work/mimir/DaLA/config/linguistic-expansion/et-spelling-pairs.json",
+        "sha256": "68f34b2258ece38168bfed7d55608daa721ff1cef59affbcc7168cc2d66379be",
+        "url": "https://sisu.ut.ee/keeleylesanded/valesti-kirjutatud-sonad/",
+        "format": "json_pairs",
+        "evidence_kind": "authored_exercise_dictionary_resolved_candidates",
+        "raw_path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/et-spelling-reference.html",
+        "raw_sha256": "cfc5926215e5caba754574a807a306d6baa017f4edfafa9e39feb774842ffd93",
+        "license": "Reference facts only; do not redistribute reference text; retain attribution",
+        "note": "University of Tartu 2010 exercise forms. Answers are password-protected and were NOT accessed. Proposed corrections independently screened against local Estonian dictionary, not claimed as retrieved answer key."
+      },
+      "url": "https://github.com/TartuNLP/estgec/tree/336473caaebcf592fad9ca924960d024e5dd70f2/Tartu_L2_corpus",
+      "evidence_kind": "unsplit_tartu_l2_rule_development_and_educational_candidates",
+      "license": "MIT (pinned repository LICENSE)",
+      "split_policy": "Unsplit Tartu L2 used only as rule-development evidence. Not an independent benchmark. No Tartu L1 test or EstGEC-L2 dev/test annotations used."
+    }
+  ],
+  "rejected_sources": [
+    {
+      "language": "nn",
+      "url": "https://github.com/giellalt/lang-nno/blob/d60e928d77097a3817aadb86c708fa4dbaf68d53/tools/spellcheckers/test/typos.tsv",
+      "reason": "Only entry is a Sámi template example, not Nynorsk. Rejected on agent inspection; no borrowing from Bokmål."
+    }
+  ],
+  "libreoffice_revision": "4f3909125e153f15585f50c854adac68fd6b3cce"
+}

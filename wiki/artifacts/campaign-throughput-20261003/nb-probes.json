@@ -1,0 +1,176 @@
+[
+  {
+    "text": "Jeg kommer ikke til møtet i morgen.",
+    "source_rejection": null,
+    "edits": [
+      {
+        "edit": {
+          "rule_id": "nb_v2_finite_negation_order",
+          "corruption_type": "finite_verb_placement",
+          "start": 4,
+          "end": 15,
+          "original": "kommer ikke",
+          "replacement": "ikke kommer",
+          "protected_tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        "reason": null,
+        "evidence": {
+          "status": "pass",
+          "pair_sha256": "25b563e290b476c0afb658d334f837d3f16265293252062fb4624cd6b319f4f3",
+          "isolated_checks": [
+            {
+              "language": "nb",
+              "lexical_checks": [
+                {
+                  "rule_id": "nb_v2_finite_negation_order",
+                  "original_recognized": true,
+                  "replacement_recognized": false,
+                  "corrupted_start": 4,
+                  "corrupted_end": 15
+                }
+              ],
+              "grammatical_validity": "generator_constraint_only_requires_audit"
+            }
+          ],
+          "combined": {
+            "language": "nb",
+            "lexical_checks": [
+              {
+                "rule_id": "nb_v2_finite_negation_order",
+                "original_recognized": true,
+                "replacement_recognized": false,
+                "corrupted_start": 4,
+                "corrupted_end": 15
+              }
+            ],
+            "grammatical_validity": "generator_constraint_only_requires_audit"
+          },
+          "software": {
+            "name": "Hunspell dictionary via spylls",
+            "version": "0.1.7",
+            "language": "nb",
+            "independent_grammar_checker": false
+          }
+        }
+      },
+      {
+        "edit": {
+          "rule_id": "nb_v2_word_boundaries",
+          "corruption_type": "word_boundary_spelling",
+          "start": 26,
+          "end": 34,
+          "original": "i morgen",
+          "replacement": "imorgen",
+          "protected_tokens": [
+            8,
+            10,
+            12
+          ]
+        },
+        "reason": null,
+        "evidence": {
+          "status": "pass",
+          "pair_sha256": "23e31c46aab2f4f217585401db10593d51148a7f9407daeb144e5fb479a452ad",
+          "isolated_checks": [
+            {
+              "language": "nb",
+              "lexical_checks": [
+                {
+                  "rule_id": "nb_v2_word_boundaries",
+                  "original_recognized": true,
+                  "replacement_recognized": true,
+                  "corrupted_start": 26,
+                  "corrupted_end": 33
+                }
+              ],
+              "grammatical_validity": "generator_constraint_only_requires_audit"
+            }
+          ],
+          "combined": {
+            "language": "nb",
+            "lexical_checks": [
+              {
+                "rule_id": "nb_v2_word_boundaries",
+                "original_recognized": true,
+                "replacement_recognized": true,
+                "corrupted_start": 26,
+                "corrupted_end": 33
+              }
+            ],
+            "grammatical_validity": "generator_constraint_only_requires_audit"
+          },
+          "software": {
+            "name": "Hunspell dictionary via spylls",
+            "version": "0.1.7",
+            "language": "nb",
+            "independent_grammar_checker": false
+          }
+        }
+      }
+    ]
+  },
+  {
+    "text": "Han kom i går og reiste hjem igjen.",
+    "source_rejection": null,
+    "edits": [
+      {
+        "edit": {
+          "rule_id": "nb_v2_word_boundaries",
+          "corruption_type": "word_boundary_spelling",
+          "start": 8,
+          "end": 13,
+          "original": "i går",
+          "replacement": "igår",
+          "protected_tokens": [
+            2,
+            4,
+            6
+          ]
+        },
+        "reason": null,
+        "evidence": {
+          "status": "pass",
+          "pair_sha256": "75201103d73f2401f13660d0d0fd19b82f1546e1ac6cbc987932630b8cd5e9d4",
+          "isolated_checks": [
+            {
+              "language": "nb",
+              "lexical_checks": [
+                {
+                  "rule_id": "nb_v2_word_boundaries",
+                  "original_recognized": true,
+                  "replacement_recognized": true,
+                  "corrupted_start": 8,
+                  "corrupted_end": 12
+                }
+              ],
+              "grammatical_validity": "generator_constraint_only_requires_audit"
+            }
+          ],
+          "combined": {
+            "language": "nb",
+            "lexical_checks": [
+              {
+                "rule_id": "nb_v2_word_boundaries",
+                "original_recognized": true,
+                "replacement_recognized": true,
+                "corrupted_start": 8,
+                "corrupted_end": 12
+              }
+            ],
+            "grammatical_validity": "generator_constraint_only_requires_audit"
+          },
+          "software": {
+            "name": "Hunspell dictionary via spylls",
+            "version": "0.1.7",
+            "language": "nb",
+            "independent_grammar_checker": false
+          }
+        }
+      }
+    ]
+  }
+]

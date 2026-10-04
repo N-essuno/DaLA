@@ -9,7 +9,7 @@ from pathlib import Path
 from .common_pile import sha256_file
 
 
-def records(path):
+def records(path, require_text=True):
     document = None
     for block in Path(path).read_text().strip().split('\n\n'):
         meta, rows = {}, []
@@ -20,8 +20,8 @@ def records(path):
                 fields = line.split('\t')
                 if len(fields) == 10: rows.append(fields)
         document = meta.get('newdoc id', meta.get('newdoc_id', meta.get('newdoc', document)))
-        if rows and meta.get('text'):
-            yield dict(text=meta['text'], sentence_id=meta.get('sent_id'),
+        if rows and (meta.get('text') or not require_text):
+            yield dict(text=meta.get('text',''), sentence_id=meta.get('sent_id'),
                        document=document, metadata=meta, rows=rows)
 
 

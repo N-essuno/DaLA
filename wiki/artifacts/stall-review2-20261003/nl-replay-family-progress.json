@@ -1,0 +1,82 @@
+{
+  "test/challenge|grammar.adjective_inflection": [
+    1720,
+    1739
+  ],
+  "test/representative|grammar.adjective_inflection": [
+    1867,
+    1882
+  ],
+  "train/representative|grammar.adjective_inflection": [
+    2532,
+    3064
+  ],
+  "validation/challenge|grammar.adjective_inflection": [
+    1665,
+    1681
+  ],
+  "validation/representative|grammar.adjective_inflection": [
+    2416,
+    2439
+  ],
+  "test/challenge|grammar.preposition_case": [
+    101,
+    116
+  ],
+  "validation/representative|grammar.preposition_case": [
+    106,
+    123
+  ],
+  "validation/challenge|grammar.preposition_case": [
+    133,
+    148
+  ],
+  "train/representative|grammar.pronoun_case": [
+    134,
+    172
+  ],
+  "test/representative|grammar.pronoun_case": [
+    156,
+    171
+  ],
+  "test/challenge|grammar.pronoun_case": [
+    105,
+    124
+  ],
+  "validation/representative|grammar.pronoun_case": [
+    165,
+    188
+  ],
+  "test/representative|grammar.preposition_case": [
+    93,
+    107
+  ],
+  "train/representative|grammar.preposition_case": [
+    109,
+    129
+  ],
+  "validation/challenge|grammar.pronoun_case": [
+    89,
+    104
+  ],
+  "test/challenge|grammar.possessive_agreement": [
+    16,
+    35
+  ],
+  "test/representative|grammar.possessive_agreement": [
+    58,
+    73
+  ],
+  "validation/challenge|grammar.possessive_agreement": [
+    15,
+    31
+  ],
+  "train/representative|grammar.possessive_agreement": [
+    43,
+    66
+  ],
+  "validation/representative|grammar.possessive_agreement": [
+    21,
+    44
+  ]
+}

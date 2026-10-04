@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "pilot_max_sentences": 3000,
+      "name": "UD_Hungarian-Szeged",
+      "language": "hu",
+      "path": "/work/mimir/DaLA/la_output/resources/european/hu/hu_szeged-ud-train.conllu",
+      "revision": "3a712753d3560f871d6c9d60305eb0c1ead2b36c",
+      "sha256": "1e9d02111d6e842ad60d20cccfb43d8f758b4cc311d13e2044af2e285372847a",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hungarian-Szeged/3a712753d3560f871d6c9d60305eb0c1ead2b36c/hu_szeged-ud-train.conllu",
+      "license": "CC BY-NC-SA 3.0"
+    }
+  ]
+}

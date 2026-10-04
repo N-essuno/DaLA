@@ -1,0 +1,117 @@
+{
+  "language": "nn",
+  "waivers": [
+    {
+      "scope": "train/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 129,
+      "nominal_floor": 1000,
+      "recent_gain": 45,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 22.868597832993228,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "train/representative",
+      "family": "grammar.preposition_case",
+      "observed": 138,
+      "nominal_floor": 1000,
+      "recent_gain": 38,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 26.80140521910107,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 20,
+      "nominal_floor": 100,
+      "recent_gain": 13,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 7.2707720744304165,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.preposition_case",
+      "observed": 24,
+      "nominal_floor": 100,
+      "recent_gain": 9,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 9.977115013246184,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.finite_verb_placement",
+      "observed": 13,
+      "nominal_floor": 100,
+      "recent_gain": 13,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 7.9069646309430786,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.preposition_case",
+      "observed": 42,
+      "nominal_floor": 100,
+      "recent_gain": 7,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 9.789575257358097,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.finite_verb_placement",
+      "observed": 27,
+      "nominal_floor": 100,
+      "recent_gain": 11,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 7.8408667029937105,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    }
+  ]
+}

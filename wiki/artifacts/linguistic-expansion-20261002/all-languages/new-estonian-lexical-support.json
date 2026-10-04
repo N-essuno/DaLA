@@ -1,0 +1,360 @@
+{
+  "status": "candidate_yield_not_accepted_or_native_validated",
+  "reports": [
+    {
+      "language": "et",
+      "status": "unaudited_candidate_support",
+      "candidate_rows": 3704,
+      "generation_sha256": "e24859277b15ea8c0acf01b4599e5ea512112491747a76bedf899885e0e2841f",
+      "rules": [
+        {
+          "split": "test",
+          "rule_id": "et_preposition_case_v2_genitive",
+          "family": "grammar.preposition_case",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_curated_spelling_2960f631d557",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_curated_spelling_362fdde844e4",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_curated_spelling_43b71f9b3f7f",
+          "family": "spelling.duplicate_consonant",
+          "distinct_originals": 6,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_curated_spelling_475aca258114",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_curated_spelling_47c60dc5332d",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 4,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_curated_spelling_83aaf6e58d50",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 10,
+          "distinct_documents": 9,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_curated_spelling_87340b76d3dc",
+          "family": "spelling.insert_character",
+          "distinct_originals": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_curated_spelling_a196dbe6d055",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_curated_spelling_df8b1c01de55",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 8,
+          "distinct_documents": 8,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_curated_spelling_eb8f059ca28e",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_v2_orthographic_confusions",
+          "family": "spelling.substitute_grapheme",
+          "distinct_originals": 88,
+          "distinct_documents": 75,
+          "distinct_edits": 194
+        },
+        {
+          "split": "test",
+          "rule_id": "et_verb_governed_case_v2_lexical_government",
+          "family": "grammar.verb_governed_case",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "et_verb_person_agreement_v2_nominal_subject_person",
+          "family": "grammar.verb_person_agreement",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 4
+        },
+        {
+          "split": "train",
+          "rule_id": "et_preposition_case_v2_genitive",
+          "family": "grammar.preposition_case",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_2960f631d557",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_362fdde844e4",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_3be966856421",
+          "family": "spelling.insert_character",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_43b71f9b3f7f",
+          "family": "spelling.duplicate_consonant",
+          "distinct_originals": 7,
+          "distinct_documents": 6,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_475aca258114",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_47c60dc5332d",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_79ab5dee37bb",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_83aaf6e58d50",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_87340b76d3dc",
+          "family": "spelling.insert_character",
+          "distinct_originals": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_a196dbe6d055",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_df8b1c01de55",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 8,
+          "distinct_documents": 8,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_curated_spelling_eb8f059ca28e",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 8,
+          "distinct_documents": 8,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "et_v2_orthographic_confusions",
+          "family": "spelling.substitute_grapheme",
+          "distinct_originals": 114,
+          "distinct_documents": 110,
+          "distinct_edits": 249
+        },
+        {
+          "split": "train",
+          "rule_id": "et_verb_governed_case_v2_lexical_government",
+          "family": "grammar.verb_governed_case",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 4
+        },
+        {
+          "split": "train",
+          "rule_id": "et_verb_person_agreement_v2_nominal_subject_person",
+          "family": "grammar.verb_person_agreement",
+          "distinct_originals": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 6
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_preposition_case_v2_genitive",
+          "family": "grammar.preposition_case",
+          "distinct_originals": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 4
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_v2_curated_spelling_2960f631d557",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_v2_curated_spelling_362fdde844e4",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 10,
+          "distinct_documents": 9,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_v2_curated_spelling_475aca258114",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 5,
+          "distinct_documents": 4,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_v2_curated_spelling_47c60dc5332d",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 5,
+          "distinct_documents": 4,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_v2_curated_spelling_83aaf6e58d50",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 9,
+          "distinct_documents": 8,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_v2_curated_spelling_87340b76d3dc",
+          "family": "spelling.insert_character",
+          "distinct_originals": 8,
+          "distinct_documents": 6,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_v2_curated_spelling_a196dbe6d055",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_v2_curated_spelling_df8b1c01de55",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_v2_curated_spelling_eb8f059ca28e",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_v2_orthographic_confusions",
+          "family": "spelling.substitute_grapheme",
+          "distinct_originals": 99,
+          "distinct_documents": 79,
+          "distinct_edits": 245
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_verb_governed_case_v2_lexical_government",
+          "family": "grammar.verb_governed_case",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3
+        },
+        {
+          "split": "validation",
+          "rule_id": "et_verb_person_agreement_v2_nominal_subject_person",
+          "family": "grammar.verb_person_agreement",
+          "distinct_originals": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 7
+        }
+      ]
+    }
+  ],
+  "completed_languages": 1,
+  "source": "/work/mimir/DaLA/la_output/v2/et-spelling-v18",
+  "human_validation": false
+}

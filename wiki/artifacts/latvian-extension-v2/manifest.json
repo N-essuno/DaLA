@@ -1,0 +1,69 @@
+{
+  "at": "2026-10-03T06:06:11.935246+00:00",
+  "language": "lv",
+  "status": "cpu_prepared_unaudited_candidates",
+  "files": [
+    {
+      "path": "/work/mimir/DaLA/la_output/resources/latvian-extension-v2/production/lv/profile.json",
+      "sha256": "f617e1713bad01da4833f16d2933a3673845aa1506192cc778201dc22f0a0290"
+    },
+    {
+      "path": "/work/mimir/DaLA/la_output/resources/latvian-extension-v2/production/lv/sources.json",
+      "sha256": "a26472fb89c410ba6a3b0ea6e4a49ea446b3d23febfd51cb4fe216377b833a37"
+    },
+    {
+      "path": "/work/mimir/DaLA/la_output/resources/latvian-extension-v2/lv/rules.json.gz",
+      "sha256": "5d42f0f5226ccbcdb6fd6dba11aa3afe23a2276633f4e795e3eb246dab971ef5"
+    },
+    {
+      "path": "/work/mimir/DaLA/la_output/resources/latvian-extension-v2/lexical/receipt.json",
+      "sha256": "a603f4399bcfe1062a0178924e2f30a89fbafc63b10bb4e41c201849931b375a"
+    },
+    {
+      "path": "/work/mimir/DaLA/dala/language_packs/morphology.py",
+      "sha256": "c72a487b6fa73c71c3f09ab3900b026e4c1e0970ca7893bef5718087726dc3eb"
+    },
+    {
+      "path": "/work/mimir/DaLA/dala/rule_compiler.py",
+      "sha256": "45dfcc5b7a5c75018bbe0e85de94a3ceaa2a7f44f4eac5c48a06e80d79a95250"
+    },
+    {
+      "path": "/work/mimir/DaLA/dala/parsing.py",
+      "sha256": "bc0d3e93924ab35324bcfaf941dc03278f45a9e562bbaa4507af81d00377e78e"
+    },
+    {
+      "path": "/work/mimir/DaLA/scripts/prepare_latvian_v2.py",
+      "sha256": "d9c8316211a284d2ae2fd3edbb8118802dfb071d3136f2bc5b60dbd48fa69587"
+    },
+    {
+      "path": "/work/mimir/DaLA/scripts/diagnose_latvian_v2.py",
+      "sha256": "920917ddcc32adc6be4d4d63f5a607e0dacba458a7057da6f02f58c95e7b8b32"
+    },
+    {
+      "path": "/work/mimir/DaLA/config/latvian-extension-v2/lv.json",
+      "sha256": "0f866537f70446375575dab9245f75c409e96a21b5644363a599b02143447f3a"
+    },
+    {
+      "path": "/work/mimir/DaLA/config/latvian-extension-v2/spelling-advice.json",
+      "sha256": "0feaaacbdbaeb7408b67fb8f85ef69aaa0591941f5f12b00cc3cf4a2b7d3205a"
+    },
+    {
+      "path": "/work/mimir/DaLA/config/latvian-extension-v2/resources.json",
+      "sha256": "a4f6f9416b0509d412430113ae7dbb228fa6c06f4a74c31323ba9d0ed64f844e"
+    }
+  ],
+  "evidence": {
+    "automatic_tests": 12,
+    "real_CPU_parser_diagnostics": [
+      "final-uniform/support.json",
+      "final-targeted/support.json"
+    ],
+    "agent_inspection": true,
+    "human_linguistic_validation": false,
+    "GPU_audit": false
+  },
+  "source_order": [
+    "Europarl_lv",
+    "Wikipedia_lv"
+  ]
+}

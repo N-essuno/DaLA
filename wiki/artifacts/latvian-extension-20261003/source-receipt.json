@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "scanned_documents": 123413,
+    "selected_documents": 76621,
+    "selected_characters": 179380600,
+    "outside_document_length": 46792
+  },
+  "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.lv/train-00000-of-00001.parquet",
+  "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "parquet_sha256": "a36e9c565a71fbc25d129c8a3c8026da40e383ec0e36e584e84fd86a11d0b35d",
+  "status": "candidate_source_requires_sentence_screening"
+}

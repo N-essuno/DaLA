@@ -1,0 +1,14 @@
+{
+  "type": "agent_inspection_not_human_validation",
+  "at": "2026-10-03T05:24:52.463581+00:00",
+  "scope": "first two printed examples per realized grammar family; full list of 38 observed lexical mappings",
+  "inspection_samples": "inspection-samples.json",
+  "findings": [
+    "Intended agreement/government violations recognizable in sampled pairs; no precision estimate.",
+    "Wikipedia originals include punctuation risk: missing comma in minēts ka; original correctness remains a GPU-audit requirement.",
+    "Determiner gender zero UD realized support; Wikipedia realizes three applicable sentences and one selected pair.",
+    "Verb number/person absent in bounded encyclopedic sample; overt first/second-person source coverage needed."
+  ],
+  "human_linguistic_validation": false,
+  "GPU_audit": false
+}

@@ -1,0 +1,90 @@
+{
+  "language": "fa",
+  "sources": [
+    "https://sites.la.utexas.edu/persian_online_resources/verbs/sgl-verb-for-pl-inanimate/",
+    "https://universaldependencies.org/fa/"
+  ],
+  "cases": [
+    {
+      "id": "nominal_guard_suite",
+      "probe": "nominal_number_guard_suite",
+      "family": "grammar.verb_number_agreement"
+    },
+    {
+      "id": "honorific_agreement",
+      "probe": "forbidden_families_in_examples",
+      "examples": [
+        "ایشان امروز در این شهر زندگی می‌کنند."
+      ],
+      "anchor_pos": [
+        "PRON"
+      ],
+      "anchor_forms": [
+        "ایشان"
+      ],
+      "families": [
+        "verb_number_agreement",
+        "verb_person_agreement"
+      ]
+    },
+    {
+      "id": "inanimate_plural_agreement",
+      "probe": "forbidden_families_in_examples",
+      "examples": [
+        "این کتاب‌ها روی میز قرار دارد."
+      ],
+      "anchor_pos": [
+        "NOUN"
+      ],
+      "anchor_features": {
+        "Number": [
+          "Plur"
+        ]
+      },
+      "families": [
+        "verb_number_agreement"
+      ]
+    },
+    {
+      "id": "zwnj_preservation",
+      "probe": "character_normalization_preservation",
+      "equivalences": {
+        "‌": ""
+      },
+      "preserve_characters": [
+        "‌"
+      ],
+      "words": [
+        "می‌رود",
+        "می‌خواهند",
+        "کتاب‌ها",
+        "خانه‌ها",
+        "کتابخانه",
+        "زندگی",
+        "کتابهای",
+        "مي‌رود",
+        "كتابخانه"
+      ]
+    },
+    {
+      "id": "arabic_persian_letter_variants",
+      "probe": "character_normalization_preservation",
+      "equivalences": {
+        "ي": "ی",
+        "ك": "ک"
+      },
+      "preserve_characters": [],
+      "words": [
+        "می‌رود",
+        "می‌خواهند",
+        "کتاب‌ها",
+        "خانه‌ها",
+        "کتابخانه",
+        "زندگی",
+        "کتابهای",
+        "مي‌رود",
+        "كتابخانه"
+      ]
+    }
+  ]
+}

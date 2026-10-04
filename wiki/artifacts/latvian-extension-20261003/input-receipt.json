@@ -1,0 +1,89 @@
+{
+  "language": "lv",
+  "observed_spellings": 38,
+  "spelling_screening": {
+    "incorrect_is_accepted_word": 156,
+    "not_lowercase_single_word": 25,
+    "eligible": 38,
+    "not_local_spelling": 6,
+    "length_or_identity": 7,
+    "correct_not_recognized": 6,
+    "ambiguous_correction": 1,
+    "already_present": 1
+  },
+  "grammar": [
+    {
+      "id": "lv_adjective_gender_ud",
+      "family": "adjective_gender",
+      "mappings": 225,
+      "active": true
+    },
+    {
+      "id": "lv_adjective_number_ud",
+      "family": "adjective_number",
+      "mappings": 198,
+      "active": true
+    },
+    {
+      "id": "lv_adjective_case_ud",
+      "family": "adjective_case",
+      "mappings": 799,
+      "active": true
+    },
+    {
+      "id": "lv_determiner_gender_ud",
+      "family": "determiner_gender",
+      "mappings": 17,
+      "active": true
+    },
+    {
+      "id": "lv_determiner_number_ud",
+      "family": "determiner_number",
+      "mappings": 112,
+      "active": true
+    },
+    {
+      "id": "lv_determiner_case_ud",
+      "family": "determiner_case",
+      "mappings": 697,
+      "active": true
+    },
+    {
+      "id": "lv_verb_number_agreement_ud",
+      "family": "verb_number_agreement",
+      "mappings": 77,
+      "active": true
+    },
+    {
+      "id": "lv_verb_person_agreement_ud",
+      "family": "verb_person_agreement",
+      "mappings": 46,
+      "active": true
+    },
+    {
+      "id": "lv_preposition_case_gen_sing",
+      "family": "preposition_case",
+      "mappings": 806,
+      "active": true
+    },
+    {
+      "id": "lv_preposition_case_acc_sing",
+      "family": "preposition_case",
+      "mappings": 733,
+      "active": true
+    },
+    {
+      "id": "lv_preposition_case_dat_sing",
+      "family": "preposition_case",
+      "mappings": 248,
+      "active": true
+    }
+  ],
+  "spelling_generators": [
+    "transpose_internal",
+    "delete_internal",
+    "substitute_character"
+  ],
+  "rulebook_sha256": "fe6827b0bc9aea1454544dd34f04c1f9a6c56e68da8a491d5c9c8883b79843bc",
+  "status": "unaudited_language_inputs"
+}

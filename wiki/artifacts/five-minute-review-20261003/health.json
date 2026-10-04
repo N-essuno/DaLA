@@ -1,0 +1,72 @@
+{
+  "da": {
+    "pid": 1988281,
+    "workers": 28,
+    "affinity": 320,
+    "identity_matches": true,
+    "counts_preserved": true
+  },
+  "en": {
+    "pid": 1988341,
+    "workers": 26,
+    "affinity": 320,
+    "identity_matches": true,
+    "counts_preserved": true
+  },
+  "nl": {
+    "pid": 1995861,
+    "workers": 112,
+    "affinity": 320,
+    "identity_matches": true,
+    "counts_preserved": true
+  },
+  "sv": {
+    "pid": 1993570,
+    "workers": 14,
+    "affinity": 320,
+    "identity_matches": true,
+    "counts_preserved": true
+  },
+  "is": {
+    "pid": 1976936,
+    "workers": 34,
+    "affinity": 320,
+    "identity_matches": true,
+    "counts_preserved": true
+  },
+  "de": {
+    "pid": 1993548,
+    "workers": 18,
+    "affinity": 320,
+    "identity_matches": true,
+    "counts_preserved": true
+  },
+  "fr": {
+    "pid": 1993663,
+    "workers": 40,
+    "affinity": 320,
+    "identity_matches": true,
+    "counts_preserved": true
+  },
+  "cs": {
+    "pid": 1959296,
+    "workers": 12,
+    "affinity": 320,
+    "identity_matches": true,
+    "counts_preserved": true
+  },
+  "el": {
+    "pid": 1989229,
+    "workers": 14,
+    "affinity": 320,
+    "identity_matches": true,
+    "counts_preserved": true
+  },
+  "uk": {
+    "pid": 1972204,
+    "workers": 22,
+    "affinity": 320,
+    "identity_matches": true,
+    "counts_preserved": true
+  }
+}

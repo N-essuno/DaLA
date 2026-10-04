@@ -1,0 +1,11 @@
+{
+  "tests_run": 241,
+  "passed": true,
+  "skipped": 6,
+  "environment": "/tmp/dala-six-venv/bin/python",
+  "test_log_sha256": "014705469fa0034fb202689722e32e89201c0085c622d3ddfb858449f4565990",
+  "human_validation": false,
+  "model_audit": "deferred",
+  "inventory_sha256": "940564cb0917db0cc47b8b770c3300eaa94f222f1ce6c0f992cbae289f2c1055",
+  "tests_passed": 235
+}

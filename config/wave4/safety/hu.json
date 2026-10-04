@@ -1,0 +1,13 @@
+{
+  "language": "hu",
+  "sources": [
+    "https://universaldependencies.org/hu/",
+    "https://github.com/unimorph/hun"
+  ],
+  "cases": [
+    {"id": "vowel_harmony", "probe": "attested_inflection_replacements"},
+    {"id": "attributive_adjectives_invariant", "probe": "invariant_attributive_adjectives"},
+    {"id": "object_definiteness", "probe": "object_article_definiteness_veto"}
+  ],
+  "limits": "Attested paradigms protect native suffix allomorphy; this is not a new linguistic judgment of vowel harmony. Invariance and object-definiteness probes use actual live-parsed source examples."
+}

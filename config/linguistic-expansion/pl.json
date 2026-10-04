@@ -1,0 +1,105 @@
+{
+  "language": "pl",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "verb_governed_case",
+      "suffix": "v2_dative_recipient",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Dat"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "pomagać",
+        "przeszkadzać",
+        "towarzyszyć",
+        "sprzyjać"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "dative_recipient": {
+      "language": "pl",
+      "url": "https://wsjp.pl/haslo/podglad/25622/pomagac/2729386/w-nauce",
+      "scope": "PAN WSJP pomagać entry: KOMU valency. Other verbs not inferred from Ukrainian or German. Require separate explicit subject and no adposition/coordination."
+    },
+    "nominal_subject_agreement": {
+      "language": "pl",
+      "url": "https://universaldependencies.org/pl/index.html",
+      "additional_urls": [
+        "https://universaldependencies.org/pl/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    },
+    "v3_government": {
+      "language": "pl",
+      "url": "https://wsjp.pl/haslo/podglad/6349/przeszkadzac/4793295/w-nauce",
+      "scope": "Explicit lexical government; preserve separate overt subject. Finnish: singular object to nominative only with overt nominative subject and active indicative controller; no resultative complement."
+    },
+    "v4_government": {
+      "language": "pl",
+      "url": "https://wsjp.pl/haslo/podglad/37935/towarzyszyc/4458193/ktos-komus",
+      "scope": "Explicit lexical case government with independent overt subject; no preposition, coordination or quantified complement.",
+      "additional_url": "https://wsjp.pl/haslo/podglad/36115/sprzyjac"
+    }
+  }
+}

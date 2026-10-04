@@ -1,0 +1,147 @@
+{
+  "language": "be",
+  "resource": "bel",
+  "files": [
+    "bel"
+  ],
+  "tags": {
+    "N": {
+      "pos": "NOUN"
+    },
+    "ADJ": {
+      "pos": "ADJ"
+    },
+    "V": {
+      "pos": "VERB"
+    },
+    "SG": {
+      "Number": "Sing"
+    },
+    "PL": {
+      "Number": "Plur"
+    },
+    "MASC": {
+      "Gender": "Masc"
+    },
+    "FEM": {
+      "Gender": "Fem"
+    },
+    "NEUT": {
+      "Gender": "Neut"
+    },
+    "ANIM": {
+      "Animacy": "Anim"
+    },
+    "INAN": {
+      "Animacy": "Inan"
+    },
+    "1": {
+      "Person": "1"
+    },
+    "2": {
+      "Person": "2"
+    },
+    "3": {
+      "Person": "3"
+    },
+    "IMP": {
+      "Mood": "Imp"
+    },
+    "PRS": {
+      "Tense": "Pres"
+    },
+    "PST": {
+      "Tense": "Past"
+    },
+    "FUT": {
+      "Tense": "Fut"
+    },
+    "NOM": {
+      "Case": "Nom"
+    },
+    "ACC": {
+      "Case": "Acc"
+    },
+    "DAT": {
+      "Case": "Dat"
+    },
+    "GEN": {
+      "Case": "Gen"
+    },
+    "INS": {
+      "Case": "Ins"
+    },
+    "ESS": {
+      "Case": "Loc"
+    }
+  },
+  "conditions": [
+    {
+      "all": [
+        "V"
+      ],
+      "none": [
+        "NFIN",
+        "V.PTCP",
+        "V.CVB",
+        "V.MSDR"
+      ],
+      "set": {
+        "VerbForm": "Fin"
+      }
+    },
+    {
+      "all": [
+        "V",
+        "PRS"
+      ],
+      "none": [
+        "IMP"
+      ],
+      "set": {
+        "Mood": "Ind"
+      }
+    },
+    {
+      "all": [
+        "V",
+        "PST"
+      ],
+      "none": [
+        "IMP"
+      ],
+      "set": {
+        "Mood": "Ind"
+      }
+    },
+    {
+      "all": [
+        "V",
+        "FUT"
+      ],
+      "none": [
+        "IMP"
+      ],
+      "set": {
+        "Mood": "Ind"
+      }
+    }
+  ],
+  "defaults": {
+    "ADJ": {
+      "Degree": "Pos"
+    }
+  },
+  "scope": "Native UD training lemmas only; unknown tags remain ambiguity vetoes; normative dictionary screening mandatory",
+  "references": [
+    "https://github.com/unimorph/bel",
+    "https://universaldependencies.org/be/index.html",
+    "https://unimorph.github.io/doc/unimorph-schema.pdf"
+  ],
+  "source_notation_marks": [
+    "́"
+  ],
+  "source_notation_evidence": [
+    "https://en.wiktionary.org/wiki/Wiktionary:Belarusian_transliteration"
+  ]
+}

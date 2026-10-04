@@ -1,0 +1,108 @@
+{
+  "language": "sv",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [],
+  "sources": {
+    "pronoun_case_evidence": {
+      "language": "sv",
+      "url": "https://svenska.se/SAG.pdf",
+      "scope": "Uncoordinated object pronouns under explicit prepositions; exclude comparative conjunctions, dislocation and ellipsis"
+    },
+    "word_order_evidence": {
+      "language": "sv",
+      "url": "https://svenska.se/SAG.pdf",
+      "scope": "Pronoun-initial independent declarative: finite verb before negation; no subordinate clause, inversion, ellipsis or quotation"
+    },
+    "boundary_evidence": {
+      "language": "sv",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/departementsserien/myndigheternas-skrivregler_gpb432/html/",
+      "scope": "Closed standard multiword expressions only. No optional merged forms, arbitrary compound splitting or adjective+noun reinterpretation."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "sv_v2_prepositional_pronoun",
+      "language": "sv",
+      "family": "preposition_case",
+      "operator": "contextual_mapping",
+      "context": "adposition_pronoun",
+      "pos": [
+        "PRON"
+      ],
+      "mappings": {
+        "mig": [
+          "jag"
+        ],
+        "dig": [
+          "du"
+        ],
+        "honom": [
+          "han"
+        ],
+        "henne": [
+          "hon"
+        ],
+        "oss": [
+          "vi"
+        ]
+      },
+      "controllers": [
+        "med",
+        "utan",
+        "för",
+        "från"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "sv_v2_finite_negation_order",
+      "language": "sv",
+      "family": "finite_verb_placement",
+      "operator": "contextual_mapping",
+      "context": "finite_negation_swap",
+      "subjects": [
+        "jag",
+        "du",
+        "han",
+        "hon",
+        "vi",
+        "de"
+      ],
+      "negators": [
+        "inte"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "sv_v2_word_boundaries",
+      "family": "word_boundary_spelling",
+      "context": "phrase_boundary",
+      "mappings": {
+        "till exempel": [
+          "tillexempel"
+        ],
+        "till slut": [
+          "tillslut"
+        ],
+        "för övrigt": [
+          "förövrigt"
+        ]
+      },
+      "language": "sv",
+      "operator": "contextual_mapping",
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    }
+  ]
+}

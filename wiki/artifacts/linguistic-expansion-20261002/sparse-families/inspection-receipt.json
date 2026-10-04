@@ -1,0 +1,13 @@
+{
+  "kind": "agent_spot_inspection",
+  "human_validation": false,
+  "model_audit": "deferred",
+  "sample_count": 60,
+  "selection": "First three distinct edit pairs alphabetically per targeted family, from designated diagnostic pilots; not a random precision sample.",
+  "findings": [
+    "Intended contrasts present across targeted families.",
+    "Faroese includes heading/body concatenations and title-like sources requiring correctness audit.",
+    "Romanian Ajunge ... ministru may be a predicative-complement parse error; no candidate acceptance implied.",
+    "Older diagnostic candidates must be regenerated/revalidated under final pinned inputs before promotion."
+  ]
+}

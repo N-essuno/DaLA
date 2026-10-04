@@ -1,0 +1,14 @@
+{
+  "language": "ro",
+  "reviewer": "agent_inspection",
+  "human_validation": false,
+  "model_audit": false,
+  "reviews": [
+    {
+      "sentence_sha256": "fb98c72cb9376ac6096afad62d20e37812a645c1892c42f1244fd85b0f1c8ffc",
+      "original": "Ajunge în cele din urmă ministru, dovedindu-se incapabil să-și îndeplinească atribuțiile.",
+      "judgment": "reject",
+      "reason": "Ambiguous predicate nominal parsed as case-marked subject; quarantine from corruption generation, not a claim the original is ungrammatical."
+    }
+  ]
+}

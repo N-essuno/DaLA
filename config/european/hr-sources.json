@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "pilot_max_sentences": 3000,
+      "name": "UD_Croatian-SET",
+      "language": "hr",
+      "path": "/work/mimir/DaLA/la_output/resources/european/hr/hr_set-ud-train.conllu",
+      "revision": "9c1a808049922e84f4eb1d123ef03311de3410fa",
+      "sha256": "132fec0ccbcb4ec8fb6679b6a25b9f4d4eb1ccc5a68a71f9ce8bb419aee4a7a8",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Croatian-SET/9c1a808049922e84f4eb1d123ef03311de3410fa/hr_set-ud-train.conllu",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

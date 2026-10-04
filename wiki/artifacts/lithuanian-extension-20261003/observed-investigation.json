@@ -1,0 +1,16 @@
+{
+  "alksnis_training": {
+    "revision": "84a9ef5fa9553e54870ec92f69f8f3b785abd410",
+    "CorrectForm_count": 0,
+    "Typo_Yes_count": 0
+  },
+  "hse_training": {
+    "tag": "r2.17",
+    "CorrectForm_count": 0,
+    "Typo_Yes_count": 1,
+    "usable_correction_pairs": 0
+  },
+  "used_primary_source": "config/lithuanian-observed-spelling.json",
+  "future_case_benchmark": "https://github.com/urtuteja/Evaluating-Large-Language-Models-on-Lithuanian-Grammatical-Cases",
+  "benchmark_policy": "Not imported: keep as external evaluation; published resource includes exceptions and generated native-reviewed examples, not a blanket case-switch rule."
+}

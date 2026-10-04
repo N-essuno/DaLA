@@ -1,0 +1,509 @@
+{
+  "status": "agent_inspection_not_human_linguistic_validation",
+  "sampling": "First five distinct matching train sentences per language in SQLite insertion order; not a random precision estimate",
+  "findings": [
+    "Inspected edits match intended mechanisms.",
+    "One Nynorsk source appears to contain a pre-existing for å langt error; candidate admission is not source-quality certification. Later source audit remains necessary."
+  ],
+  "examples": [
+    {
+      "language": "ro",
+      "split": "train",
+      "original": "Orice concurent trebuie să aibă o fișă de control pe care o prezintă la start, o validează în fiecare post și o predă la sosire.",
+      "edits": [
+        {
+          "rule_id": "ro_v2_relative_object_marker",
+          "corruption_type": "relative_object_marker",
+          "start": 50,
+          "end": 57,
+          "original": "pe care",
+          "replacement": "care",
+          "protected_tokens": [
+            6,
+            9,
+            10,
+            11,
+            12,
+            14,
+            17
+          ],
+          "corrupted_start": 50,
+          "corrupted_end": 54,
+          "taxonomy": {
+            "category": "grammar",
+            "family": "grammar.relative_object_marker",
+            "evidence": "contextual_rule"
+          },
+          "original_lemmas": [
+            "pe",
+            "care"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "split": "train",
+      "original": "Mitropolitul prezida examenele pe care le susținea clerul tânăr.",
+      "edits": [
+        {
+          "rule_id": "ro_v2_relative_object_marker",
+          "corruption_type": "relative_object_marker",
+          "start": 31,
+          "end": 38,
+          "original": "pe care",
+          "replacement": "care",
+          "protected_tokens": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "corrupted_start": 31,
+          "corrupted_end": 35,
+          "taxonomy": {
+            "category": "grammar",
+            "family": "grammar.relative_object_marker",
+            "evidence": "contextual_rule"
+          },
+          "original_lemmas": [
+            "pe",
+            "care"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "split": "train",
+      "original": "Toate poemele din acest volum constau într-o serie de întrebări, de obicei de natură filozofică, pe care poeta și le pune ei înseși.",
+      "edits": [
+        {
+          "rule_id": "ro_v2_relative_object_marker",
+          "corruption_type": "relative_object_marker",
+          "start": 97,
+          "end": 104,
+          "original": "pe care",
+          "replacement": "care",
+          "protected_tokens": [
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "corrupted_start": 97,
+          "corrupted_end": 101,
+          "taxonomy": {
+            "category": "grammar",
+            "family": "grammar.relative_object_marker",
+            "evidence": "contextual_rule"
+          },
+          "original_lemmas": [
+            "pe",
+            "care"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "split": "train",
+      "original": "Chiar și cele mai simple întâmplări pe care le povestește sunt incorecte și incoerente; sunt de fapt doar cuvinte înșirate într-o germană imposibilă și agramată.",
+      "edits": [
+        {
+          "rule_id": "ro_v2_relative_object_marker",
+          "corruption_type": "relative_object_marker",
+          "start": 36,
+          "end": 43,
+          "original": "pe care",
+          "replacement": "care",
+          "protected_tokens": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "corrupted_start": 36,
+          "corrupted_end": 40,
+          "taxonomy": {
+            "category": "grammar",
+            "family": "grammar.relative_object_marker",
+            "evidence": "contextual_rule"
+          },
+          "original_lemmas": [
+            "pe",
+            "care"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "split": "train",
+      "original": "Mâhnirea pe care o crea povestea ei era cu totul nouă și senzațională.",
+      "edits": [
+        {
+          "rule_id": "ro_v2_relative_object_marker",
+          "corruption_type": "relative_object_marker",
+          "start": 9,
+          "end": 16,
+          "original": "pe care",
+          "replacement": "care",
+          "protected_tokens": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "corrupted_start": 9,
+          "corrupted_end": 13,
+          "taxonomy": {
+            "category": "grammar",
+            "family": "grammar.relative_object_marker",
+            "evidence": "contextual_rule"
+          },
+          "original_lemmas": [
+            "pe",
+            "care"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "split": "train",
+      "original": "В цьому йому допомагали тварини його господарства.",
+      "edits": [
+        {
+          "rule_id": "uk_verb_governed_case_v2_dative_recipient",
+          "corruption_type": "verb_governed_case",
+          "start": 8,
+          "end": 12,
+          "original": "йому",
+          "replacement": "він",
+          "protected_tokens": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ],
+          "corrupted_start": 8,
+          "corrupted_end": 11,
+          "taxonomy": {
+            "category": "grammar",
+            "family": "grammar.verb_governed_case",
+            "evidence": "contextual_rule"
+          },
+          "original_lemmas": [
+            "він"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "split": "train",
+      "original": "Йому допомагав кабінет, що складався з генерального секретаря (який був заступником генерал-губернатора) і кількох провінційних секретарів.",
+      "edits": [
+        {
+          "rule_id": "uk_verb_governed_case_v2_dative_recipient",
+          "corruption_type": "verb_governed_case",
+          "start": 0,
+          "end": 4,
+          "original": "Йому",
+          "replacement": "Він",
+          "protected_tokens": [
+            0,
+            1,
+            2,
+            21
+          ],
+          "corrupted_start": 0,
+          "corrupted_end": 3,
+          "taxonomy": {
+            "category": "grammar",
+            "family": "grammar.verb_governed_case",
+            "evidence": "contextual_rule"
+          },
+          "original_lemmas": [
+            "він"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "split": "train",
+      "original": "Перемозі Вільгельма сприяли також міжусобні чвари в середовищі англосакських феодалів.",
+      "edits": [
+        {
+          "rule_id": "uk_verb_governed_case_v2_dative_recipient",
+          "corruption_type": "verb_governed_case",
+          "start": 0,
+          "end": 8,
+          "original": "Перемозі",
+          "replacement": "Перемога",
+          "protected_tokens": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            10
+          ],
+          "corrupted_start": 0,
+          "corrupted_end": 8,
+          "taxonomy": {
+            "category": "grammar",
+            "family": "grammar.verb_governed_case",
+            "evidence": "contextual_rule"
+          },
+          "original_lemmas": [
+            "перемога"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "split": "train",
+      "original": "Потім корабельний лікар Новак повідомляє, що він — робот, мотивуючи своє зізнання тим, що відмова від масового випуску роботів його моделі допоможе йому зберегти індивідуальність і зробити кар'єру серед людей.",
+      "edits": [
+        {
+          "rule_id": "uk_verb_governed_case_v2_dative_recipient",
+          "corruption_type": "verb_governed_case",
+          "start": 148,
+          "end": 152,
+          "original": "йому",
+          "replacement": "він",
+          "protected_tokens": [
+            15,
+            16,
+            17,
+            24,
+            25,
+            26
+          ],
+          "corrupted_start": 148,
+          "corrupted_end": 151,
+          "taxonomy": {
+            "category": "grammar",
+            "family": "grammar.verb_governed_case",
+            "evidence": "contextual_rule"
+          },
+          "original_lemmas": [
+            "він"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "split": "train",
+      "original": "Це допомагає їй вільно пересуватися по рослинності, що плаває на поверхні водойми, і перелазити з місця на місце в густому чагарнику або очереті.",
+      "edits": [
+        {
+          "rule_id": "uk_verb_governed_case_v2_dative_recipient",
+          "corruption_type": "verb_governed_case",
+          "start": 13,
+          "end": 15,
+          "original": "їй",
+          "replacement": "вона",
+          "protected_tokens": [
+            0,
+            1,
+            2,
+            4,
+            25
+          ],
+          "corrupted_start": 13,
+          "corrupted_end": 17,
+          "taxonomy": {
+            "category": "grammar",
+            "family": "grammar.verb_governed_case",
+            "evidence": "contextual_rule"
+          },
+          "original_lemmas": [
+            "вона"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "nn",
+      "split": "train",
+      "original": "Det er òg fortalt om henne at ho i pinsa 1904 gjekk ned den bratte vegen til fjorden for å fare til kyrkje i Geiranger, og ho gjekk opp att den same dagen.",
+      "edits": [
+        {
+          "rule_id": "nn_v2_curated_spelling_697a85a1439e",
+          "corruption_type": "spelling",
+          "start": 126,
+          "end": 131,
+          "original": "gjekk",
+          "replacement": "gjikk",
+          "protected_tokens": [
+            6,
+            49,
+            51,
+            53,
+            55,
+            56,
+            57,
+            59,
+            65
+          ],
+          "corrupted_start": 126,
+          "corrupted_end": 131,
+          "taxonomy": {
+            "category": "spelling",
+            "family": "spelling.substitute_character",
+            "evidence": "lexical"
+          },
+          "requires_lexical_screen": true,
+          "original_lemmas": [
+            "gå"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "nn",
+      "split": "train",
+      "original": "Gjennom SFOR vil vi halde fram med å støtte innsatsen til Den høge representanten (OHR) for å motverke dei utfordringane separatistverksemd og nasjonalistisk vald står for.",
+      "edits": [
+        {
+          "rule_id": "nn_v2_curated_spelling_fb6891beeba6",
+          "corruption_type": "spelling",
+          "start": 107,
+          "end": 120,
+          "original": "utfordringane",
+          "replacement": "utfordringne",
+          "protected_tokens": [
+            36,
+            38,
+            40,
+            41,
+            50
+          ],
+          "corrupted_start": 107,
+          "corrupted_end": 119,
+          "taxonomy": {
+            "category": "spelling",
+            "family": "spelling.delete_internal",
+            "evidence": "lexical"
+          },
+          "requires_lexical_screen": true,
+          "original_lemmas": [
+            "utfordring"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "nn",
+      "split": "train",
+      "original": "Eg trur (produsenten) Shel Talmy gjekk for å langt i å halde på dei røffe kantane.",
+      "edits": [
+        {
+          "rule_id": "nn_v2_curated_spelling_697a85a1439e",
+          "corruption_type": "spelling",
+          "start": 33,
+          "end": 38,
+          "original": "gjekk",
+          "replacement": "gjikk",
+          "protected_tokens": [
+            2,
+            12,
+            13,
+            18,
+            24
+          ],
+          "corrupted_start": 33,
+          "corrupted_end": 38,
+          "taxonomy": {
+            "category": "spelling",
+            "family": "spelling.substitute_character",
+            "evidence": "lexical"
+          },
+          "requires_lexical_screen": true,
+          "original_lemmas": [
+            "gå"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "nn",
+      "split": "train",
+      "original": "Det bør vere eit mål å styrkje den reelle dialogen og samarbeidet med Russland om korleis vi saman kan redusere overfisket i Barentshavet ned mot null.",
+      "edits": [
+        {
+          "rule_id": "nn_v2_curated_spelling_772f9e87f0de",
+          "corruption_type": "spelling",
+          "start": 82,
+          "end": 89,
+          "original": "korleis",
+          "replacement": "kvissleis",
+          "protected_tokens": [
+            30,
+            31,
+            38
+          ],
+          "corrupted_start": 82,
+          "corrupted_end": 91,
+          "taxonomy": {
+            "category": "spelling",
+            "family": "spelling.lexical_other",
+            "evidence": "lexical"
+          },
+          "requires_lexical_screen": true,
+          "original_lemmas": [
+            "korleis"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "nn",
+      "split": "train",
+      "original": "Vi veit meir og kan forstå betre korleis utdanningssektoren har utvikla seg og fungerer.",
+      "edits": [
+        {
+          "rule_id": "nn_v2_curated_spelling_772f9e87f0de",
+          "corruption_type": "spelling",
+          "start": 33,
+          "end": 40,
+          "original": "korleis",
+          "replacement": "kvissleis",
+          "protected_tokens": [
+            14,
+            15,
+            20
+          ],
+          "corrupted_start": 33,
+          "corrupted_end": 42,
+          "taxonomy": {
+            "category": "spelling",
+            "family": "spelling.lexical_other",
+            "evidence": "lexical"
+          },
+          "requires_lexical_screen": true,
+          "original_lemmas": [
+            "korleis"
+          ]
+        }
+      ]
+    }
+  ]
+}

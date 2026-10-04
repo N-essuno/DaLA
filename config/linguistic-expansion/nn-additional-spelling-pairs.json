@@ -1,0 +1,291 @@
+[
+  {
+    "correct": "interessert",
+    "incorrect": "interresert",
+    "source_pdf_page": 42,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "oppsummere",
+    "incorrect": "oppsumere",
+    "source_pdf_page": 42,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "ifølgje",
+    "incorrect": "ifølje",
+    "source_pdf_page": 42,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "staden",
+    "incorrect": "stadet",
+    "source_pdf_page": 43,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "bilete",
+    "incorrect": "bildar",
+    "source_pdf_page": 43,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "søppelmenn",
+    "incorrect": "søppelmaner",
+    "source_pdf_page": 43,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "sel",
+    "incorrect": "seller",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "finn",
+    "incorrect": "finnar",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "svara",
+    "incorrect": "svarde",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "valde",
+    "incorrect": "valte",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "heldt",
+    "incorrect": "haldt",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "bad",
+    "incorrect": "bedde",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "tenker",
+    "incorrect": "tenkar",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "begynner",
+    "incorrect": "begynnar",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "smiler",
+    "incorrect": "smilar",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "heiter",
+    "incorrect": "heitar",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "starte",
+    "incorrect": "sarte",
+    "source_pdf_page": 48,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "blir",
+    "incorrect": "bler",
+    "source_pdf_page": 48,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "fleire",
+    "incorrect": "fleira",
+    "source_pdf_page": 70,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "haustar",
+    "incorrect": "høystar",
+    "source_pdf_page": 70,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "utsett",
+    "incorrect": "utsytt",
+    "source_pdf_page": 70,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "tankegang",
+    "incorrect": "tankegong",
+    "source_pdf_page": 70,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "vanskeleggjera",
+    "incorrect": "vanskelegera",
+    "source_pdf_page": 70,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "administrera",
+    "incorrect": "administera",
+    "source": "https://l10n.no/verktoy/smartare-stavekontroll.html",
+    "evidence_kind": "observed_nynorsk_localization_correction"
+  },
+  {
+    "correct": "detaljar",
+    "incorrect": "detajar",
+    "source": "https://l10n.no/verktoy/smartare-stavekontroll.html",
+    "evidence_kind": "observed_nynorsk_localization_correction"
+  },
+  {
+    "correct": "ressursen",
+    "incorrect": "ressuren",
+    "source": "https://l10n.no/verktoy/smartare-stavekontroll.html",
+    "evidence_kind": "observed_nynorsk_localization_correction"
+  },
+  {
+    "correct": "bufring",
+    "incorrect": "buffring",
+    "source": "https://l10n.no/verktoy/smartare-stavekontroll.html",
+    "evidence_kind": "observed_nynorsk_localization_correction"
+  },
+  {
+    "correct": "ingenting",
+    "incorrect": "inganting",
+    "source_pdf_page": 32,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "klassefest",
+    "incorrect": "klassafest",
+    "source_pdf_page": 32,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "spøkelse",
+    "incorrect": "spøkalse",
+    "source_pdf_page": 32,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "fortel",
+    "incorrect": "forteljar",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "eig",
+    "incorrect": "eiar",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "gjeld",
+    "incorrect": "gjelde",
+    "source_pdf_page": 45,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "samarbeid",
+    "incorrect": "sumarbeite",
+    "source_pdf_page": 47,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "om",
+    "incorrect": "oom",
+    "source_pdf_page": 47,
+    "source": "https://hdl.handle.net/11250/2780780",
+    "evidence_kind": "reported_nynorsk_error_agent_normalized_from_explicit_context"
+  },
+  {
+    "correct": "vatn",
+    "incorrect": "vaten",
+    "source_pdf_page": 22,
+    "source": "https://ojs.novus.no/index.php/MOM/article/download/1800/1784/2415",
+    "evidence_kind": "reported_nynorsk_learner_error",
+    "normalization": "explicit_author_correction"
+  },
+  {
+    "correct": "trea",
+    "incorrect": "treda",
+    "source_pdf_page": 22,
+    "source": "https://ojs.novus.no/index.php/MOM/article/download/1800/1784/2415",
+    "evidence_kind": "reported_nynorsk_learner_error",
+    "normalization": "explicit_author_correction"
+  },
+  {
+    "correct": "spelar",
+    "incorrect": "spillar",
+    "source_pdf_page": 22,
+    "source": "https://ojs.novus.no/index.php/MOM/article/download/1800/1784/2415",
+    "evidence_kind": "reported_nynorsk_learner_error",
+    "normalization": "explicit_author_correction"
+  },
+  {
+    "correct": "areal",
+    "incorrect": "arial",
+    "source_pdf_page": 23,
+    "source": "https://ojs.novus.no/index.php/MOM/article/download/1800/1784/2415",
+    "evidence_kind": "reported_nynorsk_learner_error",
+    "normalization": "explicit_author_correction"
+  },
+  {
+    "correct": "leggbeskyttarar",
+    "incorrect": "leggbeskyttara",
+    "source_pdf_page": 27,
+    "source": "https://ojs.novus.no/index.php/MOM/article/download/1800/1784/2415",
+    "evidence_kind": "reported_nynorsk_learner_error",
+    "normalization": "agent_normalized"
+  },
+  {
+    "correct": "føtene",
+    "incorrect": "føta",
+    "source_pdf_page": 28,
+    "source": "https://ojs.novus.no/index.php/MOM/article/download/1800/1784/2415",
+    "evidence_kind": "reported_nynorsk_learner_error",
+    "normalization": "explicit_author_correction"
+  }
+]

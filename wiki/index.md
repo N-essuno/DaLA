@@ -1,8 +1,36 @@
 # DaLA knowledge bundle
 
+* [Dutch/Persian grammar recovery](pages/dutch-persian-grammar-recovery.md) — reopened additive CPU generation, checker diagnosis and native grammar expansion.
+
+* [V2 CPU completion](pages/v2-cpu-completion.md) — all 34 exported candidate pools, measured coverage, source limits and release-balance constraints.
+
+* [Fourth-wave DaLA](pages/fourth-wave-dala.md) — eleven new language inputs, strict coverage admission and CPU validation.
+
+* [Stalled coverage resolution](pages/stalled-coverage-resolution.md) — targeted source recovery, per-split coverage waivers, and worker redistribution.
+
+* [Campaign throughput and family repair](pages/campaign-throughput-and-family-repair.md) — all-language queue/JVM rollout, Faroese training priority and missing-family diagnostics.
+
+* [Additional-only v2 production](pages/additional-v2-production.md) — new pairs, unique controls and CPU campaign across 23 languages.
+* [Latvian extension](pages/latvian-extension.md) — language-specific grammar, observed spelling and CPU source pilots.
+* [Lithuanian extension](pages/lithuanian-extension.md) — language-specific grammar/spelling and production sources.
+
+* [Government depth and source-risk fixes](pages/government-depth-and-source-risks.md) — stronger German/Finnish/Estonian government, Faroese agreement, 42 Nynorsk spellings and source quarantine.
+
+* [Sparse grammar and spelling expansion](pages/sparse-family-expansion.md) — case government, adjective agreement, mood, verb number and four sourced spelling inventories.
+
+* [All-language gap implementation](pages/all-language-gap-closure.md) — all 21 language inputs, actual split support, and release validation boundaries.
+
+* [Priority language gaps](pages/priority-language-gaps.md) — Nynorsk spelling, Romanian relatives, Ukrainian government and separately evidenced German/Polish reuse.
+
 * [Six-language expansion](pages/six-language-expansion.md) - Separate Polish, Swedish, Bokmål, Nynorsk, Faroese and Icelandic datasets; independent size and coverage goals.
 
+* [Language-specific v2 expansion](pages/linguistic-expansion-v2.md) - Per-language spelling and grammar additions, evidence isolation and real-parser checks.
+
 Open Knowledge Format 0.2. Start with the contract, then the runbook.
+
+* [Coverage-controlled v2](pages/coverage-v2.md) - Agreed mixtures, preservation of existing pairs, shared implementation, pilot evidence and remaining work.
+
+* [21-language coverage assessment](pages/language-coverage-assessment.md) - Realized grammar breadth, attested spelling versus generators, concentration, fallback and improvement priorities.
 
 * [Bundle conventions](schema.md) - OKF structure, provenance, trust and maintenance.
 * [English dataset contract](pages/english-contract.md) - Accepted scope, task views and quality constraints.

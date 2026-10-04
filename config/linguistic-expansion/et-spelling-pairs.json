@@ -1,0 +1,38 @@
+[
+  {
+    "correct": "annulleerima",
+    "incorrect": "anuleerima",
+    "source_entry": 1,
+    "evidence_kind": "authored_exercise_dictionary_resolved_candidates"
+  },
+  {
+    "correct": "koordineerima",
+    "incorrect": "kordineerima",
+    "source_entry": 2,
+    "evidence_kind": "authored_exercise_dictionary_resolved_candidates"
+  },
+  {
+    "correct": "mõttekas",
+    "incorrect": "mõtekas",
+    "source_entry": 3,
+    "evidence_kind": "authored_exercise_dictionary_resolved_candidates"
+  },
+  {
+    "correct": "kasski",
+    "incorrect": "kassgi",
+    "source_entry": 4,
+    "evidence_kind": "authored_exercise_dictionary_resolved_candidates"
+  },
+  {
+    "correct": "briljant",
+    "incorrect": "priljant",
+    "source_entry": 5,
+    "evidence_kind": "authored_exercise_dictionary_resolved_candidates"
+  },
+  {
+    "correct": "tärpentin",
+    "incorrect": "tärpentiin",
+    "source_entry": 6,
+    "evidence_kind": "authored_exercise_dictionary_resolved_candidates"
+  }
+]

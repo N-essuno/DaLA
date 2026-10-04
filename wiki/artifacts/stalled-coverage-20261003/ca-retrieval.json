@@ -1,0 +1,36 @@
+{
+  "language": "ca",
+  "seconds": 120.08032059669495,
+  "stop_reason": "time_budget",
+  "counts": {
+    "chunks_scanned": 637232,
+    "already_processed": 1527
+  },
+  "matching_chunks": {
+    "train/representative|grammar.subordinate_mood": 13947,
+    "test/challenge|grammar.subordinate_mood": 870,
+    "validation/challenge|grammar.subordinate_mood": 867,
+    "test/representative|grammar.subordinate_mood": 897,
+    "validation/representative|grammar.subordinate_mood": 886,
+    "train/representative|spelling.duplicate_consonant": 231,
+    "validation/representative|spelling.duplicate_consonant": 22,
+    "test/representative|spelling.duplicate_consonant": 12,
+    "validation/challenge|spelling.duplicate_consonant": 13,
+    "test/challenge|spelling.duplicate_consonant": 11
+  },
+  "selected_chunks": {
+    "train/representative|grammar.subordinate_mood": 125,
+    "validation/challenge|grammar.subordinate_mood": 103,
+    "test/representative|grammar.subordinate_mood": 102,
+    "test/challenge|grammar.subordinate_mood": 101,
+    "validation/representative|grammar.subordinate_mood": 104,
+    "train/representative|spelling.duplicate_consonant": 100,
+    "validation/representative|spelling.duplicate_consonant": 18,
+    "test/challenge|spelling.duplicate_consonant": 11,
+    "test/representative|spelling.duplicate_consonant": 10,
+    "validation/challenge|spelling.duplicate_consonant": 12
+  },
+  "unique_selected_chunks": 651,
+  "per_cell_budget": 100,
+  "quality": "Unmodified source chunks; retrieval hints only, not grammatical validation"
+}

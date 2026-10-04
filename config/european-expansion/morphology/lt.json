@@ -1,0 +1,160 @@
+{
+  "language": "lt",
+  "resource": "lit",
+  "files": [
+    "lit"
+  ],
+  "tags": {
+    "N": {
+      "pos": "NOUN"
+    },
+    "ADJ": {
+      "pos": "ADJ"
+    },
+    "V": {
+      "pos": "VERB"
+    },
+    "V.PTCP": {
+      "pos": "VERB",
+      "VerbForm": "Part"
+    },
+    "NFIN": {
+      "VerbForm": "Inf"
+    },
+    "SG": {
+      "Number": "Sing"
+    },
+    "PL": {
+      "Number": "Plur"
+    },
+    "MASC": {
+      "Gender": "Masc"
+    },
+    "FEM": {
+      "Gender": "Fem"
+    },
+    "NEUT": {
+      "Gender": "Neut"
+    },
+    "NOM": {
+      "Case": "Nom"
+    },
+    "ACC": {
+      "Case": "Acc"
+    },
+    "GEN": {
+      "Case": "Gen"
+    },
+    "DAT": {
+      "Case": "Dat"
+    },
+    "VOC": {
+      "Case": "Voc"
+    },
+    "1": {
+      "Person": "1"
+    },
+    "2": {
+      "Person": "2"
+    },
+    "3": {
+      "Person": "3"
+    },
+    "IND": {
+      "Mood": "Ind"
+    },
+    "SBJV": {
+      "Mood": "Sub"
+    },
+    "IMP": {
+      "Mood": "Imp"
+    },
+    "PRS": {
+      "Tense": "Pres"
+    },
+    "PST": {
+      "Tense": "Past"
+    },
+    "FUT": {
+      "Tense": "Fut"
+    },
+    "ACT": {
+      "Voice": "Act"
+    },
+    "PASS": {
+      "Voice": "Pass"
+    },
+    "NEG": {
+      "Polarity": "Neg"
+    },
+    "DEF": {
+      "Definite": "Def"
+    },
+    "INDF": {
+      "Definite": "Ind"
+    },
+    "CMPR": {
+      "Degree": "Cmp"
+    },
+    "SPRL": {
+      "Degree": "Sup"
+    },
+    "INST": {
+      "Case": "Ins"
+    },
+    "LOC": {
+      "Case": "Loc"
+    }
+  },
+  "conditions": [
+    {
+      "all": [
+        "V",
+        "IND"
+      ],
+      "none": [
+        "V.PTCP",
+        "NFIN"
+      ],
+      "set": {
+        "VerbForm": "Fin"
+      }
+    },
+    {
+      "all": [
+        "V",
+        "IMP"
+      ],
+      "none": [
+        "V.PTCP",
+        "NFIN"
+      ],
+      "set": {
+        "VerbForm": "Fin"
+      }
+    },
+    {
+      "all": [
+        "V",
+        "SBJV"
+      ],
+      "none": [
+        "V.PTCP",
+        "NFIN"
+      ],
+      "set": {
+        "VerbForm": "Fin"
+      }
+    }
+  ],
+  "defaults": {
+    "ADJ": {
+      "Degree": "Pos"
+    }
+  },
+  "scope": "UD training lemmas only; dictionary screening remains mandatory; unknown tags veto-only",
+  "references": [
+    "https://github.com/unimorph/lit",
+    "https://universaldependencies.org/lt/"
+  ]
+}

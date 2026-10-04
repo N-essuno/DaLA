@@ -1,0 +1,11 @@
+{
+  "window_hours": 0.9938109359476301,
+  "reviewed_cells": 91,
+  "recovered": 32,
+  "waived_reviewed": 59,
+  "additional_uneconomic_training_waivers": 2,
+  "released_client_slots": 52,
+  "client_cap": 320,
+  "reserved_logical_cpus": 64,
+  "estimates": "Slowest remaining volume/coverage cell; unchanged current waivers applied to both endpoints; GPU audit and export excluded."
+}

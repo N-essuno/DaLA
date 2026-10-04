@@ -1,0 +1,368 @@
+{
+  "status": "candidate_yield_not_accepted_or_native_validated",
+  "reports": [
+    {
+      "language": "nn",
+      "status": "unaudited_candidate_support",
+      "candidate_rows": 9762,
+      "generation_sha256": "d9d722f151bbf26a33a15b7fcb5230913dc7b2e8c415c744048feebe2f88e396",
+      "rules": [
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_038ce7cf2be0",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 20,
+          "distinct_documents": 18,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_30b048a9056f",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_697a85a1439e",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 21,
+          "distinct_documents": 21,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_772f9e87f0de",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 21,
+          "distinct_documents": 15,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_8347846bc140",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 20,
+          "distinct_documents": 11,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_898e7c251d2f",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_8990a1b0260a",
+          "family": "spelling.duplicate_consonant",
+          "distinct_originals": 20,
+          "distinct_documents": 19,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_8ee4f8d7e825",
+          "family": "spelling.insert_character",
+          "distinct_originals": 12,
+          "distinct_documents": 10,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_9470a5d3714d",
+          "family": "spelling.insert_character",
+          "distinct_originals": 20,
+          "distinct_documents": 18,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_b0a5cb48b026",
+          "family": "spelling.insert_character",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_bb61e9965171",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_facab344e44d",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_curated_spelling_fb6891beeba6",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 20,
+          "distinct_documents": 11,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_finite_negation_order",
+          "family": "grammar.finite_verb_placement",
+          "distinct_originals": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 6
+        },
+        {
+          "split": "test",
+          "rule_id": "nn_v2_prepositional_pronoun",
+          "family": "grammar.preposition_case",
+          "distinct_originals": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 3
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_038ce7cf2be0",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 20,
+          "distinct_documents": 19,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_191b35953202",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_30b048a9056f",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_491b47cd3db9",
+          "family": "spelling.insert_character",
+          "distinct_originals": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_697a85a1439e",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 23,
+          "distinct_documents": 23,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_772f9e87f0de",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 20,
+          "distinct_documents": 18,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_8347846bc140",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 20,
+          "distinct_documents": 19,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_898e7c251d2f",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_8990a1b0260a",
+          "family": "spelling.duplicate_consonant",
+          "distinct_originals": 19,
+          "distinct_documents": 19,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_8ee4f8d7e825",
+          "family": "spelling.insert_character",
+          "distinct_originals": 20,
+          "distinct_documents": 18,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_9470a5d3714d",
+          "family": "spelling.insert_character",
+          "distinct_originals": 20,
+          "distinct_documents": 20,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_bb61e9965171",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_facab344e44d",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 12,
+          "distinct_documents": 11,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_curated_spelling_fb6891beeba6",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 20,
+          "distinct_documents": 14,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_finite_negation_order",
+          "family": "grammar.finite_verb_placement",
+          "distinct_originals": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 7
+        },
+        {
+          "split": "train",
+          "rule_id": "nn_v2_prepositional_pronoun",
+          "family": "grammar.preposition_case",
+          "distinct_originals": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 2
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_038ce7cf2be0",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 20,
+          "distinct_documents": 15,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_491b47cd3db9",
+          "family": "spelling.insert_character",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_697a85a1439e",
+          "family": "spelling.substitute_character",
+          "distinct_originals": 22,
+          "distinct_documents": 22,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_772f9e87f0de",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 23,
+          "distinct_documents": 13,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_8347846bc140",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 20,
+          "distinct_documents": 15,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_8990a1b0260a",
+          "family": "spelling.duplicate_consonant",
+          "distinct_originals": 20,
+          "distinct_documents": 17,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_8ee4f8d7e825",
+          "family": "spelling.insert_character",
+          "distinct_originals": 16,
+          "distinct_documents": 13,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_9470a5d3714d",
+          "family": "spelling.insert_character",
+          "distinct_originals": 20,
+          "distinct_documents": 19,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_a8f0f15366e3",
+          "family": "spelling.insert_character",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_facab344e44d",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 7,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_curated_spelling_fb6891beeba6",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 20,
+          "distinct_documents": 9,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_finite_negation_order",
+          "family": "grammar.finite_verb_placement",
+          "distinct_originals": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 9
+        },
+        {
+          "split": "validation",
+          "rule_id": "nn_v2_prepositional_pronoun",
+          "family": "grammar.preposition_case",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 2
+        }
+      ]
+    }
+  ],
+  "completed_languages": 1,
+  "source": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v8/nn-spelling-yield",
+  "human_validation": false
+}

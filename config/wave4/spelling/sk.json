@@ -1,0 +1,205 @@
+{
+  "language": "sk",
+  "accepted": [
+    {
+      "correct": "keďže",
+      "incorrect": "kedže"
+    },
+    {
+      "correct": "kvôli",
+      "incorrect": "kôli"
+    },
+    {
+      "correct": "môže",
+      "incorrect": "može"
+    },
+    {
+      "correct": "ďalšie",
+      "incorrect": "ďaľšie"
+    },
+    {
+      "correct": "ďalších",
+      "incorrect": "ďaľších"
+    },
+    {
+      "correct": "ďalšie",
+      "incorrect": "dalšie"
+    },
+    {
+      "correct": "veľmi",
+      "incorrect": "velmi"
+    },
+    {
+      "correct": "kráľ",
+      "incorrect": "král"
+    },
+    {
+      "correct": "svojimi",
+      "incorrect": "svojími"
+    },
+    {
+      "correct": "neďaleko",
+      "incorrect": "nedaľeko"
+    },
+    {
+      "correct": "svojich",
+      "incorrect": "svojích"
+    },
+    {
+      "correct": "taliansky",
+      "incorrect": "talianský"
+    },
+    {
+      "correct": "boli",
+      "incorrect": "boly"
+    },
+    {
+      "correct": "cirkvi",
+      "incorrect": "cirkvy"
+    },
+    {
+      "correct": "sčasti",
+      "incorrect": "zčasti"
+    },
+    {
+      "correct": "ktoré",
+      "incorrect": "ktore"
+    },
+    {
+      "correct": "kvôli",
+      "incorrect": "kvoli"
+    },
+    {
+      "correct": "dosiahnuť",
+      "incorrect": "dosiahnúť"
+    },
+    {
+      "correct": "súčasťou",
+      "incorrect": "súčásťou"
+    },
+    {
+      "correct": "talianskeho",
+      "incorrect": "talianského"
+    },
+    {
+      "correct": "používa",
+      "incorrect": "používá"
+    },
+    {
+      "correct": "podieľal",
+      "incorrect": "podielal"
+    },
+    {
+      "correct": "nazýva",
+      "incorrect": "nazývá"
+    },
+    {
+      "correct": "všetkých",
+      "incorrect": "všetkych"
+    },
+    {
+      "correct": "súčasnej",
+      "incorrect": "súčastnej"
+    },
+    {
+      "correct": "umožňuje",
+      "incorrect": "umožnuje"
+    },
+    {
+      "correct": "klavirista",
+      "incorrect": "klavírista"
+    },
+    {
+      "correct": "ktorý",
+      "incorrect": "ktory"
+    },
+    {
+      "correct": "miliónov",
+      "incorrect": "milionov"
+    },
+    {
+      "correct": "kráľovná",
+      "incorrect": "kráľovna"
+    },
+    {
+      "correct": "môžu",
+      "incorrect": "možu"
+    },
+    {
+      "correct": "španielsky",
+      "incorrect": "španielský"
+    },
+    {
+      "correct": "súčasne",
+      "incorrect": "súčastne"
+    },
+    {
+      "correct": "zmesi",
+      "incorrect": "zmesy"
+    },
+    {
+      "correct": "rôznych",
+      "incorrect": "rôzných"
+    },
+    {
+      "correct": "ľudí",
+      "incorrect": "ludí"
+    },
+    {
+      "correct": "veľké",
+      "incorrect": "velké"
+    },
+    {
+      "correct": "ďalej",
+      "incorrect": "dalej"
+    },
+    {
+      "correct": "podieľali",
+      "incorrect": "podielali"
+    },
+    {
+      "correct": "prvýkrát",
+      "incorrect": "prvykrát"
+    },
+    {
+      "correct": "mestskej",
+      "incorrect": "mestkej"
+    },
+    {
+      "correct": "opäť",
+      "incorrect": "opät"
+    },
+    {
+      "correct": "súčasnosti",
+      "incorrect": "súčasnoti"
+    },
+    {
+      "correct": "zatiaľ",
+      "incorrect": "zatial"
+    },
+    {
+      "correct": "skôr",
+      "incorrect": "skor"
+    },
+    {
+      "correct": "činnosť",
+      "incorrect": "činnost"
+    },
+    {
+      "correct": "hľadiska",
+      "incorrect": "hladiska"
+    },
+    {
+      "correct": "leží",
+      "incorrect": "leži"
+    },
+    {
+      "correct": "niekoľko",
+      "incorrect": "niekolko"
+    }
+  ],
+  "candidates_sha256": "da5e245dd3724917121e52d4f72de23a9da7db67b6f18ae09bd9991c076615a8",
+  "evidence_kind": "observed_correction_agent_reviewed_nonword",
+  "license": "CC-BY-SA-4.0",
+  "review": "Agent reviewed dictionary-screened, repeatedly observed native Wikipedia spelling corrections. Excludes names, semantic substitutions, valid words and Czech lexical substitutions. No native human validation."
+}

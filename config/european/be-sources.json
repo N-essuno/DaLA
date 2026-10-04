@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "pilot_max_sentences": 3000,
+      "name": "UD_Belarusian-HSE",
+      "language": "be",
+      "path": "/work/mimir/DaLA/la_output/resources/european/be/be_hse-ud-train.conllu",
+      "revision": "2a5208672267c0edd29080a7ce5e6fcdaefeb334",
+      "sha256": "f029c35500023c28bfde1a9d4fb9fa9da46824a2145ffaed3286bb07c8210436",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Belarusian-HSE/2a5208672267c0edd29080a7ce5e6fcdaefeb334/be_hse-ud-train.conllu",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

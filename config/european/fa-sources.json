@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "pilot_max_sentences": 3000,
+      "name": "UD_Persian-Seraji",
+      "language": "fa",
+      "path": "/work/mimir/DaLA/la_output/resources/european/fa/fa_seraji-ud-train.conllu",
+      "revision": "f993cdd1189448b71f6dfa4fa537618ea46df10a",
+      "sha256": "fce94c19557f6cdc188068fab4ff36783a03816d161fa596cfa621bb83e32e7b",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Persian-Seraji/f993cdd1189448b71f6dfa4fa537618ea46df10a/fa_seraji-ud-train.conllu",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

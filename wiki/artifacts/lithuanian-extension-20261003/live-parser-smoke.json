@@ -1,0 +1,311 @@
+[
+  {
+    "text": "Mes dirbame mieste ir kasdien grįžtame namo.",
+    "families": [
+      "spelling",
+      "verb_number_agreement",
+      "verb_person_agreement"
+    ],
+    "edits": [
+      {
+        "family": "verb_number_agreement",
+        "original": "dirbame",
+        "replacement": "dirbu"
+      },
+      {
+        "family": "verb_person_agreement",
+        "original": "dirbame",
+        "replacement": "dirba"
+      },
+      {
+        "family": "verb_person_agreement",
+        "original": "dirbame",
+        "replacement": "dirbate"
+      },
+      {
+        "family": "spelling",
+        "original": "dirbame",
+        "replacement": "dribame"
+      },
+      {
+        "family": "spelling",
+        "original": "dirbame",
+        "replacement": "dirame"
+      },
+      {
+        "family": "spelling",
+        "original": "dirbame",
+        "replacement": "dįrbame"
+      },
+      {
+        "family": "spelling",
+        "original": "mieste",
+        "replacement": "mietse"
+      },
+      {
+        "family": "spelling",
+        "original": "mieste",
+        "replacement": "miese"
+      },
+      {
+        "family": "spelling",
+        "original": "mieste",
+        "replacement": "miešte"
+      },
+      {
+        "family": "spelling",
+        "original": "kasdien",
+        "replacement": "kasiden"
+      },
+      {
+        "family": "spelling",
+        "original": "kasdien",
+        "replacement": "kasien"
+      },
+      {
+        "family": "spelling",
+        "original": "kasdien",
+        "replacement": "kąsdien"
+      },
+      {
+        "family": "spelling",
+        "original": "grįžtame",
+        "replacement": "grįžatme"
+      },
+      {
+        "family": "spelling",
+        "original": "grįžtame",
+        "replacement": "grįžame"
+      },
+      {
+        "family": "spelling",
+        "original": "grįžtame",
+        "replacement": "grižtame"
+      },
+      {
+        "family": "spelling",
+        "original": "namo",
+        "replacement": "nąmo"
+      }
+    ]
+  },
+  {
+    "text": "Kiekvienas skaitytojas norėtų skaityti jam priimtinu laiku ir patogiausioje vietoje.",
+    "families": [
+      "determiner_case",
+      "determiner_gender",
+      "spelling"
+    ],
+    "edits": [
+      {
+        "family": "determiner_gender",
+        "original": "Kiekvienas",
+        "replacement": "Kiekviena"
+      },
+      {
+        "family": "determiner_case",
+        "original": "Kiekvienas",
+        "replacement": "Kiekvieno"
+      },
+      {
+        "family": "spelling",
+        "original": "skaitytojas",
+        "replacement": "skaittyojas"
+      },
+      {
+        "family": "spelling",
+        "original": "skaitytojas",
+        "replacement": "skaittojas"
+      },
+      {
+        "family": "spelling",
+        "original": "skaitytojas",
+        "replacement": "skaytytojas"
+      },
+      {
+        "family": "spelling",
+        "original": "norėtų",
+        "replacement": "noėrtų"
+      },
+      {
+        "family": "spelling",
+        "original": "norėtų",
+        "replacement": "norėų"
+      },
+      {
+        "family": "spelling",
+        "original": "norėtų",
+        "replacement": "noretų"
+      },
+      {
+        "family": "spelling",
+        "original": "skaityti",
+        "replacement": "sakityti"
+      },
+      {
+        "family": "spelling",
+        "original": "skaityti",
+        "replacement": "skatyti"
+      },
+      {
+        "family": "spelling",
+        "original": "skaityti",
+        "replacement": "skaitįti"
+      },
+      {
+        "family": "spelling",
+        "original": "priimtinu",
+        "replacement": "priitminu"
+      },
+      {
+        "family": "spelling",
+        "original": "priimtinu",
+        "replacement": "primtinu"
+      },
+      {
+        "family": "spelling",
+        "original": "priimtinu",
+        "replacement": "pryimtinu"
+      },
+      {
+        "family": "spelling",
+        "original": "laiku",
+        "replacement": "liaku"
+      },
+      {
+        "family": "spelling",
+        "original": "laiku",
+        "replacement": "laiu"
+      },
+      {
+        "family": "spelling",
+        "original": "laiku",
+        "replacement": "laįku"
+      },
+      {
+        "family": "spelling",
+        "original": "patogiausioje",
+        "replacement": "patoigausioje"
+      },
+      {
+        "family": "spelling",
+        "original": "patogiausioje",
+        "replacement": "patogiausioe"
+      },
+      {
+        "family": "spelling",
+        "original": "patogiausioje",
+        "replacement": "patogiausįoje"
+      }
+    ]
+  },
+  {
+    "text": "O aš nieko, sėdžiu prie lango ir bandau išpūsti dramblio formos tabako debesį.",
+    "families": [
+      "preposition_case",
+      "spelling"
+    ],
+    "edits": [
+      {
+        "family": "spelling",
+        "original": "sėdžiu",
+        "replacement": "sėdižu"
+      },
+      {
+        "family": "spelling",
+        "original": "sėdžiu",
+        "replacement": "sdžiu"
+      },
+      {
+        "family": "spelling",
+        "original": "sėdžiu",
+        "replacement": "sėdžįu"
+      },
+      {
+        "family": "preposition_case",
+        "original": "lango",
+        "replacement": "langas"
+      },
+      {
+        "family": "spelling",
+        "original": "lango",
+        "replacement": "lnago"
+      },
+      {
+        "family": "spelling",
+        "original": "lango",
+        "replacement": "lngo"
+      },
+      {
+        "family": "spelling",
+        "original": "lango",
+        "replacement": "ląngo"
+      },
+      {
+        "family": "spelling",
+        "original": "bandau",
+        "replacement": "banadu"
+      },
+      {
+        "family": "spelling",
+        "original": "bandau",
+        "replacement": "bandu"
+      },
+      {
+        "family": "spelling",
+        "original": "bandau",
+        "replacement": "bandąu"
+      },
+      {
+        "family": "spelling",
+        "original": "išpūsti",
+        "replacement": "išpūtsi"
+      },
+      {
+        "family": "spelling",
+        "original": "išpūsti",
+        "replacement": "išūsti"
+      },
+      {
+        "family": "spelling",
+        "original": "išpūsti",
+        "replacement": "ispūsti"
+      },
+      {
+        "family": "spelling",
+        "original": "formos",
+        "replacement": "fromos"
+      },
+      {
+        "family": "spelling",
+        "original": "formos",
+        "replacement": "frmos"
+      },
+      {
+        "family": "spelling",
+        "original": "tabako",
+        "replacement": "taabko"
+      },
+      {
+        "family": "spelling",
+        "original": "tabako",
+        "replacement": "tbako"
+      },
+      {
+        "family": "spelling",
+        "original": "tabako",
+        "replacement": "tąbako"
+      },
+      {
+        "family": "spelling",
+        "original": "debesį",
+        "replacement": "debseį"
+      },
+      {
+        "family": "spelling",
+        "original": "debesį",
+        "replacement": "dbesį"
+      }
+    ]
+  }
+]

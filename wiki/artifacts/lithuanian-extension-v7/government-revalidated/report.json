@@ -1,0 +1,23 @@
+{
+  "status": "fresh CPU parser/source-filter/dictionary revalidation against finalv7 of earlier actual corpus diagnostics",
+  "sentences": 6,
+  "documents": 6,
+  "lemmas": [
+    "darbas",
+    "grupė",
+    "liuteronas",
+    "sutartis",
+    "tarnyba",
+    "veiksmas"
+  ],
+  "controllers": [
+    "ieškoti",
+    "laukti",
+    "priklausyti",
+    "vadovauti"
+  ],
+  "splits": {
+    "train": 4,
+    "test": 2
+  }
+}

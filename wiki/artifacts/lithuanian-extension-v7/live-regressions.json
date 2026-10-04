@@ -1,0 +1,194 @@
+[
+  {
+    "text": "Mokinys ieško knygos didelėje miesto bibliotekoje.",
+    "family": "verb_governed_case",
+    "expected": true,
+    "actual": true,
+    "edits": [
+      {
+        "rule_id": "lt_verb_governed_case_v4_genitive",
+        "corruption_type": "verb_governed_case",
+        "start": 14,
+        "end": 20,
+        "original": "knygos",
+        "replacement": "knyga",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Ieško knygos didelėje miesto bibliotekoje kiekvieną vakarą.",
+    "family": "verb_governed_case",
+    "expected": false,
+    "actual": false,
+    "edits": []
+  },
+  {
+    "text": "Mokinys ieško prie mokyklos kiekvieną šiltą vakarą.",
+    "family": "verb_governed_case",
+    "expected": false,
+    "actual": false,
+    "edits": []
+  },
+  {
+    "text": "Mokinys dirba dideliame mieste kiekvieną savaitės dieną.",
+    "family": "verb_person_agreement",
+    "expected": true,
+    "actual": true,
+    "edits": [
+      {
+        "rule_id": "lt_verb_person_agreement_v7_nominal_subject",
+        "corruption_type": "verb_person_agreement",
+        "start": 8,
+        "end": 13,
+        "original": "dirba",
+        "replacement": "dirbu",
+        "protected_tokens": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          12,
+          13
+        ]
+      },
+      {
+        "rule_id": "lt_verb_person_agreement_v7_nominal_subject",
+        "corruption_type": "verb_person_agreement",
+        "start": 8,
+        "end": 13,
+        "original": "dirba",
+        "replacement": "dirbi",
+        "protected_tokens": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Jis dirba dideliame mieste kiekvieną savaitės dieną.",
+    "family": "verb_person_agreement",
+    "expected": true,
+    "actual": true,
+    "edits": [
+      {
+        "rule_id": "lt_verb_person_agreement_v4_third_pronoun",
+        "corruption_type": "verb_person_agreement",
+        "start": 4,
+        "end": 9,
+        "original": "dirba",
+        "replacement": "dirbu",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          6,
+          12,
+          13
+        ]
+      },
+      {
+        "rule_id": "lt_verb_person_agreement_v4_third_pronoun",
+        "corruption_type": "verb_person_agreement",
+        "start": 4,
+        "end": 9,
+        "original": "dirba",
+        "replacement": "dirbi",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          6,
+          12,
+          13
+        ]
+      },
+      {
+        "rule_id": "lt_verb_person_agreement_v4_third_pronoun",
+        "corruption_type": "verb_person_agreement",
+        "start": 4,
+        "end": 9,
+        "original": "dirba",
+        "replacement": "dirbu",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          6,
+          12,
+          13
+        ]
+      },
+      {
+        "rule_id": "lt_verb_person_agreement_v4_third_pronoun",
+        "corruption_type": "verb_person_agreement",
+        "start": 4,
+        "end": 9,
+        "original": "dirba",
+        "replacement": "dirbi",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          6,
+          12,
+          13
+        ]
+      },
+      {
+        "rule_id": "lt_verb_person_agreement_v4_third_pronoun",
+        "corruption_type": "verb_person_agreement",
+        "start": 4,
+        "end": 9,
+        "original": "dirba",
+        "replacement": "dirbate",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          6,
+          12,
+          13
+        ]
+      },
+      {
+        "rule_id": "lt_verb_person_agreement_v4_third_pronoun",
+        "corruption_type": "verb_person_agreement",
+        "start": 4,
+        "end": 9,
+        "original": "dirba",
+        "replacement": "dirbame",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          6,
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Jis dirba dideliame mieste kiekvieną savaitės dieną.",
+    "family": "verb_number_agreement",
+    "expected": false,
+    "actual": false,
+    "edits": []
+  }
+]

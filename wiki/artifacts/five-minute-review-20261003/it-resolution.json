@@ -1,0 +1,198 @@
+{
+  "language": "it",
+  "waivers": [
+    {
+      "scope": "validation/representative",
+      "family": "spelling.lexical_other",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 3 exact source forms (meteorologia, meteorologica, meteorologico); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/it/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "spelling.lexical_other",
+      "observed": 29,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 3 exact source forms (meteorologia, meteorologica, meteorologico); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/it/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "spelling.insert_character",
+      "observed": 54,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 2 exact source forms (conoscenza, conoscenze); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/it/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "spelling.duplicate_consonant",
+      "observed": 63,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 4 exact source forms (eccezionale, eccezionali, eccezione, eccezioni); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/it/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "spelling.duplicate_consonant",
+      "observed": 51,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 4 exact source forms (eccezionale, eccezionali, eccezione, eccezioni); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/it/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "train/representative",
+      "family": "grammar.subordinate_mood",
+      "observed": 123,
+      "nominal_floor": 1000,
+      "recent_gain": 16,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 64.76099407857905,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.subordinate_mood",
+      "observed": 7,
+      "nominal_floor": 100,
+      "recent_gain": 1,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 109.87954297482968,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.subordinate_mood",
+      "observed": 11,
+      "nominal_floor": 100,
+      "recent_gain": 3,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 35.051180375483305,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.subordinate_mood",
+      "observed": 20,
+      "nominal_floor": 100,
+      "recent_gain": 16,
+      "window_hours": 1.204310569498274,
+      "eta_hours": 6.02155284749137,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions-v2.json"
+      ]
+    },
+    {
+      "scope": "train/representative",
+      "family": "spelling.lexical_other",
+      "observed": 441,
+      "nominal_floor": 1000,
+      "recent_gain": 1,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": 46.57999606562986,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Observed split/family gain in the requested last five minutes projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. This is a user-authorized operational cutoff on a short noisy window, not proof of permanent zero yield. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/sample-0.json",
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/sample-5.json",
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.subordinate_mood",
+      "observed": 46,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Observed split/family gain in the requested last five minutes projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. This is a user-authorized operational cutoff on a short noisy window, not proof of permanent zero yield. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/sample-0.json",
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/sample-5.json",
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "spelling.duplicate_consonant",
+      "observed": 84,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Observed split/family gain in the requested last five minutes projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. This is a user-authorized operational cutoff on a short noisy window, not proof of permanent zero yield. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/sample-0.json",
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/sample-5.json",
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/decisions.json"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "spelling.lexical_other",
+      "observed": 32,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Observed split/family gain in the requested last five minutes projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. This is a user-authorized operational cutoff on a short noisy window, not proof of permanent zero yield. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/sample-0.json",
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/sample-5.json",
+        "/work/mimir/DaLA/la_output/v2/five-minute-review-20261003/decisions.json"
+      ]
+    }
+  ]
+}

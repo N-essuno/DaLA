@@ -1,0 +1,14 @@
+{
+  "da": {
+    "path": "/work/mimir/DaLA/config/linguistic-expansion/source-reviews/da.json",
+    "sha256": "c7a9ffd2156438e226c945ef0502507659c481e700c724a6d7bdabbeb8387ee0"
+  },
+  "fo": {
+    "path": "/work/mimir/DaLA/config/linguistic-expansion/source-reviews/fo-v29.json",
+    "sha256": "1bc79523a3ec2b7c2ebb4383f5bd8ebae40d21cf5afa43257a19c725e106f810"
+  },
+  "ro": {
+    "path": "/work/mimir/DaLA/config/linguistic-expansion/source-reviews/ro.json",
+    "sha256": "6c8911e5bd7da4e96abf7d2a80c15d3276a6e36f191711f6a84cf6281686854d"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "language": "sl",
+  "source_counts": {
+    "total": 10903,
+    "eligible": 10568
+  },
+  "rules": [
+    {
+      "id": "sl_adjective_number_ud",
+      "family": "adjective_number",
+      "active": true,
+      "mappings": 148
+    },
+    {
+      "id": "sl_adjective_gender_ud",
+      "family": "adjective_gender",
+      "active": true,
+      "mappings": 198
+    },
+    {
+      "id": "sl_adjective_case_ud",
+      "family": "adjective_case",
+      "active": true,
+      "mappings": 713
+    },
+    {
+      "id": "sl_determiner_number_ud",
+      "family": "determiner_number",
+      "active": true,
+      "mappings": 57
+    },
+    {
+      "id": "sl_determiner_gender_ud",
+      "family": "determiner_gender",
+      "active": true,
+      "mappings": 108
+    },
+    {
+      "id": "sl_determiner_case_ud",
+      "family": "determiner_case",
+      "active": true,
+      "mappings": 305
+    },
+    {
+      "id": "sl_verb_number_agreement_ud",
+      "family": "verb_number_agreement",
+      "active": true,
+      "mappings": 368
+    },
+    {
+      "id": "sl_verb_person_agreement_ud",
+      "family": "verb_person_agreement",
+      "active": true,
+      "mappings": 252
+    },
+    {
+      "id": "sl_preposition_case_gen",
+      "family": "preposition_case",
+      "active": true,
+      "mappings": 454
+    },
+    {
+      "id": "sl_preposition_case_dat",
+      "family": "preposition_case",
+      "active": true,
+      "mappings": 57
+    },
+    {
+      "id": "sl_spelling_delete_internal",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "sl_spelling_transpose_internal",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "sl_spelling_substitute_character",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "sl_spelling_duplicate_consonant",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "sl_spelling_delete_doubled_consonant",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    }
+  ]
+}

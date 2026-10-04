@@ -1,0 +1,472 @@
+{
+  "language": "de",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "verb_governed_case",
+      "suffix": "v2_dative_recipient",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Dat"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "helfen",
+        "gehören",
+        "vertrauen",
+        "geben",
+        "danken",
+        "folgen",
+        "gefallen",
+        "ähneln",
+        "gratulieren",
+        "antworten",
+        "begegnen",
+        "entsprechen",
+        "widersprechen",
+        "zustimmen"
+      ],
+      "required_other_object_case": {
+        "geben": "Acc"
+      }
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    },
+    {
+      "family": "verb_governed_case",
+      "suffix": "v3_governed_determiner",
+      "context": "governed_determiner_case",
+      "feature": "Case",
+      "pos": [
+        "DET"
+      ],
+      "from_values": [
+        "Dat"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "helfen",
+        "gehören",
+        "vertrauen",
+        "geben",
+        "danken",
+        "folgen",
+        "gefallen",
+        "ähneln",
+        "gratulieren",
+        "antworten",
+        "begegnen",
+        "entsprechen",
+        "widersprechen",
+        "zustimmen"
+      ],
+      "required_other_object_case": {
+        "geben": "Acc"
+      }
+    },
+    {
+      "family": "adjective_case",
+      "suffix": "v3_nominative_subject",
+      "context": "licensed_adjective_agreement",
+      "feature": "Case",
+      "pos": [
+        "ADJ"
+      ],
+      "required_features": {
+        "Case": [
+          "Nom"
+        ]
+      },
+      "syncretism_scope_features": [
+        "Case"
+      ],
+      "lemma_evidence": "compatible_analyses",
+      "from_values": [
+        "Nom"
+      ],
+      "to_values": [
+        "Dat",
+        "Gen"
+      ]
+    },
+    {
+      "family": "adjective_number",
+      "suffix": "v3_nominative_subject",
+      "context": "licensed_adjective_agreement",
+      "feature": "Number",
+      "pos": [
+        "ADJ"
+      ],
+      "required_features": {
+        "Case": [
+          "Nom"
+        ]
+      },
+      "syncretism_scope_features": [
+        "Case"
+      ],
+      "lemma_evidence": "compatible_analyses",
+      "feature_applicability": {
+        "Gender": {
+          "Number": [
+            "Plur"
+          ]
+        }
+      }
+    }
+  ],
+  "sources": {
+    "word_order_evidence": {
+      "language": "de",
+      "url": "https://grammis.ids-mannheim.de/sgt/2254",
+      "scope": "Pronoun-initial independent declarative: finite verb before negation; no subordinate clause, inversion, ellipsis or quotation"
+    },
+    "dative_recipient": {
+      "language": "de",
+      "url": "https://dict.leo.org/grammatik/deutsch/Satz/Satzglied/Objekt/Dativ.xml?lang=de",
+      "scope": "Dative-object examples for helfen, gehören, vertrauen. No free dative or adjective predicates. Require separate explicit subject and no adposition/coordination."
+    },
+    "nominal_subject_agreement": {
+      "language": "de",
+      "url": "https://universaldependencies.org/de/index.html",
+      "additional_urls": [
+        "https://universaldependencies.org/de/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    },
+    "v3_government": {
+      "language": "de",
+      "url": "https://dict.leo.org/grammatik/deutsch/Satz/Satzglied/Objekt/index.xml?lang=de",
+      "scope": "Explicit lexical government; preserve separate overt subject. Finnish: singular object to nominative only with overt nominative subject and active indicative controller; no resultative complement. For geben, require a separate overt accusative theme: otherwise a nominative/accusative-syncretic replacement could form a valid direct object."
+    },
+    "v3_adjective": {
+      "language": "de",
+      "url": "https://universaldependencies.org/de/dep/amod.html",
+      "scope": "Attributive adjective of uncoordinated nominative subject; number/gender independently unambiguous in noun lexicon; nominative licensed by finite-clause subject, replacement syncretism checked in that case, including alternative lexemes."
+    },
+    "weak_adjectives": {
+      "language": "de",
+      "url": "https://dict.leo.org/grammatik/deutsch/Wort/Adjektiv/FRegeln-A/Deklinationstyp/Schwach.xml?lang=de",
+      "scope": "Explicit definite-article nominative subject: weak adjective -e singular, -en plural. Closed stems; independent lexical noun number and finite-verb agreement."
+    },
+    "expanded_government": {
+      "language": "de",
+      "url": "https://www.deutschakademie.de/online-deutschkurs/deutsche-grammatik/vier-faelle-deutsch/dativ-akkusativ-erklaerung/",
+      "scope": "Additional individually documented governors; existing finiteness, separate subject, case, ambiguity and complement restrictions retained.",
+      "additional_urls": [
+        "https://www.kulturkaufhaus.de/annot/564C427C7C66326263323438626162303534393564386165666131353931323963306636347C7C504446.pdf?sq=1"
+      ],
+      "reference": "Duden Deutsch als Fremdsprache, 2nd edition, appendix p.264 (PDF p.23); DeutschAkademie for ähneln."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "de_v2_finite_negation_order",
+      "language": "de",
+      "family": "finite_verb_placement",
+      "operator": "contextual_mapping",
+      "context": "finite_negation_swap",
+      "subjects": [
+        "ich",
+        "du",
+        "er",
+        "sie",
+        "wir"
+      ],
+      "negators": [
+        "nicht"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "de_adjective_number_v3_weak_sing",
+      "language": "de",
+      "family": "adjective_number",
+      "operator": "contextual_mapping",
+      "context": "weak_adjective_subject",
+      "pos": [
+        "ADJ"
+      ],
+      "source_number": "Sing",
+      "determiners": [
+        "der",
+        "die",
+        "das"
+      ],
+      "lexical_head_feature": "Number",
+      "mappings": {
+        "kleine": [
+          "kleinen"
+        ],
+        "große": [
+          "großen"
+        ],
+        "gute": [
+          "guten"
+        ],
+        "schlechte": [
+          "schlechten"
+        ],
+        "neue": [
+          "neuen"
+        ],
+        "alte": [
+          "alten"
+        ],
+        "junge": [
+          "jungen"
+        ],
+        "schöne": [
+          "schönen"
+        ],
+        "wichtige": [
+          "wichtigen"
+        ],
+        "richtige": [
+          "richtigen"
+        ],
+        "falsche": [
+          "falschen"
+        ],
+        "lange": [
+          "langen"
+        ],
+        "kurze": [
+          "kurzen"
+        ],
+        "starke": [
+          "starken"
+        ],
+        "schwache": [
+          "schwachen"
+        ],
+        "schnelle": [
+          "schnellen"
+        ],
+        "langsame": [
+          "langsamen"
+        ],
+        "laute": [
+          "lauten"
+        ],
+        "leisee": [
+          "leiseen"
+        ],
+        "helle": [
+          "hellen"
+        ],
+        "dunkele": [
+          "dunkelen"
+        ],
+        "kalte": [
+          "kalten"
+        ],
+        "warme": [
+          "warmen"
+        ],
+        "klare": [
+          "klaren"
+        ],
+        "rote": [
+          "roten"
+        ],
+        "grüne": [
+          "grünen"
+        ],
+        "blaue": [
+          "blauen"
+        ],
+        "schwarze": [
+          "schwarzen"
+        ],
+        "weiße": [
+          "weißen"
+        ],
+        "frische": [
+          "frischen"
+        ]
+      },
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "evidence_kind": "explicit_weak_declension_paradigm_in_nominative_subject",
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "de_adjective_number_v3_weak_plur",
+      "language": "de",
+      "family": "adjective_number",
+      "operator": "contextual_mapping",
+      "context": "weak_adjective_subject",
+      "pos": [
+        "ADJ"
+      ],
+      "source_number": "Plur",
+      "determiners": [
+        "die"
+      ],
+      "lexical_head_feature": "Number",
+      "mappings": {
+        "kleinen": [
+          "kleine"
+        ],
+        "großen": [
+          "große"
+        ],
+        "guten": [
+          "gute"
+        ],
+        "schlechten": [
+          "schlechte"
+        ],
+        "neuen": [
+          "neue"
+        ],
+        "alten": [
+          "alte"
+        ],
+        "jungen": [
+          "junge"
+        ],
+        "schönen": [
+          "schöne"
+        ],
+        "wichtigen": [
+          "wichtige"
+        ],
+        "richtigen": [
+          "richtige"
+        ],
+        "falschen": [
+          "falsche"
+        ],
+        "langen": [
+          "lange"
+        ],
+        "kurzen": [
+          "kurze"
+        ],
+        "starken": [
+          "starke"
+        ],
+        "schwachen": [
+          "schwache"
+        ],
+        "schnellen": [
+          "schnelle"
+        ],
+        "langsamen": [
+          "langsame"
+        ],
+        "lauten": [
+          "laute"
+        ],
+        "leiseen": [
+          "leisee"
+        ],
+        "hellen": [
+          "helle"
+        ],
+        "dunkelen": [
+          "dunkele"
+        ],
+        "kalten": [
+          "kalte"
+        ],
+        "warmen": [
+          "warme"
+        ],
+        "klaren": [
+          "klare"
+        ],
+        "roten": [
+          "rote"
+        ],
+        "grünen": [
+          "grüne"
+        ],
+        "blauen": [
+          "blaue"
+        ],
+        "schwarzen": [
+          "schwarze"
+        ],
+        "weißen": [
+          "weiße"
+        ],
+        "frischen": [
+          "frische"
+        ]
+      },
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "evidence_kind": "explicit_weak_declension_paradigm_in_nominative_subject",
+      "active": true,
+      "audit_status": "pending"
+    }
+  ]
+}

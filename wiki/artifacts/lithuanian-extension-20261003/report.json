@@ -1,0 +1,63 @@
+{
+  "language": "lt",
+  "status": "CPU_rule_and_dictionary_screened_not_model_audited",
+  "pairs": 413,
+  "splits": {
+    "test": 19,
+    "train": 394,
+    "validation": 0
+  },
+  "source_documents_with_pairs": 38,
+  "families": {
+    "adjective_gender": 10,
+    "determiner_case": 30,
+    "spelling": 267,
+    "determiner_gender": 19,
+    "determiner_number": 18,
+    "adjective_case": 32,
+    "adjective_number": 15,
+    "preposition_case": 17,
+    "verb_person_agreement": 2,
+    "verb_number_agreement": 3
+  },
+  "rules": {
+    "lt_adjective_gender_ud": 10,
+    "lt_determiner_case_ud": 30,
+    "lt_spelling_substitute_character": 86,
+    "lt_spelling_delete_internal": 97,
+    "lt_determiner_gender_ud": 19,
+    "lt_spelling_transpose_internal": 84,
+    "lt_determiner_number_ud": 18,
+    "lt_adjective_case_ud": 32,
+    "lt_adjective_number_ud": 15,
+    "lt_preposition_case_accusative": 5,
+    "lt_preposition_case_genitive": 10,
+    "lt_verb_person_agreement_ud": 2,
+    "lt_verb_number_agreement_ud": 3,
+    "lt_preposition_case_instrumental": 2
+  },
+  "pair_files": [
+    {
+      "path": "la_output/european_pilots/lithuanian_extension_lexical_v3/lt/test/pairs.jsonl",
+      "sha256": "b195a2883d16e878b087346981799b92499cfca382d8ce8597e4ab6a5afd8475"
+    },
+    {
+      "path": "la_output/european_pilots/lithuanian_extension_lexical_v3/lt/train/pairs.jsonl",
+      "sha256": "ade17c97a3d288d00ac0e3e5cceda3cc5a7cc2a796e4655742eb0a7233547a7d"
+    },
+    {
+      "path": "la_output/european_pilots/lithuanian_extension_lexical_v3/lt/validation/pairs.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "profile": "la_output/resources/european-expansion/lithuanian_extension_v3/lt/profile.json",
+  "limitations": [
+    "Empty validation from small document-hash sample: diagnostic only, not release.",
+    "No observed Lithuanian spelling pairs: all spelling synthetic dictionary-vetoed mechanisms.",
+    "Source quality and synthetic grammar require model audit; no human validation."
+  ],
+  "tests": {
+    "command": "python -m pytest -q tests/test_lithuanian_extension.py",
+    "passed": 5
+  }
+}

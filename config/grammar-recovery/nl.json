@@ -1,0 +1,50 @@
+{
+  "language": "nl",
+  "sources": {
+    "agreement": {
+      "language": "nl",
+      "url": "https://taaladvies.net/onderwerp-en-persoonsvorm-algemeen/",
+      "scope": "Singular subject requires singular finite verb; preserve existing pinned Dutch inflection mappings. Exclude quantities and complex subjects."
+    }
+  },
+  "generator_audit_families": [
+    "verb_dt",
+    "subject_verb_agreement",
+    "demonstrative_agreement",
+    "possessive_agreement",
+    "adjective_inflection",
+    "relative_pronoun_agreement",
+    "preposition_case",
+    "pronoun_case"
+  ],
+  "nominal_subject_excluded_lemmas": [
+    "aantal",
+    "paar",
+    "deel",
+    "helft",
+    "rest",
+    "groep",
+    "reeks",
+    "soort",
+    "percentage",
+    "procent",
+    "meerderheid",
+    "minderheid",
+    "hoeveelheid",
+    "massa"
+  ],
+  "status": "requires_live_measurement_and_gpu_audit",
+  "grammar_options": {
+    "relative_subject_only": true,
+    "relative_allow_passive": true,
+    "relative_optional_comma": true
+  },
+  "source_quarantines": [
+    {
+      "sentence_sha256": "e42b1d31efec6613be8809bb44e4b9d5ebaa4d03f256637921889bee48a4edef",
+      "original": "Mijn beeld is veranderd; dat er mensen zijn die zich zo gedragen om een ander letsel toe te brengen.",
+      "reason": "Fragmentary complement following semicolon; unsuitable as clean source.",
+      "evidence": "Agent inspection of same-source recovery probe; not native human validation"
+    }
+  ]
+}

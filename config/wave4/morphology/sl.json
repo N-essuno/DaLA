@@ -1,0 +1,142 @@
+{
+  "language": "sl",
+  "resource": "slv",
+  "files": [
+    "slv"
+  ],
+  "tags": {
+    "N": {
+      "pos": "NOUN"
+    },
+    "ADJ": {
+      "pos": "ADJ"
+    },
+    "V": {
+      "pos": "VERB"
+    },
+    "V.CVB": {
+      "pos": "VERB",
+      "VerbForm": "Conv"
+    },
+    "V.MSDR": {
+      "pos": "VERB",
+      "VerbForm": "Vnoun"
+    },
+    "NFIN": {
+      "VerbForm": "Inf"
+    },
+    "SG": {
+      "Number": "Sing"
+    },
+    "PL": {
+      "Number": "Plur"
+    },
+    "DU": {
+      "Number": "Dual"
+    },
+    "MASC": {
+      "Gender": "Masc"
+    },
+    "FEM": {
+      "Gender": "Fem"
+    },
+    "NEUT": {
+      "Gender": "Neut"
+    },
+    "1": {
+      "Person": "1"
+    },
+    "2": {
+      "Person": "2"
+    },
+    "3": {
+      "Person": "3"
+    },
+    "IND": {
+      "Mood": "Ind"
+    },
+    "IMP": {
+      "Mood": "Imp"
+    },
+    "COND": {
+      "Mood": "Cnd"
+    },
+    "PRS": {
+      "Tense": "Pres"
+    },
+    "PST": {
+      "Tense": "Past"
+    },
+    "FUT": {
+      "Tense": "Fut"
+    },
+    "DEF": {
+      "Definite": "Def"
+    },
+    "INDF": {
+      "Definite": "Ind"
+    },
+    "NOM": {
+      "Case": "Nom"
+    },
+    "ACC": {
+      "Case": "Acc"
+    },
+    "DAT": {
+      "Case": "Dat"
+    },
+    "GEN": {
+      "Case": "Gen"
+    },
+    "INS": {
+      "Case": "Ins"
+    },
+    "ACT": {
+      "Voice": "Act"
+    },
+    "PASS": {
+      "Voice": "Pass"
+    },
+    "PRF": {
+      "Aspect": "Perf"
+    },
+    "ESS": {
+      "Case": "Loc"
+    }
+  },
+  "conditions": [
+    {
+      "all": [
+        "V"
+      ],
+      "none": [
+        "NFIN",
+        "V.PTCP",
+        "V.CVB",
+        "V.MSDR"
+      ],
+      "set": {
+        "VerbForm": "Fin"
+      }
+    }
+  ],
+  "defaults": {
+    "ADJ": {
+      "Degree": "Pos"
+    }
+  },
+  "scope": "Native UD training lemmas only; unknown tags remain ambiguity vetoes; normative dictionary screening mandatory",
+  "references": [
+    "https://github.com/unimorph/slv",
+    "https://universaldependencies.org/sl/index.html",
+    "https://unimorph.github.io/doc/unimorph-schema.pdf"
+  ],
+  "source_notation_marks": [
+    "́",
+    "̀",
+    "̂"
+  ],
+  "source_notation_evidence": [
+    "https://en.wiktionary.org/wiki/Appendix:Slovene_pronunciation"
+  ]
+}

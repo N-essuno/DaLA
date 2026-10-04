@@ -1,0 +1,276 @@
+{
+  "language": "sq",
+  "candidates_sha256": "041e29322547bbe0fedc1ea182c41d558e4d12e0e9881fc95268b852f63537fd",
+  "evidence_kind": "published_curated_spelling_examples",
+  "accepted": [
+    {
+      "correct": "qytet",
+      "incorrect": "çytet"
+    },
+    {
+      "correct": "qiell",
+      "incorrect": "çiell"
+    },
+    {
+      "correct": "qershi",
+      "incorrect": "çershi"
+    },
+    {
+      "correct": "qumësht",
+      "incorrect": "çumësht"
+    },
+    {
+      "correct": "qafë",
+      "incorrect": "çafë"
+    },
+    {
+      "correct": "çudi",
+      "incorrect": "qudi"
+    },
+    {
+      "correct": "çantë",
+      "incorrect": "qantë"
+    },
+    {
+      "correct": "çmim",
+      "incorrect": "qmim"
+    },
+    {
+      "correct": "gjeografi",
+      "incorrect": "xheografi"
+    },
+    {
+      "correct": "gjimnaz",
+      "incorrect": "xhimnaz"
+    },
+    {
+      "correct": "xhaketë",
+      "incorrect": "gjaketë"
+    },
+    {
+      "correct": "inxhinier",
+      "incorrect": "ingjinier"
+    },
+    {
+      "correct": "menaxher",
+      "incorrect": "menagjer"
+    },
+    {
+      "correct": "gjeneratë",
+      "incorrect": "xheneratë"
+    },
+    {
+      "correct": "harroj",
+      "incorrect": "haroj"
+    },
+    {
+      "correct": "rrugë",
+      "incorrect": "rugë"
+    },
+    {
+      "correct": "arrij",
+      "incorrect": "arij"
+    },
+    {
+      "correct": "korrik",
+      "incorrect": "korik"
+    },
+    {
+      "correct": "rrjet",
+      "incorrect": "rjet"
+    },
+    {
+      "correct": "rrallë",
+      "incorrect": "rallë"
+    },
+    {
+      "correct": "porosi",
+      "incorrect": "porrosi"
+    },
+    {
+      "correct": "fillim",
+      "incorrect": "filim"
+    },
+    {
+      "correct": "llogari",
+      "incorrect": "logari"
+    },
+    {
+      "correct": "biletë",
+      "incorrect": "billetë"
+    },
+    {
+      "correct": "këtu",
+      "incorrect": "ktu"
+    },
+    {
+      "correct": "vëlla",
+      "incorrect": "vlla"
+    },
+    {
+      "correct": "fëmijë",
+      "incorrect": "fmijë"
+    },
+    {
+      "correct": "ditëlindje",
+      "incorrect": "ditlindje"
+    },
+    {
+      "correct": "procesverbal",
+      "incorrect": "proçesverbal"
+    },
+    {
+      "correct": "vendndodhja",
+      "incorrect": "vendodhja"
+    },
+    {
+      "correct": "vendimmarrje",
+      "incorrect": "vendimarrje"
+    },
+    {
+      "correct": "pajisje",
+      "incorrect": "paisje"
+    },
+    {
+      "correct": "ekziston",
+      "incorrect": "egziston"
+    },
+    {
+      "correct": "biznes",
+      "incorrect": "biznez"
+    },
+    {
+      "correct": "pacient",
+      "incorrect": "pacjent"
+    },
+    {
+      "correct": "milion",
+      "incorrect": "miljon"
+    },
+    {
+      "correct": "stacion",
+      "incorrect": "stacjon"
+    },
+    {
+      "correct": "televizion",
+      "incorrect": "televizjon"
+    },
+    {
+      "correct": "informacion",
+      "incorrect": "informacjon"
+    },
+    {
+      "correct": "sugjerim",
+      "incorrect": "sygjerim"
+    },
+    {
+      "correct": "surprizë",
+      "incorrect": "suprizë"
+    },
+    {
+      "correct": "kuzhinier",
+      "incorrect": "kuzhinjer"
+    },
+    {
+      "correct": "lagjja",
+      "incorrect": "lagjia"
+    },
+    {
+      "correct": "përgjigjja",
+      "incorrect": "përgjigjia"
+    },
+    {
+      "correct": "makinë",
+      "incorrect": "maqinë"
+    },
+    {
+      "correct": "biçikletë",
+      "incorrect": "biqikletë"
+    },
+    {
+      "correct": "pallto",
+      "incorrect": "palto"
+    },
+    {
+      "correct": "çokollatë",
+      "incorrect": "çokolatë"
+    },
+    {
+      "correct": "xhelozi",
+      "incorrect": "gjelozi"
+    },
+    {
+      "correct": "aeroport",
+      "incorrect": "areoport"
+    },
+    {
+      "correct": "kamion",
+      "incorrect": "kamjon"
+    },
+    {
+      "correct": "bulevard",
+      "incorrect": "bullevard"
+    },
+    {
+      "correct": "trëndafil",
+      "incorrect": "trëndafill"
+    },
+    {
+      "correct": "portokall",
+      "incorrect": "portokal"
+    },
+    {
+      "correct": "futboll",
+      "incorrect": "futbol"
+    },
+    {
+      "correct": "karrierë",
+      "incorrect": "karierë"
+    },
+    {
+      "correct": "korridor",
+      "incorrect": "koridor"
+    }
+  ],
+  "rejected": [
+    {
+      "correct": "çelës",
+      "incorrect": "qelës",
+      "source_url": "https://sishkruhet.com/si-shkruhet/celes-apo-qeles",
+      "source_sha256": "37136f707385218e2819630241013414808824a107a26f95ca0ae035c6501506",
+      "evidence_kind": "published_curated_spelling_examples",
+      "scope": "Published spelling comparison; no empirical error frequency claimed",
+      "reason": "native dictionary or lexical veto"
+    },
+    {
+      "correct": "xhami",
+      "incorrect": "gjami",
+      "source_url": "https://sishkruhet.com/si-shkruhet/xhami-apo-gjami",
+      "source_sha256": "37136f707385218e2819630241013414808824a107a26f95ca0ae035c6501506",
+      "evidence_kind": "published_curated_spelling_examples",
+      "scope": "Published spelling comparison; no empirical error frequency claimed",
+      "reason": "native dictionary or lexical veto"
+    },
+    {
+      "correct": "xhep",
+      "incorrect": "gjep",
+      "source_url": "https://sishkruhet.com/si-shkruhet/xhep-apo-gjep",
+      "source_sha256": "37136f707385218e2819630241013414808824a107a26f95ca0ae035c6501506",
+      "evidence_kind": "published_curated_spelling_examples",
+      "scope": "Published spelling comparison; no empirical error frequency claimed",
+      "reason": "native dictionary or lexical veto"
+    },
+    {
+      "correct": "burrë",
+      "incorrect": "burë",
+      "source_url": "https://sishkruhet.com/si-shkruhet/burre-apo-bure",
+      "source_sha256": "37136f707385218e2819630241013414808824a107a26f95ca0ae035c6501506",
+      "evidence_kind": "published_curated_spelling_examples",
+      "scope": "Published spelling comparison; no empirical error frequency claimed",
+      "reason": "native dictionary or lexical veto"
+    }
+  ],
+  "agent_review": "Selected clear single-word letter errors; excluded names, spacing, lexical/style changes, slang, dialect conversions and known valid alternatives. Anonymous explanatory prose is not taken as grammatical authority.",
+  "human_linguistic_validation": false,
+  "source_license": "No explicit license identified; CPU research evidence, redistribution review pending"
+}

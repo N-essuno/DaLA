@@ -1,0 +1,51 @@
+{
+  "language": "fa",
+  "source_counts": {
+    "total": 4798,
+    "eligible": 3909
+  },
+  "rules": [
+    {
+      "id": "fa_verb_number_agreement_ud",
+      "family": "verb_number_agreement",
+      "active": true,
+      "mappings": 5
+    },
+    {
+      "id": "fa_verb_person_agreement_ud",
+      "family": "verb_person_agreement",
+      "active": true,
+      "mappings": 10
+    },
+    {
+      "id": "fa_spelling_delete_internal",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "fa_spelling_transpose_internal",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "fa_spelling_substitute_character",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "fa_spelling_duplicate_consonant",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "fa_spelling_delete_doubled_consonant",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    }
+  ]
+}

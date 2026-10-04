@@ -1,0 +1,199 @@
+{
+  "languages": [
+    {
+      "language": "ca",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 371
+    },
+    {
+      "language": "cs",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 282
+    },
+    {
+      "language": "da",
+      "retained": 30,
+      "imported_candidates": 0,
+      "status": {
+        "retained_only": 30
+      },
+      "total_candidates": 123
+    },
+    {
+      "language": "de",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 240
+    },
+    {
+      "language": "el",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 358
+    },
+    {
+      "language": "en",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 328
+    },
+    {
+      "language": "es",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 450
+    },
+    {
+      "language": "et",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 226
+    },
+    {
+      "language": "fi",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 232
+    },
+    {
+      "language": "fo",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 409
+    },
+    {
+      "language": "fr",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 295
+    },
+    {
+      "language": "is",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 435
+    },
+    {
+      "language": "it",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 366
+    },
+    {
+      "language": "nb",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 399
+    },
+    {
+      "language": "nl",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 522
+    },
+    {
+      "language": "nn",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 305
+    },
+    {
+      "language": "pl",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 528
+    },
+    {
+      "language": "pt-PT",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 401
+    },
+    {
+      "language": "ro",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 339
+    },
+    {
+      "language": "sv",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 625
+    },
+    {
+      "language": "uk",
+      "retained": 30,
+      "imported_candidates": 30,
+      "status": {
+        "candidate_requires_v2_audit": 30
+      },
+      "total_candidates": 246
+    }
+  ],
+  "retained": 630,
+  "imported": 600,
+  "exact_text_verified": true,
+  "prior_approval_not_inherited": true,
+  "model_audited": false,
+  "human_validation": false
+}

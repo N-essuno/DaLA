@@ -1,0 +1,212 @@
+{
+  "ca": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 957666,
+    "before_retained": 957657
+  },
+  "cs": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 12,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 809523,
+    "before_retained": 807331
+  },
+  "da": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 18,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 939460,
+    "before_retained": 939391
+  },
+  "de": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 949961,
+    "before_retained": 949961
+  },
+  "el": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 14,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 922452,
+    "before_retained": 921370
+  },
+  "en": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 18,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 528902,
+    "before_retained": 527482
+  },
+  "es": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 959657,
+    "before_retained": 959656
+  },
+  "et": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 954284,
+    "before_retained": 954202
+  },
+  "fi": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 959447,
+    "before_retained": 959432
+  },
+  "fr": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 22,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 640951,
+    "before_retained": 640601
+  },
+  "is": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 22,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 939539,
+    "before_retained": 939539
+  },
+  "it": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 8,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 830306,
+    "before_retained": 828899
+  },
+  "lt": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 917711,
+    "before_retained": 916882
+  },
+  "lv": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 958848,
+    "before_retained": 958846
+  },
+  "nb": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 960505,
+    "before_retained": 960501
+  },
+  "nl": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 54,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 380265,
+    "before_retained": 380234
+  },
+  "nn": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 959821,
+    "before_retained": 959819
+  },
+  "pl": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 943067,
+    "before_retained": 942510
+  },
+  "ro": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 40,
+    "stage": "starting",
+    "complete": false,
+    "retained": 634093,
+    "before_retained": 634093
+  },
+  "sv": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 6,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 846329,
+    "before_retained": 846054
+  },
+  "uk": {
+    "alive": true,
+    "errors": 0,
+    "identity_matches": true,
+    "workers": 22,
+    "stage": "fresh",
+    "complete": false,
+    "retained": 705163,
+    "before_retained": 704919
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "status": "all_intended_language_shards_complete",
+  "results": [
+    {
+      "shard": 0,
+      "language": "et",
+      "exit_code": 0,
+      "receipt": "la_output/v2/et-government-sharded-v28/shard-0/et.receipt.json"
+    },
+    {
+      "shard": 1,
+      "language": "et",
+      "exit_code": 0,
+      "receipt": "la_output/v2/et-government-sharded-v28/shard-1/et.receipt.json"
+    },
+    {
+      "shard": 2,
+      "language": "et",
+      "exit_code": 0,
+      "receipt": "la_output/v2/et-government-sharded-v28/shard-2/et.receipt.json"
+    },
+    {
+      "shard": 3,
+      "language": "et",
+      "exit_code": 0,
+      "receipt": "la_output/v2/et-government-sharded-v28/shard-3/et.receipt.json"
+    },
+    {
+      "shard": 4,
+      "language": "et",
+      "exit_code": 0,
+      "receipt": "la_output/v2/et-government-sharded-v28/shard-4/et.receipt.json"
+    },
+    {
+      "shard": 5,
+      "language": "et",
+      "exit_code": 0,
+      "receipt": "la_output/v2/et-government-sharded-v28/shard-5/et.receipt.json"
+    },
+    {
+      "shard": 6,
+      "language": "et",
+      "exit_code": 0,
+      "receipt": "la_output/v2/et-government-sharded-v28/shard-6/et.receipt.json"
+    },
+    {
+      "shard": 7,
+      "language": "et",
+      "exit_code": 0,
+      "receipt": "la_output/v2/et-government-sharded-v28/shard-7/et.receipt.json"
+    }
+  ],
+  "launcher_limitation": "Initial wrapper omitted explicit --languages, so the launcher also tried unavailable languages and reported failure. Those calls failed before generation. Intended language receipts above all succeeded. Wrapper now passes exactly the languages present in each inventory; regression-tested. Original failed receipts retained."
+}

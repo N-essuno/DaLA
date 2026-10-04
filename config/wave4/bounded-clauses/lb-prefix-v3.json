@@ -1,0 +1,1656 @@
+{
+  "language": "lb",
+  "source": "https://www.melusinapress.lu/projects/aspekte-der-luxemburgischen-syntax",
+  "source_pages": "41–44 tables9–13;53 table20; footnote20 n-rule",
+  "scope": "Diagnostic initial subject/finite-verb recognition with native POS-only opaque tail; not a complete dependency parse or production admission.",
+  "case_invariant_nouns": true,
+  "max_subject_tokens": 4,
+  "max_attributive_adjectives": 2,
+  "closed_forms": {
+    "deen": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "den": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "dësen": [
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "een": [
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "en": [
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "hien",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Masc"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "hien",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Masc"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "déi": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "dës": [
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "dat": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "dëst": [
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "eng": [
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "deem": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "dem": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "dësem": [
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "engem": [
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Masc",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Neut",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "deenen": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "där": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "der": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "du",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Sing",
+          "Person": "2",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dir",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Plur",
+          "Person": "2",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "dëser": [
+      {
+        "lemma": "dësen",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Dem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "enger": [
+      {
+        "lemma": "indefinite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Dat",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Ind"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "ech": [
+      {
+        "lemma": "ech",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Sing",
+          "Person": "1",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "mech": [
+      {
+        "lemma": "ech",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Sing",
+          "Person": "1",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "mir": [
+      {
+        "lemma": "ech",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Sing",
+          "Person": "1",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "mir",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Plur",
+          "Person": "1",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "mer": [
+      {
+        "lemma": "ech",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Sing",
+          "Person": "1",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "mir",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Plur",
+          "Person": "1",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "du": [
+      {
+        "lemma": "du",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Sing",
+          "Person": "2",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "de": [
+      {
+        "lemma": "du",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Sing",
+          "Person": "2",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "dech": [
+      {
+        "lemma": "du",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Sing",
+          "Person": "2",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "dir": [
+      {
+        "lemma": "du",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Sing",
+          "Person": "2",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dir",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Plur",
+          "Person": "2",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "hien": [
+      {
+        "lemma": "hien",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Masc"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "hien",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Masc"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "him": [
+      {
+        "lemma": "hien",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Masc"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "hatt",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Neut"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "em": [
+      {
+        "lemma": "hien",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Masc"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "hatt",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Neut"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "hatt": [
+      {
+        "lemma": "hatt",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Neut"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "hatt",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Neut"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "et": [
+      {
+        "lemma": "hatt",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Neut"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "hatt",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Neut"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "si": [
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Fem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Fem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Plur",
+          "Person": "3",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Plur",
+          "Person": "3",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "se": [
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Fem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Fem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Nom",
+          "Number": "Plur",
+          "Person": "3",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Plur",
+          "Person": "3",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "hir": [
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Fem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "er": [
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Sing",
+          "Person": "3",
+          "PronType": "Prs",
+          "Gender": "Fem"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "eis": [
+      {
+        "lemma": "mir",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Plur",
+          "Person": "1",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "mir",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Plur",
+          "Person": "1",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "ons": [
+      {
+        "lemma": "mir",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Plur",
+          "Person": "1",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "mir",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Plur",
+          "Person": "1",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "iech": [
+      {
+        "lemma": "dir",
+        "pos": "PRON",
+        "features": {
+          "Case": "Acc",
+          "Number": "Plur",
+          "Person": "2",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "dir",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Plur",
+          "Person": "2",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "hinnen": [
+      {
+        "lemma": "si",
+        "pos": "PRON",
+        "features": {
+          "Case": "Dat",
+          "Number": "Plur",
+          "Person": "3",
+          "PronType": "Prs"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "d'": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ],
+    "d’": [
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Nom",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Masc",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Neut",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Fem",
+          "Number": "Sing",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      },
+      {
+        "lemma": "definite_article",
+        "pos": "DET",
+        "features": {
+          "Case": "Acc",
+          "Gender": "Fem",
+          "Number": "Plur",
+          "PronType": "Art",
+          "Definite": "Def"
+        },
+        "evidence_kind": "lexicon_descriptive_paradigm",
+        "generation_eligible": true
+      }
+    ]
+  },
+  "adposition_cases": {
+    "mat": "Dat",
+    "bei": "Dat",
+    "vun": "Dat",
+    "aus": "Dat"
+  },
+  "adverbs": [
+    "net",
+    "haut",
+    "muer",
+    "gëschter",
+    "hei",
+    "do",
+    "ëmmer",
+    "dacks",
+    "gär"
+  ],
+  "native_pos_tags": {
+    "N": [
+      "NOUN"
+    ],
+    "V": [
+      "VERB",
+      "AUX"
+    ],
+    "AUX": [
+      "AUX",
+      "VERB"
+    ],
+    "MV": [
+      "AUX",
+      "VERB"
+    ],
+    "ADJ": [
+      "ADJ"
+    ],
+    "D": [
+      "DET"
+    ],
+    "P": [
+      "PRON",
+      "DET"
+    ],
+    "AV": [
+      "ADV"
+    ],
+    "APPR": [
+      "ADP"
+    ],
+    "APPRART": [
+      "ADP"
+    ],
+    "KO": [
+      "SCONJ",
+      "CCONJ"
+    ],
+    "PTK": [
+      "PART",
+      "ADV"
+    ]
+  },
+  "final_n_variants": {
+    "language": "lb",
+    "source": "https://www.melusinapress.lu/projects/aspekte-der-luxemburgischen-syntax",
+    "source_location": "page41 footnote20",
+    "pos": [
+      "DET",
+      "PRON",
+      "ADJ",
+      "VERB",
+      "AUX"
+    ],
+    "keep_before_initials": [
+      "a",
+      "e",
+      "i",
+      "o",
+      "u",
+      "y",
+      "ä",
+      "ë",
+      "é",
+      "ö",
+      "ü",
+      "h",
+      "n",
+      "d",
+      "t",
+      "z"
+    ],
+    "scope": "Inflectional/function-word final n/nn only; no noun stem changes. Diagnostic only; production replacement-side guard still required."
+  },
+  "copula_lemmas": [
+    "sinn"
+  ],
+  "nonalphabetic_closed_forms": [
+    "d'",
+    "d’"
+  ],
+  "clause_scope": "native_pos_prefix",
+  "require_nominal_determiner": true,
+  "excluded_subject_forms": [
+    "et"
+  ],
+  "postfinite_negators": [
+    "net"
+  ],
+  "recognize_simple_adposition_pronouns": true
+}

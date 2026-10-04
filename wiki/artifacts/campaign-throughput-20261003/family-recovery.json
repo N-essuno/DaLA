@@ -1,0 +1,180 @@
+{
+  "at": 1791015753.3241684,
+  "languages": {
+    "da": {
+      "retained": 670418,
+      "recovered": {},
+      "still_zero": []
+    },
+    "en": {
+      "retained": 288613,
+      "recovered": {
+        "grammar.article_onset": {
+          "before": 0,
+          "after": 270
+        },
+        "grammar.possessive_agreement": {
+          "before": 0,
+          "after": 11004
+        },
+        "grammar.word_deletion": {
+          "before": 0,
+          "after": 457
+        }
+      },
+      "still_zero": []
+    },
+    "nl": {
+      "retained": 271909,
+      "recovered": {
+        "grammar.preposition_case": {
+          "before": 0,
+          "after": 17
+        },
+        "grammar.pronoun_case": {
+          "before": 0,
+          "after": 344
+        }
+      },
+      "still_zero": []
+    },
+    "nb": {
+      "retained": 960045,
+      "recovered": {
+        "grammar.finite_verb_placement": {
+          "before": 0,
+          "after": 146
+        },
+        "spelling.word_boundary": {
+          "before": 0,
+          "after": 1453
+        }
+      },
+      "still_zero": []
+    },
+    "nn": {
+      "retained": 954262,
+      "recovered": {
+        "grammar.finite_verb_placement": {
+          "before": 0,
+          "after": 57
+        },
+        "spelling.word_boundary": {
+          "before": 0,
+          "after": 1791
+        }
+      },
+      "still_zero": []
+    },
+    "sv": {
+      "retained": 694051,
+      "recovered": {},
+      "still_zero": []
+    },
+    "is": {
+      "retained": 634231,
+      "recovered": {
+        "grammar.verb_governed_case": {
+          "before": 0,
+          "after": 5
+        }
+      },
+      "still_zero": []
+    },
+    "fo": {
+      "retained": 55518,
+      "recovered": {},
+      "still_zero": []
+    },
+    "pl": {
+      "retained": 774498,
+      "recovered": {},
+      "still_zero": []
+    },
+    "de": {
+      "retained": 924277,
+      "recovered": {
+        "grammar.finite_verb_placement": {
+          "before": 0,
+          "after": 34
+        }
+      },
+      "still_zero": []
+    },
+    "fr": {
+      "retained": 313237,
+      "recovered": {},
+      "still_zero": []
+    },
+    "es": {
+      "retained": 953719,
+      "recovered": {},
+      "still_zero": []
+    },
+    "it": {
+      "retained": 702589,
+      "recovered": {},
+      "still_zero": []
+    },
+    "cs": {
+      "retained": 490100,
+      "recovered": {
+        "spelling.duplicate_consonant": {
+          "before": 0,
+          "after": 33
+        }
+      },
+      "still_zero": []
+    },
+    "pt-PT": {
+      "retained": 953568,
+      "recovered": {},
+      "still_zero": []
+    },
+    "fi": {
+      "retained": 952758,
+      "recovered": {},
+      "still_zero": []
+    },
+    "et": {
+      "retained": 917746,
+      "recovered": {},
+      "still_zero": []
+    },
+    "ca": {
+      "retained": 864065,
+      "recovered": {},
+      "still_zero": []
+    },
+    "el": {
+      "retained": 654710,
+      "recovered": {},
+      "still_zero": []
+    },
+    "ro": {
+      "retained": 374596,
+      "recovered": {
+        "grammar.relative_object_marker": {
+          "before": 0,
+          "after": 493
+        }
+      },
+      "still_zero": []
+    },
+    "uk": {
+      "retained": 316135,
+      "recovered": {},
+      "still_zero": []
+    },
+    "lv": {
+      "retained": 932999,
+      "recovered": {},
+      "still_zero": []
+    },
+    "lt": {
+      "retained": 729822,
+      "recovered": {},
+      "still_zero": []
+    }
+  }
+}

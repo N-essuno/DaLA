@@ -1,0 +1,91 @@
+{
+  "language": "is",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    },
+    {
+      "family": "verb_governed_case",
+      "suffix": "v2_lexical_government",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Dat"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "hjálpa"
+      ]
+    }
+  ],
+  "sources": {
+    "nominal_subject_agreement": {
+      "language": "is",
+      "url": "https://universaldependencies.org/is/index.html",
+      "additional_urls": [
+        "https://universaldependencies.org/is/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    },
+    "lexical_government": {
+      "language": "is",
+      "url": "https://enska.arnastofnun.is/en/ord/19683",
+      "scope": "Explicit verb-specific case government; no adposition, separate subject mandatory, reject coordination and quantity phrases. Not generalized from another language."
+    }
+  }
+}

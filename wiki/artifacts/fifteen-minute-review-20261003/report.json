@@ -1,0 +1,841 @@
+{
+  "at": 1791027299.8022945,
+  "window_seconds": 926.1104967594147,
+  "languages": {
+    "da": {
+      "active": true,
+      "stage": "fresh",
+      "complete": false,
+      "volume_eta_hours": 4.3732995680305695,
+      "coverage_eta_before_hours": 1.2897885913772669,
+      "coverage_eta_after_hours": 1.2897885913772669,
+      "coverage_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.finite_verb_placement",
+          "observed": 634,
+          "nominal_floor": 1000,
+          "recent_gain": 73,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": 1.2897885913772669
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "6",
+          "missing": 7429,
+          "gain": 1134,
+          "eta_hours": 1.6853015090205985
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 432,
+          "gain": 75,
+          "eta_hours": 1.4817767948150635
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "6",
+          "missing": 510,
+          "gain": 30,
+          "eta_hours": 4.3732995680305695
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "6",
+          "missing": 388,
+          "gain": 119,
+          "eta_hours": 0.8387742127512906
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "6",
+          "missing": 571,
+          "gain": 84,
+          "eta_hours": 1.7487073202699266
+        }
+      ],
+      "new_waivers": 0,
+      "workers": 28
+    },
+    "en": {
+      "active": true,
+      "stage": "fallback",
+      "complete": false,
+      "volume_eta_hours": 3.3446147828753108,
+      "coverage_eta_before_hours": 4.3732995680305695,
+      "coverage_eta_after_hours": 4.3732995680305695,
+      "coverage_cells": [
+        {
+          "scope": "validation/representative",
+          "family": "grammar.word_deletion",
+          "observed": 83,
+          "nominal_floor": 100,
+          "recent_gain": 1,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": 4.3732995680305695
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "validation/representative",
+          "error_count": "1",
+          "missing": 11282,
+          "gain": 967,
+          "eta_hours": 3.001372694599482
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "2",
+          "missing": 722,
+          "gain": 927,
+          "eta_hours": 0.20036311238771948
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "1",
+          "missing": 10232,
+          "gain": 787,
+          "eta_hours": 3.3446147828753108
+        }
+      ],
+      "new_waivers": 0,
+      "workers": 26
+    },
+    "nl": {
+      "active": true,
+      "stage": "fresh",
+      "complete": false,
+      "volume_eta_hours": 63.27665101633158,
+      "coverage_eta_before_hours": 6.752889038870732,
+      "coverage_eta_after_hours": 0.6752889038870732,
+      "coverage_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.demonstrative_agreement",
+          "observed": 475,
+          "nominal_floor": 1000,
+          "recent_gain": 20,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": 6.752889038870732
+        },
+        {
+          "scope": "train/representative",
+          "family": "grammar.pronoun_case",
+          "observed": 874,
+          "nominal_floor": 1000,
+          "recent_gain": 48,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": 0.6752889038870732
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.article_number",
+          "observed": 89,
+          "nominal_floor": 100,
+          "recent_gain": 13,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": 0.21767554411011883
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "1",
+          "missing": 250001,
+          "gain": 6435,
+          "eta_hours": 9.994325748957543
+        },
+        {
+          "scope": "train/representative",
+          "error_count": "2",
+          "missing": 83727,
+          "gain": 5101,
+          "eta_hours": 4.222508307857693
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "1",
+          "missing": 15987,
+          "gain": 308,
+          "eta_hours": 13.352929754412665
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "2",
+          "missing": 5434,
+          "gain": 388,
+          "eta_hours": 3.6028668666886166
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "1",
+          "missing": 17124,
+          "gain": 100,
+          "eta_hours": 44.05198929585615
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "2",
+          "missing": 6461,
+          "gain": 129,
+          "eta_hours": 12.884582083468084
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "3",
+          "missing": 745,
+          "gain": 128,
+          "eta_hours": 1.4972923612972306
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "1",
+          "missing": 15362,
+          "gain": 132,
+          "eta_hours": 29.93878251518966
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "2",
+          "missing": 4804,
+          "gain": 147,
+          "eta_hours": 8.40709528804276
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "1",
+          "missing": 16726,
+          "gain": 68,
+          "eta_hours": 63.27665101633158
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "2",
+          "missing": 6029,
+          "gain": 69,
+          "eta_hours": 22.477939552989177
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "3",
+          "missing": 366,
+          "gain": 64,
+          "eta_hours": 1.4711651120396951
+        }
+      ],
+      "new_waivers": 1,
+      "workers": 120
+    },
+    "nb": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "nn": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": null,
+      "coverage_eta_after_hours": null,
+      "coverage_cells": [
+        {
+          "scope": "test/representative",
+          "family": "grammar.finite_verb_placement",
+          "observed": 24,
+          "nominal_floor": 100,
+          "recent_gain": 0,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.preposition_case",
+          "observed": 32,
+          "nominal_floor": 100,
+          "recent_gain": 0,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.preposition_case",
+          "observed": 27,
+          "nominal_floor": 100,
+          "recent_gain": 0,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": null
+        }
+      ],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "sv": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "is": {
+      "active": true,
+      "stage": "fresh",
+      "complete": false,
+      "volume_eta_hours": 1.525652708781906,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "6",
+          "missing": 6007,
+          "gain": 1349,
+          "eta_hours": 1.1455287361077762
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 429,
+          "gain": 116,
+          "eta_hours": 0.9513922488261228
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "6",
+          "missing": 479,
+          "gain": 84,
+          "eta_hours": 1.4669541268113744
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "6",
+          "missing": 427,
+          "gain": 72,
+          "eta_hours": 1.525652708781906
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "6",
+          "missing": 91,
+          "gain": 58,
+          "eta_hours": 0.4036209540474461
+        }
+      ],
+      "new_waivers": 0,
+      "workers": 34
+    },
+    "fo": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": null,
+      "coverage_eta_before_hours": null,
+      "coverage_eta_after_hours": null,
+      "coverage_cells": [
+        {
+          "scope": "test/challenge",
+          "family": "grammar.adjective_number",
+          "observed": 73,
+          "nominal_floor": 100,
+          "recent_gain": 0,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": null
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "1",
+          "missing": 23593,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "train/representative",
+          "error_count": "4",
+          "missing": 2147,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "train/representative",
+          "error_count": "5",
+          "missing": 7177,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "train/representative",
+          "error_count": "6",
+          "missing": 18913,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "1",
+          "missing": 12236,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "2",
+          "missing": 6118,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "3",
+          "missing": 3004,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "4",
+          "missing": 1643,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "5",
+          "missing": 941,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 1173,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "1",
+          "missing": 13161,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "2",
+          "missing": 6696,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "3",
+          "missing": 3279,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "4",
+          "missing": 1769,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "5",
+          "missing": 939,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "6",
+          "missing": 1199,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "1",
+          "missing": 14019,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "2",
+          "missing": 7062,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "3",
+          "missing": 3481,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "4",
+          "missing": 1889,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "5",
+          "missing": 1002,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "6",
+          "missing": 1153,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "1",
+          "missing": 13686,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "2",
+          "missing": 6913,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "3",
+          "missing": 3435,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "4",
+          "missing": 1847,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "5",
+          "missing": 1016,
+          "gain": 0,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "6",
+          "missing": 1171,
+          "gain": 0,
+          "eta_hours": null
+        }
+      ],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "pl": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "de": {
+      "active": true,
+      "stage": "fresh",
+      "complete": false,
+      "volume_eta_hours": 0.3475651095994257,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "6",
+          "missing": 42,
+          "gain": 1754,
+          "eta_hours": 0.006159990001250382
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 61,
+          "gain": 110,
+          "eta_hours": 0.14265843510687953
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "6",
+          "missing": 59,
+          "gain": 154,
+          "eta_hours": 0.09855793526119312
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "6",
+          "missing": 127,
+          "gain": 94,
+          "eta_hours": 0.3475651095994257
+        }
+      ],
+      "new_waivers": 0,
+      "workers": 24
+    },
+    "fr": {
+      "active": true,
+      "stage": "fresh",
+      "complete": false,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0.3537227591789431,
+      "coverage_eta_after_hours": 0.3537227591789431,
+      "coverage_cells": [
+        {
+          "scope": "test/representative",
+          "family": "spelling.duplicate_consonant",
+          "observed": 78,
+          "nominal_floor": 100,
+          "recent_gain": 16,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": 0.3537227591789431
+        }
+      ],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 40
+    },
+    "es": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "it": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "cs": {
+      "active": true,
+      "stage": "fresh",
+      "complete": false,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0.14700166615228805,
+      "coverage_eta_after_hours": 0.14700166615228805,
+      "coverage_cells": [
+        {
+          "scope": "test/challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "observed": 88,
+          "nominal_floor": 100,
+          "recent_gain": 21,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": 0.14700166615228805
+        }
+      ],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 12
+    },
+    "pt-PT": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "fi": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "et": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "ca": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "el": {
+      "active": true,
+      "stage": "fallback",
+      "complete": false,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0.7717587472995122,
+      "coverage_eta_after_hours": 0.7717587472995122,
+      "coverage_cells": [
+        {
+          "scope": "validation/representative",
+          "family": "spelling.duplicate_consonant",
+          "observed": 85,
+          "nominal_floor": 100,
+          "recent_gain": 5,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": 0.7717587472995122
+        }
+      ],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 14
+    },
+    "ro": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "uk": {
+      "active": true,
+      "stage": "fresh",
+      "complete": false,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 3.292837321811252,
+      "coverage_eta_after_hours": 3.292837321811252,
+      "coverage_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.verb_governed_case",
+          "observed": 552,
+          "nominal_floor": 1000,
+          "recent_gain": 35,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": 3.292837321811252
+        }
+      ],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 22
+    },
+    "lv": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": null,
+      "coverage_eta_after_hours": null,
+      "coverage_cells": [
+        {
+          "scope": "validation/representative",
+          "family": "grammar.verb_governed_case",
+          "observed": 92,
+          "nominal_floor": 100,
+          "recent_gain": 0,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.verb_governed_case",
+          "observed": 56,
+          "nominal_floor": 100,
+          "recent_gain": 0,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": null
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.verb_governed_case",
+          "observed": 53,
+          "nominal_floor": 100,
+          "recent_gain": 0,
+          "window_seconds": 926.1104967594147,
+          "eta_hours": null
+        }
+      ],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    },
+    "lt": {
+      "active": false,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_before_hours": 0,
+      "coverage_eta_after_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "new_waivers": 0,
+      "workers": 0
+    }
+  }
+}

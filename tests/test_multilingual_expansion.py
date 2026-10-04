@@ -119,7 +119,7 @@ class ExpansionContractTests(unittest.TestCase):
                 pos=['ADJ','NOUN'],lemmas=['stor','hus'],
                 morphs=['Number=Sing','Number=Sing'])
         rule=dict(feature='Number',pos=['ADJ'],context='nominal_agreement',relations=['amod'])
-        pair=dict(lemma='stor',before={'Number':'Sing'},after={'Number':'Plur'})
+        pair=dict(replacement='stora',lemma='stor',before={'Number':'Sing'},after={'Number':'Plur'})
         pack.analyses={('hus','NOUN'):[{'features':{'Number':n}} for n in ['Sing','Plur']]}
         self.assertFalse(pack.licensed_context(doc[0],rule,pair))
         pack.analyses={('hus','NOUN'):[{'features':{'Number':'Sing'}}]}

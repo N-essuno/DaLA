@@ -1,0 +1,23 @@
+{
+  "nl": {
+    "workers": 70,
+    "assigned": 70,
+    "identity_unchanged": true,
+    "affinity_cpus": 320,
+    "tracebacks": 0
+  },
+  "en": {
+    "workers": 26,
+    "assigned": 26,
+    "identity_unchanged": true,
+    "affinity_cpus": 320,
+    "tracebacks": 0
+  },
+  "ro": {
+    "workers": 46,
+    "assigned": 46,
+    "identity_unchanged": true,
+    "affinity_cpus": 320,
+    "tracebacks": 0
+  }
+}

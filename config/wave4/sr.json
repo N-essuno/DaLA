@@ -1,0 +1,575 @@
+{
+  "language": "sr",
+  "name": "Serbian",
+  "treebank": "Serbian-SET",
+  "dictionary": "sr",
+  "grammar": [
+    {
+      "family": "adjective_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "adjective_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      },
+      "feature_applicability": {
+        "Animacy": {
+          "Gender": [
+            "Fem",
+            "Neut"
+          ]
+        }
+      }
+    },
+    {
+      "family": "adjective_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      },
+      "feature_applicability": {
+        "Animacy": {
+          "Gender": [
+            "Fem",
+            "Neut"
+          ]
+        }
+      }
+    },
+    {
+      "family": "determiner_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "context": "finite_agreement",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "ja",
+        "ti",
+        "on",
+        "ona",
+        "ono",
+        "mi",
+        "vi",
+        "oni",
+        "one",
+        "ona"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "context": "finite_agreement",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "ja",
+        "ti",
+        "on",
+        "ona",
+        "ono",
+        "mi",
+        "vi",
+        "oni",
+        "one",
+        "ona"
+      ]
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "gen",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Gen"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controllers": [
+        "bez",
+        "od",
+        "do",
+        "iz"
+      ],
+      "marker_order": "before"
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "dat",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Dat"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controllers": [
+        "prema"
+      ],
+      "marker_order": "before"
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "native_nominal_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      },
+      "constraint_evidence": {
+        "language": "sr",
+        "url": "https://universaldependencies.org/sr/dep/nsubj.html",
+        "scope": "Explicit uncoordinated common noun establishes third person; preserve all other verb features. No implicit subject inference."
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "suffix": "native_nominal_number",
+      "context": "nominal_subject_number",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sing",
+        "Plur"
+      ],
+      "to_values": [
+        "Sing",
+        "Plur"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Person": [
+          "3"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      },
+      "constraint_evidence": {
+        "language": "sr",
+        "url": "https://universaldependencies.org/sr/dep/nsubj.html",
+        "scope": "Explicit uncoordinated common noun establishes third person; preserve all other verb features. No implicit subject inference."
+      }
+    }
+  ],
+  "spelling": [
+    {
+      "operation": "delete_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcčćdđfghjklmnprsštvzž"
+    },
+    {
+      "operation": "transpose_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcčćdđfghjklmnprsštvzž"
+    },
+    {
+      "operation": "substitute_character",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcčćdđfghjklmnprsštvzž",
+      "substitutions": {
+        "c": [
+          "ć",
+          "č"
+        ],
+        "č": [
+          "c",
+          "ć"
+        ],
+        "ć": [
+          "c",
+          "č"
+        ],
+        "d": [
+          "đ"
+        ],
+        "đ": [
+          "d"
+        ],
+        "s": [
+          "š"
+        ],
+        "š": [
+          "s"
+        ],
+        "z": [
+          "ž"
+        ],
+        "ž": [
+          "z"
+        ]
+      }
+    },
+    {
+      "operation": "duplicate_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcčćdđfghjklmnprsštvzž"
+    },
+    {
+      "operation": "delete_doubled_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcčćdđfghjklmnprsštvzž"
+    }
+  ],
+  "compiler_options": {
+    "preserve_all_features": true,
+    "ignore_gender_animacy_features": [],
+    "form_constraints": [
+      {
+        "lemma": "biti",
+        "pos": [
+          "AUX",
+          "VERB"
+        ],
+        "required_features": {
+          "VerbForm": [
+            "Fin"
+          ],
+          "Tense": [
+            "Pres"
+          ]
+        },
+        "groups": [
+          [
+            "sam",
+            "si",
+            "je",
+            "smo",
+            "ste",
+            "su"
+          ],
+          [
+            "nisam",
+            "nisi",
+            "nije",
+            "nismo",
+            "niste",
+            "nisu"
+          ],
+          [
+            "jesam",
+            "jesi",
+            "jest",
+            "jeste",
+            "jesmo",
+            "jesu"
+          ],
+          [
+            "budem",
+            "budeš",
+            "bude",
+            "budemo",
+            "budete",
+            "budu"
+          ]
+        ],
+        "language": "sr",
+        "source": "https://universaldependencies.org/treebanks/sr_set/index.html",
+        "reason": "Preserve negation and clitic/stressed/perfective subparadigms despite incomplete native training annotation."
+      },
+      {
+        "lemma": "hteti",
+        "pos": [
+          "AUX",
+          "VERB"
+        ],
+        "required_features": {
+          "VerbForm": [
+            "Fin"
+          ],
+          "Tense": [
+            "Pres"
+          ]
+        },
+        "groups": [
+          [
+            "ću",
+            "ćeš",
+            "će",
+            "ćemo",
+            "ćete"
+          ],
+          [
+            "neću",
+            "nećeš",
+            "neće",
+            "nećemo",
+            "nećete"
+          ],
+          [
+            "hoću",
+            "hoćeš",
+            "hoće",
+            "hoćemo",
+            "hoćete"
+          ]
+        ],
+        "language": "sr",
+        "source": "https://universaldependencies.org/treebanks/sr_set/index.html",
+        "reason": "Preserve lexical negation and full versus clitic forms; only native attested endpoints are compiled."
+      }
+    ]
+  },
+  "prompts": {
+    "acceptability": "Is this sentence grammatically correct and correctly spelled in Serbian? Reply only yes or no.",
+    "correction": "Correct grammatical and spelling errors in this Serbian sentence. Return correct input unchanged. Preserve language, meaning and style. Return only the sentence."
+  },
+  "release_policy": {
+    "status": "blocked_until_coverage_gate",
+    "production_target_pairs": 478930,
+    "require_audit_per_family": true
+  },
+  "source_risk_patterns": [
+    "\\.\\.\\.|…"
+  ],
+  "morphology_options": {
+    "source_nominal_pos": [
+      "ADJ",
+      "DET"
+    ],
+    "source_nominal_relations": [
+      "amod",
+      "det"
+    ]
+  },
+  "production_parser": {
+    "language": "sr",
+    "processors": {
+      "tokenize": "set",
+      "pos": "set_nocharlm",
+      "lemma": "set_nocharlm",
+      "depparse": "set_nocharlm"
+    }
+  },
+  "evidence": {
+    "grammar": "https://universaldependencies.org/sr/",
+    "spelling": "Synthetic language-alphabet constrained operations; not claimed as observed errors. Language-specific evidence and corpus validation remain admission requirements."
+  },
+  "wave": 4,
+  "prior_release_policy": "none_first_release_v2",
+  "admission_status": "unvalidated",
+  "limitations": [
+    "No linguistic validation yet. Rule definitions and inventory counts cannot establish coverage.",
+    "No test/development treebank data may be mined.",
+    "No cross-language parser/dictionary/rule fallback."
+  ],
+  "script_policy": {
+    "initial": "Latin",
+    "Cyrillic": "separate native-script resource and parser validation required; not silently normalized"
+  },
+  "resource_version": "latin-v1",
+  "dictionary_source": {
+    "language": "sr",
+    "script": "Latn",
+    "revision": "8cfea406b505e4d7df52d5a19bce525df98c54ab",
+    "repository": "wooorm/dictionaries",
+    "files": {
+      "index.aff": "https://raw.githubusercontent.com/wooorm/dictionaries/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/sr-Latn/index.aff",
+      "index.dic": "https://raw.githubusercontent.com/wooorm/dictionaries/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/sr-Latn/index.dic",
+      "license": "https://raw.githubusercontent.com/wooorm/dictionaries/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/sr-Latn/license",
+      "readme.md": "https://raw.githubusercontent.com/wooorm/dictionaries/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/sr-Latn/readme.md"
+    }
+  }
+}

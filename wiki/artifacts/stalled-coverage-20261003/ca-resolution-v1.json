@@ -1,0 +1,65 @@
+{
+  "language": "ca",
+  "waivers": [
+    {
+      "scope": "train/representative",
+      "family": "spelling.duplicate_consonant",
+      "status": "waived",
+      "observed_count": 36,
+      "nominal_floor": 1000,
+      "reason": "The complete active family is only contrasenya/contrasenyes -> contrassenya/contrassenyes. Forcing uniform floors would concentrate examples on one lexical item, rather than improve spelling breadth. Preserve the observed examples and keep other spelling families required.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stalled-coverage-20261003/ca-retrieval/report.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/ca/rules.json.gz"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "spelling.duplicate_consonant",
+      "status": "waived",
+      "observed_count": 0,
+      "nominal_floor": 100,
+      "reason": "The complete active family is only contrasenya/contrasenyes -> contrassenya/contrassenyes. Forcing uniform floors would concentrate examples on one lexical item, rather than improve spelling breadth. Preserve the observed examples and keep other spelling families required.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stalled-coverage-20261003/ca-retrieval/report.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/ca/rules.json.gz"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "spelling.duplicate_consonant",
+      "status": "waived",
+      "observed_count": 0,
+      "nominal_floor": 100,
+      "reason": "The complete active family is only contrasenya/contrasenyes -> contrassenya/contrassenyes. Forcing uniform floors would concentrate examples on one lexical item, rather than improve spelling breadth. Preserve the observed examples and keep other spelling families required.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stalled-coverage-20261003/ca-retrieval/report.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/ca/rules.json.gz"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "spelling.duplicate_consonant",
+      "status": "waived",
+      "observed_count": 5,
+      "nominal_floor": 100,
+      "reason": "The complete active family is only contrasenya/contrasenyes -> contrassenya/contrassenyes. Forcing uniform floors would concentrate examples on one lexical item, rather than improve spelling breadth. Preserve the observed examples and keep other spelling families required.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stalled-coverage-20261003/ca-retrieval/report.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/ca/rules.json.gz"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "spelling.duplicate_consonant",
+      "status": "waived",
+      "observed_count": 0,
+      "nominal_floor": 100,
+      "reason": "The complete active family is only contrasenya/contrasenyes -> contrassenya/contrassenyes. Forcing uniform floors would concentrate examples on one lexical item, rather than improve spelling breadth. Preserve the observed examples and keep other spelling families required.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stalled-coverage-20261003/ca-retrieval/report.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/ca/rules.json.gz"
+      ]
+    }
+  ]
+}

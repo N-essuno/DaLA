@@ -1,0 +1,199 @@
+{
+  "language": "lv",
+  "grammar": [
+    {
+      "id": "lv_adjective_gender_ud",
+      "family": "adjective_gender",
+      "active": true,
+      "mappings": 225
+    },
+    {
+      "id": "lv_adjective_number_ud",
+      "family": "adjective_number",
+      "active": true,
+      "mappings": 198
+    },
+    {
+      "id": "lv_adjective_case_ud",
+      "family": "adjective_case",
+      "active": true,
+      "mappings": 799
+    },
+    {
+      "id": "lv_determiner_gender_ud",
+      "family": "determiner_gender",
+      "active": true,
+      "mappings": 17
+    },
+    {
+      "id": "lv_determiner_number_ud",
+      "family": "determiner_number",
+      "active": true,
+      "mappings": 112
+    },
+    {
+      "id": "lv_determiner_case_ud",
+      "family": "determiner_case",
+      "active": true,
+      "mappings": 697
+    },
+    {
+      "id": "lv_verb_number_agreement_ud",
+      "family": "verb_number_agreement",
+      "active": true,
+      "mappings": 2671
+    },
+    {
+      "id": "lv_verb_person_agreement_ud",
+      "family": "verb_person_agreement",
+      "active": true,
+      "mappings": 5169
+    },
+    {
+      "id": "lv_preposition_case_gen_sing",
+      "family": "preposition_case",
+      "active": true,
+      "mappings": 806
+    },
+    {
+      "id": "lv_preposition_case_acc_sing",
+      "family": "preposition_case",
+      "active": true,
+      "mappings": 733
+    },
+    {
+      "id": "lv_preposition_case_dat_sing",
+      "family": "preposition_case",
+      "active": true,
+      "mappings": 248
+    },
+    {
+      "id": "lv_verb_governed_case_dative_overt_subject_v2",
+      "family": "verb_governed_case",
+      "active": true,
+      "mappings": 404
+    },
+    {
+      "id": "lv_verb_person_agreement_nominal_syncretic_number_v2",
+      "family": "verb_person_agreement",
+      "active": true,
+      "mappings": 2482
+    }
+  ],
+  "observed_spellings": 66,
+  "spelling_screening": {
+    "incorrect_is_accepted_word": 179,
+    "eligible": 66,
+    "not_local_spelling": 6,
+    "length_or_identity": 40,
+    "not_lowercase_single_word": 17,
+    "correct_not_recognized": 6,
+    "ambiguous_correction": 1,
+    "already_present": 1
+  },
+  "spelling_evidence_kinds": {
+    "ud_train_explicit_spelling_correction": 43,
+    "authored_language_advice_spelling_not_frequency": 23
+  },
+  "lexical": {
+    "language": "lv",
+    "revision": "0103e8ae2f0921378763c7d7875765a3ca3dc8df",
+    "url": "https://raw.githubusercontent.com/unimorph/lav/0103e8ae2f0921378763c7d7875765a3ca3dc8df/lav",
+    "sha256": "87e2fa40a690c1f6ea4f020065a4c30518eccc6e270daf91df33a730d6ae9e41",
+    "conversion_recipe": {
+      "language": "lv",
+      "tags": {
+        "V": {
+          "pos": "VERB"
+        },
+        "V.PTCP": {
+          "VerbForm": "Part"
+        },
+        "V.MSDR": {
+          "VerbForm": "Vnoun"
+        },
+        "NFIN": {
+          "VerbForm": "Inf"
+        },
+        "SG": {
+          "Number": "Sing"
+        },
+        "PL": {
+          "Number": "Plur"
+        },
+        "1": {
+          "Person": "1"
+        },
+        "2": {
+          "Person": "2"
+        },
+        "3": {
+          "Person": "3"
+        },
+        "IND": {
+          "Mood": "Ind"
+        },
+        "IMP": {
+          "Mood": "Imp"
+        },
+        "COND": {
+          "Mood": "Cnd"
+        },
+        "PRS": {
+          "Tense": "Pres"
+        },
+        "PST": {
+          "Tense": "Past"
+        },
+        "FUT": {
+          "Tense": "Fut"
+        },
+        "NEG": {
+          "Polarity": "Neg"
+        },
+        "ACT": {
+          "Voice": "Act"
+        },
+        "PASS": {
+          "Voice": "Pass"
+        }
+      },
+      "conditions": [
+        {
+          "all": [
+            "V"
+          ],
+          "none": [
+            "NFIN",
+            "V.PTCP",
+            "V.MSDR"
+          ],
+          "set": {
+            "VerbForm": "Fin"
+          }
+        },
+        {
+          "all": [
+            "IND"
+          ],
+          "set": {
+            "Evident": "Fh"
+          }
+        }
+      ],
+      "defaults": {
+        "VERB": {
+          "Voice": "Act",
+          "Polarity": "Pos"
+        }
+      },
+      "scope": "Only Latvian UD-training verb lemmas; unknown tags veto-only; separate lexical forms never borrowed across languages"
+    },
+    "counts": {
+      "generation_eligible": 6500,
+      "veto_only": 1634
+    },
+    "lemmas": 233
+  },
+  "rulebook_sha256": "5d42f0f5226ccbcdb6fd6dba11aa3afe23a2276633f4e795e3eb246dab971ef5"
+}

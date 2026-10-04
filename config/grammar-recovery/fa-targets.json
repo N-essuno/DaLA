@@ -1,0 +1,13 @@
+{
+  "language": "fa",
+  "additional_family_targets": {
+    "grammar.noun_number": 40000,
+    "grammar.verb_number_agreement": 40000,
+    "grammar.object_marking": 30000,
+    "grammar.perfect_participle": 60000,
+    "grammar.subordinate_mood": 10000,
+    "grammar.governed_infinitive": 2000
+  },
+  "note": "Additional family memberships, not accepted-pair targets. Stop pursuing unrelated families. Preserve existing pools. Source-limited outcomes require explicit evidence.",
+  "target_rationale": "Pure grammar supply, not grammar-bearing mixed pairs, must support the 2/3 spelling-membership cap. More supply is targeted only inside already licensed families; retain source-exhaustion limits."
+}

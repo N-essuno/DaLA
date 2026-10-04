@@ -12,10 +12,20 @@ def compile_inflections(language, morphology, definitions, options=None):
     if options.get('preserve_all_features'):
         relevant |= {k for entry in morphology for k in entry['features']}
     for definition in definitions:
+        if definition.get('context') in {'nominal_subject_number','nominal_subject_person'}:
+            policy=definition.get('subject_policy',{})
+            if not all(k in policy for k in ['pos','reject_dependents','reject_clause_dependents','allow_nominal_case']):
+                raise ValueError('Nominal subject agreement requires an explicit subject policy')
         rule = dict(definition, id=language+'_'+definition['family']+'_'+definition.get('suffix','ud'),
                     operator='dictionary_inflection', sources=['morphology','ud_syntax'], evidence_kind='grammar_constraint_with_attested_forms',
                     audit_status='pending', mappings=defaultdict(set), pairs=defaultdict(list))
         feature = rule['feature']
+        if rule.get('syncretism_scope_features'):
+            scope=set(rule['syncretism_scope_features'])
+            if (rule.get('context') not in {'licensed_adjective_agreement','licensed_nominal_agreement'}
+                    or 'Case' not in scope or not scope <= {'Case','Gender','Number'}
+                    or (feature in scope and feature!='Case') or rule.get('required_features',{}).get('Case')!=['Nom']):
+                raise ValueError('Contextual syncretism requires independently licensed nominative modifier')
         for (lemma,pos), analyses in groups.items():
             if pos not in rule['pos'] or rule.get('lemmas') and lemma not in rule['lemmas']: continue
             original_forms = defaultdict(set)
@@ -55,18 +65,26 @@ def compile_inflections(language, morphology, definitions, options=None):
                 for b in buckets[signature(a)]:
                     if not b.get('generation_eligible', True) or not compatible_endpoints(a, b): continue
                     after = {k:v for k,v in b['features'].items() if k in relevant}
+                    if any(after.get(k) not in values for k,values in rule.get('to_required_features',{}).items()):continue
                     other = after.get(feature)
                     if not other or (',' in other and not rule.get('set_valued_feature')) or set(other.split(',')) & set(value.split(',')) or not set(other.split(',')) <= set(rule.get('to_values', other.split(','))): continue
                     # Reject syncretism: replacement has an attested valid original-feature analysis.
                     # An underspecified analysis may also license the original
                     # value; absence of a feature is not negative evidence.
                     unknown_forms=original_forms[None]
-                    if rule['context']=='finite_agreement':
+                    if rule['context']=='finite_agreement' or (rule['context']=='subordinate_mood' and before.get('VerbForm')=='Fin'):
                         # An infinitive with no person/number is not a licensed
                         # finite form merely because those features are absent.
                         unknown_forms={w for c in analyses if feature not in c['features']
                             and c['features'].get('VerbForm') in {None,'Fin'} for w in c['forms']}
                     valid_original = set().union(*(original_forms[v] for v in value.split(','))) | unknown_forms
+                    if rule.get('syncretism_scope_features'):
+                        # Only a context with independently established features
+                        # may opt in. Missing features remain a veto.
+                        scope=rule['syncretism_scope_features']
+                        compatible=[c for c in analyses if all(k not in c['features'] or bool(set(c['features'][k].split(',')) & set(a['features'].get(k,'').split(','))) for k in scope)]
+                        valid_original={w for c in compatible if feature not in c['features'] or set(c['features'][feature].split(',')) & set(value.split(',')) for w in c['forms']}
+
                     def minimum_attestation(entry, form):
                         lexical = options.get('allow_lexical_evidence') and entry.get('evidence_kind') in options.get('lexical_evidence_kinds', ['unimorph_descriptive_paradigm'])
                         default = 3 if options.get('allow_unattested') or entry.get('normative') or lexical else 0
@@ -76,6 +94,18 @@ def compile_inflections(language, morphology, definitions, options=None):
                         for replacement in b['forms']:
                             if minimum_attestation(b, replacement) < 3: continue
                             if replacement in valid_original or replacement == source: continue
+                            # Native inventories can distinguish lexical subparadigms
+                            # that the upstream annotations collapse (e.g. negated,
+                            # clitic and stressed auxiliaries). Never infer such
+                            # distinctions from a spelling prefix in general code.
+                            if rule.get('alphabetic_replacements_only') and not replacement.isalpha():
+                                continue
+                            constraints = [c for c in options.get('form_constraints', [])
+                                if c['lemma'] == lemma and pos in c['pos']
+                                and all(before.get(k) in values for k, values in c.get('required_features', {}).items())]
+                            if any(not any(source in group and replacement in group
+                                           for group in c['groups']) for c in constraints):
+                                continue
                             rule['mappings'][source].add(replacement)
                             pair=dict(replacement=replacement,lemma=lemma,before=before,after=after)
                             if pair not in rule['pairs'][source]: rule['pairs'][source].append(pair)

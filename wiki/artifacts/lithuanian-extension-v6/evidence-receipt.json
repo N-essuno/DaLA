@@ -1,0 +1,25 @@
+{
+  "observed_source_pdf": {
+    "path": "la_output/resources/lithuanian-extension-v4/diaspora-thesis.pdf",
+    "sha256": "92ebb0c92e150b6083fa9af2de27a28573e6fdeafbcacdccdb1f63bae3258742",
+    "page": 44,
+    "respondents": "R1/R2 electronic letters2005–2007 and2013–2019; historical handwritten respondents excluded"
+  },
+  "spelling": {
+    "prior_observed": 10,
+    "new_observed": 21,
+    "total_observed": 31,
+    "productive_mechanisms": 6
+  },
+  "source_order": [
+    "Europarl_lt",
+    "Wikipedia_lt"
+  ],
+  "document_policy": "all9,766Europarl chapters grouped by403original sittingdates; canonical dataset+date IDs andsplit_for unchanged",
+  "automatic_tests": {
+    "command": "/tmp/dala-six-venv/bin/python -m pytest -q tests/test_lithuanian_extension.py",
+    "passed": 11
+  },
+  "human_validation": false,
+  "model_audit": false
+}

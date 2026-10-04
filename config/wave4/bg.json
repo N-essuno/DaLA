@@ -1,0 +1,1634 @@
+{
+  "language": "bg",
+  "name": "Bulgarian",
+  "treebank": "Bulgarian-BTB",
+  "dictionary": "bg",
+  "grammar": [
+    {
+      "family": "adjective_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      },
+      "feature_applicability": {
+        "Gender": {
+          "Number": [
+            "Plur"
+          ]
+        }
+      }
+    },
+    {
+      "family": "adjective_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      },
+      "feature_applicability": {
+        "Gender": {
+          "Number": [
+            "Plur"
+          ]
+        }
+      }
+    },
+    {
+      "family": "determiner_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "context": "finite_agreement",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "аз",
+        "ти",
+        "той",
+        "тя",
+        "то",
+        "ние",
+        "вие",
+        "те"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "context": "finite_agreement",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "аз",
+        "ти",
+        "той",
+        "тя",
+        "то",
+        "ние",
+        "вие",
+        "те"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "native_nominal_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ],
+        "require_preverbal": true,
+        "position_rationale": "Conservative source-parser guard: postverbal caseless objects have been mislabeled nsubj in native live diagnostics. Keep overt preverbal common-noun subjects only."
+      },
+      "constraint_evidence": {
+        "language": "bg",
+        "url": "https://universaldependencies.org/bg/dep/nsubj.html",
+        "scope": "Explicit uncoordinated common noun establishes third person; preserve all other verb features. No implicit subject inference."
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "suffix": "native_nominal_number",
+      "context": "nominal_subject_number",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sing",
+        "Plur"
+      ],
+      "to_values": [
+        "Sing",
+        "Plur"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Person": [
+          "3"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ],
+        "require_preverbal": true,
+        "position_rationale": "Conservative source-parser guard: postverbal caseless objects have been mislabeled nsubj in native live diagnostics. Keep overt preverbal common-noun subjects only."
+      },
+      "constraint_evidence": {
+        "language": "bg",
+        "url": "https://universaldependencies.org/bg/dep/nsubj.html",
+        "scope": "Explicit uncoordinated common noun establishes third person; preserve all other verb features. No implicit subject inference."
+      }
+    },
+    {
+      "family": "relative_pronoun_agreement",
+      "suffix": "gender",
+      "context": "relative_antecedent_agreement",
+      "feature": "Gender",
+      "pos": [
+        "PRON"
+      ],
+      "lemmas": [
+        "който"
+      ],
+      "relative_forms": [
+        "който",
+        "която",
+        "което",
+        "които"
+      ],
+      "required_features": {
+        "PronType": [
+          "Rel"
+        ],
+        "Case": [
+          "Nom"
+        ]
+      },
+      "feature_applicability": {
+        "Gender": {
+          "Number": [
+            "Plur"
+          ]
+        }
+      },
+      "constraint_evidence": {
+        "language": "bg",
+        "url": "https://refugee-integration.bg/wp-content/uploads/2023/04/A2-English.pdf",
+        "scope": "Relative pronoun agreement in number/gender with explicit nominal antecedent; only subject relatives."
+      }
+    },
+    {
+      "family": "relative_pronoun_agreement",
+      "suffix": "number",
+      "context": "relative_antecedent_agreement",
+      "feature": "Number",
+      "pos": [
+        "PRON"
+      ],
+      "lemmas": [
+        "който"
+      ],
+      "relative_forms": [
+        "който",
+        "която",
+        "което",
+        "които"
+      ],
+      "required_features": {
+        "PronType": [
+          "Rel"
+        ],
+        "Case": [
+          "Nom"
+        ]
+      },
+      "feature_applicability": {
+        "Gender": {
+          "Number": [
+            "Plur"
+          ]
+        }
+      },
+      "constraint_evidence": {
+        "language": "bg",
+        "url": "https://refugee-integration.bg/wp-content/uploads/2023/04/A2-English.pdf",
+        "scope": "Relative pronoun agreement in number/gender with explicit nominal antecedent; only subject relatives."
+      }
+    }
+  ],
+  "spelling": [
+    {
+      "operation": "delete_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "бвгджзйклмнпрстфхцчшщ"
+    },
+    {
+      "operation": "transpose_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "бвгджзйклмнпрстфхцчшщ"
+    },
+    {
+      "operation": "substitute_character",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "бвгджзйклмнпрстфхцчшщ",
+      "substitutions": {
+        "а": [
+          "ъ"
+        ],
+        "ъ": [
+          "а"
+        ],
+        "е": [
+          "и"
+        ],
+        "и": [
+          "е"
+        ]
+      }
+    },
+    {
+      "operation": "duplicate_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "бвгджзйклмнпрстфхцчшщ"
+    },
+    {
+      "operation": "delete_doubled_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "бвгджзйклмнпрстфхцчшщ"
+    }
+  ],
+  "compiler_options": {
+    "preserve_all_features": true,
+    "ignore_gender_animacy_features": [],
+    "form_constraints": [
+      {
+        "language": "bg",
+        "lemma": "този",
+        "pos": [
+          "DET"
+        ],
+        "groups": [
+          [
+            "този",
+            "тоя",
+            "тази",
+            "тая",
+            "това",
+            "туй",
+            "тези",
+            "тия"
+          ],
+          [
+            "онзи",
+            "оня",
+            "онази",
+            "оная",
+            "онова",
+            "онези",
+            "ония"
+          ]
+        ],
+        "source": "https://universaldependencies.org/bg/pos/DET.html",
+        "rationale": "Native BTB lemma този collapses proximal/distal demonstrative paradigms. Preserve lexical deixis while corrupting agreement; exclude mixed-script or unlisted forms."
+      }
+    ]
+  },
+  "prompts": {
+    "acceptability": "Is this sentence grammatically correct and correctly spelled in Bulgarian? Reply only yes or no.",
+    "correction": "Correct grammatical and spelling errors in this Bulgarian sentence. Return correct input unchanged. Preserve language, meaning and style. Return only the sentence."
+  },
+  "release_policy": {
+    "status": "blocked_until_coverage_gate",
+    "production_target_pairs": 478930,
+    "require_audit_per_family": true
+  },
+  "source_risk_patterns": [
+    "\\.\\.\\.|…",
+    "\\(\\s*\\)"
+  ],
+  "morphology_options": {
+    "source_nominal_pos": [
+      "ADJ",
+      "DET"
+    ],
+    "source_nominal_relations": [
+      "amod",
+      "det"
+    ]
+  },
+  "production_parser": {
+    "language": "bg",
+    "processors": {
+      "tokenize": "btb",
+      "pos": "btb_nocharlm",
+      "lemma": "btb_nocharlm",
+      "depparse": "btb_nocharlm"
+    }
+  },
+  "evidence": {
+    "grammar": "https://universaldependencies.org/bg/",
+    "spelling": "Synthetic language-alphabet constrained operations; not claimed as observed errors. Language-specific evidence and corpus validation remain admission requirements."
+  },
+  "wave": 4,
+  "prior_release_policy": "none_first_release_v2",
+  "admission_status": "unvalidated",
+  "limitations": [
+    "No linguistic validation yet. Rule definitions and inventory counts cannot establish coverage.",
+    "No test/development treebank data may be mined.",
+    "No cross-language parser/dictionary/rule fallback."
+  ],
+  "treebank_readme": "README.txt",
+  "contextual_sources": {
+    "bg_subject_article": {
+      "language": "bg",
+      "url": "https://ibl.bas.bg/pishi_pravilno/otnovo-za-palniya-i-kratkiya-tchlen/",
+      "lexical_receipt": {
+        "language": "bg",
+        "surface_normalization": "unicode_lower",
+        "recipe": {
+          "language": "bg",
+          "resource": "bul",
+          "files": [
+            "bul"
+          ],
+          "tags": {
+            "N": {
+              "pos": "NOUN"
+            },
+            "ADJ": {
+              "pos": "ADJ"
+            },
+            "V": {
+              "pos": "VERB"
+            },
+            "V.PTCP": {
+              "pos": "VERB",
+              "VerbForm": "Part"
+            },
+            "V.CVB": {
+              "pos": "VERB",
+              "VerbForm": "Conv"
+            },
+            "V.MSDR": {
+              "pos": "VERB",
+              "VerbForm": "Vnoun"
+            },
+            "SG": {
+              "Number": "Sing"
+            },
+            "PL": {
+              "Number": "Plur"
+            },
+            "MASC": {
+              "Gender": "Masc"
+            },
+            "FEM": {
+              "Gender": "Fem"
+            },
+            "NEUT": {
+              "Gender": "Neut"
+            },
+            "1": {
+              "Person": "1"
+            },
+            "2": {
+              "Person": "2"
+            },
+            "3": {
+              "Person": "3"
+            },
+            "IND": {
+              "Mood": "Ind"
+            },
+            "IMP": {
+              "Mood": "Imp"
+            },
+            "PRS": {
+              "Tense": "Pres"
+            },
+            "PST": {
+              "Tense": "Past"
+            },
+            "DEF": {
+              "Definite": "Def"
+            },
+            "INDF": {
+              "Definite": "Ind"
+            },
+            "CMPR": {
+              "Degree": "Cmp"
+            },
+            "SPRL": {
+              "Degree": "Sup"
+            },
+            "NOM": {
+              "Case": "Nom"
+            },
+            "ACC": {
+              "Case": "Acc"
+            },
+            "VOC": {
+              "Case": "Voc"
+            },
+            "ACT": {
+              "Voice": "Act"
+            },
+            "PASS": {
+              "Voice": "Pass"
+            }
+          },
+          "conditions": [
+            {
+              "all": [
+                "V"
+              ],
+              "none": [
+                "NFIN",
+                "V.PTCP",
+                "V.CVB",
+                "V.MSDR"
+              ],
+              "set": {
+                "VerbForm": "Fin"
+              }
+            }
+          ],
+          "defaults": {
+            "ADJ": {
+              "Degree": "Pos"
+            }
+          },
+          "scope": "Native UD training lemmas only; unknown tags remain ambiguity vetoes; normative dictionary screening mandatory",
+          "references": [
+            "https://github.com/unimorph/bul",
+            "https://universaldependencies.org/bg/index.html",
+            "https://unimorph.github.io/doc/unimorph-schema.pdf"
+          ]
+        },
+        "upstream": {
+          "language": "bg",
+          "resource": "bul",
+          "revision": "b60b78dbf1d65867419a260e91ca213dc355c2f3",
+          "files": [
+            {
+              "file": "bul",
+              "path": "/work/mimir/DaLA/la_output/resources/wave4/unimorph/bg/bul",
+              "sha256": "bccdd8b4e279e1aa75c8c4667711270289fe15cf6b3c7ecde244a04eca126727",
+              "url": "https://raw.githubusercontent.com/unimorph/bul/b60b78dbf1d65867419a260e91ca213dc355c2f3/bul"
+            },
+            {
+              "file": "README.md",
+              "path": "/work/mimir/DaLA/la_output/resources/wave4/unimorph/bg/README.md",
+              "sha256": "a24d66646134b973d39acfe579bb9ddd21dc55f9f2041f8240057e3337885607",
+              "url": "https://raw.githubusercontent.com/unimorph/bul/b60b78dbf1d65867419a260e91ca213dc355c2f3/README.md"
+            }
+          ]
+        },
+        "counts": {
+          "blank_or_nonrecord_lines": 1,
+          "rows": 55730,
+          "outside_training_lemma_inventory": 34520,
+          "generation_eligible": 14270,
+          "not_single_alphabetic_word": 4660,
+          "veto_only_unknown_tags": 2280
+        },
+        "unmapped_tags": {
+          "NFH": 912,
+          "PROG": 1368
+        },
+        "distinct_lemmas": 1029,
+        "sha256": "39c275beaaa900044bdc1fba0c3cbee3fc9a4157d620c533523511d48177cdb7",
+        "status": "descriptive lexical evidence; not normative or human validated"
+      },
+      "scope": "Written standard full article on unambiguous common-noun subject. Exclude names, aliases, titles, coordination and nominal modifiers. Only descriptive same-lemma definite singular NOM/ACC pairs recognized by native dictionary."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "bg_definite_article_form_subject",
+      "language": "bg",
+      "family": "definite_article_form",
+      "operator": "contextual_mapping",
+      "context": "definite_subject_article",
+      "pos": [
+        "NOUN"
+      ],
+      "required_features": {
+        "Number": "Sing",
+        "Gender": "Masc",
+        "Definite": "Def"
+      },
+      "mappings": {
+        "абитуриентът": [
+          "абитуриента"
+        ],
+        "абонатът": [
+          "абоната"
+        ],
+        "аванпостът": [
+          "аванпоста"
+        ],
+        "авансът": [
+          "аванса"
+        ],
+        "австриецът": [
+          "австриеца"
+        ],
+        "автобусът": [
+          "автобуса"
+        ],
+        "автоматът": [
+          "автомата"
+        ],
+        "автомобилът": [
+          "автомобила"
+        ],
+        "авторът": [
+          "автора"
+        ],
+        "авторитетът": [
+          "авторитета"
+        ],
+        "агентът": [
+          "агента"
+        ],
+        "адът": [
+          "ада"
+        ],
+        "адвокатът": [
+          "адвоката"
+        ],
+        "адмиралът": [
+          "адмирала"
+        ],
+        "адресът": [
+          "адреса"
+        ],
+        "акордеонът": [
+          "акордеона"
+        ],
+        "активистът": [
+          "активиста"
+        ],
+        "актьорът": [
+          "актьора"
+        ],
+        "акцентът": [
+          "акцента"
+        ],
+        "албанецът": [
+          "албанеца"
+        ],
+        "алкохолът": [
+          "алкохола"
+        ],
+        "анализът": [
+          "анализа"
+        ],
+        "аналогът": [
+          "аналога"
+        ],
+        "ангелът": [
+          "ангела"
+        ],
+        "ансамбълът": [
+          "ансамбъла"
+        ],
+        "апаратът": [
+          "апарата"
+        ],
+        "апартаментът": [
+          "апартамента"
+        ],
+        "арбитърът": [
+          "арбитъра"
+        ],
+        "аргументът": [
+          "аргумента"
+        ],
+        "арестът": [
+          "ареста"
+        ],
+        "арменецът": [
+          "арменеца"
+        ],
+        "арсеналът": [
+          "арсенала"
+        ],
+        "аскерът": [
+          "аскера"
+        ],
+        "астероидът": [
+          "астероида"
+        ],
+        "афоризмът": [
+          "афоризма"
+        ],
+        "балканът": [
+          "балкана"
+        ],
+        "банкрутът": [
+          "банкрута"
+        ],
+        "беглецът": [
+          "беглеца"
+        ],
+        "бензинът": [
+          "бензина"
+        ],
+        "бикът": [
+          "бика"
+        ],
+        "билетът": [
+          "билета"
+        ],
+        "богът": [
+          "бога"
+        ],
+        "боецът": [
+          "боеца"
+        ],
+        "боят": [
+          "боя"
+        ],
+        "ботушът": [
+          "ботуша"
+        ],
+        "бръмбарът": [
+          "бръмбара"
+        ],
+        "бъбрекът": [
+          "бъбрека"
+        ],
+        "векът": [
+          "века"
+        ],
+        "велосипедът": [
+          "велосипеда"
+        ],
+        "вертолетът": [
+          "вертолета"
+        ],
+        "вестникът": [
+          "вестника"
+        ],
+        "взводът": [
+          "взвода"
+        ],
+        "вицът": [
+          "вица"
+        ],
+        "влакът": [
+          "влака"
+        ],
+        "вождът": [
+          "вожда"
+        ],
+        "восъкът": [
+          "восъка"
+        ],
+        "врабецът": [
+          "врабеца"
+        ],
+        "врагът": [
+          "врага"
+        ],
+        "върхът": [
+          "върха"
+        ],
+        "възелът": [
+          "възела"
+        ],
+        "вълкът": [
+          "вълка"
+        ],
+        "въпросът": [
+          "въпроса"
+        ],
+        "вятърът": [
+          "вятъра"
+        ],
+        "генералът": [
+          "генерала"
+        ],
+        "геният": [
+          "гения"
+        ],
+        "германецът": [
+          "германеца"
+        ],
+        "героят": [
+          "героя"
+        ],
+        "гласът": [
+          "гласа"
+        ],
+        "господинът": [
+          "господина"
+        ],
+        "гърмът": [
+          "гърма"
+        ],
+        "гуляят": [
+          "гуляя"
+        ],
+        "дарът": [
+          "дара"
+        ],
+        "дворецът": [
+          "двореца"
+        ],
+        "двубоят": [
+          "двубоя"
+        ],
+        "денят": [
+          "деня"
+        ],
+        "докторът": [
+          "доктора"
+        ],
+        "документът": [
+          "документа"
+        ],
+        "долът": [
+          "дола"
+        ],
+        "домът": [
+          "дома"
+        ],
+        "другарят": [
+          "другаря"
+        ],
+        "дъждът": [
+          "дъжда"
+        ],
+        "дъхът": [
+          "дъха"
+        ],
+        "европеецът": [
+          "европееца"
+        ],
+        "езикът": [
+          "езика"
+        ],
+        "животът": [
+          "живота"
+        ],
+        "заекът": [
+          "заека"
+        ],
+        "законът": [
+          "закона"
+        ],
+        "заливът": [
+          "залива"
+        ],
+        "замахът": [
+          "замаха"
+        ],
+        "замъкът": [
+          "замъка"
+        ],
+        "звънецът": [
+          "звънеца"
+        ],
+        "зетят": [
+          "зетя"
+        ],
+        "злодеят": [
+          "злодея"
+        ],
+        "зъбът": [
+          "зъба"
+        ],
+        "зъболекарят": [
+          "зъболекаря"
+        ],
+        "изобретателят": [
+          "изобретателя"
+        ],
+        "интелектът": [
+          "интелекта"
+        ],
+        "инфарктът": [
+          "инфаркта"
+        ],
+        "италианецът": [
+          "италианеца"
+        ],
+        "календарът": [
+          "календара"
+        ],
+        "камъкът": [
+          "камъка"
+        ],
+        "капакът": [
+          "капака"
+        ],
+        "картофът": [
+          "картофа"
+        ],
+        "касапинът": [
+          "касапина"
+        ],
+        "кеят": [
+          "кея"
+        ],
+        "километърът": [
+          "километъра"
+        ],
+        "кладенецът": [
+          "кладенеца"
+        ],
+        "князът": [
+          "княза"
+        ],
+        "ковчегът": [
+          "ковчега"
+        ],
+        "коминът": [
+          "комина"
+        ],
+        "компютърът": [
+          "компютъра"
+        ],
+        "корабът": [
+          "кораба"
+        ],
+        "коремът": [
+          "корема"
+        ],
+        "косъмът": [
+          "косъма"
+        ],
+        "кошът": [
+          "коша"
+        ],
+        "кошмарът": [
+          "кошмара"
+        ],
+        "краят": [
+          "края"
+        ],
+        "кракът": [
+          "крака"
+        ],
+        "кралят": [
+          "краля"
+        ],
+        "левът": [
+          "лева"
+        ],
+        "ледът": [
+          "леда"
+        ],
+        "лекарят": [
+          "лекаря"
+        ],
+        "лекторът": [
+          "лектора"
+        ],
+        "литърът": [
+          "литъра"
+        ],
+        "магазинът": [
+          "магазина"
+        ],
+        "мачът": [
+          "мача"
+        ],
+        "месецът": [
+          "месеца"
+        ],
+        "милиметърът": [
+          "милиметъра"
+        ],
+        "мозъкът": [
+          "мозъка"
+        ],
+        "моливът": [
+          "молива"
+        ],
+        "момъкът": [
+          "момъка"
+        ],
+        "монархът": [
+          "монарха"
+        ],
+        "монахът": [
+          "монаха"
+        ],
+        "мостът": [
+          "моста"
+        ],
+        "мускулът": [
+          "мускула"
+        ],
+        "мустакът": [
+          "мустака"
+        ],
+        "мъжът": [
+          "мъжа"
+        ],
+        "накитът": [
+          "накита"
+        ],
+        "налогът": [
+          "налога"
+        ],
+        "немецът": [
+          "немеца"
+        ],
+        "неуспехът": [
+          "неуспеха"
+        ],
+        "ножът": [
+          "ножа"
+        ],
+        "нокътят": [
+          "нокътя"
+        ],
+        "номерът": [
+          "номера"
+        ],
+        "носът": [
+          "носа"
+        ],
+        "облакът": [
+          "облака"
+        ],
+        "овчарят": [
+          "овчаря"
+        ],
+        "огънят": [
+          "огъня"
+        ],
+        "опитът": [
+          "опита"
+        ],
+        "орелът": [
+          "орела"
+        ],
+        "островът": [
+          "острова"
+        ],
+        "отецът": [
+          "отеца"
+        ],
+        "палецът": [
+          "палеца"
+        ],
+        "парадоксът": [
+          "парадокса"
+        ],
+        "патриархът": [
+          "патриарха"
+        ],
+        "паякът": [
+          "паяка"
+        ],
+        "пейзажът": [
+          "пейзажа"
+        ],
+        "пепелникът": [
+          "пепелника"
+        ],
+        "периодът": [
+          "периода"
+        ],
+        "песът": [
+          "песа"
+        ],
+        "печатът": [
+          "печата"
+        ],
+        "писателят": [
+          "писателя"
+        ],
+        "плажът": [
+          "плажа"
+        ],
+        "плодът": [
+          "плода"
+        ],
+        "пожарът": [
+          "пожара"
+        ],
+        "покривът": [
+          "покрива"
+        ],
+        "полковникът": [
+          "полковника"
+        ],
+        "преводачът": [
+          "преводача"
+        ],
+        "превозът": [
+          "превоза"
+        ],
+        "преподавателят": [
+          "преподавателя"
+        ],
+        "приятелят": [
+          "приятеля"
+        ],
+        "продавачът": [
+          "продавача"
+        ],
+        "прозорецът": [
+          "прозореца"
+        ],
+        "просторът": [
+          "простора"
+        ],
+        "протестът": [
+          "протеста"
+        ],
+        "противникът": [
+          "противника"
+        ],
+        "пръстът": [
+          "пръста"
+        ],
+        "пясъкът": [
+          "пясъка"
+        ],
+        "разстрелът": [
+          "разстрела"
+        ],
+        "речникът": [
+          "речника"
+        ],
+        "рушветът": [
+          "рушвета"
+        ],
+        "ръбът": [
+          "ръба"
+        ],
+        "самолетът": [
+          "самолета"
+        ],
+        "сандалът": [
+          "сандала"
+        ],
+        "свещеникът": [
+          "свещеника"
+        ],
+        "символът": [
+          "символа"
+        ],
+        "сиромахът": [
+          "сиромаха"
+        ],
+        "следобедът": [
+          "следобеда"
+        ],
+        "сокът": [
+          "сока"
+        ],
+        "сомът": [
+          "сома"
+        ],
+        "стадионът": [
+          "стадиона"
+        ],
+        "стандартът": [
+          "стандарта"
+        ],
+        "стомахът": [
+          "стомаха"
+        ],
+        "студентът": [
+          "студента"
+        ],
+        "студът": [
+          "студа"
+        ],
+        "съперникът": [
+          "съперника"
+        ],
+        "съпругът": [
+          "съпруга"
+        ],
+        "съседът": [
+          "съседа"
+        ],
+        "състезателят": [
+          "състезателя"
+        ],
+        "телевизорът": [
+          "телевизора"
+        ],
+        "телескопът": [
+          "телескопа"
+        ],
+        "тигърът": [
+          "тигъра"
+        ],
+        "токът": [
+          "тока"
+        ],
+        "турчинът": [
+          "турчина"
+        ],
+        "търгът": [
+          "търга"
+        ],
+        "убиецът": [
+          "убиеца"
+        ],
+        "ударът": [
+          "удара"
+        ],
+        "умът": [
+          "ума"
+        ],
+        "университетът": [
+          "университета"
+        ],
+        "управителят": [
+          "управителя"
+        ],
+        "ураганът": [
+          "урагана"
+        ],
+        "уставът": [
+          "устава"
+        ],
+        "учебникът": [
+          "учебника"
+        ],
+        "ученикът": [
+          "ученика"
+        ],
+        "учителят": [
+          "учителя"
+        ],
+        "фериботът": [
+          "ферибота"
+        ],
+        "харемът": [
+          "харема"
+        ],
+        "хеликоптерът": [
+          "хеликоптера"
+        ],
+        "хлябът": [
+          "хляба"
+        ],
+        "хомосексуалистът": [
+          "хомосексуалиста"
+        ],
+        "храстът": [
+          "храста"
+        ],
+        "хубавецът": [
+          "хубавеца"
+        ],
+        "царят": [
+          "царя"
+        ],
+        "центърът": [
+          "центъра"
+        ],
+        "чадърът": [
+          "чадъра"
+        ],
+        "чаят": [
+          "чая"
+        ],
+        "часовникът": [
+          "часовника"
+        ],
+        "часът": [
+          "часа"
+        ],
+        "чиракът": [
+          "чирака"
+        ],
+        "човекът": [
+          "човека"
+        ],
+        "чорапът": [
+          "чорапа"
+        ],
+        "чужденецът": [
+          "чужденеца"
+        ],
+        "шепотът": [
+          "шепота"
+        ],
+        "шефът": [
+          "шефа"
+        ],
+        "шофьорът": [
+          "шофьора"
+        ],
+        "шумът": [
+          "шума"
+        ],
+        "щурецът": [
+          "щуреца"
+        ],
+        "ъгълът": [
+          "ъгъла"
+        ],
+        "юбилеят": [
+          "юбилея"
+        ],
+        "юнакът": [
+          "юнака"
+        ],
+        "язовецът": [
+          "язовеца"
+        ]
+      },
+      "source_lemmas": {
+        "абитуриентът": "абитуриент",
+        "абонатът": "абонат",
+        "аванпостът": "аванпост",
+        "авансът": "аванс",
+        "австриецът": "австриец",
+        "автобусът": "автобус",
+        "автоматът": "автомат",
+        "автомобилът": "автомобил",
+        "авторът": "автор",
+        "авторитетът": "авторитет",
+        "агентът": "агент",
+        "адът": "ад",
+        "адвокатът": "адвокат",
+        "адмиралът": "адмирал",
+        "адресът": "адрес",
+        "акордеонът": "акордеон",
+        "активистът": "активист",
+        "актьорът": "актьор",
+        "акцентът": "акцент",
+        "албанецът": "албанец",
+        "алкохолът": "алкохол",
+        "анализът": "анализ",
+        "аналогът": "аналог",
+        "ангелът": "ангел",
+        "ансамбълът": "ансамбъл",
+        "апаратът": "апарат",
+        "апартаментът": "апартамент",
+        "арбитърът": "арбитър",
+        "аргументът": "аргумент",
+        "арестът": "арест",
+        "арменецът": "арменец",
+        "арсеналът": "арсенал",
+        "аскерът": "аскер",
+        "астероидът": "астероид",
+        "афоризмът": "афоризъм",
+        "балканът": "балкан",
+        "банкрутът": "банкрут",
+        "беглецът": "беглец",
+        "бензинът": "бензин",
+        "бикът": "бик",
+        "билетът": "билет",
+        "богът": "бог",
+        "боецът": "боец",
+        "боят": "бой",
+        "ботушът": "ботуш",
+        "бръмбарът": "бръмбар",
+        "бъбрекът": "бъбрек",
+        "векът": "век",
+        "велосипедът": "велосипед",
+        "вертолетът": "вертолет",
+        "вестникът": "вестник",
+        "взводът": "взвод",
+        "вицът": "виц",
+        "влакът": "влак",
+        "вождът": "вожд",
+        "восъкът": "восък",
+        "врабецът": "врабец",
+        "врагът": "враг",
+        "върхът": "връх",
+        "възелът": "възел",
+        "вълкът": "вълк",
+        "въпросът": "въпрос",
+        "вятърът": "вятър",
+        "генералът": "генерал",
+        "геният": "гений",
+        "германецът": "германец",
+        "героят": "герой",
+        "гласът": "глас",
+        "господинът": "господин",
+        "гърмът": "гръм",
+        "гуляят": "гуляй",
+        "дарът": "дар",
+        "дворецът": "дворец",
+        "двубоят": "двубой",
+        "денят": "ден",
+        "докторът": "доктор",
+        "документът": "документ",
+        "долът": "дол",
+        "домът": "дом",
+        "другарят": "другар",
+        "дъждът": "дъжд",
+        "дъхът": "дъх",
+        "европеецът": "европеец",
+        "езикът": "език",
+        "животът": "живот",
+        "заекът": "заек",
+        "законът": "закон",
+        "заливът": "залив",
+        "замахът": "замах",
+        "замъкът": "замък",
+        "звънецът": "звънец",
+        "зетят": "зет",
+        "злодеят": "злодей",
+        "зъбът": "зъб",
+        "зъболекарят": "зъболекар",
+        "изобретателят": "изобретател",
+        "интелектът": "интелект",
+        "инфарктът": "инфаркт",
+        "италианецът": "италианец",
+        "календарът": "календар",
+        "камъкът": "камък",
+        "капакът": "капак",
+        "картофът": "картоф",
+        "касапинът": "касапин",
+        "кеят": "кей",
+        "километърът": "километър",
+        "кладенецът": "кладенец",
+        "князът": "княз",
+        "ковчегът": "ковчег",
+        "коминът": "комин",
+        "компютърът": "компютър",
+        "корабът": "кораб",
+        "коремът": "корем",
+        "косъмът": "косъм",
+        "кошът": "кош",
+        "кошмарът": "кошмар",
+        "краят": "край",
+        "кракът": "крак",
+        "кралят": "крал",
+        "левът": "лев",
+        "ледът": "лед",
+        "лекарят": "лекар",
+        "лекторът": "лектор",
+        "литърът": "литър",
+        "магазинът": "магазин",
+        "мачът": "мач",
+        "месецът": "месец",
+        "милиметърът": "милиметър",
+        "мозъкът": "мозък",
+        "моливът": "молив",
+        "момъкът": "момък",
+        "монархът": "монарх",
+        "монахът": "монах",
+        "мостът": "мост",
+        "мускулът": "мускул",
+        "мустакът": "мустак",
+        "мъжът": "мъж",
+        "накитът": "накит",
+        "налогът": "налог",
+        "немецът": "немец",
+        "неуспехът": "неуспех",
+        "ножът": "нож",
+        "нокътят": "нокът",
+        "номерът": "номер",
+        "носът": "нос",
+        "облакът": "облак",
+        "овчарят": "овчар",
+        "огънят": "огън",
+        "опитът": "опит",
+        "орелът": "орел",
+        "островът": "остров",
+        "отецът": "отец",
+        "палецът": "палец",
+        "парадоксът": "парадокс",
+        "патриархът": "патриарх",
+        "паякът": "паяк",
+        "пейзажът": "пейзаж",
+        "пепелникът": "пепелник",
+        "периодът": "период",
+        "песът": "пес",
+        "печатът": "печат",
+        "писателят": "писател",
+        "плажът": "плаж",
+        "плодът": "плод",
+        "пожарът": "пожар",
+        "покривът": "покрив",
+        "полковникът": "полковник",
+        "преводачът": "преводач",
+        "превозът": "превоз",
+        "преподавателят": "преподавател",
+        "приятелят": "приятел",
+        "продавачът": "продавач",
+        "прозорецът": "прозорец",
+        "просторът": "простор",
+        "протестът": "протест",
+        "противникът": "противник",
+        "пръстът": "пръст",
+        "пясъкът": "пясък",
+        "разстрелът": "разстрел",
+        "речникът": "речник",
+        "рушветът": "рушвет",
+        "ръбът": "ръб",
+        "самолетът": "самолет",
+        "сандалът": "сандал",
+        "свещеникът": "свещеник",
+        "символът": "символ",
+        "сиромахът": "сиромах",
+        "следобедът": "следобед",
+        "сокът": "сок",
+        "сомът": "сом",
+        "стадионът": "стадион",
+        "стандартът": "стандарт",
+        "стомахът": "стомах",
+        "студентът": "студент",
+        "студът": "студ",
+        "съперникът": "съперник",
+        "съпругът": "съпруг",
+        "съседът": "съсед",
+        "състезателят": "състезател",
+        "телевизорът": "телевизор",
+        "телескопът": "телескоп",
+        "тигърът": "тигър",
+        "токът": "ток",
+        "турчинът": "турчин",
+        "търгът": "търг",
+        "убиецът": "убиец",
+        "ударът": "удар",
+        "умът": "ум",
+        "университетът": "университет",
+        "управителят": "управител",
+        "ураганът": "ураган",
+        "уставът": "устав",
+        "учебникът": "учебник",
+        "ученикът": "ученик",
+        "учителят": "учител",
+        "фериботът": "ферибот",
+        "харемът": "харем",
+        "хеликоптерът": "хеликоптер",
+        "хлябът": "хляб",
+        "хомосексуалистът": "хомосексуалист",
+        "храстът": "храст",
+        "хубавецът": "хубавец",
+        "царят": "цар",
+        "центърът": "център",
+        "чадърът": "чадър",
+        "чаят": "чай",
+        "часовникът": "часовник",
+        "часът": "час",
+        "чиракът": "чирак",
+        "човекът": "човек",
+        "чорапът": "чорап",
+        "чужденецът": "чужденец",
+        "шепотът": "шепот",
+        "шефът": "шеф",
+        "шофьорът": "шофьор",
+        "шумът": "шум",
+        "щурецът": "щурец",
+        "ъгълът": "ъгъл",
+        "юбилеят": "юбилей",
+        "юнакът": "юнак",
+        "язовецът": "язовец"
+      },
+      "sources": [
+        "bg_subject_article"
+      ],
+      "active": true,
+      "evidence_kind": "native_grammar_constraint_and_descriptive_paradigm",
+      "audit_status": "pending"
+    }
+  ]
+}

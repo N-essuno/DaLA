@@ -1,0 +1,1382 @@
+{
+  "at": 1791025869.5269902,
+  "window_hours": 1.2219105423821344,
+  "languages": {
+    "da": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 3.7593247750735457,
+      "coverage_eta_hours": 3.2328261778453045,
+      "coverage_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 463,
+          "gain": 175,
+          "eta": 3.2328261778453045
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 35,
+          "gain": 50,
+          "eta": 0.855337379667494
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.finite_verb_placement",
+          "missing": 30,
+          "gain": 49,
+          "eta": 0.7481084953360007
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 18,
+          "gain": 74,
+          "eta": 0.2972214832821408
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.finite_verb_placement",
+          "missing": 5,
+          "gain": 66,
+          "eta": 0.09256898048349503
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "6",
+          "missing": 9356,
+          "gain": 4184,
+          "eta": 2.73236018989657
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 540,
+          "gain": 302,
+          "eta": 2.184873155252823
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "6",
+          "missing": 595,
+          "gain": 282,
+          "eta": 2.5781445841041486
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "6",
+          "missing": 559,
+          "gain": 208,
+          "eta": 3.2838845826519862
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "6",
+          "missing": 723,
+          "gain": 235,
+          "eta": 3.7593247750735457
+        }
+      ],
+      "waivers": 0
+    },
+    "en": {
+      "stage": "fresh_exhausted_or_pool_ready",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 2.9015540974756546,
+      "coverage_eta_hours": 4.096994171516568,
+      "coverage_cells": [
+        {
+          "scope": "validation/representative",
+          "family": "grammar.article_onset",
+          "missing": 57,
+          "gain": 17,
+          "eta": 4.096994171516568
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.word_deletion",
+          "missing": 19,
+          "gain": 11,
+          "eta": 2.1105727550236866
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "1",
+          "missing": 41927,
+          "gain": 177685,
+          "eta": 0.288325088276758
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "1",
+          "missing": 12754,
+          "gain": 5371,
+          "eta": 2.9015540974756546
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "2",
+          "missing": 2154,
+          "gain": 5284,
+          "eta": 0.49810660641391324
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "1",
+          "missing": 11560,
+          "gain": 5798,
+          "eta": 2.4362341962637935
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "2",
+          "missing": 1116,
+          "gain": 5625,
+          "eta": 0.24242705160861547
+        }
+      ],
+      "waivers": 1
+    },
+    "nl": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 10.94767266324997,
+      "coverage_eta_hours": 5.062200818440272,
+      "coverage_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.adjective_inflection",
+          "missing": 177,
+          "gain": 220,
+          "eta": 0.9830825727347171
+        },
+        {
+          "scope": "train/representative",
+          "family": "grammar.demonstrative_agreement",
+          "missing": 566,
+          "gain": 151,
+          "eta": 4.580141503233696
+        },
+        {
+          "scope": "train/representative",
+          "family": "grammar.pronoun_case",
+          "missing": 205,
+          "gain": 158,
+          "eta": 1.5853902606856807
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.article_number",
+          "missing": 47,
+          "gain": 46,
+          "eta": 1.2484738150426156
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.demonstrative_agreement",
+          "missing": 75,
+          "gain": 22,
+          "eta": 4.165604121757276
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.preposition_case",
+          "missing": 67,
+          "gain": 33,
+          "eta": 2.4808486769576668
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.adjective_inflection",
+          "missing": 55,
+          "gain": 36,
+          "eta": 1.8668077730838162
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.article_number",
+          "missing": 42,
+          "gain": 22,
+          "eta": 2.3327383081840747
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.pronoun_case",
+          "missing": 42,
+          "gain": 40,
+          "eta": 1.283006069501241
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.adjective_inflection",
+          "missing": 21,
+          "gain": 37,
+          "eta": 0.6935167943249952
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.article_number",
+          "missing": 9,
+          "gain": 72,
+          "eta": 0.1527388177977668
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.demonstrative_agreement",
+          "missing": 58,
+          "gain": 14,
+          "eta": 5.062200818440272
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.preposition_case",
+          "missing": 79,
+          "gain": 21,
+          "eta": 4.596711088008981
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.adjective_inflection",
+          "missing": 2,
+          "gain": 61,
+          "eta": 0.04006264073384047
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.article_number",
+          "missing": 15,
+          "gain": 45,
+          "eta": 0.40730351412737814
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "1",
+          "missing": 261742,
+          "gain": 29214,
+          "eta": 10.94767266324997
+        },
+        {
+          "scope": "train/representative",
+          "error_count": "2",
+          "missing": 93048,
+          "gain": 23247,
+          "eta": 4.890795893989455
+        },
+        {
+          "scope": "train/representative",
+          "error_count": "3",
+          "missing": 1612,
+          "gain": 22626,
+          "eta": 0.0870555906620702
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "1",
+          "missing": 16352,
+          "gain": 3253,
+          "eta": 6.142232151562453
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "2",
+          "missing": 5922,
+          "gain": 2580,
+          "eta": 2.80471094263062
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "3",
+          "missing": 218,
+          "gain": 2470,
+          "eta": 0.10784473612927341
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "1",
+          "missing": 17263,
+          "gain": 3086,
+          "eta": 6.835334314044973
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "2",
+          "missing": 6619,
+          "gain": 2473,
+          "eta": 3.2704512252435696
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "3",
+          "missing": 902,
+          "gain": 2378,
+          "eta": 0.46348330917943026
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "1",
+          "missing": 15632,
+          "gain": 3015,
+          "eta": 6.335292072476792
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "2",
+          "missing": 5141,
+          "gain": 2512,
+          "eta": 2.5007333194213985
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "1",
+          "missing": 16862,
+          "gain": 2311,
+          "eta": 8.915558444676568
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "2",
+          "missing": 6184,
+          "gain": 1892,
+          "eta": 3.9938133161158134
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "3",
+          "missing": 516,
+          "gain": 1794,
+          "eta": 0.35145253058482795
+        }
+      ],
+      "waivers": 26
+    },
+    "nb": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 2.321630030526055,
+      "coverage_cells": [
+        {
+          "scope": "validation/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 60,
+          "gain": 40,
+          "eta": 1.8328658135732017
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.preposition_case",
+          "missing": 54,
+          "gain": 36,
+          "eta": 1.8328658135732014
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.finite_verb_placement",
+          "missing": 57,
+          "gain": 30,
+          "eta": 2.321630030526055
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 3,
+          "gain": 13,
+          "eta": 0.2819793559343387
+        }
+      ],
+      "volume_cells": [],
+      "waivers": 2
+    },
+    "nn": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 5.946631306259721,
+      "coverage_cells": [
+        {
+          "scope": "test/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 76,
+          "gain": 18,
+          "eta": 5.159177845613456
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.preposition_case",
+          "missing": 68,
+          "gain": 14,
+          "eta": 5.934994062998938
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.preposition_case",
+          "missing": 73,
+          "gain": 15,
+          "eta": 5.946631306259721
+        }
+      ],
+      "volume_cells": [],
+      "waivers": 7
+    },
+    "sv": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 0.6598316928863526,
+      "coverage_eta_hours": 5.889608814281887,
+      "coverage_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 618,
+          "gain": 242,
+          "eta": 3.120416178479996
+        },
+        {
+          "scope": "train/representative",
+          "family": "grammar.preposition_case",
+          "missing": 241,
+          "gain": 50,
+          "eta": 5.889608814281887
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 31,
+          "gain": 36,
+          "eta": 1.0522007448290602
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.preposition_case",
+          "missing": 47,
+          "gain": 24,
+          "eta": 2.3929081454983465
+        },
+        {
+          "scope": "validation/representative",
+          "family": "spelling.word_boundary",
+          "missing": 4,
+          "gain": 26,
+          "eta": 0.18798623728955913
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.finite_verb_placement",
+          "missing": 11,
+          "gain": 57,
+          "eta": 0.2358072976526926
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.preposition_case",
+          "missing": 3,
+          "gain": 49,
+          "eta": 0.07481084953360007
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.lexical_other",
+          "missing": 39,
+          "gain": 44,
+          "eta": 1.083057071656892
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 42,
+          "gain": 49,
+          "eta": 1.047351893470401
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.preposition_case",
+          "missing": 24,
+          "gain": 6,
+          "eta": 4.8876421695285375
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.lexical_other",
+          "missing": 29,
+          "gain": 13,
+          "eta": 2.725800440698608
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "1",
+          "missing": 4284,
+          "gain": 69993,
+          "eta": 0.07478840403419004
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 49,
+          "gain": 134,
+          "eta": 0.4468180341546611
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "6",
+          "missing": 38,
+          "gain": 285,
+          "eta": 0.16292140565095126
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "6",
+          "missing": 81,
+          "gain": 150,
+          "eta": 0.6598316928863526
+        }
+      ],
+      "waivers": 2
+    },
+    "is": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 2.9090870220559277,
+      "coverage_eta_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "6",
+          "missing": 8024,
+          "gain": 5020,
+          "eta": 1.95310960001479
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 567,
+          "gain": 272,
+          "eta": 2.5471444026862877
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "6",
+          "missing": 619,
+          "gain": 260,
+          "eta": 2.9090870220559277
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "6",
+          "missing": 545,
+          "gain": 264,
+          "eta": 2.5225047181752394
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "6",
+          "missing": 203,
+          "gain": 552,
+          "eta": 0.44936202917314
+        }
+      ],
+      "waivers": 15
+    },
+    "fo": {
+      "stage": "ready_for_gpu_audit",
+      "active": false,
+      "complete": true,
+      "volume_eta_hours": null,
+      "coverage_eta_hours": null,
+      "coverage_cells": [
+        {
+          "scope": "test/challenge",
+          "family": "grammar.adjective_number",
+          "missing": 27,
+          "gain": 0,
+          "eta": null
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "1",
+          "missing": 23593,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "train/representative",
+          "error_count": "4",
+          "missing": 2147,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "train/representative",
+          "error_count": "5",
+          "missing": 7177,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "train/representative",
+          "error_count": "6",
+          "missing": 18913,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "1",
+          "missing": 12236,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "2",
+          "missing": 6118,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "3",
+          "missing": 3004,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "4",
+          "missing": 1643,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "5",
+          "missing": 941,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 1173,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "1",
+          "missing": 13161,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "2",
+          "missing": 6696,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "3",
+          "missing": 3279,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "4",
+          "missing": 1769,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "5",
+          "missing": 939,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "6",
+          "missing": 1199,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "1",
+          "missing": 14019,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "2",
+          "missing": 7062,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "3",
+          "missing": 3481,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "4",
+          "missing": 1889,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "5",
+          "missing": 1002,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "6",
+          "missing": 1153,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "1",
+          "missing": 13686,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "2",
+          "missing": 6913,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "3",
+          "missing": 3435,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "4",
+          "missing": 1847,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "5",
+          "missing": 1016,
+          "gain": 0,
+          "eta": null
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "6",
+          "missing": 1171,
+          "gain": 0,
+          "eta": null
+        }
+      ],
+      "waivers": 0
+    },
+    "pl": {
+      "stage": "starting",
+      "active": false,
+      "complete": false,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "waivers": 10
+    },
+    "de": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 1.3268220535967619,
+      "coverage_eta_hours": 5.651336258517372,
+      "coverage_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.verb_governed_case",
+          "missing": 68,
+          "gain": 238,
+          "eta": 0.34911729782346695
+        },
+        {
+          "scope": "train/representative",
+          "family": "spelling.duplicate_consonant",
+          "missing": 86,
+          "gain": 190,
+          "eta": 0.5530752981308609
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 53,
+          "gain": 47,
+          "eta": 1.3778991222607047
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.verb_governed_case",
+          "missing": 51,
+          "gain": 19,
+          "eta": 3.2798651400783605
+        },
+        {
+          "scope": "validation/representative",
+          "family": "spelling.duplicate_consonant",
+          "missing": 47,
+          "gain": 23,
+          "eta": 2.496947630085231
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.perfect_verb_form",
+          "missing": 4,
+          "gain": 49,
+          "eta": 0.09974779937813341
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.verb_governed_case",
+          "missing": 51,
+          "gain": 20,
+          "eta": 3.1158718830744427
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.finite_verb_placement",
+          "missing": 74,
+          "gain": 26,
+          "eta": 3.4777453898568442
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.perfect_verb_form",
+          "missing": 22,
+          "gain": 17,
+          "eta": 1.5812959960239386
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.verb_governed_case",
+          "missing": 32,
+          "gain": 16,
+          "eta": 2.4438210847642687
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.finite_verb_placement",
+          "missing": 74,
+          "gain": 26,
+          "eta": 3.4777453898568442
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.perfect_verb_form",
+          "missing": 30,
+          "gain": 14,
+          "eta": 2.618379733676002
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.verb_governed_case",
+          "missing": 74,
+          "gain": 16,
+          "eta": 5.651336258517372
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.duplicate_consonant",
+          "missing": 46,
+          "gain": 12,
+          "eta": 4.683990412464849
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "6",
+          "missing": 2332,
+          "gain": 4520,
+          "eta": 0.6304193329281278
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 197,
+          "gain": 308,
+          "eta": 0.7815466780820794
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "6",
+          "missing": 169,
+          "gain": 272,
+          "eta": 0.7592017708183114
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "6",
+          "missing": 215,
+          "gain": 198,
+          "eta": 1.3268220535967619
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "6",
+          "missing": 229,
+          "gain": 348,
+          "eta": 0.8040733166824964
+        }
+      ],
+      "waivers": 4
+    },
+    "fr": {
+      "stage": "starting",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 1.0884494394520468,
+      "coverage_eta_hours": 5.574966849618488,
+      "coverage_cells": [
+        {
+          "scope": "validation/representative",
+          "family": "grammar.subordinate_mood",
+          "missing": 29,
+          "gain": 41,
+          "eta": 0.8642781885141927
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.subordinate_mood",
+          "missing": 73,
+          "gain": 16,
+          "eta": 5.574966849618488
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.duplicate_consonant",
+          "missing": 35,
+          "gain": 54,
+          "eta": 0.7919790552476796
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.duplicate_consonant",
+          "missing": 43,
+          "gain": 28,
+          "eta": 1.876505475801135
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.subordinate_mood",
+          "missing": 60,
+          "gain": 28,
+          "eta": 2.618379733676002
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "train/representative",
+          "error_count": "1",
+          "missing": 40633,
+          "gain": 111522,
+          "eta": 0.4452026601801731
+        },
+        {
+          "scope": "train/representative",
+          "error_count": "6",
+          "missing": 2439,
+          "gain": 6572,
+          "eta": 0.4534753214957434
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "1",
+          "missing": 6061,
+          "gain": 7061,
+          "eta": 1.0488599061575012
+        },
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 367,
+          "gain": 412,
+          "eta": 1.0884494394520468
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "1",
+          "missing": 5179,
+          "gain": 7651,
+          "eta": 0.8271173309367499
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "6",
+          "missing": 369,
+          "gain": 530,
+          "eta": 0.8507263964886935
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "1",
+          "missing": 2454,
+          "gain": 9416,
+          "eta": 0.3184545954763974
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "1",
+          "missing": 280,
+          "gain": 7483,
+          "eta": 0.04572162927529034
+        }
+      ],
+      "waivers": 2
+    },
+    "es": {
+      "stage": "ready_for_gpu_audit",
+      "active": false,
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "waivers": 0
+    },
+    "it": {
+      "stage": "starting",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 0.18242401308618827,
+      "coverage_eta_hours": 3.9566627086659585,
+      "coverage_cells": [
+        {
+          "scope": "train/representative",
+          "family": "spelling.lexical_other",
+          "missing": 560,
+          "gain": 238,
+          "eta": 2.8750836291344335
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.subordinate_mood",
+          "missing": 54,
+          "gain": 37,
+          "eta": 1.7833288996928447
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.duplicate_consonant",
+          "missing": 19,
+          "gain": 49,
+          "eta": 0.4738020470461337
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.lexical_other",
+          "missing": 68,
+          "gain": 21,
+          "eta": 3.9566627086659585
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "validation/representative",
+          "error_count": "1",
+          "missing": 670,
+          "gain": 6541,
+          "eta": 0.12516130001468126
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "1",
+          "missing": 994,
+          "gain": 6658,
+          "eta": 0.18242401308618827
+        }
+      ],
+      "waivers": 9
+    },
+    "cs": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 1.811798390428682,
+      "coverage_cells": [
+        {
+          "scope": "test/representative",
+          "family": "spelling.delete_doubled_consonant",
+          "missing": 2,
+          "gain": 39,
+          "eta": 0.0626620790965197
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "missing": 43,
+          "gain": 29,
+          "eta": 1.811798390428682
+        }
+      ],
+      "volume_cells": [],
+      "waivers": 6
+    },
+    "pt-PT": {
+      "stage": "ready_for_gpu_audit",
+      "active": false,
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "waivers": 0
+    },
+    "fi": {
+      "stage": "ready_for_gpu_audit",
+      "active": false,
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "waivers": 0
+    },
+    "et": {
+      "stage": "ready_for_gpu_audit",
+      "active": false,
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "waivers": 0
+    },
+    "ca": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 5.9215664746211125,
+      "coverage_cells": [
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.subordinate_mood",
+          "missing": 50,
+          "gain": 11,
+          "eta": 5.554138829009702
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.subordinate_mood",
+          "missing": 63,
+          "gain": 13,
+          "eta": 5.9215664746211125
+        }
+      ],
+      "volume_cells": [],
+      "waivers": 8
+    },
+    "el": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 0.5725706468230419,
+      "coverage_eta_hours": 5.566481359740834,
+      "coverage_cells": [
+        {
+          "scope": "train/representative",
+          "family": "spelling.delete_doubled_consonant",
+          "missing": 291,
+          "gain": 131,
+          "eta": 2.71432036513894
+        },
+        {
+          "scope": "validation/representative",
+          "family": "spelling.duplicate_consonant",
+          "missing": 29,
+          "gain": 71,
+          "eta": 0.4990902215363648
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "missing": 36,
+          "gain": 16,
+          "eta": 2.7492987203598025
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.duplicate_consonant",
+          "missing": 49,
+          "gain": 23,
+          "eta": 2.603200720727156
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.duplicate_consonant",
+          "missing": 82,
+          "gain": 18,
+          "eta": 5.566481359740834
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.insert_character",
+          "missing": 79,
+          "gain": 21,
+          "eta": 4.596711088008981
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "validation/representative",
+          "error_count": "6",
+          "missing": 71,
+          "gain": 374,
+          "eta": 0.2319669746233464
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "6",
+          "missing": 53,
+          "gain": 316,
+          "eta": 0.20494069223497824
+        },
+        {
+          "scope": "test/representative",
+          "error_count": "6",
+          "missing": 55,
+          "gain": 308,
+          "eta": 0.21819831113966684
+        },
+        {
+          "scope": "test/challenge",
+          "error_count": "6",
+          "missing": 179,
+          "gain": 382,
+          "eta": 0.5725706468230419
+        }
+      ],
+      "waivers": 9
+    },
+    "ro": {
+      "stage": "ready_for_gpu_audit",
+      "active": false,
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "waivers": 0
+    },
+    "uk": {
+      "stage": "fresh",
+      "active": true,
+      "complete": false,
+      "volume_eta_hours": 0.11025631072796661,
+      "coverage_eta_hours": 2.409743898323333,
+      "coverage_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.verb_governed_case",
+          "missing": 495,
+          "gain": 251,
+          "eta": 2.409743898323333
+        }
+      ],
+      "volume_cells": [
+        {
+          "scope": "validation/representative",
+          "error_count": "1",
+          "missing": 1043,
+          "gain": 11559,
+          "eta": 0.11025631072796661
+        },
+        {
+          "scope": "validation/challenge",
+          "error_count": "1",
+          "missing": 95,
+          "gain": 11000,
+          "eta": 0.010552863775118432
+        }
+      ],
+      "waivers": 4
+    },
+    "lv": {
+      "stage": "ready_for_gpu_audit",
+      "active": false,
+      "complete": true,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 4.8876421695285375,
+      "coverage_cells": [
+        {
+          "scope": "validation/representative",
+          "family": "grammar.verb_governed_case",
+          "missing": 8,
+          "gain": 19,
+          "eta": 0.5144886494240566
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.verb_governed_case",
+          "missing": 44,
+          "gain": 11,
+          "eta": 4.8876421695285375
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.verb_governed_case",
+          "missing": 47,
+          "gain": 12,
+          "eta": 4.785816290996693
+        }
+      ],
+      "volume_cells": [],
+      "waivers": 0
+    },
+    "lt": {
+      "stage": "starting",
+      "active": false,
+      "complete": false,
+      "volume_eta_hours": 0,
+      "coverage_eta_hours": 0,
+      "coverage_cells": [],
+      "volume_cells": [],
+      "waivers": 10
+    }
+  }
+}

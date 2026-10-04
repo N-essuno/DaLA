@@ -1,0 +1,21 @@
+{
+  "language": "en",
+  "waivers": [
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.word_deletion",
+      "observed": 70,
+      "nominal_floor": 100,
+      "recent_gain": 5,
+      "window_hours": 1.1815004620949427,
+      "eta_hours": 7.089002772569657,
+      "status": "waived",
+      "reason": "User-authorized six-hour coverage-tail cutoff. Recent observed split/family gain projects beyond six hours (or no finite ETA), after the preceding targeted recovery campaign. Close this operational floor without weakening linguistic/checker guards or repeating narrow lexical examples; preserve rules and all real counts. This is a coverage shortfall, not achieved coverage.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/baseline.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/six-hour-review-20261003/decisions.json"
+      ]
+    }
+  ]
+}

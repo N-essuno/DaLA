@@ -1,0 +1,13 @@
+{
+  "reviewer": "agent",
+  "human_validation": false,
+  "model_audit": "deferred",
+  "selection": "First three distinct edits per rule in sorted order, newly composed candidates only; diagnostic not random precision sample.",
+  "findings": [
+    "Intended government contrasts observed across all added case patterns.",
+    "Known source/parser failures reproduced and blocked; source-review bundle also prevents selection/export of historical candidates using those sources.",
+    "Faroese title-like phrase appeared only as a retained historical candidate in the first report, not a newly licensed edit; reports now separate those origins.",
+    "Newly inspected Faroese sentence ending in 15. quarantined as suspected date truncation.",
+    "Known reviews do not establish exhaustive source correctness; audit remains required."
+  ]
+}

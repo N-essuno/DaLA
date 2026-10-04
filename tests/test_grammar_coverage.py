@@ -43,7 +43,7 @@ class GrammarCoverageTests(unittest.TestCase):
     def test_nominal_set_context_vetoes_ambiguous_head(self):
         p,d=self.pack_doc(['aa','noun'],['ADJ','NOUN'],[1,1],['amod','ROOT'],['Case=Acc,Nom','Case=Nom'],['x','noun'])
         rule=dict(family='case',context='nominal_agreement',feature='Case',pos=['ADJ'],relations=['amod'])
-        pair=dict(lemma='x',before={'Case':'Acc,Nom'},after={'Case':'Dat,Gen'})
+        pair=dict(replacement='bb',lemma='x',before={'Case':'Acc,Nom'},after={'Case':'Dat,Gen'})
         p.analyses[('noun','NOUN')]=[entry('noun',{'Case':'Acc,Nom'},'NOUN')]
         self.assertTrue(p.licensed_context(d[0],rule,pair))
         p.analyses[('noun','NOUN')].append(entry('noun',{'Case':'Dat'},'NOUN'))
@@ -53,7 +53,7 @@ class GrammarCoverageTests(unittest.TestCase):
         p,d=self.pack_doc(['tämä','talo'],['PRON','NOUN'],[1,1],['det','ROOT'],['Number=Sing|PronType=Dem','Number=Sing'],['tämä','talo'])
         p.analyses[('talo','NOUN')]=[entry('talo',{'Number':'Sing'},'NOUN')]
         rule=dict(family='det_number',context='nominal_agreement',feature='Number',pos=['PRON'],relations=['det'],required_features={'PronType':['Dem']})
-        pair=dict(lemma='tämä',before={'Number':'Sing','PronType':'Dem'},after={'Number':'Plur','PronType':'Dem'})
+        pair=dict(replacement='nämä',lemma='tämä',before={'Number':'Sing','PronType':'Dem'},after={'Number':'Plur','PronType':'Dem'})
         self.assertTrue(p.licensed_context(d[0],rule,pair))
         d[0].dep_='nsubj';self.assertFalse(p.licensed_context(d[0],rule,pair))
 

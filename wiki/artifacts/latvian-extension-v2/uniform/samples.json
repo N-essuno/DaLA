@@ -1,0 +1,2269 @@
+{
+  "spelling": [
+    {
+      "document": "11-03-07",
+      "original": "Mūsu pilsoņi pamatoti uzskata, ka ir pienācis laiks finanšu nozarei godīgi dot savu daļu.",
+      "corrupted": "Mūsu pisloņi pamatoti uzskata, ka ir pienācis laiks finanšu nozarei godīgi dot savu daļu.",
+      "edit": {
+        "rule_id": "lv_v2_transpose_internal",
+        "corruption_type": "spelling",
+        "start": 5,
+        "end": 12,
+        "original": "pilsoņi",
+        "replacement": "pisloņi",
+        "protected_tokens": [
+          100,
+          102,
+          103,
+          106
+        ]
+      },
+      "lemma": "pilsonis"
+    },
+    {
+      "document": "11-03-07",
+      "original": "Mūsu pilsoņi pamatoti uzskata, ka ir pienācis laiks finanšu nozarei godīgi dot savu daļu.",
+      "corrupted": "Mūsu pisoņi pamatoti uzskata, ka ir pienācis laiks finanšu nozarei godīgi dot savu daļu.",
+      "edit": {
+        "rule_id": "lv_v2_delete_internal",
+        "corruption_type": "spelling",
+        "start": 5,
+        "end": 12,
+        "original": "pilsoņi",
+        "replacement": "pisoņi",
+        "protected_tokens": [
+          100,
+          102,
+          103,
+          106
+        ]
+      },
+      "lemma": "pilsonis"
+    },
+    {
+      "document": "11-03-07",
+      "original": "Mēs arī uzskatām, ka eiroobligācijas ir saprātīgs un tātad arī nepieciešams instruments.",
+      "corrupted": "Mēs arī uzsaktām, ka eiroobligācijas ir saprātīgs un tātad arī nepieciešams instruments.",
+      "edit": {
+        "rule_id": "lv_v2_transpose_internal",
+        "corruption_type": "spelling",
+        "start": 8,
+        "end": 16,
+        "original": "uzskatām",
+        "replacement": "uzsaktām",
+        "protected_tokens": [
+          0,
+          2,
+          4,
+          13,
+          24
+        ]
+      },
+      "lemma": "uzskatīt"
+    },
+    {
+      "document": "11-03-07",
+      "original": "Mēs arī uzskatām, ka eiroobligācijas ir saprātīgs un tātad arī nepieciešams instruments.",
+      "corrupted": "Mēs arī uzskatm, ka eiroobligācijas ir saprātīgs un tātad arī nepieciešams instruments.",
+      "edit": {
+        "rule_id": "lv_v2_delete_internal",
+        "corruption_type": "spelling",
+        "start": 8,
+        "end": 16,
+        "original": "uzskatām",
+        "replacement": "uzskatm",
+        "protected_tokens": [
+          0,
+          2,
+          4,
+          13,
+          24
+        ]
+      },
+      "lemma": "uzskatīt"
+    },
+    {
+      "document": "07-11-15",
+      "original": "Lai pareizi analizētu sociālo realitāti, mums arī vajadzētu aplūkot to, cik ilgtspējīga ir cilvēka dabiskā vide - ģimene.",
+      "corrupted": "Lai paerizi analizētu sociālo realitāti, mums arī vajadzētu aplūkot to, cik ilgtspējīga ir cilvēka dabiskā vide - ģimene.",
+      "edit": {
+        "rule_id": "lv_v2_transpose_internal",
+        "corruption_type": "spelling",
+        "start": 4,
+        "end": 11,
+        "original": "pareizi",
+        "replacement": "paerizi",
+        "protected_tokens": [
+          2,
+          3,
+          4
+        ]
+      },
+      "lemma": "pareizi"
+    },
+    {
+      "document": "07-11-15",
+      "original": "Lai pareizi analizētu sociālo realitāti, mums arī vajadzētu aplūkot to, cik ilgtspējīga ir cilvēka dabiskā vide - ģimene.",
+      "corrupted": "Lai parizi analizētu sociālo realitāti, mums arī vajadzētu aplūkot to, cik ilgtspējīga ir cilvēka dabiskā vide - ģimene.",
+      "edit": {
+        "rule_id": "lv_v2_delete_internal",
+        "corruption_type": "spelling",
+        "start": 4,
+        "end": 11,
+        "original": "pareizi",
+        "replacement": "parizi",
+        "protected_tokens": [
+          2,
+          3,
+          4
+        ]
+      },
+      "lemma": "pareizi"
+    },
+    {
+      "document": "07-11-15",
+      "original": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "corrupted": "Šim zņiojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "edit": {
+        "rule_id": "lv_v2_transpose_internal",
+        "corruption_type": "spelling",
+        "start": 4,
+        "end": 13,
+        "original": "ziņojumam",
+        "replacement": "zņiojumam",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          6
+        ]
+      },
+      "lemma": "ziņojums"
+    },
+    {
+      "document": "07-11-15",
+      "original": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "corrupted": "Šim ziņojmam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "edit": {
+        "rule_id": "lv_v2_delete_internal",
+        "corruption_type": "spelling",
+        "start": 4,
+        "end": 13,
+        "original": "ziņojumam",
+        "replacement": "ziņojmam",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          6
+        ]
+      },
+      "lemma": "ziņojums"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Visbeidzot, es vēlētos pateikties referentam par līdzsvaroto ziņojumu.",
+      "corrupted": "Vibseidzot, es vēlētos pateikties referentam par līdzsvaroto ziņojumu.",
+      "edit": {
+        "rule_id": "lv_v2_transpose_internal",
+        "corruption_type": "spelling",
+        "start": 0,
+        "end": 10,
+        "original": "Visbeidzot",
+        "replacement": "Vibseidzot",
+        "protected_tokens": [
+          0,
+          1,
+          5
+        ]
+      },
+      "lemma": "visbeidzot"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Visbeidzot, es vēlētos pateikties referentam par līdzsvaroto ziņojumu.",
+      "corrupted": "Vibeidzot, es vēlētos pateikties referentam par līdzsvaroto ziņojumu.",
+      "edit": {
+        "rule_id": "lv_v2_delete_internal",
+        "corruption_type": "spelling",
+        "start": 0,
+        "end": 10,
+        "original": "Visbeidzot",
+        "replacement": "Vibeidzot",
+        "protected_tokens": [
+          0,
+          1,
+          5
+        ]
+      },
+      "lemma": "visbeidzot"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Šajā lietā nekas nav melns vai balts.",
+      "corrupted": "Šajā liteā nekas nav melns vai balts.",
+      "edit": {
+        "rule_id": "lv_v2_transpose_internal",
+        "corruption_type": "spelling",
+        "start": 5,
+        "end": 10,
+        "original": "lietā",
+        "replacement": "liteā",
+        "protected_tokens": [
+          135,
+          137,
+          138,
+          143
+        ]
+      },
+      "lemma": "lieta"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Šajā lietā nekas nav melns vai balts.",
+      "corrupted": "Šajā lieā nekas nav melns vai balts.",
+      "edit": {
+        "rule_id": "lv_v2_delete_internal",
+        "corruption_type": "spelling",
+        "start": 5,
+        "end": 10,
+        "original": "lietā",
+        "replacement": "lieā",
+        "protected_tokens": [
+          135,
+          137,
+          138,
+          143
+        ]
+      },
+      "lemma": "lieta"
+    }
+  ],
+  "adjective_case": [
+    {
+      "document": "07-11-15",
+      "original": "Lai pareizi analizētu sociālo realitāti, mums arī vajadzētu aplūkot to, cik ilgtspējīga ir cilvēka dabiskā vide - ģimene.",
+      "corrupted": "Lai pareizi analizētu sociālajā realitāti, mums arī vajadzētu aplūkot to, cik ilgtspējīga ir cilvēka dabiskā vide - ģimene.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 22,
+        "end": 29,
+        "original": "sociālo",
+        "replacement": "sociālajā",
+        "protected_tokens": [
+          6,
+          7,
+          8
+        ]
+      },
+      "lemma": "sociāls"
+    },
+    {
+      "document": "10-05-20",
+      "original": "Vidusjūras reģionā ir visas šīs problēmas, kurām ir ļoti liela nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "corrupted": "Vidusjūras reģionā ir visas šīs problēmas, kurām ir ļoti lielu nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 57,
+        "end": 62,
+        "original": "liela",
+        "replacement": "lielu",
+        "protected_tokens": [
+          17,
+          19,
+          20,
+          21
+        ]
+      },
+      "lemma": "liels"
+    },
+    {
+      "document": "10-05-20",
+      "original": "Vidusjūras reģionā ir visas šīs problēmas, kurām ir ļoti liela nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "corrupted": "Vidusjūras reģionā ir visas šīs problēmas, kurām ir ļoti lielai nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 57,
+        "end": 62,
+        "original": "liela",
+        "replacement": "lielai",
+        "protected_tokens": [
+          17,
+          19,
+          20,
+          21
+        ]
+      },
+      "lemma": "liels"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Cohn-Bendit kungam teikšu, ka daudz lielāka drosme ir vajadzīga, lai spertu soli pretī otram, nevis saceltu brēku par savu vietu un sludinātu pastardienu.",
+      "corrupted": "Cohn-Bendit kungam teikšu, ka daudz lielāku drosme ir vajadzīga, lai spertu soli pretī otram, nevis saceltu brēku par savu vietu un sludinātu pastardienu.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 36,
+        "end": 43,
+        "original": "lielāka",
+        "replacement": "lielāku",
+        "protected_tokens": [
+          278,
+          280,
+          281,
+          282
+        ]
+      },
+      "lemma": "liels"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Manuprāt, tā būtu saprātīga pieeja, ļoti skaidrs signāls, ka Eiropai un Eiropas Kopienai tas ir patiešām svarīgs jautājums, un tāpēc es to pavisam konkrēti ierosinātu.",
+      "corrupted": "Manuprāt, tā būtu saprātīga pieeja, ļoti skaidrs signāls, ka Eiropai un Eiropas Kopienai tas ir patiešām svarīgu jautājums, un tāpēc es to pavisam konkrēti ierosinātu.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 105,
+        "end": 112,
+        "original": "svarīgs",
+        "replacement": "svarīgu",
+        "protected_tokens": [
+          35,
+          36,
+          37
+        ]
+      },
+      "lemma": "svarīgs"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Centrālās bankas eksperti oficiāli paziņoja un izteica stingru atbalstu Juridiskās komitejas iesniegtajiem grozījumiem.",
+      "corrupted": "Centrālajā bankas eksperti oficiāli paziņoja un izteica stingru atbalstu Juridiskās komitejas iesniegtajiem grozījumiem.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 0,
+        "end": 9,
+        "original": "Centrālās",
+        "replacement": "Centrālajā",
+        "protected_tokens": [
+          24,
+          25,
+          26
+        ]
+      },
+      "lemma": "centrāls"
+    },
+    {
+      "document": "11-03-24",
+      "original": "Šis nolīgums tāpēc ir svarīgs solis ceļā uz tirgus atvēršanu ES un Kanādas aviosabiedrībām, nediskriminējot nevienu pusi.",
+      "corrupted": "Šis nolīgums tāpēc ir svarīgu solis ceļā uz tirgus atvēršanu ES un Kanādas aviosabiedrībām, nediskriminējot nevienu pusi.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 22,
+        "end": 29,
+        "original": "svarīgs",
+        "replacement": "svarīgu",
+        "protected_tokens": [
+          8,
+          9,
+          10
+        ]
+      },
+      "lemma": "svarīgs"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Ieguldījumu energoefektivitātē un saistītajās jaunajās tehnoloģijās veicināšana piedāvā būtisku ieguldījumu ilgtspējīgā attīstībā, kā arī piegādes drošībā.",
+      "corrupted": "Ieguldījumu energoefektivitātē un saistītajās jaunajās tehnoloģijās veicināšana piedāvā būtisks ieguldījumu ilgtspējīgā attīstībā, kā arī piegādes drošībā.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 88,
+        "end": 95,
+        "original": "būtisku",
+        "replacement": "būtisks",
+        "protected_tokens": [
+          52,
+          53,
+          54
+        ]
+      },
+      "lemma": "būtisks"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Tai ir pozitīva ietekme uz Eiropas Savienības ekonomiku kopumā: efektivitātes paaugstināšana palīdz radīt jaunas darba vietas, stimulē ekonomisko izaugsmi un uzlabo konkurētspēju.",
+      "corrupted": "Tai ir pozitīvu ietekme uz Eiropas Savienības ekonomiku kopumā: efektivitātes paaugstināšana palīdz radīt jaunas darba vietas, stimulē ekonomisko izaugsmi un uzlabo konkurētspēju.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 7,
+        "end": 15,
+        "original": "pozitīva",
+        "replacement": "pozitīvu",
+        "protected_tokens": [
+          96,
+          97,
+          98
+        ]
+      },
+      "lemma": "pozitīvs"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Jūs zināt, ka mēs gribam, lai visas valstis saņemtu labāko attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "corrupted": "Jūs zināt, ka mēs gribam, lai visas valstis saņemtu labākajā attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 52,
+        "end": 58,
+        "original": "labāko",
+        "replacement": "labākajā",
+        "protected_tokens": [
+          20,
+          21,
+          24
+        ]
+      },
+      "lemma": "labs"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Jūs zināt, ka mēs gribam, lai visas valstis saņemtu labāko attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "corrupted": "Jūs zināt, ka mēs gribam, lai visas valstis saņemtu labākais attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 52,
+        "end": 58,
+        "original": "labāko",
+        "replacement": "labākais",
+        "protected_tokens": [
+          20,
+          21,
+          24
+        ]
+      },
+      "lemma": "labs"
+    },
+    {
+      "document": "10-12-14",
+      "original": "Tas attiecas uz to iekšējās sagatavošanas darbu Komisijā un pieņemšanu Eiropas Parlamentā un Padomē, kā arī uz jauno noteikumu piemērošanu dalībvalstīs.",
+      "corrupted": "Tas attiecas uz to iekšējās sagatavošanas darbu Komisijā un pieņemšanu Eiropas Parlamentā un Padomē, kā arī uz jaunajiem noteikumu piemērošanu dalībvalstīs.",
+      "edit": {
+        "rule_id": "lv_adjective_case_ud",
+        "corruption_type": "adjective_case",
+        "start": 111,
+        "end": 116,
+        "original": "jauno",
+        "replacement": "jaunajiem",
+        "protected_tokens": [
+          73,
+          74,
+          75
+        ]
+      },
+      "lemma": "jauns"
+    }
+  ],
+  "preposition_case": [
+    {
+      "document": "07-11-15",
+      "original": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "corrupted": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas pusē esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "edit": {
+        "rule_id": "lv_preposition_case_gen_sing",
+        "corruption_type": "preposition_case",
+        "start": 113,
+        "end": 118,
+        "original": "puses",
+        "replacement": "pusē",
+        "protected_tokens": [
+          33,
+          35,
+          37,
+          38,
+          41
+        ]
+      },
+      "lemma": "puse"
+    },
+    {
+      "document": "07-11-15",
+      "original": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "corrupted": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puse esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "edit": {
+        "rule_id": "lv_preposition_case_gen_sing",
+        "corruption_type": "preposition_case",
+        "start": 113,
+        "end": 118,
+        "original": "puses",
+        "replacement": "puse",
+        "protected_tokens": [
+          33,
+          35,
+          37,
+          38,
+          41
+        ]
+      },
+      "lemma": "puse"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Visbeidzot, es vēlētos pateikties referentam par līdzsvaroto ziņojumu.",
+      "corrupted": "Visbeidzot, es vēlētos pateikties referentam par līdzsvaroto ziņojumā.",
+      "edit": {
+        "rule_id": "lv_preposition_case_acc_sing",
+        "corruption_type": "preposition_case",
+        "start": 61,
+        "end": 69,
+        "original": "ziņojumu",
+        "replacement": "ziņojumā",
+        "protected_tokens": [
+          9,
+          11,
+          13,
+          15
+        ]
+      },
+      "lemma": "ziņojums"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Visbeidzot, es vēlētos pateikties referentam par līdzsvaroto ziņojumu.",
+      "corrupted": "Visbeidzot, es vēlētos pateikties referentam par līdzsvaroto ziņojums.",
+      "edit": {
+        "rule_id": "lv_preposition_case_acc_sing",
+        "corruption_type": "preposition_case",
+        "start": 61,
+        "end": 69,
+        "original": "ziņojumu",
+        "replacement": "ziņojums",
+        "protected_tokens": [
+          9,
+          11,
+          13,
+          15
+        ]
+      },
+      "lemma": "ziņojums"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Šodien es balsoju par Gargani kunga ziņojumu par pārējo Eiropas Kopienu darbinieku nodarbināšanas kārtību.",
+      "corrupted": "Šodien es balsoju par Gargani kunga ziņojumu par pārējo Eiropas Kopienu darbinieku nodarbināšanas kārtībā.",
+      "edit": {
+        "rule_id": "lv_preposition_case_acc_sing",
+        "corruption_type": "preposition_case",
+        "start": 98,
+        "end": 105,
+        "original": "kārtību",
+        "replacement": "kārtībā",
+        "protected_tokens": [
+          12,
+          14,
+          16,
+          24,
+          26
+        ]
+      },
+      "lemma": "kārtība"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Šodien es balsoju par Gargani kunga ziņojumu par pārējo Eiropas Kopienu darbinieku nodarbināšanas kārtību.",
+      "corrupted": "Šodien es balsoju par Gargani kunga ziņojumu par pārējo Eiropas Kopienu darbinieku nodarbināšanas kārtība.",
+      "edit": {
+        "rule_id": "lv_preposition_case_acc_sing",
+        "corruption_type": "preposition_case",
+        "start": 98,
+        "end": 105,
+        "original": "kārtību",
+        "replacement": "kārtība",
+        "protected_tokens": [
+          12,
+          14,
+          16,
+          24,
+          26
+        ]
+      },
+      "lemma": "kārtība"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Arī pamiers un militārās darbības pārtraukšana no Izraēlas puses ir absolūts priekšnoteikumus, lai reģionā atjaunotu mieru.",
+      "corrupted": "Arī pamiers un militārās darbības pārtraukšana no Izraēlas pusē ir absolūts priekšnoteikumus, lai reģionā atjaunotu mieru.",
+      "edit": {
+        "rule_id": "lv_preposition_case_gen_sing",
+        "corruption_type": "preposition_case",
+        "start": 59,
+        "end": 64,
+        "original": "puses",
+        "replacement": "pusē",
+        "protected_tokens": [
+          39,
+          41,
+          43,
+          45,
+          46
+        ]
+      },
+      "lemma": "puse"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Arī pamiers un militārās darbības pārtraukšana no Izraēlas puses ir absolūts priekšnoteikumus, lai reģionā atjaunotu mieru.",
+      "corrupted": "Arī pamiers un militārās darbības pārtraukšana no Izraēlas puse ir absolūts priekšnoteikumus, lai reģionā atjaunotu mieru.",
+      "edit": {
+        "rule_id": "lv_preposition_case_gen_sing",
+        "corruption_type": "preposition_case",
+        "start": 59,
+        "end": 64,
+        "original": "puses",
+        "replacement": "puse",
+        "protected_tokens": [
+          39,
+          41,
+          43,
+          45,
+          46
+        ]
+      },
+      "lemma": "puse"
+    },
+    {
+      "document": "08-10-08",
+      "original": "Tās pieļāva kontroles zaudēšanu pār paaugstināta riska hipotekāro darījumu krīzi, turpinot piešķirt augstus reitingus tām iestādēm, kas nokomplektēja šos negodīgos produktus un pārdeva tālāk.",
+      "corrupted": "Tās pieļāva kontroles zaudēšanu pār paaugstināta riska hipotekāro darījumu krīze, turpinot piešķirt augstus reitingus tām iestādēm, kas nokomplektēja šos negodīgos produktus un pārdeva tālāk.",
+      "edit": {
+        "rule_id": "lv_preposition_case_acc_sing",
+        "corruption_type": "preposition_case",
+        "start": 75,
+        "end": 80,
+        "original": "krīzi",
+        "replacement": "krīze",
+        "protected_tokens": [
+          81,
+          83,
+          91,
+          93
+        ]
+      },
+      "lemma": "krīze"
+    },
+    {
+      "document": "08-10-08",
+      "original": "Banku produkti tika sapakoti tā, lai būtu pēc iespējas ātrāka peļņa, taču tas paredzēja arī lielus riskus.",
+      "corrupted": "Banku produkti tika sapakoti tā, lai būtu pēc iespēja ātrāka peļņa, taču tas paredzēja arī lielus riskus.",
+      "edit": {
+        "rule_id": "lv_preposition_case_gen_sing",
+        "corruption_type": "preposition_case",
+        "start": 46,
+        "end": 54,
+        "original": "iespējas",
+        "replacement": "iespēja",
+        "protected_tokens": [
+          39,
+          41,
+          42,
+          43
+        ]
+      },
+      "lemma": "iespēja"
+    },
+    {
+      "document": "11-02-16",
+      "original": "Es nesaprotu, kādēļ mans kolēģis deputāts no Eiropas Tautas partijas (Kristīgo demokrātu) grupas ir izvēlējies turpināt debates šādā veidā.",
+      "corrupted": "Es nesaprotu, kādēļ mans kolēģis deputāts no Eiropas Tautas partijas (Kristīgo demokrātu) grupā ir izvēlējies turpināt debates šādā veidā.",
+      "edit": {
+        "rule_id": "lv_preposition_case_gen_sing",
+        "corruption_type": "preposition_case",
+        "start": 90,
+        "end": 96,
+        "original": "grupas",
+        "replacement": "grupā",
+        "protected_tokens": [
+          91,
+          97,
+          105,
+          106,
+          109
+        ]
+      },
+      "lemma": "grupa"
+    },
+    {
+      "document": "11-02-16",
+      "original": "Es nesaprotu, kādēļ mans kolēģis deputāts no Eiropas Tautas partijas (Kristīgo demokrātu) grupas ir izvēlējies turpināt debates šādā veidā.",
+      "corrupted": "Es nesaprotu, kādēļ mans kolēģis deputāts no Eiropas Tautas partijas (Kristīgo demokrātu) grupa ir izvēlējies turpināt debates šādā veidā.",
+      "edit": {
+        "rule_id": "lv_preposition_case_gen_sing",
+        "corruption_type": "preposition_case",
+        "start": 90,
+        "end": 96,
+        "original": "grupas",
+        "replacement": "grupa",
+        "protected_tokens": [
+          91,
+          97,
+          105,
+          106,
+          109
+        ]
+      },
+      "lemma": "grupa"
+    }
+  ],
+  "verb_number_agreement": [
+    {
+      "document": "07-11-15",
+      "original": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "corrupted": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esmu izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 119,
+        "end": 123,
+        "original": "esam",
+        "replacement": "esmu",
+        "protected_tokens": [
+          39,
+          40,
+          41
+        ]
+      },
+      "lemma": "būt"
+    },
+    {
+      "document": "10-05-20",
+      "original": "Es saprotu arī, ka mēs esam nopietni atbildīgi par to, lai lūgtu, mudinātu un pieprasītu Indijai, Krievijai un Ķīnai izbeigt pārdot ieročus Birmā valdošajai militārajai huntai.",
+      "corrupted": "Es saprotam arī, ka mēs esam nopietni atbildīgi par to, lai lūgtu, mudinātu un pieprasītu Indijai, Krievijai un Ķīnai izbeigt pārdot ieročus Birmā valdošajai militārajai huntai.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 3,
+        "end": 10,
+        "original": "saprotu",
+        "replacement": "saprotam",
+        "protected_tokens": [
+          68,
+          70,
+          71,
+          72,
+          83,
+          123
+        ]
+      },
+      "lemma": "saprast"
+    },
+    {
+      "document": "10-05-20",
+      "original": "Es saprotu arī, ka mēs esam nopietni atbildīgi par to, lai lūgtu, mudinātu un pieprasītu Indijai, Krievijai un Ķīnai izbeigt pārdot ieročus Birmā valdošajai militārajai huntai.",
+      "corrupted": "Es saprotu arī, ka mēs esmu nopietni atbildīgi par to, lai lūgtu, mudinātu un pieprasītu Indijai, Krievijai un Ķīnai izbeigt pārdot ieročus Birmā valdošajai militārajai huntai.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 23,
+        "end": 27,
+        "original": "esam",
+        "replacement": "esmu",
+        "protected_tokens": [
+          79,
+          80,
+          83
+        ]
+      },
+      "lemma": "būt"
+    },
+    {
+      "document": "09-10-22",
+      "original": "Diemžēl mēs esam ļoti tālu no šāda ieguldījuma sniegšanas.",
+      "corrupted": "Diemžēl mēs esmu ļoti tālu no šāda ieguldījuma sniegšanas.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 12,
+        "end": 16,
+        "original": "esam",
+        "replacement": "esmu",
+        "protected_tokens": [
+          309,
+          310,
+          313
+        ]
+      },
+      "lemma": "būt"
+    },
+    {
+      "document": "09-10-22",
+      "original": "Tika pieminēts arī jautājums par to, vai Eiropas Savienība var dot Moldovas Republikai tādu atbalstu, kas tiktu novirzīts iedzīvotājiem, lai parādītu, ka mēs patiešām gribam atbalstīt ne tikai Moldovas Republikas varas iestādes, bet arī iedzīvotājus.",
+      "corrupted": "Tika pieminēts arī jautājums par to, vai Eiropas Savienība var dot Moldovas Republikai tādu atbalstu, kas tiktu novirzīts iedzīvotājiem, lai parādītu, ka mēs patiešām gribu atbalstīt ne tikai Moldovas Republikas varas iestādes, bet arī iedzīvotājus.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 167,
+        "end": 173,
+        "original": "gribam",
+        "replacement": "gribu",
+        "protected_tokens": [
+          43,
+          44,
+          46,
+          48,
+          50,
+          52,
+          53,
+          54
+        ]
+      },
+      "lemma": "gribēt"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Visbeidzot, es vienkārši vēlos uzsvērt bažas par nabadzību un sociālo atstumtību, kas nopietni ietekmē sievietes.",
+      "corrupted": "Visbeidzot, es vienkārši vēlamies uzsvērt bažas par nabadzību un sociālo atstumtību, kas nopietni ietekmē sievietes.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 25,
+        "end": 30,
+        "original": "vēlos",
+        "replacement": "vēlamies",
+        "protected_tokens": [
+          0,
+          3,
+          5,
+          7,
+          8,
+          9,
+          31
+        ]
+      },
+      "lemma": "vēlēties"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Kā jūs pareizi minējāt, tas ir tieši tas, kas mums būtu jādara šajā sarežģītajā un grūtajā laikā.",
+      "corrupted": "Kā jūs pareizi minēji, tas ir tieši tas, kas mums būtu jādara šajā sarežģītajā un grūtajā laikā.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 15,
+        "end": 22,
+        "original": "minējāt",
+        "replacement": "minēji",
+        "protected_tokens": [
+          139,
+          141,
+          143,
+          145,
+          146,
+          154
+        ]
+      },
+      "lemma": "minēt"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Jūs zināt, ka mēs gribam, lai visas valstis saņemtu labāko attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "corrupted": "Jūs zināt, ka mēs gribu, lai visas valstis saņemtu labāko attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 18,
+        "end": 24,
+        "original": "gribam",
+        "replacement": "gribu",
+        "protected_tokens": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          18
+        ]
+      },
+      "lemma": "gribēt"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Man ir prieks par to, ka es varēju sagatavot atzinumu par šo ziņojumu Sieviešu tiesību un dzimumu līdztiesības komitejā.",
+      "corrupted": "Man ir prieks par to, ka es varējām sagatavot atzinumu par šo ziņojumu Sieviešu tiesību un dzimumu līdztiesības komitejā.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 28,
+        "end": 34,
+        "original": "varēju",
+        "replacement": "varējām",
+        "protected_tokens": [
+          17,
+          18,
+          20,
+          22,
+          24,
+          25,
+          26
+        ]
+      },
+      "lemma": "varēt"
+    },
+    {
+      "document": "08-12-17",
+      "original": "Es varu jūs pārliecināt, ka Padome atbalsta šo redzējumu.",
+      "corrupted": "Es varam jūs pārliecināt, ka Padome atbalsta šo redzējumu.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 3,
+        "end": 7,
+        "original": "varu",
+        "replacement": "varam",
+        "protected_tokens": [
+          59,
+          61,
+          62,
+          65,
+          77
+        ]
+      },
+      "lemma": "varēt"
+    },
+    {
+      "document": "11-06-08",
+      "original": "Mēs visi zinām par pārpildītajiem cietumiem un par sliktu izturēšanos pret apcietinātajiem.",
+      "corrupted": "Mēs visi zinu par pārpildītajiem cietumiem un par sliktu izturēšanos pret apcietinātajiem.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 9,
+        "end": 14,
+        "original": "zinām",
+        "replacement": "zinu",
+        "protected_tokens": [
+          103,
+          107,
+          108,
+          113,
+          126
+        ]
+      },
+      "lemma": "zināt"
+    },
+    {
+      "document": "08-10-08",
+      "original": "Attiecībā uz ES uzraudzības sistēmu - mēs strādājam, lai pārskatītu Komisijas lēmumus par trīs uzraudzības komiteju izveidošanu.",
+      "corrupted": "Attiecībā uz ES uzraudzības sistēmu - mēs strādāju, lai pārskatītu Komisijas lēmumus par trīs uzraudzības komiteju izveidošanu.",
+      "edit": {
+        "rule_id": "lv_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 42,
+        "end": 51,
+        "original": "strādājam",
+        "replacement": "strādāju",
+        "protected_tokens": [
+          0,
+          10,
+          12,
+          14,
+          19,
+          34
+        ]
+      },
+      "lemma": "strādāt"
+    }
+  ],
+  "verb_person_agreement": [
+    {
+      "document": "07-11-15",
+      "original": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "corrupted": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esat izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 119,
+        "end": 123,
+        "original": "esam",
+        "replacement": "esat",
+        "protected_tokens": [
+          39,
+          40,
+          41
+        ]
+      },
+      "lemma": "būt"
+    },
+    {
+      "document": "07-11-15",
+      "original": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses esam izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "corrupted": "Šim ziņojumam būtu jākalpo par skaidru signālu Ukrainas jaunajai valdībai un parlamentam par to, ka mēs no savas puses ir izdarījuši visu, kas bija vajadzīgs, lai nodrošinātu iespēju uzsākt sarunas par brīvās tirdzniecības zonu.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 119,
+        "end": 123,
+        "original": "esam",
+        "replacement": "ir",
+        "protected_tokens": [
+          39,
+          40,
+          41
+        ]
+      },
+      "lemma": "būt"
+    },
+    {
+      "document": "10-05-20",
+      "original": "Es saprotu arī, ka mēs esam nopietni atbildīgi par to, lai lūgtu, mudinātu un pieprasītu Indijai, Krievijai un Ķīnai izbeigt pārdot ieročus Birmā valdošajai militārajai huntai.",
+      "corrupted": "Es saproti arī, ka mēs esam nopietni atbildīgi par to, lai lūgtu, mudinātu un pieprasītu Indijai, Krievijai un Ķīnai izbeigt pārdot ieročus Birmā valdošajai militārajai huntai.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 3,
+        "end": 10,
+        "original": "saprotu",
+        "replacement": "saproti",
+        "protected_tokens": [
+          68,
+          70,
+          71,
+          72,
+          83,
+          123
+        ]
+      },
+      "lemma": "saprast"
+    },
+    {
+      "document": "10-05-20",
+      "original": "Es saprotu arī, ka mēs esam nopietni atbildīgi par to, lai lūgtu, mudinātu un pieprasītu Indijai, Krievijai un Ķīnai izbeigt pārdot ieročus Birmā valdošajai militārajai huntai.",
+      "corrupted": "Es saprot arī, ka mēs esam nopietni atbildīgi par to, lai lūgtu, mudinātu un pieprasītu Indijai, Krievijai un Ķīnai izbeigt pārdot ieročus Birmā valdošajai militārajai huntai.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 3,
+        "end": 10,
+        "original": "saprotu",
+        "replacement": "saprot",
+        "protected_tokens": [
+          68,
+          70,
+          71,
+          72,
+          83,
+          123
+        ]
+      },
+      "lemma": "saprast"
+    },
+    {
+      "document": "09-10-22",
+      "original": "Diemžēl mēs esam ļoti tālu no šāda ieguldījuma sniegšanas.",
+      "corrupted": "Diemžēl mēs esat ļoti tālu no šāda ieguldījuma sniegšanas.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 12,
+        "end": 16,
+        "original": "esam",
+        "replacement": "esat",
+        "protected_tokens": [
+          309,
+          310,
+          313
+        ]
+      },
+      "lemma": "būt"
+    },
+    {
+      "document": "09-10-22",
+      "original": "Diemžēl mēs esam ļoti tālu no šāda ieguldījuma sniegšanas.",
+      "corrupted": "Diemžēl mēs ir ļoti tālu no šāda ieguldījuma sniegšanas.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 12,
+        "end": 16,
+        "original": "esam",
+        "replacement": "ir",
+        "protected_tokens": [
+          309,
+          310,
+          313
+        ]
+      },
+      "lemma": "būt"
+    },
+    {
+      "document": "09-10-22",
+      "original": "Tika pieminēts arī jautājums par to, vai Eiropas Savienība var dot Moldovas Republikai tādu atbalstu, kas tiktu novirzīts iedzīvotājiem, lai parādītu, ka mēs patiešām gribam atbalstīt ne tikai Moldovas Republikas varas iestādes, bet arī iedzīvotājus.",
+      "corrupted": "Tika pieminēts arī jautājums par to, vai Eiropas Savienība var dot Moldovas Republikai tādu atbalstu, kas tiktu novirzīts iedzīvotājiem, lai parādītu, ka mēs patiešām gribat atbalstīt ne tikai Moldovas Republikas varas iestādes, bet arī iedzīvotājus.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 167,
+        "end": 173,
+        "original": "gribam",
+        "replacement": "gribat",
+        "protected_tokens": [
+          43,
+          44,
+          46,
+          48,
+          50,
+          52,
+          53,
+          54
+        ]
+      },
+      "lemma": "gribēt"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Visbeidzot, es vienkārši vēlos uzsvērt bažas par nabadzību un sociālo atstumtību, kas nopietni ietekmē sievietes.",
+      "corrupted": "Visbeidzot, es vienkārši vēlies uzsvērt bažas par nabadzību un sociālo atstumtību, kas nopietni ietekmē sievietes.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 25,
+        "end": 30,
+        "original": "vēlos",
+        "replacement": "vēlies",
+        "protected_tokens": [
+          0,
+          3,
+          5,
+          7,
+          8,
+          9,
+          31
+        ]
+      },
+      "lemma": "vēlēties"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Kā jūs pareizi minējāt, tas ir tieši tas, kas mums būtu jādara šajā sarežģītajā un grūtajā laikā.",
+      "corrupted": "Kā jūs pareizi minējām, tas ir tieši tas, kas mums būtu jādara šajā sarežģītajā un grūtajā laikā.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 15,
+        "end": 22,
+        "original": "minējāt",
+        "replacement": "minējām",
+        "protected_tokens": [
+          139,
+          141,
+          143,
+          145,
+          146,
+          154
+        ]
+      },
+      "lemma": "minēt"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Kā jūs pareizi minējāt, tas ir tieši tas, kas mums būtu jādara šajā sarežģītajā un grūtajā laikā.",
+      "corrupted": "Kā jūs pareizi minēja, tas ir tieši tas, kas mums būtu jādara šajā sarežģītajā un grūtajā laikā.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 15,
+        "end": 22,
+        "original": "minējāt",
+        "replacement": "minēja",
+        "protected_tokens": [
+          139,
+          141,
+          143,
+          145,
+          146,
+          154
+        ]
+      },
+      "lemma": "minēt"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Jūs zināt, ka mēs gribam, lai visas valstis saņemtu labāko attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "corrupted": "Jūs zināt, ka mēs gribat, lai visas valstis saņemtu labāko attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 18,
+        "end": 24,
+        "original": "gribam",
+        "replacement": "gribat",
+        "protected_tokens": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          18
+        ]
+      },
+      "lemma": "gribēt"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Man ir prieks par to, ka es varēju sagatavot atzinumu par šo ziņojumu Sieviešu tiesību un dzimumu līdztiesības komitejā.",
+      "corrupted": "Man ir prieks par to, ka es varēja sagatavot atzinumu par šo ziņojumu Sieviešu tiesību un dzimumu līdztiesības komitejā.",
+      "edit": {
+        "rule_id": "lv_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 28,
+        "end": 34,
+        "original": "varēju",
+        "replacement": "varēja",
+        "protected_tokens": [
+          17,
+          18,
+          20,
+          22,
+          24,
+          25,
+          26
+        ]
+      },
+      "lemma": "varēt"
+    }
+  ],
+  "determiner_number": [
+    {
+      "document": "08-12-03",
+      "original": "Šis projekts dod iespēju ātri reaģēt uz nodokļu krāpniecību.",
+      "corrupted": "Šie projekts dod iespēju ātri reaģēt uz nodokļu krāpniecību.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 0,
+        "end": 3,
+        "original": "Šis",
+        "replacement": "Šie",
+        "protected_tokens": [
+          18,
+          19,
+          20
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Pozitīvi ir arī tas, paši darījumu cilvēki ir apstiprinājuši, ka administratīvais slogs būs ļoti mazs.",
+      "corrupted": "Pozitīvi ir arī tas, pats darījumu cilvēki ir apstiprinājuši, ka administratīvais slogs būs ļoti mazs.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 21,
+        "end": 25,
+        "original": "paši",
+        "replacement": "pats",
+        "protected_tokens": [
+          46,
+          47,
+          50
+        ]
+      },
+      "lemma": "pats"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Šajā lietā nekas nav melns vai balts.",
+      "corrupted": "Šajās lietā nekas nav melns vai balts.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 0,
+        "end": 4,
+        "original": "Šajā",
+        "replacement": "Šajās",
+        "protected_tokens": [
+          135,
+          136,
+          137
+        ]
+      },
+      "lemma": "šī"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Vietējām iestādēm būtu jādod būtisks ieguldījums, un tādējādi es atbalstu šo ziņojumu.",
+      "corrupted": "Vietējām iestādēm būtu jādod būtisks ieguldījums, un tādējādi es atbalstu šos ziņojumu.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 74,
+        "end": 76,
+        "original": "šo",
+        "replacement": "šos",
+        "protected_tokens": [
+          94,
+          95,
+          96
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Taču es varu apspriest un izvērtēt jūsu prezidentūru Eiropas Savienībā, un šis novērtējums nav peļams.",
+      "corrupted": "Taču es varu apspriest un izvērtēt jūsu prezidentūru Eiropas Savienībā, un šie novērtējums nav peļams.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 75,
+        "end": 78,
+        "original": "šis",
+        "replacement": "šie",
+        "protected_tokens": [
+          23,
+          24,
+          25
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "09-10-22",
+      "original": "Tika pieminēts arī jautājums par to, vai Eiropas Savienība var dot Moldovas Republikai tādu atbalstu, kas tiktu novirzīts iedzīvotājiem, lai parādītu, ka mēs patiešām gribam atbalstīt ne tikai Moldovas Republikas varas iestādes, bet arī iedzīvotājus.",
+      "corrupted": "Tika pieminēts arī jautājums par to, vai Eiropas Savienība var dot Moldovas Republikai tādus atbalstu, kas tiktu novirzīts iedzīvotājiem, lai parādītu, ka mēs patiešām gribam atbalstīt ne tikai Moldovas Republikas varas iestādes, bet arī iedzīvotājus.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 87,
+        "end": 91,
+        "original": "tādu",
+        "replacement": "tādus",
+        "protected_tokens": [
+          27,
+          28,
+          29
+        ]
+      },
+      "lemma": "tāds"
+    },
+    {
+      "document": "11-03-24",
+      "original": "Šis nolīgums tāpēc ir svarīgs solis ceļā uz tirgus atvēršanu ES un Kanādas aviosabiedrībām, nediskriminējot nevienu pusi.",
+      "corrupted": "Šie nolīgums tāpēc ir svarīgs solis ceļā uz tirgus atvēršanu ES un Kanādas aviosabiedrībām, nediskriminējot nevienu pusi.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 0,
+        "end": 3,
+        "original": "Šis",
+        "replacement": "Šie",
+        "protected_tokens": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Energoefektivitātes nozīme ir tās spēja panākt ievērojamus rezultātus ātrāk nekā ar jebkuru citu līdzekļu palīdzību.",
+      "corrupted": "Energoefektivitātes nozīme ir tās spēja panākt ievērojamus rezultātus ātrāk nekā ar jebkuru cita līdzekļu palīdzību.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 92,
+        "end": 96,
+        "original": "citu",
+        "replacement": "cita",
+        "protected_tokens": [
+          24,
+          25,
+          26
+        ]
+      },
+      "lemma": "cits"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Kā jūs pareizi minējāt, tas ir tieši tas, kas mums būtu jādara šajā sarežģītajā un grūtajā laikā.",
+      "corrupted": "Kā jūs pareizi minējāt, tas ir tieši tas, kas mums būtu jādara šajos sarežģītajā un grūtajā laikā.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 63,
+        "end": 67,
+        "original": "šajā",
+        "replacement": "šajos",
+        "protected_tokens": [
+          165,
+          166,
+          173
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Jūs zināt, ka mēs gribam, lai visas valstis saņemtu labāko attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "corrupted": "Jūs zināt, ka mēs gribam, lai visa valstis saņemtu labāko attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 30,
+        "end": 35,
+        "original": "visas",
+        "replacement": "visa",
+        "protected_tokens": [
+          14,
+          15,
+          16
+        ]
+      },
+      "lemma": "visa"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Tomēr, kad šis process būs pabeigts, mēs noteikti, tāpat kā attiecībā uz citām infrastruktūrām, finansēsim piešķīrumus.",
+      "corrupted": "Tomēr, kad šie process būs pabeigts, mēs noteikti, tāpat kā attiecībā uz citām infrastruktūrām, finansēsim piešķīrumus.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 11,
+        "end": 14,
+        "original": "šis",
+        "replacement": "šie",
+        "protected_tokens": [
+          84,
+          85,
+          86
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "10-12-14",
+      "original": "Eiropas Savienība pilnīgi atbalstīs miera nodrošināšanas pasākumus un apliecinās gatavību iesaistīsies notikumos šajā reģionā.",
+      "corrupted": "Eiropas Savienība pilnīgi atbalstīs miera nodrošināšanas pasākumus un apliecinās gatavību iesaistīsies notikumos šajos reģionā.",
+      "edit": {
+        "rule_id": "lv_determiner_number_ud",
+        "corruption_type": "determiner_number",
+        "start": 113,
+        "end": 117,
+        "original": "šajā",
+        "replacement": "šajos",
+        "protected_tokens": [
+          94,
+          95,
+          96
+        ]
+      },
+      "lemma": "šis"
+    }
+  ],
+  "determiner_case": [
+    {
+      "document": "08-12-03",
+      "original": "Šis projekts dod iespēju ātri reaģēt uz nodokļu krāpniecību.",
+      "corrupted": "Šo projekts dod iespēju ātri reaģēt uz nodokļu krāpniecību.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 0,
+        "end": 3,
+        "original": "Šis",
+        "replacement": "Šo",
+        "protected_tokens": [
+          18,
+          19,
+          20
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Šis projekts dod iespēju ātri reaģēt uz nodokļu krāpniecību.",
+      "corrupted": "Šim projekts dod iespēju ātri reaģēt uz nodokļu krāpniecību.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 0,
+        "end": 3,
+        "original": "Šis",
+        "replacement": "Šim",
+        "protected_tokens": [
+          18,
+          19,
+          20
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Šajā lietā nekas nav melns vai balts.",
+      "corrupted": "Šo lietā nekas nav melns vai balts.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 0,
+        "end": 4,
+        "original": "Šajā",
+        "replacement": "Šo",
+        "protected_tokens": [
+          135,
+          136,
+          137
+        ]
+      },
+      "lemma": "šī"
+    },
+    {
+      "document": "08-12-03",
+      "original": "Šajā lietā nekas nav melns vai balts.",
+      "corrupted": "Šīs lietā nekas nav melns vai balts.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 0,
+        "end": 4,
+        "original": "Šajā",
+        "replacement": "Šīs",
+        "protected_tokens": [
+          135,
+          136,
+          137
+        ]
+      },
+      "lemma": "šī"
+    },
+    {
+      "document": "10-05-20",
+      "original": "Vidusjūras reģionā ir visas šīs problēmas, kurām ir ļoti liela nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "corrupted": "Vidusjūras reģionā ir visām šīs problēmas, kurām ir ļoti liela nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 22,
+        "end": 27,
+        "original": "visas",
+        "replacement": "visām",
+        "protected_tokens": [
+          6,
+          7,
+          10
+        ]
+      },
+      "lemma": "visa"
+    },
+    {
+      "document": "10-05-20",
+      "original": "Vidusjūras reģionā ir visas šīs problēmas, kurām ir ļoti liela nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "corrupted": "Vidusjūras reģionā ir visās šīs problēmas, kurām ir ļoti liela nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 22,
+        "end": 27,
+        "original": "visas",
+        "replacement": "visās",
+        "protected_tokens": [
+          6,
+          7,
+          10
+        ]
+      },
+      "lemma": "visa"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Man žēl, ka Padome neapstiprināja šo iesniegto grozījumu, taču es ticu, ka šo jautājumu iespējams atrisināt tuvākajā nākotnē.",
+      "corrupted": "Man žēl, ka Padome neapstiprināja šo iesniegto grozījumu, taču es ticu, ka šim jautājumu iespējams atrisināt tuvākajā nākotnē.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 75,
+        "end": 77,
+        "original": "šo",
+        "replacement": "šim",
+        "protected_tokens": [
+          137,
+          138,
+          139
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Man žēl, ka Padome neapstiprināja šo iesniegto grozījumu, taču es ticu, ka šo jautājumu iespējams atrisināt tuvākajā nākotnē.",
+      "corrupted": "Man žēl, ka Padome neapstiprināja šo iesniegto grozījumu, taču es ticu, ka šai jautājumu iespējams atrisināt tuvākajā nākotnē.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 75,
+        "end": 77,
+        "original": "šo",
+        "replacement": "šai",
+        "protected_tokens": [
+          137,
+          138,
+          139
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Vietējām iestādēm būtu jādod būtisks ieguldījums, un tādējādi es atbalstu šo ziņojumu.",
+      "corrupted": "Vietējām iestādēm būtu jādod būtisks ieguldījums, un tādējādi es atbalstu šim ziņojumu.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 74,
+        "end": 76,
+        "original": "šo",
+        "replacement": "šim",
+        "protected_tokens": [
+          94,
+          95,
+          96
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Vietējām iestādēm būtu jādod būtisks ieguldījums, un tādējādi es atbalstu šo ziņojumu.",
+      "corrupted": "Vietējām iestādēm būtu jādod būtisks ieguldījums, un tādējādi es atbalstu šā ziņojumu.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 74,
+        "end": 76,
+        "original": "šo",
+        "replacement": "šā",
+        "protected_tokens": [
+          94,
+          95,
+          96
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Taču es varu apspriest un izvērtēt jūsu prezidentūru Eiropas Savienībā, un šis novērtējums nav peļams.",
+      "corrupted": "Taču es varu apspriest un izvērtēt jūsu prezidentūru Eiropas Savienībā, un šo novērtējums nav peļams.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 75,
+        "end": 78,
+        "original": "šis",
+        "replacement": "šo",
+        "protected_tokens": [
+          23,
+          24,
+          25
+        ]
+      },
+      "lemma": "šis"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Taču es varu apspriest un izvērtēt jūsu prezidentūru Eiropas Savienībā, un šis novērtējums nav peļams.",
+      "corrupted": "Taču es varu apspriest un izvērtēt jūsu prezidentūru Eiropas Savienībā, un šim novērtējums nav peļams.",
+      "edit": {
+        "rule_id": "lv_determiner_case_ud",
+        "corruption_type": "determiner_case",
+        "start": 75,
+        "end": 78,
+        "original": "šis",
+        "replacement": "šim",
+        "protected_tokens": [
+          23,
+          24,
+          25
+        ]
+      },
+      "lemma": "šis"
+    }
+  ],
+  "adjective_number": [
+    {
+      "document": "08-12-03",
+      "original": "Pozitīvi ir arī tas, paši darījumu cilvēki ir apstiprinājuši, ka administratīvais slogs būs ļoti mazs.",
+      "corrupted": "Pozitīvi ir arī tas, paši darījumu cilvēki ir apstiprinājuši, ka administratīvie slogs būs ļoti mazs.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 65,
+        "end": 81,
+        "original": "administratīvais",
+        "replacement": "administratīvie",
+        "protected_tokens": [
+          59,
+          60,
+          61
+        ]
+      },
+      "lemma": "administratīvs"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Cohn-Bendit kungam teikšu, ka daudz lielāka drosme ir vajadzīga, lai spertu soli pretī otram, nevis saceltu brēku par savu vietu un sludinātu pastardienu.",
+      "corrupted": "Cohn-Bendit kungam teikšu, ka daudz lielākas drosme ir vajadzīga, lai spertu soli pretī otram, nevis saceltu brēku par savu vietu un sludinātu pastardienu.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 36,
+        "end": 43,
+        "original": "lielāka",
+        "replacement": "lielākas",
+        "protected_tokens": [
+          278,
+          280,
+          281,
+          282
+        ]
+      },
+      "lemma": "liels"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Manuprāt, tā būtu saprātīga pieeja, ļoti skaidrs signāls, ka Eiropai un Eiropas Kopienai tas ir patiešām svarīgs jautājums, un tāpēc es to pavisam konkrēti ierosinātu.",
+      "corrupted": "Manuprāt, tā būtu saprātīga pieeja, ļoti skaidrs signāls, ka Eiropai un Eiropas Kopienai tas ir patiešām svarīgi jautājums, un tāpēc es to pavisam konkrēti ierosinātu.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 105,
+        "end": 112,
+        "original": "svarīgs",
+        "replacement": "svarīgi",
+        "protected_tokens": [
+          35,
+          36,
+          37
+        ]
+      },
+      "lemma": "svarīgs"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Man žēl, ka Padome neapstiprināja šo iesniegto grozījumu, taču es ticu, ka šo jautājumu iespējams atrisināt tuvākajā nākotnē.",
+      "corrupted": "Man žēl, ka Padome neapstiprināja šo iesniegto grozījumu, taču es ticu, ka šo jautājumu iespējams atrisināt tuvākajās nākotnē.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 108,
+        "end": 116,
+        "original": "tuvākajā",
+        "replacement": "tuvākajās",
+        "protected_tokens": [
+          145,
+          146,
+          147
+        ]
+      },
+      "lemma": "tuvs"
+    },
+    {
+      "document": "11-03-24",
+      "original": "Šis nolīgums tāpēc ir svarīgs solis ceļā uz tirgus atvēršanu ES un Kanādas aviosabiedrībām, nediskriminējot nevienu pusi.",
+      "corrupted": "Šis nolīgums tāpēc ir svarīgi solis ceļā uz tirgus atvēršanu ES un Kanādas aviosabiedrībām, nediskriminējot nevienu pusi.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 22,
+        "end": 29,
+        "original": "svarīgs",
+        "replacement": "svarīgi",
+        "protected_tokens": [
+          8,
+          9,
+          10
+        ]
+      },
+      "lemma": "svarīgs"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Jūs zināt, ka mēs gribam, lai visas valstis saņemtu labāko attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "corrupted": "Jūs zināt, ka mēs gribam, lai visas valstis saņemtu labākos attīstības palīdzību, un tas ir mūsu apsvērumu galvenais balsts.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 52,
+        "end": 58,
+        "original": "labāko",
+        "replacement": "labākos",
+        "protected_tokens": [
+          20,
+          21,
+          24
+        ]
+      },
+      "lemma": "labs"
+    },
+    {
+      "document": "08-12-17",
+      "original": "Tādējādi jūs redzat, ka šajā jomā, uz ko attiecas jūsu jautājums, daudzi svarīgi lēmumi ir paziņoti pēdējās nedēļās vai arī tiek pašlaik īstenoti.",
+      "corrupted": "Tādējādi jūs redzat, ka šajā jomā, uz ko attiecas jūsu jautājums, daudzi svarīgs lēmumi ir paziņoti pēdējās nedēļās vai arī tiek pašlaik īstenoti.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 73,
+        "end": 80,
+        "original": "svarīgi",
+        "replacement": "svarīgs",
+        "protected_tokens": [
+          27,
+          28,
+          29
+        ]
+      },
+      "lemma": "svarīgs"
+    },
+    {
+      "document": "08-12-17",
+      "original": "Tādējādi jūs redzat, ka šajā jomā, uz ko attiecas jūsu jautājums, daudzi svarīgi lēmumi ir paziņoti pēdējās nedēļās vai arī tiek pašlaik īstenoti.",
+      "corrupted": "Tādējādi jūs redzat, ka šajā jomā, uz ko attiecas jūsu jautājums, daudzi svarīgi lēmumi ir paziņoti pēdējā nedēļās vai arī tiek pašlaik īstenoti.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 100,
+        "end": 107,
+        "original": "pēdējās",
+        "replacement": "pēdējā",
+        "protected_tokens": [
+          35,
+          36,
+          37
+        ]
+      },
+      "lemma": "pēdējais"
+    },
+    {
+      "document": "11-06-08",
+      "original": "Būs vajadzīgi, piemēram, lieli pārrobežu ieguldījumi pētniecības jomā.",
+      "corrupted": "Būs vajadzīgi, piemēram, liels pārrobežu ieguldījumi pētniecības jomā.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 25,
+        "end": 30,
+        "original": "lieli",
+        "replacement": "liels",
+        "protected_tokens": [
+          78,
+          79,
+          82
+        ]
+      },
+      "lemma": "liels"
+    },
+    {
+      "document": "09-04-21",
+      "original": "Mūsdienās aizvien lielāks skaits sieviešu iesaistās politikā un galveno lēmumu pieņemšanā uzņēmumos.",
+      "corrupted": "Mūsdienās aizvien lielāki skaits sieviešu iesaistās politikā un galveno lēmumu pieņemšanā uzņēmumos.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 18,
+        "end": 25,
+        "original": "lielāks",
+        "replacement": "lielāki",
+        "protected_tokens": [
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      "lemma": "liels"
+    },
+    {
+      "document": "11-02-16",
+      "original": "Es ļoti labi atceros, kā cilvēki Korejā, īpaši jauni cilvēki - tāpat kā tagad Ēģiptē un Tunisijā - izgāja ielās un, stājoties pretī policijas nūjām un ieročiem, cīnījās par brīvību, demokrātiju un pašnoteikšanos.",
+      "corrupted": "Es ļoti labi atceros, kā cilvēki Korejā, īpaši jauns cilvēki - tāpat kā tagad Ēģiptē un Tunisijā - izgāja ielās un, stājoties pretī policijas nūjām un ieročiem, cīnījās par brīvību, demokrātiju un pašnoteikšanos.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 47,
+        "end": 52,
+        "original": "jauni",
+        "replacement": "jauns",
+        "protected_tokens": [
+          32,
+          34,
+          35,
+          36
+        ]
+      },
+      "lemma": "jauns"
+    },
+    {
+      "document": "10-05-06",
+      "original": "Es vēlētos pateikties Eiropas Investīciju bankai (EIB) par tās veiksmīgo sadarbību ar EIF un par to, ka tā ir panākusi lielu progresu, pievēršot uzmanību maziem un vidējiem un uzņēmumiem, un jo īpaši - Eiropas komunikāciju tīkliem.",
+      "corrupted": "Es vēlētos pateikties Eiropas Investīciju bankai (EIB) par tās veiksmīgo sadarbību ar EIF un par to, ka tā ir panākusi lielus progresu, pievēršot uzmanību maziem un vidējiem un uzņēmumiem, un jo īpaši - Eiropas komunikāciju tīkliem.",
+      "edit": {
+        "rule_id": "lv_adjective_number_ud",
+        "corruption_type": "adjective_number",
+        "start": 119,
+        "end": 124,
+        "original": "lielu",
+        "replacement": "lielus",
+        "protected_tokens": [
+          43,
+          44,
+          45
+        ]
+      },
+      "lemma": "liels"
+    }
+  ],
+  "adjective_gender": [
+    {
+      "document": "10-05-20",
+      "original": "Vidusjūras reģionā ir visas šīs problēmas, kurām ir ļoti liela nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "corrupted": "Vidusjūras reģionā ir visas šīs problēmas, kurām ir ļoti liels nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 57,
+        "end": 62,
+        "original": "liela",
+        "replacement": "liels",
+        "protected_tokens": [
+          17,
+          19,
+          20,
+          21
+        ]
+      },
+      "lemma": "liels"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Cohn-Bendit kungam teikšu, ka daudz lielāka drosme ir vajadzīga, lai spertu soli pretī otram, nevis saceltu brēku par savu vietu un sludinātu pastardienu.",
+      "corrupted": "Cohn-Bendit kungam teikšu, ka daudz lielāks drosme ir vajadzīga, lai spertu soli pretī otram, nevis saceltu brēku par savu vietu un sludinātu pastardienu.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 36,
+        "end": 43,
+        "original": "lielāka",
+        "replacement": "lielāks",
+        "protected_tokens": [
+          278,
+          280,
+          281,
+          282
+        ]
+      },
+      "lemma": "liels"
+    },
+    {
+      "document": "08-12-16",
+      "original": "Manuprāt, tā būtu saprātīga pieeja, ļoti skaidrs signāls, ka Eiropai un Eiropas Kopienai tas ir patiešām svarīgs jautājums, un tāpēc es to pavisam konkrēti ierosinātu.",
+      "corrupted": "Manuprāt, tā būtu saprātīga pieeja, ļoti skaidra signāls, ka Eiropai un Eiropas Kopienai tas ir patiešām svarīgs jautājums, un tāpēc es to pavisam konkrēti ierosinātu.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 41,
+        "end": 48,
+        "original": "skaidrs",
+        "replacement": "skaidra",
+        "protected_tokens": [
+          12,
+          14,
+          15,
+          16
+        ]
+      },
+      "lemma": "skaidrs"
+    },
+    {
+      "document": "09-02-18",
+      "original": "Tai ir pozitīva ietekme uz Eiropas Savienības ekonomiku kopumā: efektivitātes paaugstināšana palīdz radīt jaunas darba vietas, stimulē ekonomisko izaugsmi un uzlabo konkurētspēju.",
+      "corrupted": "Tai ir pozitīvs ietekme uz Eiropas Savienības ekonomiku kopumā: efektivitātes paaugstināšana palīdz radīt jaunas darba vietas, stimulē ekonomisko izaugsmi un uzlabo konkurētspēju.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 7,
+        "end": 15,
+        "original": "pozitīva",
+        "replacement": "pozitīvs",
+        "protected_tokens": [
+          96,
+          97,
+          98
+        ]
+      },
+      "lemma": "pozitīvs"
+    },
+    {
+      "document": "11-06-08",
+      "original": "Līgumi ir galvenā saikne uzņēmumu un patērētāju attiecībās.",
+      "corrupted": "Līgumi ir galvenais saikne uzņēmumu un patērētāju attiecībās.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 10,
+        "end": 17,
+        "original": "galvenā",
+        "replacement": "galvenais",
+        "protected_tokens": [
+          4,
+          5,
+          6
+        ]
+      },
+      "lemma": "galvenais"
+    },
+    {
+      "document": "08-09-24",
+      "original": "Pēdējos gados Indijā ir notikusi fantastiska izaugsme - ir palielinājies augsti kvalificētu iedzīvotāju skaits un ir vērojama ļoti liela interese par inovācijām.",
+      "corrupted": "Pēdējos gados Indijā ir notikusi fantastiska izaugsme - ir palielinājies augsti kvalificētu iedzīvotāju skaits un ir vērojama ļoti liels interese par inovācijām.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 131,
+        "end": 136,
+        "original": "liela",
+        "replacement": "liels",
+        "protected_tokens": [
+          34,
+          36,
+          37,
+          38
+        ]
+      },
+      "lemma": "liels"
+    },
+    {
+      "document": "08-03-11",
+      "original": "Ja universitātes būtu bloķējušas šī jaunā institūta izveidi, kas pirmoreiz ievieš sadarbību starp rūpniecību, privāto sektoru, pētniecības jomām un akadēmiskajām iestādēm, šis institūts nebūtu ieraudzījis dienas gaismu.",
+      "corrupted": "Ja universitātes būtu bloķējušas šī jaunās institūta izveidi, kas pirmoreiz ievieš sadarbību starp rūpniecību, privāto sektoru, pētniecības jomām un akadēmiskajām iestādēm, šis institūts nebūtu ieraudzījis dienas gaismu.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 36,
+        "end": 41,
+        "original": "jaunā",
+        "replacement": "jaunās",
+        "protected_tokens": [
+          90,
+          91,
+          92
+        ]
+      },
+      "lemma": "jauns"
+    },
+    {
+      "document": "10-10-20",
+      "original": "Interesanti, ka dienu iepriekš Francijas un Vācijas augstākā līmeņa sanāksmē arī radās jauna cerība - mūsu struktūru un līgumu par ekonomikas pārvaldību pārskatīšanas iespēja.",
+      "corrupted": "Interesanti, ka dienu iepriekš Francijas un Vācijas augstākās līmeņa sanāksmē arī radās jauna cerība - mūsu struktūru un līgumu par ekonomikas pārvaldību pārskatīšanas iespēja.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 52,
+        "end": 60,
+        "original": "augstākā",
+        "replacement": "augstākās",
+        "protected_tokens": [
+          15,
+          16,
+          17
+        ]
+      },
+      "lemma": "augsts"
+    },
+    {
+      "document": "08-09-23",
+      "original": "Ja tas tā nenotiks, mums radīsies ļoti nopietna problēma; ļoti iespējams, ka Parlaments uzskatīs visu, ko mēs esam sasnieguši, lai cik augsti es to vērtēju, par neapmierinošu.",
+      "corrupted": "Ja tas tā nenotiks, mums radīsies ļoti nopietns problēma; ļoti iespējams, ka Parlaments uzskatīs visu, ko mēs esam sasnieguši, lai cik augsti es to vērtēju, par neapmierinošu.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 39,
+        "end": 47,
+        "original": "nopietna",
+        "replacement": "nopietns",
+        "protected_tokens": [
+          54,
+          56,
+          57,
+          58
+        ]
+      },
+      "lemma": "nopietns"
+    },
+    {
+      "document": "11-04-07",
+      "original": "Es esmu pateicīgs mūsu kolēģim deputātam Wojciechowski kungam par viņa ziņojumu, kas mums atgādina, cik liela nozīme ir atbilstīgiem tiesību aktiem šajā jomā.",
+      "corrupted": "Es esmu pateicīgs mūsu kolēģim deputātam Wojciechowski kungam par viņa ziņojumu, kas mums atgādina, cik liels nozīme ir atbilstīgiem tiesību aktiem šajā jomā.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 104,
+        "end": 109,
+        "original": "liela",
+        "replacement": "liels",
+        "protected_tokens": [
+          51,
+          53,
+          54,
+          55
+        ]
+      },
+      "lemma": "liels"
+    },
+    {
+      "document": "07-12-11",
+      "original": "Tā var nebūt politiski pareiza domāšana, bet tad mums ir jājautā, kādas ir mūsu vērtības.",
+      "corrupted": "Tā var nebūt politiski pareizs domāšana, bet tad mums ir jājautā, kādas ir mūsu vērtības.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 23,
+        "end": 30,
+        "original": "pareiza",
+        "replacement": "pareizs",
+        "protected_tokens": [
+          40,
+          42,
+          43,
+          44
+        ]
+      },
+      "lemma": "pareizs"
+    },
+    {
+      "document": "11-02-15",
+      "original": "Tomēr mēs nedrīkstam aizmirst, ka lielākā daļa ierosināto risinājumu ir sociāli jutīgi.",
+      "corrupted": "Tomēr mēs nedrīkstam aizmirst, ka lielākais daļa ierosināto risinājumu ir sociāli jutīgi.",
+      "edit": {
+        "rule_id": "lv_adjective_gender_ud",
+        "corruption_type": "adjective_gender",
+        "start": 34,
+        "end": 41,
+        "original": "lielākā",
+        "replacement": "lielākais",
+        "protected_tokens": [
+          47,
+          48,
+          49
+        ]
+      },
+      "lemma": "liels"
+    }
+  ],
+  "determiner_gender": [
+    {
+      "document": "10-05-20",
+      "original": "Vidusjūras reģionā ir visas šīs problēmas, kurām ir ļoti liela nozīme visa reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "corrupted": "Vidusjūras reģionā ir visas šīs problēmas, kurām ir ļoti liela nozīme visas reģiona stabilitātes ietekmēšanā un attiecībā uz kurām ir nepieciešama saskaņota un apņēmīga rīcība.",
+      "edit": {
+        "rule_id": "lv_determiner_gender_ud",
+        "corruption_type": "determiner_gender",
+        "start": 70,
+        "end": 74,
+        "original": "visa",
+        "replacement": "visas",
+        "protected_tokens": [
+          23,
+          24,
+          25
+        ]
+      },
+      "lemma": "visa"
+    },
+    {
+      "document": "09-01-14",
+      "original": "Treškārt, visiem šiem noziegumiem, neatkarīgi kāda veida vai kur tie paveikti, ir jāpiemēro tiesiskums.",
+      "corrupted": "Treškārt, visiem šiem noziegumiem, neatkarīgi kādas veida vai kur tie paveikti, ir jāpiemēro tiesiskums.",
+      "edit": {
+        "rule_id": "lv_determiner_gender_ud",
+        "corruption_type": "determiner_gender",
+        "start": 46,
+        "end": 50,
+        "original": "kāda",
+        "replacement": "kādas",
+        "protected_tokens": [
+          160,
+          161,
+          162
+        ]
+      },
+      "lemma": "kāda"
+    },
+    {
+      "document": "07-11-13",
+      "original": "Kopš tā laika mēs esam saskārušies ar cunami Āzijā, vairākām zemestrīcēm, plūdiem un viesuļvētrām, kas skārušas Centrālameriku, kā arī ar baismo situāciju Dārfūrā.",
+      "corrupted": "Kopš tās laika mēs esam saskārušies ar cunami Āzijā, vairākām zemestrīcēm, plūdiem un viesuļvētrām, kas skārušas Centrālameriku, kā arī ar baismo situāciju Dārfūrā.",
+      "edit": {
+        "rule_id": "lv_determiner_gender_ud",
+        "corruption_type": "determiner_gender",
+        "start": 5,
+        "end": 7,
+        "original": "tā",
+        "replacement": "tās",
+        "protected_tokens": [
+          59,
+          60,
+          61
+        ]
+      },
+      "lemma": "tā"
+    },
+    {
+      "document": "11-03-09",
+      "original": "Arābu pasaule mainās, un reti kurš var paredzēt, kāda veida valdības vai režīmi pārņems varu arābu valstīs.",
+      "corrupted": "Arābu pasaule mainās, un reti kurš var paredzēt, kādas veida valdības vai režīmi pārņems varu arābu valstīs.",
+      "edit": {
+        "rule_id": "lv_determiner_gender_ud",
+        "corruption_type": "determiner_gender",
+        "start": 49,
+        "end": 53,
+        "original": "kāda",
+        "replacement": "kādas",
+        "protected_tokens": [
+          47,
+          48,
+          49
+        ]
+      },
+      "lemma": "kāda"
+    },
+    {
+      "document": "07-09-27",
+      "original": "Mēs vēlamies izmeklēt situāciju, lai kavētu sievietēm piedalīties politikā un augstākajos visa līmeņa valsts pārvaldes amatos, un, ja iespējams, veikt pasākumus, lai apkarotu šādas situācijas.",
+      "corrupted": "Mēs vēlamies izmeklēt situāciju, lai kavētu sievietēm piedalīties politikā un augstākajos visas līmeņa valsts pārvaldes amatos, un, ja iespējams, veikt pasākumus, lai apkarotu šādas situācijas.",
+      "edit": {
+        "rule_id": "lv_determiner_gender_ud",
+        "corruption_type": "determiner_gender",
+        "start": 90,
+        "end": 94,
+        "original": "visa",
+        "replacement": "visas",
+        "protected_tokens": [
+          40,
+          41,
+          42
+        ]
+      },
+      "lemma": "visa"
+    }
+  ]
+}

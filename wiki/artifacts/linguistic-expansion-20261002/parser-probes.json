@@ -1,0 +1,3173 @@
+{
+  "status": "agent_authored_automatic_parser_checks_not_human_validation",
+  "languages": {
+    "pt-PT": [
+      {
+        "text": "Trabalho para que tu possas estudar em casa.",
+        "context_diagnostics": {
+          "verb_number_agreement:lemma": 3,
+          "verb_person_agreement:lemma": 5,
+          "verb_number_agreement:feature_Person": 2,
+          "verb_person_agreement:feature_Person": 3,
+          "subordinate_mood:feature_Person": 1
+        },
+        "edits": [
+          {
+            "rule_id": "pt-PT_v2_curated_spelling_5a3c2744d322",
+            "original": "Trabalho",
+            "replacement": "Trabaho"
+          },
+          {
+            "rule_id": "pt-PT_v2_curated_spelling_77e25074ef04",
+            "original": "casa",
+            "replacement": "caza"
+          },
+          {
+            "rule_id": "pt-PT_v2_curated_spelling_35ad6c84cbb9",
+            "original": "casa",
+            "replacement": "ksa"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Trabalho",
+            "pos": "NOUN",
+            "dep": "ROOT",
+            "head": "Trabalho",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "para",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "estudar",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "estudar",
+            "morph": ""
+          },
+          {
+            "text": "tu",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "possas",
+            "morph": "Case=Nom|Number=Sing|Person=1|PronType=Prs"
+          },
+          {
+            "text": "possas",
+            "pos": "VERB",
+            "dep": "acl",
+            "head": "Trabalho",
+            "morph": "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "estudar",
+            "pos": "VERB",
+            "dep": "xcomp",
+            "head": "possas",
+            "morph": "VerbForm=Inf"
+          },
+          {
+            "text": "em",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "casa",
+            "morph": ""
+          },
+          {
+            "text": "casa",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "estudar",
+            "morph": "Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "Trabalho",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Ela explica as regras para que os alunos compreendam o problema.",
+        "context_diagnostics": {
+          "verb_number_agreement:lemma": 5,
+          "verb_person_agreement:lemma": 8,
+          "verb_number_agreement:feature_Person": 3,
+          "verb_person_agreement:feature_Person": 4,
+          "subordinate_mood:feature_Person": 1,
+          "verb_number_agreement:licensed": 1,
+          "verb_person_agreement:licensed": 2,
+          "determiner_number:licensed": 2,
+          "determiner_gender:context": 2,
+          "determiner_number:head_ambiguity": 1,
+          "verb_number_agreement:feature_Mood": 2,
+          "verb_number_agreement:noun_subject_lemma": 1,
+          "verb_person_agreement:feature_Mood": 4,
+          "verb_person_agreement:subject_feature_NOUN": 2,
+          "subordinate_mood:subordinate_relation": 1
+        },
+        "edits": [
+          {
+            "rule_id": "pt-PT_v2_curated_spelling_67855adc0261",
+            "original": "problema",
+            "replacement": "ploblema"
+          },
+          {
+            "rule_id": "pt-PT_v2_curated_spelling_3b15c9f0a386",
+            "original": "problema",
+            "replacement": "plobrema"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Ela",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "explica",
+            "morph": "Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": "explica",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "explica",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "as",
+            "pos": "DET",
+            "dep": "det",
+            "head": "regras",
+            "morph": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "regras",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "explica",
+            "morph": "Gender=Fem|Number=Plur"
+          },
+          {
+            "text": "para",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "compreendam",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "compreendam",
+            "morph": ""
+          },
+          {
+            "text": "os",
+            "pos": "DET",
+            "dep": "det",
+            "head": "alunos",
+            "morph": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "alunos",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "compreendam",
+            "morph": "Gender=Masc|Number=Plur"
+          },
+          {
+            "text": "compreendam",
+            "pos": "VERB",
+            "dep": "acl",
+            "head": "regras",
+            "morph": "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "o",
+            "pos": "DET",
+            "dep": "det",
+            "head": "problema",
+            "morph": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "problema",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "compreendam",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "explica",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Estudamos para que os nossos filhos tenham uma vida melhor.",
+        "context_diagnostics": {
+          "verb_number_agreement:lemma": 7,
+          "verb_person_agreement:lemma": 11,
+          "verb_number_agreement:feature_Person": 3,
+          "verb_person_agreement:feature_Person": 4,
+          "subordinate_mood:feature_Person": 1,
+          "verb_number_agreement:licensed": 1,
+          "verb_person_agreement:licensed": 2,
+          "determiner_number:licensed": 3,
+          "determiner_gender:context": 3,
+          "determiner_number:head_ambiguity": 1,
+          "verb_number_agreement:feature_Mood": 4,
+          "verb_number_agreement:noun_subject_lemma": 2,
+          "verb_person_agreement:feature_Mood": 8,
+          "verb_person_agreement:subject_feature_NOUN": 4,
+          "subordinate_mood:subordinate_relation": 1,
+          "subordinate_mood:licensed": 1,
+          "determiner_gender:licensed": 1,
+          "adjective_number:feature_Degree": 1
+        },
+        "edits": [
+          {
+            "rule_id": "pt-PT_subordinate_mood_v2_required_subjunctive",
+            "original": "tenham",
+            "replacement": "têm"
+          },
+          {
+            "rule_id": "pt-PT_v2_curated_spelling_dd849e717862",
+            "original": "melhor",
+            "replacement": "melho"
+          },
+          {
+            "rule_id": "pt-PT_v2_curated_spelling_65a3afe1432c",
+            "original": "melhor",
+            "replacement": "melhó"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Estudamos",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "Estudamos",
+            "morph": "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "para",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "tenham",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "tenham",
+            "morph": ""
+          },
+          {
+            "text": "os",
+            "pos": "DET",
+            "dep": "det",
+            "head": "filhos",
+            "morph": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "nossos",
+            "pos": "DET",
+            "dep": "det",
+            "head": "filhos",
+            "morph": "Gender=Masc|Number=Plur|PronType=Prs"
+          },
+          {
+            "text": "filhos",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "tenham",
+            "morph": "Gender=Masc|Number=Plur"
+          },
+          {
+            "text": "tenham",
+            "pos": "VERB",
+            "dep": "advcl",
+            "head": "Estudamos",
+            "morph": "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "uma",
+            "pos": "DET",
+            "dep": "det",
+            "head": "vida",
+            "morph": "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "vida",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "tenham",
+            "morph": "Gender=Fem|Number=Sing"
+          },
+          {
+            "text": "melhor",
+            "pos": "ADJ",
+            "dep": "amod",
+            "head": "vida",
+            "morph": "Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "Estudamos",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "et": [
+      {
+        "text": "Ta töötab ettevõtte jaoks iga päev.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 1,
+          "determiner_case:feature_Case": 13,
+          "determiner_case:licensed": 7
+        },
+        "edits": [
+          {
+            "rule_id": "et_v2_orthographic_confusions",
+            "original": "töötab",
+            "replacement": "töödab"
+          },
+          {
+            "rule_id": "et_v2_orthographic_confusions",
+            "original": "ettevõtte",
+            "replacement": "ettevõde"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Ta",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "töötab",
+            "morph": "Case=Nom|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": "töötab",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "töötab",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": "ettevõtte",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "töötab",
+            "morph": "Case=Gen|Number=Sing"
+          },
+          {
+            "text": "jaoks",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "ettevõtte",
+            "morph": "AdpType=Post"
+          },
+          {
+            "text": "iga",
+            "pos": "DET",
+            "dep": "det",
+            "head": "päev",
+            "morph": "Case=Nom|Number=Sing|PronType=Tot"
+          },
+          {
+            "text": "päev",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "töötab",
+            "morph": "Case=Nom|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "töötab",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Ta ostis laste jaoks uued raamatud.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 1,
+          "determiner_case:feature_Case": 13,
+          "determiner_case:licensed": 7,
+          "verb_person_agreement:licensed": 1,
+          "verb_person_agreement:feature_Polarity": 1,
+          "preposition_case:licensed": 1,
+          "adjective_number:licensed": 1,
+          "adjective_case:licensed": 6
+        },
+        "edits": [
+          {
+            "rule_id": "et_v2_orthographic_confusions",
+            "original": "ostis",
+            "replacement": "ostiis"
+          },
+          {
+            "rule_id": "et_preposition_case_v2_genitive",
+            "original": "laste",
+            "replacement": "lapsed"
+          },
+          {
+            "rule_id": "et_v2_orthographic_confusions",
+            "original": "raamatud",
+            "replacement": "raamatuud"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Ta",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "ostis",
+            "morph": "Case=Nom|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": "ostis",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "ostis",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": "laste",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "ostis",
+            "morph": "Case=Gen|Number=Plur"
+          },
+          {
+            "text": "jaoks",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "laste",
+            "morph": "AdpType=Post"
+          },
+          {
+            "text": "uued",
+            "pos": "ADJ",
+            "dep": "amod",
+            "head": "raamatud",
+            "morph": "Case=Nom|Degree=Pos|Number=Plur"
+          },
+          {
+            "text": "raamatud",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "ostis",
+            "morph": "Case=Nom|Number=Plur"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "ostis",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "text": "Je travaille pour que tu puisses partir demain.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 1,
+          "verb_number_agreement:feature_Person": 1,
+          "verb_number_agreement:feature_Polarity": 1,
+          "verb_number_agreement:feature_Mood": 2,
+          "verb_person_agreement:licensed": 1,
+          "verb_person_agreement:feature_Person": 1,
+          "verb_person_agreement:feature_Mood": 2,
+          "perfect_verb_form:lemma": 1,
+          "governed_infinitive:controller": 45
+        },
+        "edits": [],
+        "tokens": [
+          {
+            "text": "Je",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "travaille",
+            "morph": "Emph=No|Number=Sing|Person=1|PronType=Prs"
+          },
+          {
+            "text": "travaille",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "travaille",
+            "morph": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "pour",
+            "pos": "ADP",
+            "dep": "mark",
+            "head": "puisses",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "puisses",
+            "morph": ""
+          },
+          {
+            "text": "tu",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "puisses",
+            "morph": "Number=Sing|Person=2|PronType=Prs"
+          },
+          {
+            "text": "puisses",
+            "pos": "VERB",
+            "dep": "advcl",
+            "head": "travaille",
+            "morph": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "partir",
+            "pos": "VERB",
+            "dep": "xcomp",
+            "head": "puisses",
+            "morph": "VerbForm=Inf"
+          },
+          {
+            "text": "demain",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "partir",
+            "morph": ""
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "travaille",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Nous attendons ici pour que les enfants finissent leur travail.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 2,
+          "verb_number_agreement:feature_Person": 1,
+          "verb_number_agreement:feature_Polarity": 1,
+          "verb_number_agreement:feature_Mood": 2,
+          "verb_person_agreement:licensed": 3,
+          "verb_person_agreement:feature_Person": 1,
+          "verb_person_agreement:feature_Mood": 2,
+          "perfect_verb_form:lemma": 1,
+          "governed_infinitive:controller": 45,
+          "verb_person_agreement:feature_Polarity": 1
+        },
+        "edits": [],
+        "tokens": [
+          {
+            "text": "Nous",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "attendons",
+            "morph": "Emph=No|Number=Plur|Person=1|PronType=Prs"
+          },
+          {
+            "text": "attendons",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "attendons",
+            "morph": "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "ici",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "attendons",
+            "morph": ""
+          },
+          {
+            "text": "pour",
+            "pos": "ADP",
+            "dep": "mark",
+            "head": "finissent",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "finissent",
+            "morph": ""
+          },
+          {
+            "text": "les",
+            "pos": "DET",
+            "dep": "det",
+            "head": "enfants",
+            "morph": "Definite=Def|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "enfants",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "finissent",
+            "morph": "Number=Plur"
+          },
+          {
+            "text": "finissent",
+            "pos": "VERB",
+            "dep": "advcl",
+            "head": "attendons",
+            "morph": "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "leur",
+            "pos": "DET",
+            "dep": "det",
+            "head": "travail",
+            "morph": "Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs"
+          },
+          {
+            "text": "travail",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "finissent",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "attendons",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Nous préparons le repas afin que les invités soient contents.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 3,
+          "verb_number_agreement:feature_Person": 1,
+          "verb_number_agreement:feature_Polarity": 1,
+          "verb_number_agreement:feature_Mood": 2,
+          "verb_person_agreement:licensed": 5,
+          "verb_person_agreement:feature_Person": 1,
+          "verb_person_agreement:feature_Mood": 2,
+          "perfect_verb_form:lemma": 1,
+          "governed_infinitive:controller": 45,
+          "verb_person_agreement:feature_Polarity": 2,
+          "determiner_gender:head_ambiguity": 2,
+          "verb_number_agreement:noun_subject_lemma": 1,
+          "subordinate_mood:subordinate_marker": 1
+        },
+        "edits": [],
+        "tokens": [
+          {
+            "text": "Nous",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "préparons",
+            "morph": "Emph=No|Number=Plur|Person=1|PronType=Prs"
+          },
+          {
+            "text": "préparons",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "préparons",
+            "morph": "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "le",
+            "pos": "DET",
+            "dep": "det",
+            "head": "repas",
+            "morph": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "repas",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "préparons",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "afin",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "préparons",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "contents",
+            "morph": ""
+          },
+          {
+            "text": "les",
+            "pos": "DET",
+            "dep": "det",
+            "head": "invités",
+            "morph": "Definite=Def|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "invités",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "contents",
+            "morph": "Gender=Masc|Number=Plur"
+          },
+          {
+            "text": "soient",
+            "pos": "AUX",
+            "dep": "cop",
+            "head": "contents",
+            "morph": "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "contents",
+            "pos": "ADJ",
+            "dep": "ccomp",
+            "head": "afin",
+            "morph": "Gender=Masc|Number=Plur"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "préparons",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Nous travaillons pour que les enfants soient heureux.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 5,
+          "verb_number_agreement:feature_Person": 1,
+          "verb_number_agreement:feature_Polarity": 1,
+          "verb_number_agreement:feature_Mood": 2,
+          "verb_person_agreement:licensed": 7,
+          "verb_person_agreement:feature_Person": 1,
+          "verb_person_agreement:feature_Mood": 2,
+          "perfect_verb_form:lemma": 1,
+          "governed_infinitive:controller": 45,
+          "verb_person_agreement:feature_Polarity": 3,
+          "determiner_gender:head_ambiguity": 2,
+          "verb_number_agreement:noun_subject_lemma": 1,
+          "subordinate_mood:subordinate_marker": 1,
+          "subordinate_mood:licensed": 1
+        },
+        "edits": [
+          {
+            "rule_id": "fr_subordinate_mood_v2_required_subjunctive",
+            "original": "soient",
+            "replacement": "sont"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Nous",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "travaillons",
+            "morph": "Emph=No|Number=Plur|Person=1|PronType=Prs"
+          },
+          {
+            "text": "travaillons",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "travaillons",
+            "morph": "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "pour",
+            "pos": "ADP",
+            "dep": "mark",
+            "head": "heureux",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "heureux",
+            "morph": ""
+          },
+          {
+            "text": "les",
+            "pos": "DET",
+            "dep": "det",
+            "head": "enfants",
+            "morph": "Definite=Def|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "enfants",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "heureux",
+            "morph": "Number=Plur"
+          },
+          {
+            "text": "soient",
+            "pos": "AUX",
+            "dep": "cop",
+            "head": "heureux",
+            "morph": "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "heureux",
+            "pos": "ADJ",
+            "dep": "advcl",
+            "head": "travaillons",
+            "morph": "Gender=Masc|Number=Plur"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "travaillons",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "ro": [
+      {
+        "text": "Vreau să vină el la școală mâine.",
+        "context_diagnostics": {},
+        "edits": [],
+        "tokens": [
+          {
+            "text": "Vreau",
+            "pos": "X",
+            "dep": "ROOT",
+            "head": "Vreau",
+            "morph": ""
+          },
+          {
+            "text": "să",
+            "pos": "X",
+            "dep": "dep",
+            "head": "Vreau",
+            "morph": ""
+          },
+          {
+            "text": "vină",
+            "pos": "X",
+            "dep": "dep",
+            "head": "Vreau",
+            "morph": ""
+          },
+          {
+            "text": "el",
+            "pos": "X",
+            "dep": "dep",
+            "head": "Vreau",
+            "morph": ""
+          },
+          {
+            "text": "la",
+            "pos": "X",
+            "dep": "dep",
+            "head": "Vreau",
+            "morph": ""
+          },
+          {
+            "text": "școală",
+            "pos": "X",
+            "dep": "dep",
+            "head": "Vreau",
+            "morph": ""
+          },
+          {
+            "text": "mâine",
+            "pos": "X",
+            "dep": "dep",
+            "head": "Vreau",
+            "morph": ""
+          },
+          {
+            "text": ".",
+            "pos": "X",
+            "dep": "dep",
+            "head": "Vreau",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Vreau să vină el la școală mâine dimineață.",
+        "context_diagnostics": {
+          "verb_number_agreement:feature_Number": 1,
+          "verb_person_agreement:feature_Number": 1,
+          "subordinate_mood:subordinate_subject_agreement": 1,
+          "subordinate_mood:licensed": 1
+        },
+        "edits": [
+          {
+            "rule_id": "ro_subordinate_mood_v2_explicit_third_person_subjunctive",
+            "original": "vină",
+            "replacement": "vine"
+          },
+          {
+            "rule_id": "ro_v2_curated_spelling_20d45b1d2049",
+            "original": "mâine",
+            "replacement": "maine"
+          },
+          {
+            "rule_id": "ro_v2_curated_spelling_2169bbf87fb9",
+            "original": "mâine",
+            "replacement": "miine"
+          },
+          {
+            "rule_id": "ro_v2_curated_spelling_5619cda16099",
+            "original": "dimineață",
+            "replacement": "dimineată"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Vreau",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "Vreau",
+            "morph": "Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin"
+          },
+          {
+            "text": "să",
+            "pos": "PART",
+            "dep": "mark",
+            "head": "vină",
+            "morph": "Mood=Sub"
+          },
+          {
+            "text": "vină",
+            "pos": "VERB",
+            "dep": "ccomp",
+            "head": "Vreau",
+            "morph": "Mood=Sub|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "el",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "vină",
+            "morph": "Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Strength=Strong"
+          },
+          {
+            "text": "la",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "școală",
+            "morph": "AdpType=Prep|Case=Acc"
+          },
+          {
+            "text": "școală",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "vină",
+            "morph": "Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": "mâine",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "vină",
+            "morph": "Degree=Pos"
+          },
+          {
+            "text": "dimineață",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "vină",
+            "morph": "Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "Vreau",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "it": [
+      {
+        "text": "Lavoro affinché tu possa studiare in casa.",
+        "context_diagnostics": {
+          "verb_number_agreement:lemma": 1,
+          "verb_person_agreement:lemma": 1,
+          "verb_number_agreement:licensed": 1,
+          "subordinate_mood:subordinate_relation": 1
+        },
+        "edits": [],
+        "tokens": [
+          {
+            "text": "Lavoro",
+            "pos": "NOUN",
+            "dep": "ROOT",
+            "head": "Lavoro",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "affinché",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "studiare",
+            "morph": ""
+          },
+          {
+            "text": "tu",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "studiare",
+            "morph": "Number=Sing|Person=2|PronType=Prs"
+          },
+          {
+            "text": "possa",
+            "pos": "AUX",
+            "dep": "aux",
+            "head": "studiare",
+            "morph": "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "studiare",
+            "pos": "VERB",
+            "dep": "acl",
+            "head": "Lavoro",
+            "morph": "VerbForm=Inf"
+          },
+          {
+            "text": "in",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "casa",
+            "morph": ""
+          },
+          {
+            "text": "casa",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "studiare",
+            "morph": "Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "Lavoro",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Lei spiega le regole affinché gli studenti capiscano il problema.",
+        "context_diagnostics": {
+          "verb_number_agreement:lemma": 1,
+          "verb_person_agreement:lemma": 1,
+          "verb_number_agreement:licensed": 1,
+          "subordinate_mood:subordinate_relation": 1,
+          "verb_number_agreement:protected_surface_context": 2,
+          "verb_person_agreement:protected_surface_context": 1,
+          "determiner_number:licensed": 4,
+          "determiner_gender:context": 3,
+          "determiner_gender:licensed": 1
+        },
+        "edits": [],
+        "tokens": [
+          {
+            "text": "In",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "spiega",
+            "morph": ""
+          },
+          {
+            "text": "i",
+            "pos": "DET",
+            "dep": "det",
+            "head": "spiega",
+            "morph": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "spiega",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "spiega",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "le",
+            "pos": "DET",
+            "dep": "det",
+            "head": "regole",
+            "morph": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "regole",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "spiega",
+            "morph": "Gender=Fem|Number=Plur"
+          },
+          {
+            "text": "affinché",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "capiscano",
+            "morph": ""
+          },
+          {
+            "text": "gli",
+            "pos": "DET",
+            "dep": "det",
+            "head": "studenti",
+            "morph": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "studenti",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "capiscano",
+            "morph": "Gender=Masc|Number=Plur"
+          },
+          {
+            "text": "capiscano",
+            "pos": "VERB",
+            "dep": "advcl",
+            "head": "spiega",
+            "morph": "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "il",
+            "pos": "DET",
+            "dep": "det",
+            "head": "problema",
+            "morph": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "problema",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "capiscano",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "spiega",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Il professore spiega le regole affinché gli studenti comprendano il problema.",
+        "context_diagnostics": {
+          "verb_number_agreement:lemma": 1,
+          "verb_person_agreement:lemma": 1,
+          "verb_number_agreement:licensed": 3,
+          "subordinate_mood:subordinate_relation": 1,
+          "verb_number_agreement:protected_surface_context": 2,
+          "verb_person_agreement:protected_surface_context": 1,
+          "determiner_number:licensed": 10,
+          "determiner_gender:context": 6,
+          "determiner_gender:licensed": 3,
+          "verb_number_agreement:feature_Polarity": 2,
+          "verb_person_agreement:subject_feature_NOUN": 3,
+          "verb_person_agreement:feature_Polarity": 2,
+          "subordinate_mood:licensed": 1
+        },
+        "edits": [
+          {
+            "rule_id": "it_subordinate_mood_v2_required_subjunctive",
+            "original": "comprendano",
+            "replacement": "comprendono"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Il",
+            "pos": "DET",
+            "dep": "det",
+            "head": "professore",
+            "morph": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "professore",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "spiega",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "spiega",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "spiega",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "le",
+            "pos": "DET",
+            "dep": "det",
+            "head": "regole",
+            "morph": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "regole",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "spiega",
+            "morph": "Gender=Fem|Number=Plur"
+          },
+          {
+            "text": "affinché",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "comprendano",
+            "morph": ""
+          },
+          {
+            "text": "gli",
+            "pos": "DET",
+            "dep": "det",
+            "head": "studenti",
+            "morph": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "studenti",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "comprendano",
+            "morph": "Gender=Masc|Number=Plur"
+          },
+          {
+            "text": "comprendano",
+            "pos": "VERB",
+            "dep": "advcl",
+            "head": "spiega",
+            "morph": "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "il",
+            "pos": "DET",
+            "dep": "det",
+            "head": "problema",
+            "morph": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "problema",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "comprendano",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "spiega",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "da": [
+      {
+        "text": "Jeg kommer ikke til mødet i morgen.",
+        "context_diagnostics": {},
+        "edits": [
+          {
+            "rule_id": "da_v2_spelling_abe820333cf8",
+            "original": "kommer",
+            "replacement": "kmomer"
+          },
+          {
+            "rule_id": "da_v2_spelling_fd5d3e905d7a",
+            "original": "kommer",
+            "replacement": "komemer"
+          },
+          {
+            "rule_id": "da_v2_spelling_0ada025a04f8",
+            "original": "kommer",
+            "replacement": "kommr"
+          },
+          {
+            "rule_id": "da_v2_finite_negation_order",
+            "original": "kommer ikke",
+            "replacement": "ikke kommer"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Jeg",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "kommer",
+            "morph": "Case=Nom|Gender=Com|Number=Sing|Person=1|PronType=Prs"
+          },
+          {
+            "text": "kommer",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "kommer",
+            "morph": "Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": "ikke",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "kommer",
+            "morph": ""
+          },
+          {
+            "text": "til",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "mødet",
+            "morph": "AdpType=Prep"
+          },
+          {
+            "text": "mødet",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "kommer",
+            "morph": "Definite=Def|Gender=Neut|Number=Sing"
+          },
+          {
+            "text": "i",
+            "pos": "ADP",
+            "dep": "advmod",
+            "head": "mødet",
+            "morph": "AdpType=Prep"
+          },
+          {
+            "text": "morgen",
+            "pos": "NOUN",
+            "dep": "fixed",
+            "head": "i",
+            "morph": "Definite=Ind|Gender=Com|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "kommer",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "nn": [
+      {
+        "text": "Eg kjem ikkje til møtet i morgon.",
+        "context_diagnostics": {
+          "pronoun_case:licensed": 1
+        },
+        "edits": [
+          {
+            "rule_id": "nn_v2_finite_negation_order",
+            "original": "kjem ikkje",
+            "replacement": "ikkje kjem"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Eg",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "kjem",
+            "morph": "Animacy=Hum|Case=Nom|Person=1|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Eg",
+            "morph": ""
+          },
+          {
+            "text": "kjem",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "kjem",
+            "morph": "Mood=Ind|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "kjem",
+            "morph": ""
+          },
+          {
+            "text": "ikkje",
+            "pos": "PART",
+            "dep": "advmod",
+            "head": "kjem",
+            "morph": "Polarity=Neg"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "ikkje",
+            "morph": ""
+          },
+          {
+            "text": "til",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "møtet",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "til",
+            "morph": ""
+          },
+          {
+            "text": "møtet",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "kjem",
+            "morph": "Gender=Neut"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "møtet",
+            "morph": ""
+          },
+          {
+            "text": "i",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "morgon",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "i",
+            "morph": ""
+          },
+          {
+            "text": "morgon",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "kjem",
+            "morph": "Definite=Ind|Gender=Masc"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "kjem",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Ho snakkar med meg om arbeidet vårt.",
+        "context_diagnostics": {
+          "pronoun_case:licensed": 1,
+          "determiner_gender:pos": 2,
+          "determiner_number:pos": 1
+        },
+        "edits": [
+          {
+            "rule_id": "nn_v2_prepositional_pronoun",
+            "original": "meg",
+            "replacement": "eg"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Ho",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "snakkar",
+            "morph": "Case=Nom|Gender=Fem|Person=3|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Ho",
+            "morph": ""
+          },
+          {
+            "text": "snakkar",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "snakkar",
+            "morph": "Mood=Ind|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "snakkar",
+            "morph": ""
+          },
+          {
+            "text": "med",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "meg",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "med",
+            "morph": ""
+          },
+          {
+            "text": "meg",
+            "pos": "PRON",
+            "dep": "obl",
+            "head": "snakkar",
+            "morph": "Animacy=Hum|Case=Acc|Person=1|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "meg",
+            "morph": ""
+          },
+          {
+            "text": "om",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "arbeidet",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "om",
+            "morph": ""
+          },
+          {
+            "text": "arbeidet",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "snakkar",
+            "morph": "Gender=Neut"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "arbeidet",
+            "morph": ""
+          },
+          {
+            "text": "vårt",
+            "pos": "PRON",
+            "dep": "nmod:poss",
+            "head": "arbeidet",
+            "morph": "Gender=Neut|Poss=Yes|PronType=Prs"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "snakkar",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "sv": [
+      {
+        "text": "Jag kommer inte till mötet i morgon.",
+        "context_diagnostics": {
+          "pronoun_case:licensed": 1
+        },
+        "edits": [
+          {
+            "rule_id": "sv_v2_finite_negation_order",
+            "original": "kommer inte",
+            "replacement": "inte kommer"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Jag",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "kommer",
+            "morph": "Case=Nom|Definite=Def|Gender=Com|Number=Sing|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Jag",
+            "morph": ""
+          },
+          {
+            "text": "kommer",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "kommer",
+            "morph": "Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "kommer",
+            "morph": ""
+          },
+          {
+            "text": "inte",
+            "pos": "PART",
+            "dep": "advmod",
+            "head": "kommer",
+            "morph": "Polarity=Neg"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "inte",
+            "morph": ""
+          },
+          {
+            "text": "till",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "mötet",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "till",
+            "morph": ""
+          },
+          {
+            "text": "mötet",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "kommer",
+            "morph": "Case=Nom|Definite=Def|Gender=Neut|Number=Sing"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "mötet",
+            "morph": ""
+          },
+          {
+            "text": "i",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "morgon",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "i",
+            "morph": ""
+          },
+          {
+            "text": "morgon",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "kommer",
+            "morph": "Case=Nom|Definite=Ind|Gender=Com|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "kommer",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Hon pratar med mig om arbetet här.",
+        "context_diagnostics": {
+          "pronoun_case:licensed": 1
+        },
+        "edits": [
+          {
+            "rule_id": "sv_v2_prepositional_pronoun",
+            "original": "mig",
+            "replacement": "jag"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Hon",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "pratar",
+            "morph": "Case=Nom|Definite=Def|Gender=Com|Number=Sing|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Hon",
+            "morph": ""
+          },
+          {
+            "text": "pratar",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "pratar",
+            "morph": "Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "pratar",
+            "morph": ""
+          },
+          {
+            "text": "med",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "mig",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "med",
+            "morph": ""
+          },
+          {
+            "text": "mig",
+            "pos": "PRON",
+            "dep": "obl",
+            "head": "pratar",
+            "morph": "Case=Acc|Definite=Def|Gender=Com|Number=Sing|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "mig",
+            "morph": ""
+          },
+          {
+            "text": "om",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "arbetet",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "om",
+            "morph": ""
+          },
+          {
+            "text": "arbetet",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "pratar",
+            "morph": "Case=Nom|Definite=Def|Gender=Neut|Number=Sing"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "arbetet",
+            "morph": ""
+          },
+          {
+            "text": "här",
+            "pos": "ADV",
+            "dep": "nmod",
+            "head": "arbetet",
+            "morph": ""
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "pratar",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "nl": [
+      {
+        "text": "Hij werkt met mij aan een nieuw project.",
+        "context_diagnostics": {},
+        "edits": [
+          {
+            "rule_id": "nl_v2_prepositional_pronoun",
+            "original": "mij",
+            "replacement": "ik"
+          },
+          {
+            "rule_id": "nl_v2_subject_pronoun",
+            "original": "Hij",
+            "replacement": "Hem"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Hij",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "werkt",
+            "morph": "Case=Nom|Person=3|PronType=Prs"
+          },
+          {
+            "text": "werkt",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "werkt",
+            "morph": "Number=Sing|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "met",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "mij",
+            "morph": ""
+          },
+          {
+            "text": "mij",
+            "pos": "PRON",
+            "dep": "obl",
+            "head": "werkt",
+            "morph": "Case=Acc|Person=1|PronType=Prs"
+          },
+          {
+            "text": "aan",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "project",
+            "morph": ""
+          },
+          {
+            "text": "een",
+            "pos": "DET",
+            "dep": "det",
+            "head": "project",
+            "morph": "Definite=Ind"
+          },
+          {
+            "text": "nieuw",
+            "pos": "ADJ",
+            "dep": "amod",
+            "head": "project",
+            "morph": "Degree=Pos"
+          },
+          {
+            "text": "project",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "werkt",
+            "morph": "Gender=Neut|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "werkt",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "nb": [
+      {
+        "text": "Jeg kommer ikke til møtet i morgen.",
+        "context_diagnostics": {
+          "pronoun_case:licensed": 1
+        },
+        "edits": [
+          {
+            "rule_id": "nb_v2_finite_negation_order",
+            "original": "kommer ikke",
+            "replacement": "ikke kommer"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Jeg",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "kommer",
+            "morph": "Animacy=Hum|Case=Nom|Number=Sing|Person=1|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Jeg",
+            "morph": ""
+          },
+          {
+            "text": "kommer",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "kommer",
+            "morph": "Mood=Ind|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "kommer",
+            "morph": ""
+          },
+          {
+            "text": "ikke",
+            "pos": "PART",
+            "dep": "advmod",
+            "head": "kommer",
+            "morph": "Polarity=Neg"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "ikke",
+            "morph": ""
+          },
+          {
+            "text": "til",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "møtet",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "til",
+            "morph": ""
+          },
+          {
+            "text": "møtet",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "kommer",
+            "morph": "Definite=Def|Gender=Neut|Number=Sing"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "møtet",
+            "morph": ""
+          },
+          {
+            "text": "i",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "morgen",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "i",
+            "morph": ""
+          },
+          {
+            "text": "morgen",
+            "pos": "NOUN",
+            "dep": "nmod",
+            "head": "møtet",
+            "morph": "Definite=Ind|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "kommer",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Hun snakker med meg om arbeidet vårt.",
+        "context_diagnostics": {
+          "pronoun_case:licensed": 1,
+          "perfect_verb_form:lemma": 2,
+          "determiner_gender:pos": 2,
+          "determiner_number:pos": 1
+        },
+        "edits": [
+          {
+            "rule_id": "nb_v2_prepositional_pronoun",
+            "original": "meg",
+            "replacement": "jeg"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Hun",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "snakker",
+            "morph": "Animacy=Hum|Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Hun",
+            "morph": ""
+          },
+          {
+            "text": "snakker",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "snakker",
+            "morph": "Mood=Ind|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "snakker",
+            "morph": ""
+          },
+          {
+            "text": "med",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "meg",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "med",
+            "morph": ""
+          },
+          {
+            "text": "meg",
+            "pos": "PRON",
+            "dep": "obl",
+            "head": "snakker",
+            "morph": "Animacy=Hum|Case=Acc|Number=Sing|Person=1|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "meg",
+            "morph": ""
+          },
+          {
+            "text": "om",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "arbeidet",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "om",
+            "morph": ""
+          },
+          {
+            "text": "arbeidet",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "snakker",
+            "morph": "Definite=Def|Gender=Neut|Number=Sing"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "arbeidet",
+            "morph": ""
+          },
+          {
+            "text": "vårt",
+            "pos": "PRON",
+            "dep": "det",
+            "head": "arbeidet",
+            "morph": "Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "snakker",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "de": [
+      {
+        "text": "Ich komme nicht zu der Sitzung am Montag.",
+        "context_diagnostics": {
+          "verb_number_agreement:feature_Person": 2,
+          "verb_number_agreement:licensed": 1,
+          "verb_number_agreement:feature_Mood": 2,
+          "verb_person_agreement:feature_Person": 1,
+          "verb_person_agreement:licensed": 2,
+          "verb_person_agreement:replacement_dictionary": 2,
+          "determiner_gender:licensed": 3,
+          "determiner_gender:feature_Case": 3,
+          "determiner_case:feature_Case": 9
+        },
+        "edits": [
+          {
+            "rule_id": "de_v2_finite_negation_order",
+            "original": "komme nicht",
+            "replacement": "nicht komme"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Ich",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "komme",
+            "morph": "Case=Nom|Number=Sing|Person=1|PronType=Prs"
+          },
+          {
+            "text": "komme",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "komme",
+            "morph": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "nicht",
+            "pos": "PART",
+            "dep": "advmod",
+            "head": "komme",
+            "morph": "Polarity=Neg"
+          },
+          {
+            "text": "zu",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "Sitzung",
+            "morph": ""
+          },
+          {
+            "text": "der",
+            "pos": "DET",
+            "dep": "det",
+            "head": "Sitzung",
+            "morph": "Case=Dat|Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "Sitzung",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "komme",
+            "morph": "Case=Dat|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": "an",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "Montag",
+            "morph": ""
+          },
+          {
+            "text": "dem",
+            "pos": "DET",
+            "dep": "det",
+            "head": "Montag",
+            "morph": "Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "Montag",
+            "pos": "PROPN",
+            "dep": "nmod",
+            "head": "Sitzung",
+            "morph": "Case=Dat|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "komme",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "en": [
+      {
+        "text": "He works with me at a university in London.",
+        "context_diagnostics": {},
+        "edits": [
+          {
+            "rule_id": "en_v2_prepositional_pronoun",
+            "original": "me",
+            "replacement": "I"
+          },
+          {
+            "rule_id": "en_v2_subject_pronoun",
+            "original": "He",
+            "replacement": "Him"
+          },
+          {
+            "rule_id": "en_v2_article_a",
+            "original": "a",
+            "replacement": "an"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "He",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "works",
+            "morph": "Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": "works",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "works",
+            "morph": "Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "with",
+            "pos": "ADP",
+            "dep": "prep",
+            "head": "works",
+            "morph": ""
+          },
+          {
+            "text": "me",
+            "pos": "PRON",
+            "dep": "pobj",
+            "head": "with",
+            "morph": "Case=Acc|Number=Sing|Person=1|PronType=Prs"
+          },
+          {
+            "text": "at",
+            "pos": "ADP",
+            "dep": "prep",
+            "head": "works",
+            "morph": ""
+          },
+          {
+            "text": "a",
+            "pos": "DET",
+            "dep": "det",
+            "head": "university",
+            "morph": "Definite=Ind|PronType=Art"
+          },
+          {
+            "text": "university",
+            "pos": "NOUN",
+            "dep": "pobj",
+            "head": "at",
+            "morph": "Number=Sing"
+          },
+          {
+            "text": "in",
+            "pos": "ADP",
+            "dep": "prep",
+            "head": "university",
+            "morph": ""
+          },
+          {
+            "text": "London",
+            "pos": "PROPN",
+            "dep": "pobj",
+            "head": "in",
+            "morph": "Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "works",
+            "morph": "PunctType=Peri"
+          }
+        ]
+      }
+    ],
+    "fi": [
+      {
+        "text": "Hän palasi kokouksen jälkeen takaisin kotiin.",
+        "context_diagnostics": {
+          "verb_number_agreement:feature_Polarity": 1,
+          "verb_person_agreement:licensed": 1,
+          "verb_person_agreement:feature_Polarity": 2,
+          "preposition_case:licensed": 1,
+          "verb_number_agreement:lemma": 1,
+          "verb_person_agreement:lemma": 2
+        },
+        "edits": [
+          {
+            "rule_id": "fi_preposition_case_v2_genitive",
+            "original": "kokouksen",
+            "replacement": "kokous"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Hän",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "palasi",
+            "morph": "Case=Nom|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Hän",
+            "morph": ""
+          },
+          {
+            "text": "palasi",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "palasi",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "palasi",
+            "morph": ""
+          },
+          {
+            "text": "kokouksen",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "palasi",
+            "morph": "Case=Gen|Number=Sing"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "kokouksen",
+            "morph": ""
+          },
+          {
+            "text": "jälkeen",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "kokouksen",
+            "morph": "AdpType=Post"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "jälkeen",
+            "morph": ""
+          },
+          {
+            "text": "takaisin",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "palasi",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "takaisin",
+            "morph": ""
+          },
+          {
+            "text": "kotiin",
+            "pos": "NOUN",
+            "dep": "nmod",
+            "head": "takaisin",
+            "morph": "Case=Ill|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "palasi",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Hän työskentelee ilman lupaa joka päivä.",
+        "context_diagnostics": {
+          "verb_number_agreement:feature_Polarity": 4,
+          "verb_person_agreement:licensed": 1,
+          "verb_person_agreement:feature_Polarity": 7,
+          "preposition_case:licensed": 1,
+          "verb_number_agreement:lemma": 1,
+          "verb_person_agreement:lemma": 2,
+          "verb_number_agreement:licensed": 1,
+          "preposition_case:lemma": 2
+        },
+        "edits": [],
+        "tokens": [
+          {
+            "text": "Hän",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "työskentelee",
+            "morph": "Case=Nom|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Hän",
+            "morph": ""
+          },
+          {
+            "text": "työskentelee",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "työskentelee",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "työskentelee",
+            "morph": ""
+          },
+          {
+            "text": "ilman",
+            "pos": "ADP",
+            "dep": "advmod",
+            "head": "lupaa",
+            "morph": "AdpType=Prep"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "ilman",
+            "morph": ""
+          },
+          {
+            "text": "lupaa",
+            "pos": "VERB",
+            "dep": "xcomp",
+            "head": "työskentelee",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "lupaa",
+            "morph": ""
+          },
+          {
+            "text": "joka",
+            "pos": "PRON",
+            "dep": "det",
+            "head": "päivä",
+            "morph": "Case=Nom|Number=Sing|PronType=Rel"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "joka",
+            "morph": ""
+          },
+          {
+            "text": "päivä",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "lupaa",
+            "morph": "Case=Nom|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "työskentelee",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "el": [
+      {
+        "text": "Περπατάμε από τον δρόμο προς το σπίτι.",
+        "context_diagnostics": {
+          "determiner_number:licensed": 2,
+          "determiner_gender:licensed": 2,
+          "determiner_case:licensed": 3,
+          "determiner_number:feature_Gender": 1,
+          "determiner_number:feature_Case": 1,
+          "determiner_gender:feature_Gender": 2,
+          "determiner_gender:head_ambiguity": 3,
+          "determiner_gender:feature_Case": 2,
+          "determiner_case:feature_Gender": 2,
+          "determiner_case:feature_Case": 1
+        },
+        "edits": [
+          {
+            "rule_id": "el_v2_orthographic_confusions",
+            "original": "Περπατάμε",
+            "replacement": "Παιρπατάμε"
+          },
+          {
+            "rule_id": "el_v2_orthographic_confusions",
+            "original": "δρόμο",
+            "replacement": "δρώμο"
+          },
+          {
+            "rule_id": "el_v2_orthographic_confusions",
+            "original": "σπίτι",
+            "replacement": "σποίτι"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Περπατάμε",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "Περπατάμε",
+            "morph": "Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": "από",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "δρόμο",
+            "morph": ""
+          },
+          {
+            "text": "τον",
+            "pos": "DET",
+            "dep": "det",
+            "head": "δρόμο",
+            "morph": "Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "δρόμο",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "Περπατάμε",
+            "morph": "Case=Acc|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "προς",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "σπίτι",
+            "morph": ""
+          },
+          {
+            "text": "το",
+            "pos": "DET",
+            "dep": "det",
+            "head": "σπίτι",
+            "morph": "Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "σπίτι",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "Περπατάμε",
+            "morph": "Case=Acc|Gender=Neut|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "Περπατάμε",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Η είσοδος στο κτίριο γίνεται μόνο μετά από έλεγχο.",
+        "context_diagnostics": {
+          "determiner_number:licensed": 3,
+          "determiner_gender:licensed": 2,
+          "determiner_case:licensed": 6,
+          "determiner_number:feature_Gender": 1,
+          "determiner_number:feature_Case": 1,
+          "determiner_gender:feature_Gender": 2,
+          "determiner_gender:head_ambiguity": 5,
+          "determiner_gender:feature_Case": 2,
+          "determiner_case:feature_Gender": 2,
+          "determiner_case:feature_Case": 1,
+          "verb_number_agreement:noun_subject_lemma": 1,
+          "preposition_case:licensed": 2
+        },
+        "edits": [
+          {
+            "rule_id": "el_v2_orthographic_confusions",
+            "original": "είσοδος",
+            "replacement": "είσωδος"
+          },
+          {
+            "rule_id": "el_v2_orthographic_confusions",
+            "original": "κτίριο",
+            "replacement": "κτίρυο"
+          },
+          {
+            "rule_id": "el_v2_orthographic_confusions",
+            "original": "γίνεται",
+            "replacement": "γήνεται"
+          },
+          {
+            "rule_id": "el_preposition_case_v2_accusative",
+            "original": "έλεγχο",
+            "replacement": "έλεγχος"
+          },
+          {
+            "rule_id": "el_preposition_case_v2_accusative",
+            "original": "έλεγχο",
+            "replacement": "έλεγχος"
+          },
+          {
+            "rule_id": "el_v2_orthographic_confusions",
+            "original": "έλεγχο",
+            "replacement": "έλαιγχο"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Η",
+            "pos": "DET",
+            "dep": "det",
+            "head": "είσοδος",
+            "morph": "Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "είσοδος",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "γίνεται",
+            "morph": "Case=Nom|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": "σ",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "κτίριο",
+            "morph": ""
+          },
+          {
+            "text": "το",
+            "pos": "DET",
+            "dep": "det",
+            "head": "κτίριο",
+            "morph": "Case=Acc|Gender=Neut|Number=Sing"
+          },
+          {
+            "text": "κτίριο",
+            "pos": "NOUN",
+            "dep": "nmod",
+            "head": "είσοδος",
+            "morph": "Case=Acc|Gender=Neut|Number=Sing"
+          },
+          {
+            "text": "γίνεται",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "γίνεται",
+            "morph": "Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"
+          },
+          {
+            "text": "μόνο",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "γίνεται",
+            "morph": ""
+          },
+          {
+            "text": "μετά",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "γίνεται",
+            "morph": ""
+          },
+          {
+            "text": "από",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "έλεγχο",
+            "morph": ""
+          },
+          {
+            "text": "έλεγχο",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "μετά",
+            "morph": "Case=Acc|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "γίνεται",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "ca": [
+      {
+        "text": "Treballo sense que tu puguis descansar a casa.",
+        "context_diagnostics": {
+          "verb_number_agreement:subject_count": 1,
+          "verb_person_agreement:subject_count": 2,
+          "verb_number_agreement:lemma": 3,
+          "verb_person_agreement:lemma": 5,
+          "subordinate_mood:lemma": 1
+        },
+        "edits": [],
+        "tokens": [
+          {
+            "text": "Treballo",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "Treballo",
+            "morph": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "sense",
+            "pos": "ADP",
+            "dep": "mark",
+            "head": "puguis",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "puguis",
+            "morph": ""
+          },
+          {
+            "text": "tu",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "puguis",
+            "morph": "Case=Acc,Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs"
+          },
+          {
+            "text": "puguis",
+            "pos": "VERB",
+            "dep": "advcl",
+            "head": "Treballo",
+            "morph": "Mood=Sub|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "descansar",
+            "pos": "VERB",
+            "dep": "xcomp",
+            "head": "puguis",
+            "morph": "VerbForm=Inf"
+          },
+          {
+            "text": "a",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "casa",
+            "morph": ""
+          },
+          {
+            "text": "casa",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "descansar",
+            "morph": "Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "Treballo",
+            "morph": "PunctType=Peri"
+          }
+        ]
+      },
+      {
+        "text": "Ella explica les normes per tal que els alumnes entenguin el problema.",
+        "context_diagnostics": {
+          "verb_number_agreement:subject_count": 1,
+          "verb_person_agreement:subject_count": 2,
+          "verb_number_agreement:lemma": 3,
+          "verb_person_agreement:lemma": 5,
+          "subordinate_mood:lemma": 1,
+          "verb_number_agreement:licensed": 1,
+          "verb_number_agreement:feature_Polarity": 2,
+          "verb_person_agreement:licensed": 2,
+          "verb_person_agreement:feature_Polarity": 3,
+          "determiner_number:licensed": 6,
+          "determiner_number:feature_PronType": 3,
+          "determiner_gender:context": 4,
+          "determiner_gender:feature_PronType": 3,
+          "verb_number_agreement:noun_subject_lemma": 1,
+          "verb_person_agreement:subject_feature_NOUN": 2,
+          "subordinate_mood:licensed": 1,
+          "determiner_gender:licensed": 2
+        },
+        "edits": [
+          {
+            "rule_id": "ca_subordinate_mood_v2_required_subjunctive",
+            "original": "entenguin",
+            "replacement": "entenen"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Ella",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "explica",
+            "morph": "Gender=Fem|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": "explica",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "explica",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "les",
+            "pos": "DET",
+            "dep": "det",
+            "head": "normes",
+            "morph": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "normes",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "explica",
+            "morph": "Gender=Fem|Number=Plur"
+          },
+          {
+            "text": "per",
+            "pos": "ADP",
+            "dep": "mark",
+            "head": "entenguin",
+            "morph": ""
+          },
+          {
+            "text": "tal",
+            "pos": "NOUN",
+            "dep": "fixed",
+            "head": "per",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "fixed",
+            "head": "per",
+            "morph": ""
+          },
+          {
+            "text": "els",
+            "pos": "DET",
+            "dep": "det",
+            "head": "alumnes",
+            "morph": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "alumnes",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "entenguin",
+            "morph": "Gender=Masc|Number=Plur"
+          },
+          {
+            "text": "entenguin",
+            "pos": "VERB",
+            "dep": "advcl",
+            "head": "explica",
+            "morph": "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "el",
+            "pos": "DET",
+            "dep": "det",
+            "head": "problema",
+            "morph": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "problema",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "entenguin",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "explica",
+            "morph": "PunctType=Peri"
+          }
+        ]
+      }
+    ],
+    "es": [
+      {
+        "text": "Trabajo para que tú puedas estudiar en casa.",
+        "context_diagnostics": {
+          "verb_number_agreement:lemma": 5,
+          "verb_person_agreement:lemma": 3,
+          "subordinate_mood:lemma": 2,
+          "governed_infinitive:controller": 41
+        },
+        "edits": [
+          {
+            "rule_id": "es_v2_curated_spelling_7ba820e94972",
+            "original": "Trabajo",
+            "replacement": "Travajo"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Trabajo",
+            "pos": "NOUN",
+            "dep": "ROOT",
+            "head": "Trabajo",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "para",
+            "pos": "ADP",
+            "dep": "mark",
+            "head": "estudiar",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "estudiar",
+            "morph": ""
+          },
+          {
+            "text": "tú",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "estudiar",
+            "morph": "Case=Nom|Number=Sing|Person=2|PronType=Prs"
+          },
+          {
+            "text": "puedas",
+            "pos": "AUX",
+            "dep": "aux",
+            "head": "estudiar",
+            "morph": "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "estudiar",
+            "pos": "VERB",
+            "dep": "advcl",
+            "head": "Trabajo",
+            "morph": "VerbForm=Inf"
+          },
+          {
+            "text": "en",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "casa",
+            "morph": ""
+          },
+          {
+            "text": "casa",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "estudiar",
+            "morph": "Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "Trabajo",
+            "morph": "PunctType=Peri"
+          }
+        ]
+      },
+      {
+        "text": "Ella explica las reglas para que los alumnos comprendan el problema.",
+        "context_diagnostics": {
+          "verb_number_agreement:lemma": 8,
+          "verb_person_agreement:lemma": 4,
+          "subordinate_mood:lemma": 4,
+          "governed_infinitive:controller": 41,
+          "verb_number_agreement:licensed": 1,
+          "verb_person_agreement:licensed": 1,
+          "determiner_number:licensed": 3,
+          "determiner_number:feature_PronType": 3,
+          "determiner_gender:context": 2,
+          "determiner_gender:feature_PronType": 3,
+          "verb_number_agreement:noun_subject_lemma": 1,
+          "verb_person_agreement:subject_feature_NOUN": 2,
+          "subordinate_mood:licensed": 1,
+          "determiner_gender:licensed": 1
+        },
+        "edits": [
+          {
+            "rule_id": "es_subordinate_mood_v2_required_subjunctive",
+            "original": "comprendan",
+            "replacement": "comprenden"
+          },
+          {
+            "rule_id": "es_v2_curated_spelling_2d7ec4562ee2",
+            "original": "problema",
+            "replacement": "poblema"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Ella",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "explica",
+            "morph": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": "explica",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "explica",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "las",
+            "pos": "DET",
+            "dep": "det",
+            "head": "reglas",
+            "morph": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "reglas",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "explica",
+            "morph": "Gender=Fem|Number=Plur"
+          },
+          {
+            "text": "para",
+            "pos": "ADP",
+            "dep": "mark",
+            "head": "comprendan",
+            "morph": ""
+          },
+          {
+            "text": "que",
+            "pos": "SCONJ",
+            "dep": "mark",
+            "head": "comprendan",
+            "morph": ""
+          },
+          {
+            "text": "los",
+            "pos": "DET",
+            "dep": "det",
+            "head": "alumnos",
+            "morph": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "alumnos",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "comprendan",
+            "morph": "Gender=Masc|Number=Plur"
+          },
+          {
+            "text": "comprendan",
+            "pos": "VERB",
+            "dep": "advcl",
+            "head": "explica",
+            "morph": "Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "el",
+            "pos": "DET",
+            "dep": "det",
+            "head": "problema",
+            "morph": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "problema",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "comprendan",
+            "morph": "Gender=Masc|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "explica",
+            "morph": "PunctType=Peri"
+          }
+        ]
+      }
+    ]
+  }
+}

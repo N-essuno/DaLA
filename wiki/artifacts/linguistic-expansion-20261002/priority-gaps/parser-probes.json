@@ -1,0 +1,1418 @@
+{
+  "status": "agent_authored_probes_not_human_validation",
+  "languages": {
+    "nn": [
+      {
+        "text": "Eg fann glitter på innsida av albumet i går.",
+        "context_diagnostics": {
+          "pronoun_case:licensed": 1
+        },
+        "edits": [
+          {
+            "rule_id": "nn_v2_curated_spelling_30b048a9056f",
+            "original": "glitter",
+            "replacement": "gliter"
+          },
+          {
+            "rule_id": "nn_v2_curated_spelling_898e7c251d2f",
+            "original": "innsida",
+            "replacement": "insida"
+          },
+          {
+            "rule_id": "nn_v2_curated_spelling_8990a1b0260a",
+            "original": "albumet",
+            "replacement": "albummet"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Eg",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "fann",
+            "morph": "Animacy=Hum|Case=Nom|Person=1|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Eg",
+            "morph": ""
+          },
+          {
+            "text": "fann",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "fann",
+            "morph": "Mood=Ind|Tense=Past|VerbForm=Fin"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "fann",
+            "morph": ""
+          },
+          {
+            "text": "glitter",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "fann",
+            "morph": "Definite=Ind|Gender=Neut"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "glitter",
+            "morph": ""
+          },
+          {
+            "text": "på",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "innsida",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "på",
+            "morph": ""
+          },
+          {
+            "text": "innsida",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "fann",
+            "morph": "Gender=Fem"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "innsida",
+            "morph": ""
+          },
+          {
+            "text": "av",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "albumet",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "av",
+            "morph": ""
+          },
+          {
+            "text": "albumet",
+            "pos": "NOUN",
+            "dep": "nmod",
+            "head": "innsida",
+            "morph": "Gender=Neut"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "albumet",
+            "morph": ""
+          },
+          {
+            "text": "i",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "går",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "i",
+            "morph": ""
+          },
+          {
+            "text": "går",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "fann",
+            "morph": ""
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "fann",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Ho ville rekne ut kor stor utfordringa var.",
+        "context_diagnostics": {
+          "pronoun_case:licensed": 1,
+          "adjective_number:lemma": 6,
+          "adjective_definite:lemma": 6,
+          "governed_infinitive:lemma": 4,
+          "governed_infinitive:licensed": 2,
+          "adjective_gender:feature_Number": 2,
+          "adjective_gender:lemma": 2
+        },
+        "edits": [
+          {
+            "rule_id": "nn_v2_curated_spelling_8ee4f8d7e825",
+            "original": "rekne",
+            "replacement": "reikne"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Ho",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "rekne",
+            "morph": "Case=Nom|Gender=Fem|Person=3|PronType=Prs"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Ho",
+            "morph": ""
+          },
+          {
+            "text": "ville",
+            "pos": "AUX",
+            "dep": "aux",
+            "head": "rekne",
+            "morph": "Mood=Ind|Tense=Past|VerbForm=Fin"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "ville",
+            "morph": ""
+          },
+          {
+            "text": "rekne",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "rekne",
+            "morph": "VerbForm=Inf"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "rekne",
+            "morph": ""
+          },
+          {
+            "text": "ut",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "rekne",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "ut",
+            "morph": ""
+          },
+          {
+            "text": "kor",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "stor",
+            "morph": ""
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "kor",
+            "morph": ""
+          },
+          {
+            "text": "stor",
+            "pos": "ADJ",
+            "dep": "ccomp",
+            "head": "rekne",
+            "morph": "Definite=Ind|Degree=Pos|Gender=Fem,Masc"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "stor",
+            "morph": ""
+          },
+          {
+            "text": "utfordringa",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "stor",
+            "morph": "Gender=Fem"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "utfordringa",
+            "morph": ""
+          },
+          {
+            "text": "var",
+            "pos": "AUX",
+            "dep": "cop",
+            "head": "stor",
+            "morph": "Mood=Ind|Tense=Past|VerbForm=Fin"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "rekne",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "ro": [
+      {
+        "text": "Aceasta este cartea pe care o citesc în fiecare seară.",
+        "context_diagnostics": {
+          "determiner_gender:pos": 2,
+          "verb_person_agreement:subject_type": 1,
+          "determiner_gender:lemma": 1,
+          "determiner_case:lemma": 1,
+          "verb_number_agreement:subject_count": 1,
+          "verb_number_agreement:feature_Person": 1,
+          "verb_person_agreement:subject_count": 1,
+          "verb_person_agreement:feature_Person": 2
+        },
+        "edits": [
+          {
+            "rule_id": "ro_v2_relative_object_marker",
+            "original": "pe care",
+            "replacement": "care"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Aceasta",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "cartea",
+            "morph": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Dem"
+          },
+          {
+            "text": "este",
+            "pos": "AUX",
+            "dep": "cop",
+            "head": "cartea",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "cartea",
+            "pos": "NOUN",
+            "dep": "ROOT",
+            "head": "cartea",
+            "morph": "Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": "pe",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "care",
+            "morph": "AdpType=Prep|Case=Acc"
+          },
+          {
+            "text": "care",
+            "pos": "PRON",
+            "dep": "obj",
+            "head": "citesc",
+            "morph": "Case=Acc,Nom|Person=3|PronType=Int,Rel"
+          },
+          {
+            "text": "o",
+            "pos": "PRON",
+            "dep": "expl",
+            "head": "citesc",
+            "morph": "Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs|Strength=Weak"
+          },
+          {
+            "text": "citesc",
+            "pos": "VERB",
+            "dep": "acl",
+            "head": "cartea",
+            "morph": "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "în",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "seară",
+            "morph": "AdpType=Prep|Case=Acc"
+          },
+          {
+            "text": "fiecare",
+            "pos": "DET",
+            "dep": "det",
+            "head": "seară",
+            "morph": "Case=Acc,Nom|Number=Sing|Person=3|Position=Prenom|PronType=Ind"
+          },
+          {
+            "text": "seară",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "citesc",
+            "morph": "Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "cartea",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Acesta este omul care citește o carte în fiecare seară.",
+        "context_diagnostics": {
+          "determiner_gender:pos": 4,
+          "verb_person_agreement:subject_type": 3,
+          "determiner_gender:lemma": 1,
+          "determiner_case:lemma": 1,
+          "verb_number_agreement:subject_count": 1,
+          "verb_number_agreement:feature_Person": 1,
+          "verb_person_agreement:subject_count": 1,
+          "verb_person_agreement:feature_Person": 2,
+          "determiner_gender:licensed": 1,
+          "determiner_case:head_ambiguity": 1
+        },
+        "edits": [
+          {
+            "rule_id": "ro_v2_curated_spelling_e95833f7fdfc",
+            "original": "citește",
+            "replacement": "citeste"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Acesta",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "omul",
+            "morph": "Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+          },
+          {
+            "text": "este",
+            "pos": "AUX",
+            "dep": "cop",
+            "head": "omul",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "omul",
+            "pos": "NOUN",
+            "dep": "ROOT",
+            "head": "omul",
+            "morph": "Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "care",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "citește",
+            "morph": "Case=Acc,Nom|Person=3|PronType=Int,Rel"
+          },
+          {
+            "text": "citește",
+            "pos": "VERB",
+            "dep": "acl",
+            "head": "omul",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "o",
+            "pos": "DET",
+            "dep": "det",
+            "head": "carte",
+            "morph": "Case=Acc,Nom|Gender=Fem|Number=Sing|PronType=Ind"
+          },
+          {
+            "text": "carte",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "citește",
+            "morph": "Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": "în",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "seară",
+            "morph": "AdpType=Prep|Case=Acc"
+          },
+          {
+            "text": "fiecare",
+            "pos": "DET",
+            "dep": "det",
+            "head": "seară",
+            "morph": "Case=Acc,Nom|Number=Sing|Person=3|Position=Prenom|PronType=Ind"
+          },
+          {
+            "text": "seară",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "citește",
+            "morph": "Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "omul",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Am primit mesajul pe care îl așteptam de multă vreme.",
+        "context_diagnostics": {
+          "determiner_gender:pos": 4,
+          "verb_person_agreement:subject_type": 3,
+          "determiner_gender:lemma": 1,
+          "determiner_case:lemma": 1,
+          "verb_number_agreement:subject_count": 1,
+          "verb_number_agreement:feature_Person": 1,
+          "verb_person_agreement:subject_count": 1,
+          "verb_person_agreement:feature_Person": 2,
+          "determiner_gender:licensed": 2,
+          "determiner_case:head_ambiguity": 1,
+          "verb_number_agreement:feature_Mood": 1,
+          "verb_person_agreement:feature_Mood": 2,
+          "verb_person_agreement:feature_Tense": 3
+        },
+        "edits": [
+          {
+            "rule_id": "ro_v2_curated_spelling_a1cfd05de354",
+            "original": "așteptam",
+            "replacement": "asteptam"
+          },
+          {
+            "rule_id": "ro_v2_relative_object_marker",
+            "original": "pe care",
+            "replacement": "care"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Am",
+            "pos": "AUX",
+            "dep": "aux",
+            "head": "primit",
+            "morph": "Person=1"
+          },
+          {
+            "text": "primit",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "primit",
+            "morph": "Gender=Masc|Number=Sing|VerbForm=Part"
+          },
+          {
+            "text": "mesajul",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "primit",
+            "morph": "Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "pe",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "care",
+            "morph": "AdpType=Prep|Case=Acc"
+          },
+          {
+            "text": "care",
+            "pos": "PRON",
+            "dep": "obj",
+            "head": "așteptam",
+            "morph": "Case=Acc,Nom|Person=3|PronType=Int,Rel"
+          },
+          {
+            "text": "îl",
+            "pos": "PRON",
+            "dep": "expl",
+            "head": "așteptam",
+            "morph": "Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Strength=Weak"
+          },
+          {
+            "text": "așteptam",
+            "pos": "VERB",
+            "dep": "acl",
+            "head": "mesajul",
+            "morph": "Mood=Ind|Person=1|Tense=Imp|VerbForm=Fin"
+          },
+          {
+            "text": "de",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "vreme",
+            "morph": "AdpType=Prep|Case=Acc"
+          },
+          {
+            "text": "multă",
+            "pos": "DET",
+            "dep": "det",
+            "head": "vreme",
+            "morph": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Ind"
+          },
+          {
+            "text": "vreme",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "așteptam",
+            "morph": "Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "primit",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "Я допомагаю матері кожного ранку перед роботою.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 1,
+          "verb_person_agreement:licensed": 2,
+          "preposition_case:controller": 2,
+          "determiner_gender:licensed": 1,
+          "determiner_case:licensed": 2
+        },
+        "edits": [],
+        "tokens": [
+          {
+            "text": "Я",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "допомагаю",
+            "morph": "Animacy=Anim|Case=Nom|Number=Sing|Person=1|PronType=Prs"
+          },
+          {
+            "text": "допомагаю",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "допомагаю",
+            "morph": "Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "матері",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "допомагаю",
+            "morph": "Animacy=Anim|Case=Gen|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": "кожного",
+            "pos": "DET",
+            "dep": "det",
+            "head": "ранку",
+            "morph": "Case=Gen|Gender=Masc|Number=Sing|PronType=Tot"
+          },
+          {
+            "text": "ранку",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "допомагаю",
+            "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "перед",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "роботою",
+            "morph": "Case=Ins"
+          },
+          {
+            "text": "роботою",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "допомагаю",
+            "morph": "Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "допомагаю",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Він дякує вчителеві за цікаву розповідь.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 1,
+          "verb_person_agreement:licensed": 2,
+          "preposition_case:controller": 7,
+          "determiner_gender:licensed": 1,
+          "determiner_case:licensed": 2,
+          "verb_governed_case:licensed": 1
+        },
+        "edits": [
+          {
+            "rule_id": "uk_verb_governed_case_v2_dative_recipient",
+            "original": "вчителеві",
+            "replacement": "вчитель"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Він",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "дякує",
+            "morph": "Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": "дякує",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "дякує",
+            "morph": "Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "вчителеві",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "дякує",
+            "morph": "Animacy=Anim|Case=Dat|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "за",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "розповідь",
+            "morph": "Case=Acc"
+          },
+          {
+            "text": "цікаву",
+            "pos": "ADJ",
+            "dep": "amod",
+            "head": "розповідь",
+            "morph": "Case=Acc|Degree=Pos|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": "розповідь",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "дякує",
+            "morph": "Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "дякує",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Вона телефонує братові щодня після роботи.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 1,
+          "verb_person_agreement:licensed": 2,
+          "preposition_case:controller": 20,
+          "determiner_gender:licensed": 1,
+          "determiner_case:licensed": 2,
+          "verb_governed_case:licensed": 2,
+          "preposition_case:replacement_dictionary": 1
+        },
+        "edits": [
+          {
+            "rule_id": "uk_verb_governed_case_v2_dative_recipient",
+            "original": "братові",
+            "replacement": "брат"
+          },
+          {
+            "rule_id": "uk_v2_curated_spelling_0d29c7b9a4ea",
+            "original": "роботи",
+            "replacement": "роюоти"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Вона",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "телефонує",
+            "morph": "Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": "телефонує",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "телефонує",
+            "morph": "Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "братові",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "телефонує",
+            "morph": "Animacy=Anim|Case=Dat|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "щодня",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "телефонує",
+            "morph": ""
+          },
+          {
+            "text": "після",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "роботи",
+            "morph": "Case=Gen"
+          },
+          {
+            "text": "роботи",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "телефонує",
+            "morph": "Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "телефонує",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Допомагає матері кожного ранку перед роботою.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 1,
+          "verb_person_agreement:licensed": 2,
+          "preposition_case:controller": 20,
+          "determiner_gender:licensed": 2,
+          "determiner_case:licensed": 4,
+          "verb_governed_case:licensed": 2,
+          "preposition_case:replacement_dictionary": 1,
+          "verb_number_agreement:subject_count": 1,
+          "verb_person_agreement:subject_count": 2,
+          "preposition_case:feature_Case": 2
+        },
+        "edits": [
+          {
+            "rule_id": "uk_v2_curated_spelling_d252b7c1242e",
+            "original": "Допомагає",
+            "replacement": "Доапомагає"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Допомагає",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "Допомагає",
+            "morph": "Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "матері",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "Допомагає",
+            "morph": "Animacy=Anim|Case=Acc|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": "кожного",
+            "pos": "DET",
+            "dep": "det",
+            "head": "ранку",
+            "morph": "Case=Gen|Gender=Masc|Number=Sing|PronType=Tot"
+          },
+          {
+            "text": "ранку",
+            "pos": "NOUN",
+            "dep": "nmod",
+            "head": "матері",
+            "morph": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "перед",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "роботою",
+            "morph": "Case=Ins"
+          },
+          {
+            "text": "роботою",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "Допомагає",
+            "morph": "Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "Допомагає",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "de": [
+      {
+        "text": "Ich helfe dem Mann jeden Tag bei seiner Arbeit.",
+        "context_diagnostics": {
+          "verb_number_agreement:feature_Person": 1,
+          "verb_number_agreement:licensed": 1,
+          "verb_number_agreement:feature_Mood": 2,
+          "verb_person_agreement:feature_Person": 1,
+          "verb_person_agreement:licensed": 2,
+          "verb_person_agreement:replacement_dictionary": 2,
+          "determiner_case:feature_Gender": 2,
+          "verb_governed_case:pos": 1,
+          "preposition_case:feature_Case": 3,
+          "determiner_gender:licensed": 1,
+          "determiner_case:head_ambiguity": 2,
+          "preposition_case:controller": 2
+        },
+        "edits": [],
+        "tokens": [
+          {
+            "text": "Ich",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "helfe",
+            "morph": "Case=Nom|Number=Sing|Person=1|PronType=Prs"
+          },
+          {
+            "text": "helfe",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "helfe",
+            "morph": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "dem",
+            "pos": "DET",
+            "dep": "det",
+            "head": "Mann",
+            "morph": "Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "Mann",
+            "pos": "NOUN",
+            "dep": "obl:arg",
+            "head": "helfe",
+            "morph": "Case=Dat|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "jeden",
+            "pos": "DET",
+            "dep": "det",
+            "head": "Tag",
+            "morph": "Case=Acc|Gender=Masc|Number=Sing|PronType=Tot"
+          },
+          {
+            "text": "Tag",
+            "pos": "NOUN",
+            "dep": "obl:arg",
+            "head": "helfe",
+            "morph": "Case=Acc|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "bei",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "Arbeit",
+            "morph": ""
+          },
+          {
+            "text": "seiner",
+            "pos": "DET",
+            "dep": "det:poss",
+            "head": "Arbeit",
+            "morph": "Case=Dat|Gender=Fem|Gender[psor]=Masc,Neut|Number=Sing|Number[psor]=Sing|Person=3|Poss=Yes|PronType=Prs"
+          },
+          {
+            "text": "Arbeit",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "helfe",
+            "morph": "Case=Dat|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "helfe",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Der Lehrer hilft ihnen bei den schwierigen Aufgaben.",
+        "context_diagnostics": {
+          "verb_number_agreement:feature_Person": 1,
+          "verb_number_agreement:licensed": 1,
+          "verb_number_agreement:feature_Mood": 2,
+          "verb_person_agreement:feature_Person": 1,
+          "verb_person_agreement:licensed": 2,
+          "verb_person_agreement:replacement_dictionary": 2,
+          "determiner_case:feature_Gender": 2,
+          "verb_governed_case:pos": 2,
+          "preposition_case:feature_Case": 6,
+          "determiner_gender:licensed": 2,
+          "determiner_case:head_ambiguity": 6,
+          "preposition_case:controller": 2,
+          "determiner_gender:feature_Case": 6,
+          "determiner_case:feature_Case": 9,
+          "verb_number_agreement:noun_subject_ambiguity": 1,
+          "verb_person_agreement:subject_feature_NOUN": 1,
+          "verb_governed_case:licensed": 1,
+          "adjective_gender:feature_Case": 1,
+          "adjective_case:feature_Case": 5
+        },
+        "edits": [
+          {
+            "rule_id": "de_verb_governed_case_v2_dative_recipient",
+            "original": "ihnen",
+            "replacement": "sie"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Der",
+            "pos": "DET",
+            "dep": "det",
+            "head": "Lehrer",
+            "morph": "Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+          },
+          {
+            "text": "Lehrer",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "hilft",
+            "morph": "Case=Nom|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": "hilft",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "hilft",
+            "morph": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "ihnen",
+            "pos": "PRON",
+            "dep": "obl:arg",
+            "head": "hilft",
+            "morph": "Case=Dat|Number=Plur|Person=3|PronType=Prs"
+          },
+          {
+            "text": "bei",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "Aufgaben",
+            "morph": ""
+          },
+          {
+            "text": "den",
+            "pos": "DET",
+            "dep": "det",
+            "head": "Aufgaben",
+            "morph": "Case=Dat|Definite=Def|Number=Plur|PronType=Art"
+          },
+          {
+            "text": "schwierigen",
+            "pos": "ADJ",
+            "dep": "amod",
+            "head": "Aufgaben",
+            "morph": "Case=Dat|Degree=Pos|Gender=Fem|Number=Plur"
+          },
+          {
+            "text": "Aufgaben",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "hilft",
+            "morph": "Case=Dat|Gender=Fem|Number=Plur"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "hilft",
+            "morph": ""
+          }
+        ]
+      },
+      {
+        "text": "Ich vertraue ihm bei dieser wichtigen Entscheidung.",
+        "context_diagnostics": {
+          "verb_number_agreement:feature_Person": 1,
+          "verb_number_agreement:licensed": 2,
+          "verb_number_agreement:feature_Mood": 4,
+          "verb_person_agreement:feature_Person": 1,
+          "verb_person_agreement:licensed": 4,
+          "verb_person_agreement:replacement_dictionary": 4,
+          "determiner_case:feature_Gender": 2,
+          "verb_governed_case:pos": 2,
+          "preposition_case:feature_Case": 6,
+          "determiner_gender:licensed": 2,
+          "determiner_case:head_ambiguity": 8,
+          "preposition_case:controller": 2,
+          "determiner_gender:feature_Case": 9,
+          "determiner_case:feature_Case": 15,
+          "verb_number_agreement:noun_subject_ambiguity": 1,
+          "verb_person_agreement:subject_feature_NOUN": 1,
+          "verb_governed_case:licensed": 2,
+          "adjective_gender:feature_Case": 2,
+          "adjective_case:feature_Case": 8,
+          "verb_governed_case:lemma": 2,
+          "determiner_gender:head_ambiguity": 2
+        },
+        "edits": [
+          {
+            "rule_id": "de_verb_governed_case_v2_dative_recipient",
+            "original": "ihm",
+            "replacement": "er"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Ich",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "vertraue",
+            "morph": "Case=Nom|Number=Sing|Person=1|PronType=Prs"
+          },
+          {
+            "text": "vertraue",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "vertraue",
+            "morph": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+          },
+          {
+            "text": "ihm",
+            "pos": "PRON",
+            "dep": "obl:arg",
+            "head": "vertraue",
+            "morph": "Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+          },
+          {
+            "text": "bei",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "Entscheidung",
+            "morph": ""
+          },
+          {
+            "text": "dieser",
+            "pos": "DET",
+            "dep": "det",
+            "head": "Entscheidung",
+            "morph": "Case=Dat|Gender=Fem|Number=Sing|PronType=Dem"
+          },
+          {
+            "text": "wichtigen",
+            "pos": "ADJ",
+            "dep": "amod",
+            "head": "Entscheidung",
+            "morph": "Case=Dat|Degree=Pos|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": "Entscheidung",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "vertraue",
+            "morph": "Case=Dat|Gender=Fem|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "vertraue",
+            "morph": ""
+          }
+        ]
+      }
+    ],
+    "pl": [
+      {
+        "text": "Ona pomaga bratu codziennie w odrabianiu lekcji.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 1,
+          "verb_person_agreement:licensed": 2,
+          "preposition_case:controller": 6,
+          "verb_governed_case:licensed": 1,
+          "preposition_case:feature_Number": 4,
+          "preposition_case:feature_Case": 4,
+          "verb_governed_case:feature_Case": 1
+        },
+        "edits": [
+          {
+            "rule_id": "pl_verb_governed_case_v2_dative_recipient",
+            "original": "bratu",
+            "replacement": "brat"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Ona",
+            "pos": "PRON",
+            "dep": "nsubj",
+            "head": "pomaga",
+            "morph": "Case=Nom|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Ona",
+            "morph": ""
+          },
+          {
+            "text": "pomaga",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "pomaga",
+            "morph": "Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "pomaga",
+            "morph": ""
+          },
+          {
+            "text": "bratu",
+            "pos": "NOUN",
+            "dep": "iobj",
+            "head": "pomaga",
+            "morph": "Animacy=Hum|Case=Dat|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "bratu",
+            "morph": ""
+          },
+          {
+            "text": "codziennie",
+            "pos": "ADV",
+            "dep": "advmod",
+            "head": "pomaga",
+            "morph": "Degree=Pos"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "codziennie",
+            "morph": ""
+          },
+          {
+            "text": "w",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "odrabianiu",
+            "morph": "AdpType=Prep|Variant=Short"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "w",
+            "morph": ""
+          },
+          {
+            "text": "odrabianiu",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "pomaga",
+            "morph": "Aspect=Imp|Case=Loc|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "odrabianiu",
+            "morph": ""
+          },
+          {
+            "text": "lekcji",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "odrabianiu",
+            "morph": "Case=Gen|Gender=Fem|Number=Plur"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "pomaga",
+            "morph": "PunctType=Peri"
+          }
+        ]
+      },
+      {
+        "text": "Nauczyciel pomaga uczniowi w rozwiązaniu trudnego zadania.",
+        "context_diagnostics": {
+          "verb_number_agreement:licensed": 1,
+          "verb_person_agreement:licensed": 2,
+          "preposition_case:controller": 18,
+          "verb_governed_case:licensed": 2,
+          "preposition_case:feature_Number": 4,
+          "preposition_case:feature_Case": 9,
+          "verb_governed_case:feature_Case": 2,
+          "verb_number_agreement:subject_type": 1,
+          "verb_person_agreement:subject_feature_NOUN": 2,
+          "adjective_gender:feature_Animacy": 5,
+          "adjective_gender:licensed": 1,
+          "adjective_number:feature_Animacy": 17,
+          "adjective_number:head_ambiguity": 5,
+          "adjective_case:feature_Animacy": 22,
+          "adjective_case:head_ambiguity": 3,
+          "adjective_case:licensed": 3
+        },
+        "edits": [
+          {
+            "rule_id": "pl_verb_governed_case_v2_dative_recipient",
+            "original": "uczniowi",
+            "replacement": "uczeń"
+          }
+        ],
+        "tokens": [
+          {
+            "text": "Nauczyciel",
+            "pos": "NOUN",
+            "dep": "nsubj",
+            "head": "pomaga",
+            "morph": "Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "Nauczyciel",
+            "morph": ""
+          },
+          {
+            "text": "pomaga",
+            "pos": "VERB",
+            "dep": "ROOT",
+            "head": "pomaga",
+            "morph": "Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "pomaga",
+            "morph": ""
+          },
+          {
+            "text": "uczniowi",
+            "pos": "NOUN",
+            "dep": "iobj",
+            "head": "pomaga",
+            "morph": "Animacy=Hum|Case=Dat|Gender=Masc|Number=Sing"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "uczniowi",
+            "morph": ""
+          },
+          {
+            "text": "w",
+            "pos": "ADP",
+            "dep": "case",
+            "head": "rozwiązaniu",
+            "morph": "AdpType=Prep|Variant=Short"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "w",
+            "morph": ""
+          },
+          {
+            "text": "rozwiązaniu",
+            "pos": "NOUN",
+            "dep": "obl",
+            "head": "pomaga",
+            "morph": "Aspect=Perf|Case=Loc|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "rozwiązaniu",
+            "morph": ""
+          },
+          {
+            "text": "trudnego",
+            "pos": "ADJ",
+            "dep": "amod",
+            "head": "zadania",
+            "morph": "Case=Gen|Degree=Pos|Gender=Neut|Number=Sing"
+          },
+          {
+            "text": " ",
+            "pos": "SPACE",
+            "dep": "dep",
+            "head": "trudnego",
+            "morph": ""
+          },
+          {
+            "text": "zadania",
+            "pos": "NOUN",
+            "dep": "obj",
+            "head": "rozwiązaniu",
+            "morph": "Case=Gen|Gender=Neut|Number=Sing"
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "dep": "punct",
+            "head": "pomaga",
+            "morph": "PunctType=Peri"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "status": "all_intended_language_shards_complete",
+  "results": [
+    {
+      "shard": 0,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-0/fo.receipt.json"
+    },
+    {
+      "shard": 1,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-1/fo.receipt.json"
+    },
+    {
+      "shard": 2,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-2/fo.receipt.json"
+    },
+    {
+      "shard": 3,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-3/fo.receipt.json"
+    },
+    {
+      "shard": 4,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-4/fo.receipt.json"
+    },
+    {
+      "shard": 5,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-5/fo.receipt.json"
+    },
+    {
+      "shard": 6,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-6/fo.receipt.json"
+    },
+    {
+      "shard": 7,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-7/fo.receipt.json"
+    },
+    {
+      "shard": 8,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-8/fo.receipt.json"
+    },
+    {
+      "shard": 9,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-9/fo.receipt.json"
+    },
+    {
+      "shard": 10,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-10/fo.receipt.json"
+    },
+    {
+      "shard": 11,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-11/fo.receipt.json"
+    },
+    {
+      "shard": 12,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-12/fo.receipt.json"
+    },
+    {
+      "shard": 13,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-13/fo.receipt.json"
+    },
+    {
+      "shard": 14,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-14/fo.receipt.json"
+    },
+    {
+      "shard": 15,
+      "language": "fo",
+      "exit_code": 0,
+      "receipt": "la_output/v2/fo-sharded-v28/shard-15/fo.receipt.json"
+    }
+  ],
+  "launcher_limitation": "Initial wrapper omitted explicit --languages, so the launcher also tried unavailable languages and reported failure. Those calls failed before generation. Intended language receipts above all succeeded. Wrapper now passes exactly the languages present in each inventory; regression-tested. Original failed receipts retained."
+}

@@ -1,0 +1,750 @@
+[
+  {
+    "text": "Vaikas laukia autobuso prie mokyklos kiekvieną rytą.",
+    "edits": [],
+    "tokens": [
+      {
+        "text": "Vaikas",
+        "lemma": "vaikas",
+        "features": "Case=Nom|Gender=Masc|Number=Sing",
+        "dep": "nsubj"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "laukia",
+        "lemma": "laukti",
+        "features": "Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin",
+        "dep": "ROOT"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "autobuso",
+        "lemma": "autobusas",
+        "features": "Case=Gen|Gender=Masc|Number=Sing",
+        "dep": "obl:arg"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "prie",
+        "lemma": "prie",
+        "features": "AdpType=Prep|Case=Gen",
+        "dep": "case"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "mokyklos",
+        "lemma": "mokykla",
+        "features": "Case=Gen|Gender=Fem|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "kiekvieną",
+        "lemma": "kiekvienas",
+        "features": "Case=Acc|Definite=Ind|Gender=Masc|Number=Sing|PronType=Tot",
+        "dep": "det"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "rytą",
+        "lemma": "rytas",
+        "features": "Case=Acc|Gender=Masc|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "features": "",
+        "dep": "punct"
+      }
+    ]
+  },
+  {
+    "text": "Mokinys ieško knygos didelėje miesto bibliotekoje.",
+    "edits": [
+      {
+        "rule_id": "lt_verb_governed_case_v4_genitive",
+        "corruption_type": "verb_governed_case",
+        "start": 14,
+        "end": 20,
+        "original": "knygos",
+        "replacement": "knyga",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11
+        ]
+      }
+    ],
+    "tokens": [
+      {
+        "text": "Mokinys",
+        "lemma": "mokinys",
+        "features": "Case=Nom|Gender=Masc|Number=Sing",
+        "dep": "nsubj"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "ieško",
+        "lemma": "ieškoti",
+        "features": "Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin",
+        "dep": "ROOT"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "knygos",
+        "lemma": "knyga",
+        "features": "Case=Gen|Gender=Fem|Number=Sing",
+        "dep": "obl:arg"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "didelėje",
+        "lemma": "didelis",
+        "features": "Case=Loc|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing",
+        "dep": "amod"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "miesto",
+        "lemma": "miestas",
+        "features": "Case=Gen|Gender=Masc|Number=Sing",
+        "dep": "nmod"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "bibliotekoje",
+        "lemma": "biblioteka",
+        "features": "Case=Loc|Gender=Fem|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "features": "",
+        "dep": "punct"
+      }
+    ]
+  },
+  {
+    "text": "Mes ieškome darbo šiame dideliame Europos mieste.",
+    "edits": [],
+    "tokens": [
+      {
+        "text": "Mes",
+        "lemma": "aš",
+        "features": "Case=Nom|Definite=Ind|Number=Plur|Person=1|PronType=Prs",
+        "dep": "nsubj"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "ieškome",
+        "lemma": "ieškoti",
+        "features": "Mood=Ind|Number=Plur|Person=1|Polarity=Pos|Tense=Pres|VerbForm=Fin",
+        "dep": "ROOT"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "darbo",
+        "lemma": "darbas",
+        "features": "Case=Gen|Gender=Masc|Number=Sing",
+        "dep": "nmod"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "šiame",
+        "lemma": "šis",
+        "features": "Case=Loc|Definite=Ind|Gender=Masc|Number=Sing|PronType=Dem",
+        "dep": "det"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "dideliame",
+        "lemma": "didelis",
+        "features": "Case=Loc|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing",
+        "dep": "amod"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "Europos",
+        "lemma": "Europa",
+        "features": "Case=Gen|Gender=Fem|Number=Sing",
+        "dep": "nmod"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "mieste",
+        "lemma": "miestas",
+        "features": "Case=Loc|Gender=Masc|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "features": "",
+        "dep": "punct"
+      }
+    ]
+  },
+  {
+    "text": "Laukia autobuso prie mokyklos kiekvieną rytą.",
+    "edits": [],
+    "tokens": [
+      {
+        "text": "Laukia",
+        "lemma": "laukti",
+        "features": "Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin",
+        "dep": "ROOT"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "autobuso",
+        "lemma": "autobusas",
+        "features": "Case=Gen|Gender=Masc|Number=Sing",
+        "dep": "obl:arg"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "prie",
+        "lemma": "prie",
+        "features": "AdpType=Prep|Case=Gen",
+        "dep": "case"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "mokyklos",
+        "lemma": "mokykla",
+        "features": "Case=Gen|Gender=Fem|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "kiekvieną",
+        "lemma": "kiekvienas",
+        "features": "Case=Acc|Definite=Ind|Gender=Masc|Number=Sing|PronType=Tot",
+        "dep": "det"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "rytą",
+        "lemma": "rytas",
+        "features": "Case=Acc|Gender=Masc|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "features": "",
+        "dep": "punct"
+      }
+    ]
+  },
+  {
+    "text": "Vaikas laukia prie mokyklos kiekvieną rytą.",
+    "edits": [],
+    "tokens": [
+      {
+        "text": "Vaikas",
+        "lemma": "vaikas",
+        "features": "Case=Nom|Gender=Masc|Number=Sing",
+        "dep": "nsubj"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "laukia",
+        "lemma": "laukti",
+        "features": "Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin",
+        "dep": "ROOT"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "prie",
+        "lemma": "prie",
+        "features": "AdpType=Prep|Case=Gen",
+        "dep": "case"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "mokyklos",
+        "lemma": "mokykla",
+        "features": "Case=Gen|Gender=Fem|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "kiekvieną",
+        "lemma": "kiekvienas",
+        "features": "Case=Acc|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind",
+        "dep": "nmod"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "rytą",
+        "lemma": "rytas",
+        "features": "Case=Acc|Gender=Masc|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "features": "",
+        "dep": "punct"
+      }
+    ]
+  },
+  {
+    "text": "Mokytojas paskyrė mokiniui sudėtingą užduotį šią savaitę.",
+    "edits": [],
+    "tokens": [
+      {
+        "text": "Mokytojas",
+        "lemma": "mokytojas",
+        "features": "Case=Nom|Gender=Masc|Number=Sing",
+        "dep": "nsubj"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "paskyrė",
+        "lemma": "paskirti",
+        "features": "Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin",
+        "dep": "ROOT"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "mokiniui",
+        "lemma": "mokinys",
+        "features": "Case=Dat|Gender=Masc|Number=Sing",
+        "dep": "obl:arg"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "sudėtingą",
+        "lemma": "sudėtingas",
+        "features": "Case=Acc|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing",
+        "dep": "amod"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "užduotį",
+        "lemma": "užduotis",
+        "features": "Case=Acc|Gender=Fem|Number=Sing",
+        "dep": "obj"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "šią",
+        "lemma": "šis",
+        "features": "Case=Acc|Definite=Ind|Gender=Fem|Number=Sing|PronType=Dem",
+        "dep": "det"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "savaitę",
+        "lemma": "savaitė",
+        "features": "Case=Acc|Gender=Fem|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "features": "",
+        "dep": "punct"
+      }
+    ]
+  },
+  {
+    "text": "Jis dirba mieste ir kasdien grįžta namo.",
+    "edits": [],
+    "tokens": [
+      {
+        "text": "Jis",
+        "lemma": "jis",
+        "features": "Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|Person=3|PronType=Prs",
+        "dep": "nsubj"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "dirba",
+        "lemma": "dirbti",
+        "features": "Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin",
+        "dep": "ROOT"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "mieste",
+        "lemma": "miestas",
+        "features": "Case=Loc|Gender=Masc|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "ir",
+        "lemma": "ir",
+        "features": "",
+        "dep": "cc"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "kasdien",
+        "lemma": "kasdien",
+        "features": "Degree=Pos",
+        "dep": "advmod"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "grįžta",
+        "lemma": "grįžti",
+        "features": "Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin",
+        "dep": "conj"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "namo",
+        "lemma": "namas",
+        "features": "Case=Gen|Gender=Masc|Number=Sing",
+        "dep": "obl:arg"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "features": "",
+        "dep": "punct"
+      }
+    ]
+  },
+  {
+    "text": "Mes dirbame mieste ir kasdien grįžtame namo.",
+    "edits": [
+      {
+        "rule_id": "lt_verb_number_agreement_ud",
+        "corruption_type": "verb_number_agreement",
+        "start": 4,
+        "end": 11,
+        "original": "dirbame",
+        "replacement": "dirbu",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          4,
+          13
+        ]
+      },
+      {
+        "rule_id": "lt_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 4,
+        "end": 11,
+        "original": "dirbame",
+        "replacement": "dirba",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          4,
+          13
+        ]
+      },
+      {
+        "rule_id": "lt_verb_person_agreement_ud",
+        "corruption_type": "verb_person_agreement",
+        "start": 4,
+        "end": 11,
+        "original": "dirbame",
+        "replacement": "dirbate",
+        "protected_tokens": [
+          0,
+          2,
+          3,
+          4,
+          13
+        ]
+      }
+    ],
+    "tokens": [
+      {
+        "text": "Mes",
+        "lemma": "aš",
+        "features": "Case=Nom|Definite=Ind|Number=Plur|Person=1|PronType=Prs",
+        "dep": "nsubj"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "dirbame",
+        "lemma": "dirbti",
+        "features": "Mood=Ind|Number=Plur|Person=1|Polarity=Pos|Tense=Pres|VerbForm=Fin",
+        "dep": "ROOT"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "mieste",
+        "lemma": "miestas",
+        "features": "Case=Loc|Gender=Masc|Number=Sing",
+        "dep": "obl"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "ir",
+        "lemma": "ir",
+        "features": "",
+        "dep": "cc"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "kasdien",
+        "lemma": "kasdien",
+        "features": "Degree=Pos",
+        "dep": "advmod"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "grįžtame",
+        "lemma": "grįžtas",
+        "features": "Case=Loc|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing",
+        "dep": "amod"
+      },
+      {
+        "text": " ",
+        "lemma": " ",
+        "features": "",
+        "dep": "dep"
+      },
+      {
+        "text": "namo",
+        "lemma": "namas",
+        "features": "Case=Gen|Gender=Masc|Number=Sing",
+        "dep": "conj"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "features": "",
+        "dep": "punct"
+      }
+    ]
+  }
+]

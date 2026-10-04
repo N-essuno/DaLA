@@ -1,0 +1,83 @@
+{
+  "language": "bs",
+  "parser_backend": "bounded_native",
+  "parser": "bounded-native-bs",
+  "parser_settings": {
+    "specification": "/work/mimir/DaLA/config/wave4/bounded-clauses/bs-prefix-v3.json",
+    "morphology": "/work/mimir/DaLA/la_output/resources/wave4/apertium-converted-v2/bs/analyses.json",
+    "file_sha256": {
+      "/work/mimir/DaLA/la_output/resources/wave4/apertium-converted-v2/bs/analyses.json": "8bfa65e55c2d879e7a894628bba912233582212af57752f2965c070916eb16ce",
+      "/work/mimir/DaLA/config/wave4/bounded-clauses/bs-prefix-v3.json": "daaa338fe591dde68b0a10abecbb0592ae382546075f338054d6f230fd6059cd"
+    }
+  },
+  "schema_version": 1,
+  "name": "DaLA Bosnian native lexical diagnostic",
+  "mode": "pairs",
+  "parser_threads": 1,
+  "sources": {
+    "adapter": "canonical_jsonl"
+  },
+  "sources_config": "/work/mimir/DaLA/la_output/resources/european/bs-native-v1/reference-sources.json",
+  "exclusions": "/work/mimir/DaLA/la_output/resources/wave4/bosnian-reference-v1/production-exclusions.json",
+  "rulebook": "/work/mimir/DaLA/la_output/resources/european/bs-native-v1/rules.json.gz",
+  "resource_directory": "/work/mimir/DaLA/la_output/resources/european/bs-native-v1",
+  "adapter": "dala.language_packs.morphology:MorphologyPack",
+  "checker": {
+    "mode": "morphology",
+    "workers": 1
+  },
+  "selection": {
+    "strategy": "hash_rotate_grammar_then_spelling",
+    "max_errors": 1,
+    "priority": [
+      "adjective_number",
+      "adjective_gender",
+      "adjective_case",
+      "determiner_number",
+      "determiner_gender",
+      "determiner_case",
+      "verb_number_agreement",
+      "verb_person_agreement",
+      "preposition_case",
+      "preposition_case",
+      "verb_governed_case"
+    ]
+  },
+  "prompts": {
+    "acceptability": "Is this sentence grammatically correct and correctly spelled in Bosnian? Reply only yes or no.",
+    "correction": "Correct grammatical and spelling errors in this Bosnian sentence. Return correct input unchanged. Preserve language, meaning and style. Return only the sentence."
+  },
+  "morphology_options": {
+    "source_nominal_pos": [
+      "ADJ",
+      "DET"
+    ],
+    "source_nominal_relations": [
+      "amod",
+      "det"
+    ],
+    "allow_native_opaque_lexical_tail": true
+  },
+  "lexical_backend": {
+    "backend": "hunspell_native",
+    "library": "/work/mimir/DaLA/la_output/resources/wave4/hunspell-native/root/usr/lib/x86_64-linux-gnu/libhunspell-1.7.so.0.0.1",
+    "sha256": "584ee3630f81b2c103df2a6a47c4f7ea220ac09a7c1e1c8b7c3195d2e72340fb",
+    "version": "1.7.2+really1.7.2-10build3",
+    "receipt": "/work/mimir/DaLA/la_output/resources/wave4/hunspell-native/receipt.json"
+  },
+  "dictionary_case_variants": false,
+  "capitalized_corruption_pos": [],
+  "curation": {
+    "min_words": 7,
+    "max_words": 35,
+    "max_sentence_chars": 320,
+    "max_paragraph_chars": 6000,
+    "source_risk_patterns": [
+      "\\.\\.\\.|…"
+    ]
+  },
+  "release_policy": {
+    "status": "diagnostic_only_missing_reference_validation",
+    "gpu_audit_required": true
+  }
+}

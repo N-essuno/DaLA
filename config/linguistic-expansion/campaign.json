@@ -1,0 +1,20 @@
+{
+  "status": "unaudited_candidate_inputs",
+  "inventory": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v29/inventory-expanded.json",
+  "inventory_sha256": "c5795be59d070b6c3a5aac4588242f88d0b474c24a98fdc0bcc119852dbd046f",
+  "parent_inventory": "la_output/v2/inventory_v3.json",
+  "policy": "config/coverage_v2.json",
+  "report": "wiki/pages/government-depth-and-source-risks.md",
+  "preserve_existing_pairs": true,
+  "clean_fraction": [
+    1,
+    2
+  ],
+  "audit": "deferred",
+  "candidate_promotion": "Regenerate or revalidate diagnostic candidates against this inventory before audit/release; no automatic promotion.",
+  "superseded_unsafe_diagnostics": [
+    "Romanian exploratory v21 pro-drop",
+    "German v22/v23 government before geben accusative-object guard"
+  ],
+  "source_reviews": "config/linguistic-expansion/source-reviews/current.json"
+}

@@ -1,0 +1,137 @@
+{
+  "language": "ca",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "subordinate_mood",
+      "suffix": "v2_required_subjunctive",
+      "context": "subordinate_mood",
+      "feature": "Mood",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sub",
+        "Subj"
+      ],
+      "to_values": [
+        "Ind"
+      ],
+      "marker_phrases": [
+        [
+          "sense",
+          "que"
+        ],
+        [
+          "per",
+          "tal",
+          "que"
+        ],
+        [
+          "abans",
+          "que"
+        ],
+        [
+          "a",
+          "fi",
+          "que"
+        ]
+      ],
+      "clause_relations": [
+        "advcl",
+        "ccomp",
+        "xcomp"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Tense": [
+          "Pres",
+          "Imp"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Person": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "grammar_evidence": {
+      "language": "ca",
+      "url": "https://dcvb.iec.cat/results.asp?Id=131276&Word=sense&search=sense",
+      "scope": "Required subjunctive under explicit listed marker; indicative alternative, same lemma/person/number/tense. No mood-changing causal or factual alternatives."
+    },
+    "nominal_subject_agreement": {
+      "language": "ca",
+      "url": "https://universaldependencies.org/ca/index.html",
+      "additional_urls": [
+        "https://universaldependencies.org/ca/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    },
+    "v3_mood": {
+      "language": "ca",
+      "url": "https://publicacions.iec.cat/repository/pdf/00000331/00000008.pdf",
+      "scope": "Mandatory-subjunctive markers only; no context-dependent causal/concessive conjunctions."
+    }
+  }
+}

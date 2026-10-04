@@ -31,7 +31,7 @@ class ExpansionParserTests(unittest.TestCase):
     def test_observed_spelling_still_requires_a_nonword(self):
         from spacy.tokens import Doc
         doc=Doc(spacy.blank('xx').vocab,words=['Words','work','.'],spaces=[True,False,False],heads=[1,1,1],deps=['nsubj','ROOT','punct'],pos=['NOUN','VERB','PUNCT'])
-        pack=MorphologyPack.__new__(MorphologyPack);pack.profile={};pack.recognized=lambda w:w in {'words','work','works'}
+        pack=MorphologyPack.__new__(MorphologyPack);pack.lexically_attested_forms=set();pack.profile={};pack.recognized=lambda w:w in {'words','work','works'}
         rules=[dict(id='xx_test',family='spelling',operator='observed_nonword',pos=['VERB'],mappings={'work':['works','wrok']})]
         pack.by_word={'work':rules}
         edits=pack.candidates(next(doc.sents),{'rules':rules})
@@ -42,7 +42,7 @@ class ExpansionParserTests(unittest.TestCase):
 class ObservedSelectionTests(unittest.TestCase):
     def test_observed_preference_does_not_override_grammar(self):
         from dala.edits import Corruption
-        pack=MorphologyPack.__new__(MorphologyPack)
+        pack=MorphologyPack.__new__(MorphologyPack);pack.lexically_attested_forms=set()
         pack.profile={'selection':{'priority':['agreement','spelling']}}
         pack.rule_priority={'observed':-1,'random':0,'grammar':0}
         observed=Corruption('observed','spelling',0,4,'word','wrod',(0,))

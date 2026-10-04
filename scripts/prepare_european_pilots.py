@@ -33,14 +33,14 @@ def fetch(url, path):
 def attested_morphology(path, source, normalize_surface=str.lower):
     forms=defaultdict(set);counts=Counter()
     source_counts=Counter()
-    for rec in records(path):
+    for rec in records(path,require_text=not source.get('morphology_only_allow_missing_text',False)):
         source_counts['total']+=1
         if not eligible(rec,source):continue
         source_counts['eligible']+=1
         for row in rec['rows']:
             if not row[0].isdigit():continue
             _,form,lemma,pos,_,features,*_=row
-            if not form.isalpha() or not lemma.isalpha() or pos not in {'NOUN','ADJ','VERB','AUX','DET','PRON'}:continue
+            if not form.isalpha() or not lemma.isalpha() or pos not in source.get('morphology_pos',{'NOUN','ADJ','VERB','AUX','DET','PRON'}):continue
             key=(lemma.casefold(),pos,features)
             forms[key].add(normalize_surface(form));counts[(*key,normalize_surface(form))]+=1
     morphology=[dict(lemma=lemma,pos=pos,features=dict(f.split('=',1) for f in feats.split('|') if '=' in f),
@@ -53,7 +53,12 @@ def prepare(spec_path, live_parsers=False):
     spec=json.loads(spec_path.read_text());language=spec['language']
     if spec_path.stem != language or spec.get('dictionary') not in {None,language}:
         raise ValueError('Language input/dictionary standard mismatch')
-    root=RES/language;root.mkdir(parents=True,exist_ok=True)
+    dictionary_source=spec.get('dictionary_source')
+    if dictionary_source and (dictionary_source.get('language') != language or not dictionary_source.get('revision')):
+        raise ValueError('External dictionary requires matching language and pinned revision')
+    resource_version=spec.get('resource_version')
+    if resource_version and not re.fullmatch(r'[a-zA-Z0-9_-]+',resource_version):raise ValueError('Unsafe resource version')
+    root=RES/(language+('-'+resource_version if resource_version else ''));root.mkdir(parents=True,exist_ok=True)
     if spec.get('resource_packages'):
         package_root=root/'voikko';package_root.mkdir(exist_ok=True)
         for package in spec['resource_packages']:
@@ -65,7 +70,7 @@ def prepare(spec_path, live_parsers=False):
     pin=root/'pins.json'
     if not pin.exists():
         r=requests.get(f'https://api.github.com/repos/UniversalDependencies/UD_{spec["treebank"]}/commits/r2.17',timeout=60);r.raise_for_status()
-        write(pin,dict(ud=r.json()['sha'],dictionary=json.loads((ROOT/'la_output/resources/multilingual/dictionary-pin.json').read_text())['revision']))
+        write(pin,dict(ud=r.json()['sha'],dictionary=dictionary_source['revision'] if dictionary_source else json.loads((ROOT/'la_output/resources/multilingual/dictionary-pin.json').read_text())['revision']))
     pins=json.loads(pin.read_text());files=[]
     base=f'https://raw.githubusercontent.com/UniversalDependencies/UD_{spec["treebank"]}/{pins["ud"]}'
     for name in [spec.get('treebank_readme','README.md'),'LICENSE.txt']:files.append(fetch(f'{base}/{name}',root/name))
@@ -77,8 +82,14 @@ def prepare(spec_path, live_parsers=False):
     # No official UD development or test text is used for rule mining or sources.
     name=names[0];files.append(fetch(f'{base}/{name}',root/name))
     if spec['dictionary']:
-        dicbase=f'https://raw.githubusercontent.com/wooorm/dictionaries/{pins["dictionary"]}/dictionaries/{spec["dictionary"]}'
-        for filename in spec.get('dictionary_files',['index.aff','index.dic','license','readme.md']):files.append(fetch(f'{dicbase}/{filename}',root/filename))
+        if dictionary_source:
+            if pins['dictionary'] != dictionary_source['revision']: raise ValueError('Dictionary pin changed; use a new resource version')
+            for filename,url in dictionary_source['files'].items():
+                if Path(filename).name != filename: raise ValueError('Dictionary filename must be local')
+                files.append(fetch(url,root/filename))
+        else:
+            dicbase=f'https://raw.githubusercontent.com/wooorm/dictionaries/{pins["dictionary"]}/dictionaries/{spec["dictionary"]}'
+            for filename in spec.get('dictionary_files',['index.aff','index.dic','license','readme.md']):files.append(fetch(f'{dicbase}/{filename}',root/filename))
     else:
         # Resource configuration selects the backend; no language branch in generation.
         for p in sorted((root/'voikko').rglob('*')):
@@ -113,6 +124,7 @@ def prepare(spec_path, live_parsers=False):
        dependencies=['requests','spacy','spylls'],export_used_rule_mappings=True,release_policy=spec['release_policy'],morphology_options=spec.get('morphology_options',{}),
        dictionary_case_variants=spec.get('dictionary_case_variants',False),capitalized_corruption_pos=spec.get('capitalized_corruption_pos',[]))
     if spec.get('lexical_backend'): profile['lexical_backend'] = spec['lexical_backend']
+    if spec.get('curation_options'): profile['curation'].update(spec['curation_options'])
     if live_parsers:
         from scripts.prepare_multilingual_parsers import prepare_settings
         config=spec['production_parser']

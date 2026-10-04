@@ -1,0 +1,182 @@
+{
+  "language": "fo",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    },
+    {
+      "family": "adjective_number",
+      "suffix": "v3_lexically_disambiguated",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "ADJ"
+      ],
+      "lemma_evidence": "compatible_analyses",
+      "relations": [
+        "amod"
+      ],
+      "require_replacement_feature_exclusion": true
+    },
+    {
+      "family": "adjective_gender",
+      "suffix": "v3_lexically_disambiguated",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "ADJ"
+      ],
+      "lemma_evidence": "compatible_analyses",
+      "relations": [
+        "amod"
+      ],
+      "require_replacement_feature_exclusion": true
+    },
+    {
+      "family": "adjective_definite",
+      "suffix": "v3_lexically_disambiguated",
+      "context": "nominal_agreement",
+      "feature": "Definite",
+      "pos": [
+        "ADJ"
+      ],
+      "lemma_evidence": "compatible_analyses",
+      "from_values": [
+        "Def"
+      ],
+      "to_values": [
+        "Ind"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "require_replacement_feature_exclusion": true
+    },
+    {
+      "family": "adjective_number",
+      "suffix": "v4_predicative",
+      "context": "predicative_adjective_agreement",
+      "feature": "Number",
+      "pos": [
+        "ADJ"
+      ],
+      "lemma_evidence": "compatible_analyses",
+      "required_features": {
+        "Case": [
+          "Nom"
+        ],
+        "Degree": [
+          "Pos"
+        ]
+      },
+      "copula_forms": [
+        "er",
+        "eru",
+        "var",
+        "vóru"
+      ],
+      "require_replacement_feature_exclusion": true
+    },
+    {
+      "family": "adjective_gender",
+      "suffix": "v4_predicative",
+      "context": "predicative_adjective_agreement",
+      "feature": "Gender",
+      "pos": [
+        "ADJ"
+      ],
+      "lemma_evidence": "compatible_analyses",
+      "required_features": {
+        "Case": [
+          "Nom"
+        ],
+        "Degree": [
+          "Pos"
+        ]
+      },
+      "copula_forms": [
+        "er",
+        "eru",
+        "var",
+        "vóru"
+      ],
+      "require_replacement_feature_exclusion": true
+    }
+  ],
+  "sources": {
+    "nominal_subject_agreement": {
+      "language": "fo",
+      "url": "https://universaldependencies.org/fo/index.html",
+      "additional_urls": [
+        "https://universaldependencies.org/fo/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    },
+    "v3_adjective": {
+      "language": "fo",
+      "url": "https://universaldependencies.org/fo/index.html",
+      "scope": "Compatible source analyses may resolve lemma ambiguity only when independently unambiguous noun agreement and all-lexeme replacement-feature exclusion prove a mismatch."
+    },
+    "predicative_adjective": {
+      "language": "fo",
+      "url": "https://mtd.setur.fo/files/parole_documentation.pdf",
+      "additional_urls": [
+        "https://tildeweb.au.dk/au132769/handouts/vikner-ho-2011-cambridge-adj.pdf"
+      ],
+      "scope": "Only simple nominative adjectival predicates with an overt unambiguous noun subject and one finite copula; gender/number only, no definiteness conversion."
+    }
+  },
+  "source_morphology_options": {
+    "reject_adjective_only_nominal_subject": true,
+    "protect_titlecase_nominal_heads": true
+  }
+}

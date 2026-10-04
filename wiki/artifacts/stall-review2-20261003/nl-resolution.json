@@ -1,0 +1,213 @@
+{
+  "language": "nl",
+  "waivers": [
+    {
+      "scope": "validation/representative",
+      "family": "grammar.verb_dt",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 3329 of 3345 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.verb_dt",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 3329 of 3345 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.verb_dt",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 3329 of 3345 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.verb_dt",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 3329 of 3345 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "train/representative",
+      "family": "grammar.subject_verb_agreement",
+      "observed": 140,
+      "status": "waived",
+      "nominal_floor": 1000,
+      "reason": "The unchanged Dutch checker did not corroborate 3961 of 4050 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.subject_verb_agreement",
+      "observed": 11,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 3961 of 4050 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.subject_verb_agreement",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 3961 of 4050 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.subject_verb_agreement",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 3961 of 4050 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.subject_verb_agreement",
+      "observed": 11,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 3961 of 4050 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "train/representative",
+      "family": "grammar.relative_pronoun_agreement",
+      "observed": 1,
+      "status": "waived",
+      "nominal_floor": 1000,
+      "reason": "The unchanged Dutch checker did not corroborate 548 of 550 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.relative_pronoun_agreement",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 548 of 550 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.relative_pronoun_agreement",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 548 of 550 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.relative_pronoun_agreement",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 548 of 550 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.relative_pronoun_agreement",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 548 of 550 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.demonstrative_agreement",
+      "observed": 2,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 135798 of 136580 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.demonstrative_agreement",
+      "observed": 2,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "The unchanged Dutch checker did not corroborate 135798 of 136580 proposed edits in this family. Stalled per-split floors are not reasonable under the current independent-checking requirement; preserve rejections, rules and all existing examples rather than weakening checking.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    }
+  ]
+}

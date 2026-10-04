@@ -1,0 +1,616 @@
+{
+  "status": "candidate_support_not_linguistic_validation",
+  "source": "/work/mimir/DaLA/la_output/v2/all-gap-uniform-fi15",
+  "reports": [
+    {
+      "language": "fi",
+      "status": "unaudited_candidates",
+      "candidate_rows": 4262,
+      "generation_sha256": "b687294ec49a9c30b2692097aa2bcdf3fc49f1c11a8f5a7952aca63cecb65fe3",
+      "families": [
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 11,
+          "distinct_documents": 11,
+          "distinct_edits": 21,
+          "rules": [
+            "fi_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 11,
+          "rules": [
+            "fi_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 3,
+          "rules": [
+            "fi_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.preposition_case",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_preposition_case_v2_genitive"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 5,
+          "rules": [
+            "fi_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 11,
+          "distinct_documents": 11,
+          "distinct_edits": 12,
+          "rules": [
+            "fi_verb_person_agreement_ud",
+            "fi_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 71,
+          "distinct_documents": 70,
+          "distinct_edits": 170,
+          "rules": [
+            "fi_spelling_delete_internal"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 46,
+          "distinct_documents": 45,
+          "distinct_edits": 57,
+          "rules": [
+            "fi_spelling_substitute_character",
+            "fi_v2_curated_spelling_f951460d367e"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 71,
+          "distinct_documents": 70,
+          "distinct_edits": 136,
+          "rules": [
+            "fi_v2_quantity_confusions"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 71,
+          "distinct_documents": 70,
+          "distinct_edits": 162,
+          "rules": [
+            "fi_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 20,
+          "rules": [
+            "fi_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 7,
+          "distinct_documents": 7,
+          "distinct_edits": 8,
+          "rules": [
+            "fi_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 5,
+          "rules": [
+            "fi_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "grammar.preposition_case",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_preposition_case_v2_genitive"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "fi_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 15,
+          "rules": [
+            "fi_verb_person_agreement_ud",
+            "fi_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 78,
+          "distinct_documents": 78,
+          "distinct_edits": 189,
+          "rules": [
+            "fi_spelling_delete_internal"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 57,
+          "distinct_documents": 57,
+          "distinct_edits": 65,
+          "rules": [
+            "fi_spelling_substitute_character"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 78,
+          "distinct_documents": 78,
+          "distinct_edits": 153,
+          "rules": [
+            "fi_v2_quantity_confusions"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "representative",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 79,
+          "distinct_documents": 79,
+          "distinct_edits": 186,
+          "rules": [
+            "fi_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 16,
+          "distinct_documents": 16,
+          "distinct_edits": 27,
+          "rules": [
+            "fi_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 14,
+          "distinct_documents": 14,
+          "distinct_edits": 15,
+          "rules": [
+            "fi_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.preposition_case",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3,
+          "rules": [
+            "fi_preposition_case_v2_genitive"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 15,
+          "distinct_documents": 15,
+          "distinct_edits": 9,
+          "rules": [
+            "fi_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 23,
+          "distinct_documents": 23,
+          "distinct_edits": 24,
+          "rules": [
+            "fi_verb_person_agreement_ud",
+            "fi_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_v2_curated_spelling_d1b1386de459"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 149,
+          "distinct_documents": 149,
+          "distinct_edits": 342,
+          "rules": [
+            "fi_spelling_delete_internal"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_v2_curated_spelling_2efbde9bcaf4"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 100,
+          "distinct_documents": 100,
+          "distinct_edits": 109,
+          "rules": [
+            "fi_spelling_substitute_character"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 149,
+          "distinct_documents": 149,
+          "distinct_edits": 280,
+          "rules": [
+            "fi_v2_quantity_confusions"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 149,
+          "distinct_documents": 149,
+          "distinct_edits": 339,
+          "rules": [
+            "fi_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 11,
+          "rules": [
+            "fi_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 6,
+          "rules": [
+            "fi_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 2,
+          "rules": [
+            "fi_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 4,
+          "rules": [
+            "fi_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 11,
+          "distinct_documents": 11,
+          "distinct_edits": 15,
+          "rules": [
+            "fi_verb_person_agreement_ud",
+            "fi_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 73,
+          "distinct_documents": 70,
+          "distinct_edits": 171,
+          "rules": [
+            "fi_spelling_delete_internal"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 52,
+          "distinct_documents": 50,
+          "distinct_edits": 59,
+          "rules": [
+            "fi_spelling_substitute_character"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 73,
+          "distinct_documents": 70,
+          "distinct_edits": 146,
+          "rules": [
+            "fi_v2_quantity_confusions"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 73,
+          "distinct_documents": 70,
+          "distinct_edits": 177,
+          "rules": [
+            "fi_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 13,
+          "distinct_documents": 13,
+          "distinct_edits": 24,
+          "rules": [
+            "fi_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 11,
+          "distinct_documents": 11,
+          "distinct_edits": 11,
+          "rules": [
+            "fi_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "grammar.preposition_case",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "fi_preposition_case_v2_genitive",
+            "fi_preposition_case_v2_partitive"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3,
+          "rules": [
+            "fi_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 12,
+          "rules": [
+            "fi_verb_person_agreement_ud",
+            "fi_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 75,
+          "distinct_documents": 73,
+          "distinct_edits": 171,
+          "rules": [
+            "fi_spelling_delete_internal"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 48,
+          "distinct_documents": 48,
+          "distinct_edits": 60,
+          "rules": [
+            "fi_spelling_substitute_character",
+            "fi_v2_curated_spelling_f951460d367e"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 74,
+          "distinct_documents": 73,
+          "distinct_edits": 161,
+          "rules": [
+            "fi_v2_quantity_confusions"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "representative",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 75,
+          "distinct_documents": 74,
+          "distinct_edits": 202,
+          "rules": [
+            "fi_spelling_transpose_internal"
+          ]
+        }
+      ]
+    }
+  ]
+}

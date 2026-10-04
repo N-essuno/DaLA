@@ -1,0 +1,41 @@
+{
+  "keepalive": {
+    "requests": 80,
+    "errors": [],
+    "median_ms": 59.853197541087866,
+    "mean_ms": 65.00768236583099
+  },
+  "header_only": {
+    "requests": 80,
+    "errors": [
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    ],
+    "median_ms": 16.776776174083352,
+    "mean_ms": 24.563095780710377
+  },
+  "close_pool": {
+    "requests": 80,
+    "errors": [],
+    "median_ms": 16.677967039868236,
+    "mean_ms": 19.955242582364008
+  }
+}

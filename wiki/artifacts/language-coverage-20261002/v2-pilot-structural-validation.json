@@ -1,0 +1,107 @@
+{
+  "da": {
+    "candidates": 590,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "en": {
+    "candidates": 3563,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "nl": {
+    "candidates": 4651,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "nb": {
+    "candidates": 2199,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "nn": {
+    "candidates": 1447,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "sv": {
+    "candidates": 2821,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "is": {
+    "candidates": 1848,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "fo": {
+    "candidates": 1684,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "pl": {
+    "candidates": 2580,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "de": {
+    "candidates": 1098,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "fr": {
+    "candidates": 1454,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "es": {
+    "candidates": 2190,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "it": {
+    "candidates": 1820,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "cs": {
+    "candidates": 1443,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "pt-PT": {
+    "candidates": 1848,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "fi": {
+    "candidates": 2217,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "et": {
+    "candidates": 1041,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "ca": {
+    "candidates": 1824,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "el": {
+    "candidates": 3889,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "ro": {
+    "candidates": 1563,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  },
+  "uk": {
+    "candidates": 1342,
+    "licensed_surface_and_structure_checks": "passed",
+    "linguistic_validation": false
+  }
+}

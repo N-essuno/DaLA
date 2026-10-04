@@ -1,0 +1,714 @@
+{
+  "language": "fa",
+  "name": "Persian",
+  "treebank": "Persian-Seraji",
+  "dictionary": "fa",
+  "grammar": [
+    {
+      "family": "verb_number_agreement",
+      "context": "finite_agreement",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "from_values": [
+        "Sing"
+      ],
+      "to_values": [
+        "Plur"
+      ],
+      "subjects": [
+        "من",
+        "تو",
+        "ما",
+        "شما"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "context": "finite_agreement",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "من",
+        "تو",
+        "ما",
+        "شما"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "native_nominal_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      },
+      "constraint_evidence": {
+        "language": "fa",
+        "url": "https://universaldependencies.org/fa/dep/nsubj.html",
+        "scope": "Explicit uncoordinated common noun establishes third person; preserve all other verb features. No implicit subject inference."
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "suffix": "nonhuman_singular_subject",
+      "context": "nominal_subject_number",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sing"
+      ],
+      "to_values": [
+        "Plur"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ],
+        "Person": [
+          "3"
+        ],
+        "Number": [
+          "Sing"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "lemmas": [
+          "آلبوم",
+          "اتفاق",
+          "احتمال",
+          "ارتباط",
+          "ارزش",
+          "اسم",
+          "باغ",
+          "بحث",
+          "برنامه",
+          "بیانیه",
+          "بیماری",
+          "ترانه",
+          "تصویر",
+          "جا",
+          "جاده",
+          "جریان",
+          "جزیره",
+          "حرف",
+          "حضور",
+          "خانه",
+          "خط",
+          "خطر",
+          "خیابان",
+          "داستان",
+          "درخت",
+          "دریا",
+          "دریاچه",
+          "دست",
+          "دستگاه",
+          "دل",
+          "دوره",
+          "دیوار",
+          "راه",
+          "رایانه",
+          "رودخانه",
+          "زندگی",
+          "ساختمان",
+          "ساعت",
+          "ستاره",
+          "سخن",
+          "سنگ",
+          "سیاره",
+          "سیم",
+          "صخره",
+          "صدا",
+          "طرح",
+          "علت",
+          "فضا",
+          "فیلم",
+          "قسمت",
+          "قضیه",
+          "قطار",
+          "قلعه",
+          "ماشین",
+          "مجسمه",
+          "مسئله",
+          "مسجد",
+          "مصرف",
+          "مقاله",
+          "موتور",
+          "موزه",
+          "موضوع",
+          "نام",
+          "نتیجه",
+          "نقاشی",
+          "نقش",
+          "نمایشگاه",
+          "نوشته",
+          "نکته",
+          "نگاه",
+          "هدف",
+          "هوا",
+          "هواپیما",
+          "پارک",
+          "پل",
+          "چیز",
+          "کاخ",
+          "کار",
+          "کتاب",
+          "کشتی",
+          "کلیسا",
+          "کوه",
+          "گزارش"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ],
+        "selection_note": "Agent-selected nonhuman concrete/abstract singular nouns, informed by native Seraji subject-lemma counts; exclude people/titles, collective organizations, amounts/count heads and named referents. Still requires explicit unambiguous singular lexical analysis and simple subject syntax."
+      },
+      "constraint_evidence": {
+        "language": "fa",
+        "url": "https://sites.la.utexas.edu/persian_online_resources/verbs/sgl-verb-for-pl-inanimate/",
+        "scope": "Singular nonhuman common-noun subject only, singular→plural finite verb. Never plural→singular: inanimate plural subjects can license singular verbs. Exclude humans, honorific pronouns, proper names, collectives and ambiguous lexical number."
+      }
+    },
+    {
+      "family": "subordinate_mood",
+      "context": "subordinate_mood",
+      "feature": "Mood",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sub"
+      ],
+      "to_values": [
+        "Ind"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Tense": [
+          "Pres"
+        ]
+      },
+      "feature_applicability": {
+        "Aspect": {
+          "Mood": [
+            "Sub"
+          ]
+        }
+      },
+      "clause_relations": [
+        "ccomp",
+        "csubj"
+      ],
+      "marker_phrases": [
+        [
+          "که"
+        ]
+      ],
+      "matrix_controllers": [
+        {
+          "lemmas": [
+            "خواست"
+          ],
+          "pos": [
+            "VERB"
+          ],
+          "finite": true
+        },
+        {
+          "lemmas": [
+            "لازم",
+            "ضروری"
+          ],
+          "pos": [
+            "ADJ"
+          ],
+          "finite_copula": true
+        }
+      ],
+      "sources_note": "https://sites.la.utexas.edu/persian_online_resources/verbs/subjunctive-1/",
+      "restriction": "Only explicit native matrix desire/necessity licensing plus ke; no generic ke/ta mood conversion. Preserve number, person, tense and polarity.",
+      "additional_sources": [
+        "fa_grammar_subordinate_mood"
+      ],
+      "to_required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "Aspect": [
+          "Imp"
+        ]
+      }
+    },
+    {
+      "family": "noun_number",
+      "context": "counted_noun_number",
+      "feature": "Number",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "Sing"
+      ],
+      "to_values": [
+        "Plur"
+      ],
+      "numerals": [
+        "دو",
+        "سه",
+        "چهار",
+        "پنج",
+        "شش",
+        "هفت",
+        "هشت",
+        "نه",
+        "ده"
+      ],
+      "required_features": {
+        "Number": [
+          "Sing"
+        ]
+      },
+      "sources_note": "https://sites.la.utexas.edu/persian_online_resources/numbers-1/counting-words/",
+      "restriction": "Direct adjacent cardinal modifier of singular common noun only; no indefinite/quantifier/possessive or coordinated expression. Native-attested plural replacement, no invented suffix.",
+      "additional_sources": [
+        "fa_grammar_noun_number"
+      ]
+    }
+  ],
+  "spelling": [
+    {
+      "operation": "delete_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "بپتثجچحخدذرزژسشصضطظعغفقکگلمنوهی"
+    },
+    {
+      "operation": "transpose_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "بپتثجچحخدذرزژسشصضطظعغفقکگلمنوهی"
+    },
+    {
+      "operation": "substitute_character",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "بپتثجچحخدذرزژسشصضطظعغفقکگلمنوهی",
+      "substitutions": {
+        "س": [
+          "ث",
+          "ص"
+        ],
+        "ص": [
+          "ث",
+          "س"
+        ],
+        "ث": [
+          "س",
+          "ص"
+        ],
+        "ز": [
+          "ذ",
+          "ض",
+          "ظ"
+        ],
+        "ذ": [
+          "ز",
+          "ض",
+          "ظ"
+        ],
+        "ض": [
+          "ذ",
+          "ز",
+          "ظ"
+        ],
+        "ظ": [
+          "ذ",
+          "ز",
+          "ض"
+        ],
+        "ت": [
+          "ط"
+        ],
+        "ط": [
+          "ت"
+        ],
+        "ح": [
+          "ه"
+        ],
+        "ه": [
+          "ح"
+        ],
+        "ق": [
+          "غ"
+        ],
+        "غ": [
+          "ق"
+        ]
+      }
+    },
+    {
+      "operation": "duplicate_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "بپتثجچحخدذرزژسشصضطظعغفقکگلمنوهی"
+    },
+    {
+      "operation": "delete_doubled_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "بپتثجچحخدذرزژسشصضطظعغفقکگلمنوهی"
+    }
+  ],
+  "compiler_options": {
+    "preserve_all_features": true,
+    "ignore_gender_animacy_features": [],
+    "form_constraints": [
+      {
+        "language": "fa",
+        "lemma": "کرد",
+        "pos": [
+          "VERB",
+          "AUX"
+        ],
+        "required_features": {
+          "Tense": [
+            "Past"
+          ],
+          "VerbForm": [
+            "Fin"
+          ]
+        },
+        "groups": [
+          [
+            "کرد",
+            "کردم",
+            "کردی",
+            "کردیم",
+            "کردید",
+            "کردند"
+          ],
+          [
+            "نکرد",
+            "نکردم",
+            "نکردی",
+            "نکردیم",
+            "نکردید",
+            "نکردند"
+          ],
+          [
+            "می‌کرد",
+            "می‌کردم",
+            "می‌کردی",
+            "می‌کردیم",
+            "می‌کردید",
+            "می‌کردند"
+          ],
+          [
+            "نمی‌کرد",
+            "نمی‌کردم",
+            "نمی‌کردی",
+            "نمی‌کردیم",
+            "نمی‌کردید",
+            "نمی‌کردند"
+          ],
+          [
+            "شد",
+            "شدم",
+            "شدی",
+            "شدیم",
+            "شدید",
+            "شدند"
+          ],
+          [
+            "نشد",
+            "نشدم",
+            "نشدی",
+            "نشدیم",
+            "نشدید",
+            "نشدند"
+          ],
+          [
+            "می‌شد",
+            "می‌شدم",
+            "می‌شدی",
+            "می‌شدیم",
+            "می‌شدید",
+            "می‌شدند"
+          ],
+          [
+            "نمی‌شد",
+            "نمی‌شدم",
+            "نمی‌شدی",
+            "نمی‌شدیم",
+            "نمی‌شدید",
+            "نمی‌شدند"
+          ]
+        ],
+        "source": "https://www.laits.utexas.edu/persian_teaching_resources/PIT_V2_2019_web.pdf",
+        "source_location": "Lesson4 grammar6 passive; conjugationhttps://sites.la.utexas.edu/persian_online_resources/pronouns/pronouns-2/",
+        "reason": "Seraji lemma کرد contains active کرد and passive شد, negation and a mistagged present کنند. Retain only formal native past subparadigms; never change voice/polarity/tense with agreement."
+      }
+    ]
+  },
+  "prompts": {
+    "acceptability": "Is this sentence grammatically correct and correctly spelled in Persian? Reply only yes or no.",
+    "correction": "Correct grammatical and spelling errors in this Persian sentence. Return correct input unchanged. Preserve language, meaning and style. Return only the sentence."
+  },
+  "release_policy": {
+    "status": "blocked_until_coverage_gate",
+    "production_target_pairs": 478930,
+    "require_audit_per_family": true
+  },
+  "source_risk_patterns": [
+    "\\.\\.\\.|…"
+  ],
+  "morphology_options": {
+    "source_nominal_pos": [
+      "DET"
+    ],
+    "source_nominal_relations": [
+      "det"
+    ],
+    "annotation_feature_defaults": [
+      {
+        "pos": [
+          "VERB",
+          "AUX"
+        ],
+        "absent": [
+          "VerbForm",
+          "Mood"
+        ],
+        "required": {
+          "Person": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Number": [
+            "Sing",
+            "Plur"
+          ],
+          "Tense": [
+            "Pres",
+            "Past"
+          ]
+        },
+        "defaults": {
+          "VerbForm": "Fin",
+          "Mood": "Ind"
+        },
+        "evidence": "https://universaldependencies.org/treebanks/fa_seraji/index.html"
+      }
+    ],
+    "word_internal_characters": [
+      "‌"
+    ]
+  },
+  "production_parser": {
+    "language": "fa",
+    "processors": {
+      "tokenize": "seraji",
+      "pos": "seraji_nocharlm",
+      "lemma": "seraji_nocharlm",
+      "depparse": "seraji_nocharlm"
+    }
+  },
+  "evidence": {
+    "grammar": "https://universaldependencies.org/fa/",
+    "spelling": "Synthetic language-alphabet constrained operations; not claimed as observed errors. Language-specific evidence and corpus validation remain admission requirements."
+  },
+  "wave": 4,
+  "prior_release_policy": "none_first_release_v2",
+  "admission_status": "unvalidated",
+  "limitations": [
+    "No linguistic validation yet. Rule definitions and inventory counts cannot establish coverage.",
+    "No test/development treebank data may be mined.",
+    "No cross-language parser/dictionary/rule fallback."
+  ],
+  "orthography_policy": "Preserve ZWNJ and Arabic/Persian letter variants; do not mark mere normalization as a grammatical error.",
+  "curation_options": {
+    "initial_letter_pattern": "[آ-ی]"
+  },
+  "contextual_sources": {
+    "fa_personal_object_marker": {
+      "language": "fa",
+      "url": "https://sites.la.utexas.edu/persian_online_resources/language-specific-grammar/direct-object-marker-2/",
+      "description": "University Persian grammar: personal pronouns are inherently specific direct objects requiring ra."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "fa_personal_object_marker",
+      "language": "fa",
+      "family": "object_marking",
+      "operator": "contextual_mapping",
+      "context": "personal_object_marker",
+      "active": true,
+      "pronouns": [
+        "من",
+        "تو",
+        "او",
+        "ما",
+        "شما",
+        "آنها",
+        "ایشان"
+      ],
+      "markers": [
+        "را"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "mappings": {
+        "من را": [
+          "من"
+        ],
+        "تو را": [
+          "تو"
+        ],
+        "او را": [
+          "او"
+        ],
+        "ما را": [
+          "ما"
+        ],
+        "شما را": [
+          "شما"
+        ],
+        "آنها را": [
+          "آنها"
+        ],
+        "ایشان را": [
+          "ایشان"
+        ]
+      },
+      "sources": [
+        "fa_personal_object_marker"
+      ],
+      "evidence_kind": "native_grammar_constraint",
+      "audit_status": "pending",
+      "restriction": "Explicit parsed personal-pronoun object with adjacent case marker, separate overt subject and finite verb; no coordination or attached modifiers.",
+      "marker_pos": [
+        "PART",
+        "ADP"
+      ]
+    }
+  ],
+  "grammar_sources": {
+    "fa_grammar_subordinate_mood": {
+      "language": "fa",
+      "url": "https://sites.la.utexas.edu/persian_online_resources/verbs/subjunctive-1/",
+      "kind": "native_language_grammar_reference"
+    },
+    "fa_grammar_noun_number": {
+      "language": "fa",
+      "url": "https://sites.la.utexas.edu/persian_online_resources/numbers-1/counting-words/",
+      "kind": "native_language_grammar_reference"
+    }
+  }
+}

@@ -1,0 +1,442 @@
+[
+  {
+    "language": "el",
+    "family": "verb_number_agreement",
+    "run": "sparse-pilots-v22",
+    "splits": {
+      "train": {
+        "sentences": 18,
+        "edits": 9,
+        "documents": 18
+      },
+      "validation": {
+        "sentences": 14,
+        "edits": 8,
+        "documents": 14
+      },
+      "test": {
+        "sentences": 18,
+        "edits": 10,
+        "documents": 18
+      }
+    }
+  },
+  {
+    "language": "cs",
+    "family": "verb_number_agreement",
+    "run": "sparse-pilots-v22",
+    "splits": {
+      "train": {
+        "sentences": 34,
+        "edits": 23,
+        "documents": 34
+      },
+      "validation": {
+        "sentences": 27,
+        "edits": 16,
+        "documents": 27
+      },
+      "test": {
+        "sentences": 40,
+        "edits": 15,
+        "documents": 40
+      }
+    }
+  },
+  {
+    "language": "pt-PT",
+    "family": "verb_number_agreement",
+    "run": "sparse-pilots-v22",
+    "splits": {
+      "train": {
+        "sentences": 48,
+        "edits": 38,
+        "documents": 46
+      },
+      "validation": {
+        "sentences": 46,
+        "edits": 34,
+        "documents": 29
+      },
+      "test": {
+        "sentences": 53,
+        "edits": 36,
+        "documents": 27
+      }
+    }
+  },
+  {
+    "language": "it",
+    "family": "verb_number_agreement",
+    "run": "sparse-pilots-v22",
+    "splits": {
+      "train": {
+        "sentences": 39,
+        "edits": 17,
+        "documents": 39
+      },
+      "validation": {
+        "sentences": 36,
+        "edits": 21,
+        "documents": 36
+      },
+      "test": {
+        "sentences": 33,
+        "edits": 24,
+        "documents": 33
+      }
+    }
+  },
+  {
+    "language": "ro",
+    "family": "verb_number_agreement",
+    "run": "sparse-pilots-v22",
+    "splits": {
+      "train": {
+        "sentences": 37,
+        "edits": 15,
+        "documents": 37
+      },
+      "validation": {
+        "sentences": 30,
+        "edits": 16,
+        "documents": 30
+      },
+      "test": {
+        "sentences": 23,
+        "edits": 11,
+        "documents": 23
+      }
+    }
+  },
+  {
+    "language": "ro",
+    "family": "adjective_case",
+    "run": "sparse-pilots-v22",
+    "splits": {
+      "train": {
+        "sentences": 12,
+        "edits": 5,
+        "documents": 12
+      },
+      "validation": {
+        "sentences": 12,
+        "edits": 5,
+        "documents": 12
+      },
+      "test": {
+        "sentences": 9,
+        "edits": 6,
+        "documents": 9
+      }
+    }
+  },
+  {
+    "language": "fr",
+    "family": "adjective_gender",
+    "run": "sparse-pilots-v22",
+    "splits": {
+      "train": {
+        "sentences": 75,
+        "edits": 51,
+        "documents": 74
+      },
+      "validation": {
+        "sentences": 69,
+        "edits": 45,
+        "documents": 67
+      },
+      "test": {
+        "sentences": 79,
+        "edits": 54,
+        "documents": 75
+      }
+    }
+  },
+  {
+    "language": "de",
+    "family": "adjective_number",
+    "run": "sparse-deep-pilots-v23",
+    "splits": {
+      "train": {
+        "sentences": 60,
+        "edits": 28,
+        "documents": 60
+      },
+      "validation": {
+        "sentences": 40,
+        "edits": 24,
+        "documents": 40
+      },
+      "test": {
+        "sentences": 59,
+        "edits": 28,
+        "documents": 57
+      }
+    }
+  },
+  {
+    "language": "de",
+    "family": "adjective_case",
+    "run": "sparse-deep-pilots-v23",
+    "splits": {
+      "train": {
+        "sentences": 47,
+        "edits": 33,
+        "documents": 47
+      },
+      "validation": {
+        "sentences": 35,
+        "edits": 31,
+        "documents": 32
+      },
+      "test": {
+        "sentences": 38,
+        "edits": 27,
+        "documents": 35
+      }
+    }
+  },
+  {
+    "language": "fi",
+    "family": "verb_governed_case",
+    "run": "sparse-deep-pilots-v23",
+    "splits": {
+      "train": {
+        "sentences": 31,
+        "edits": 29,
+        "documents": 31
+      },
+      "validation": {
+        "sentences": 5,
+        "edits": 5,
+        "documents": 5
+      },
+      "test": {
+        "sentences": 6,
+        "edits": 4,
+        "documents": 5
+      }
+    }
+  },
+  {
+    "language": "fo",
+    "family": "adjective_number",
+    "run": "sparse-deep-pilots-v23",
+    "splits": {
+      "train": {
+        "sentences": 11,
+        "edits": 10,
+        "documents": 11
+      },
+      "validation": {
+        "sentences": 10,
+        "edits": 9,
+        "documents": 10
+      },
+      "test": {
+        "sentences": 5,
+        "edits": 6,
+        "documents": 5
+      }
+    }
+  },
+  {
+    "language": "fo",
+    "family": "adjective_gender",
+    "run": "sparse-deep-pilots-v23",
+    "splits": {
+      "train": {
+        "sentences": 26,
+        "edits": 24,
+        "documents": 26
+      },
+      "validation": {
+        "sentences": 26,
+        "edits": 26,
+        "documents": 26
+      },
+      "test": {
+        "sentences": 20,
+        "edits": 19,
+        "documents": 20
+      }
+    }
+  },
+  {
+    "language": "fo",
+    "family": "adjective_definite",
+    "run": "sparse-deep-pilots-v23",
+    "splits": {
+      "train": {
+        "sentences": 15,
+        "edits": 18,
+        "documents": 15
+      },
+      "validation": {
+        "sentences": 13,
+        "edits": 14,
+        "documents": 13
+      },
+      "test": {
+        "sentences": 15,
+        "edits": 19,
+        "documents": 15
+      }
+    }
+  },
+  {
+    "language": "ca",
+    "family": "subordinate_mood",
+    "run": "surface-fixed-pilots-v24",
+    "splits": {
+      "train": {
+        "sentences": 273,
+        "edits": 112,
+        "documents": 266
+      },
+      "validation": {
+        "sentences": 15,
+        "edits": 11,
+        "documents": 14
+      },
+      "test": {
+        "sentences": 13,
+        "edits": 12,
+        "documents": 13
+      }
+    }
+  },
+  {
+    "language": "fr",
+    "family": "subordinate_mood",
+    "run": "surface-fixed-pilots-v24",
+    "splits": {
+      "train": {
+        "sentences": 270,
+        "edits": 23,
+        "documents": 266
+      },
+      "validation": {
+        "sentences": 10,
+        "edits": 4,
+        "documents": 10
+      },
+      "test": {
+        "sentences": 24,
+        "edits": 7,
+        "documents": 21
+      }
+    }
+  },
+  {
+    "language": "it",
+    "family": "subordinate_mood",
+    "run": "surface-fixed-pilots-v24",
+    "splits": {
+      "train": {
+        "sentences": 146,
+        "edits": 43,
+        "documents": 144
+      },
+      "validation": {
+        "sentences": 7,
+        "edits": 5,
+        "documents": 7
+      },
+      "test": {
+        "sentences": 13,
+        "edits": 9,
+        "documents": 12
+      }
+    }
+  },
+  {
+    "language": "pl",
+    "family": "verb_governed_case",
+    "run": "case-pilots-v24",
+    "splits": {
+      "train": {
+        "sentences": 131,
+        "edits": 86,
+        "documents": 131
+      },
+      "validation": {
+        "sentences": 20,
+        "edits": 19,
+        "documents": 19
+      },
+      "test": {
+        "sentences": 28,
+        "edits": 27,
+        "documents": 28
+      }
+    }
+  },
+  {
+    "language": "et",
+    "family": "verb_governed_case",
+    "run": "case-pilots-v24",
+    "splits": {
+      "train": {
+        "sentences": 59,
+        "edits": 41,
+        "documents": 59
+      },
+      "validation": {
+        "sentences": 8,
+        "edits": 8,
+        "documents": 7
+      },
+      "test": {
+        "sentences": 7,
+        "edits": 8,
+        "documents": 7
+      }
+    }
+  },
+  {
+    "language": "de",
+    "family": "verb_governed_case",
+    "run": "de-case-pilots-v25",
+    "splits": {
+      "train": {
+        "sentences": 15,
+        "edits": 6,
+        "documents": 14
+      },
+      "validation": {
+        "sentences": 5,
+        "edits": 2,
+        "documents": 5
+      },
+      "test": {
+        "sentences": 9,
+        "edits": 5,
+        "documents": 9
+      }
+    }
+  },
+  {
+    "language": "ro",
+    "family": "subordinate_mood",
+    "run": "ro-mood-pilots-v26",
+    "splits": {
+      "train": {
+        "sentences": 85,
+        "edits": 20,
+        "documents": 84
+      },
+      "validation": {
+        "sentences": 73,
+        "edits": 16,
+        "documents": 71
+      },
+      "test": {
+        "sentences": 91,
+        "edits": 18,
+        "documents": 79
+      }
+    }
+  }
+]

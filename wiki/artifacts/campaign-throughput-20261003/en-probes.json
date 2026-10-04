@@ -1,0 +1,636 @@
+[
+  {
+    "text": "He works at a university in the city.",
+    "source_rejection": "length",
+    "edits": [
+      {
+        "edit": {
+          "rule_id": "en_v2_subject_pronoun",
+          "corruption_type": "pronoun_case",
+          "start": 0,
+          "end": 2,
+          "original": "He",
+          "replacement": "Him",
+          "protected_tokens": [
+            0,
+            1
+          ]
+        },
+        "reason": null,
+        "evidence": {
+          "status": "pass",
+          "pair_sha256": "6edc1a69c8b3f59aea18445aad271d5ccc352ce165f8cda481cd53bf31c8ccb4",
+          "isolated_checks": [
+            {
+              "language": "en-US",
+              "source_hard_diagnostics": 0,
+              "named_entity_spelling_exemption": true,
+              "edits": [
+                {
+                  "rule_id": "en_v2_subject_pronoun",
+                  "diagnostics": [
+                    {
+                      "rule_id": "WRONG_PRP_AT_SENT_START",
+                      "issue_type": "grammar",
+                      "start": 0,
+                      "end": 3,
+                      "message": "The subject form of the pronoun may be required here."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "combined": {
+            "language": "en-US",
+            "source_hard_diagnostics": 0,
+            "named_entity_spelling_exemption": true,
+            "edits": [
+              {
+                "rule_id": "en_v2_subject_pronoun",
+                "diagnostics": [
+                  {
+                    "rule_id": "WRONG_PRP_AT_SENT_START",
+                    "issue_type": "grammar",
+                    "start": 0,
+                    "end": 3,
+                    "message": "The subject form of the pronoun may be required here."
+                  }
+                ]
+              }
+            ]
+          },
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          }
+        },
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "English (US)",
+            "code": "en-US",
+            "detectedLanguage": {
+              "name": "English (US)",
+              "code": "en-US",
+              "confidence": 0.99999684,
+              "source": "+fallback"
+            }
+          },
+          "matches": [
+            {
+              "message": "The subject form of the pronoun may be required here.",
+              "shortMessage": "",
+              "replacements": [
+                {
+                  "value": "I"
+                },
+                {
+                  "value": "He"
+                },
+                {
+                  "value": "She"
+                },
+                {
+                  "value": "They"
+                }
+              ],
+              "offset": 0,
+              "length": 3,
+              "context": {
+                "text": "Him works at a university in the city.",
+                "offset": 0,
+                "length": 3
+              },
+              "sentence": "Him works at a university in the city.",
+              "type": {
+                "typeName": "Other"
+              },
+              "rule": {
+                "id": "WRONG_PRP_AT_SENT_START",
+                "subId": "1",
+                "sourceFile": "grammar.xml",
+                "description": "incorrect pronoun as subject ('Her loves me.')",
+                "issueType": "grammar",
+                "category": {
+                  "id": "GRAMMAR",
+                  "name": "Grammar"
+                }
+              },
+              "ignoreForIncompleteSentence": false,
+              "contextForSureMatch": 2
+            }
+          ],
+          "sentenceRanges": [
+            [
+              0,
+              38
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 38,
+              "detectedLanguages": [
+                {
+                  "language": "en",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "edit": {
+          "rule_id": "en_v2_article_a",
+          "corruption_type": "article_onset",
+          "start": 12,
+          "end": 13,
+          "original": "a",
+          "replacement": "an",
+          "protected_tokens": [
+            3,
+            4
+          ]
+        },
+        "reason": "checker_missed_edit",
+        "evidence": null,
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "English (US)",
+            "code": "en-US",
+            "detectedLanguage": {
+              "name": "English (US)",
+              "code": "en-US",
+              "confidence": 0.99999475,
+              "source": "+fallback"
+            }
+          },
+          "matches": [
+            {
+              "message": "Use “a” instead of ‘an’ if the following word doesn’t start with a vowel sound, e.g. ‘a sentence’, ‘a university’.",
+              "shortMessage": "Wrong article",
+              "replacements": [
+                {
+                  "value": "a"
+                }
+              ],
+              "offset": 12,
+              "length": 2,
+              "context": {
+                "text": "He works at an university in the city.",
+                "offset": 12,
+                "length": 2
+              },
+              "sentence": "He works at an university in the city.",
+              "type": {
+                "typeName": "Other"
+              },
+              "rule": {
+                "id": "EN_A_VS_AN",
+                "description": "Use of 'a' vs. 'an'",
+                "issueType": "misspelling",
+                "urls": [
+                  {
+                    "value": "https://languagetool.org/insights/post/indefinite-articles/"
+                  }
+                ],
+                "category": {
+                  "id": "MISC",
+                  "name": "Miscellaneous"
+                }
+              },
+              "ignoreForIncompleteSentence": false,
+              "contextForSureMatch": 1
+            }
+          ],
+          "sentenceRanges": [
+            [
+              0,
+              38
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 38,
+              "detectedLanguages": [
+                {
+                  "language": "en",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "text": "She offered an apple to the child.",
+    "source_rejection": "length",
+    "edits": [
+      {
+        "edit": {
+          "rule_id": "en_v2_subject_pronoun",
+          "corruption_type": "pronoun_case",
+          "start": 0,
+          "end": 3,
+          "original": "She",
+          "replacement": "Her",
+          "protected_tokens": [
+            0,
+            1
+          ]
+        },
+        "reason": "checker_missed_edit",
+        "evidence": null,
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "English (US)",
+            "code": "en-US",
+            "detectedLanguage": {
+              "name": "English (US)",
+              "code": "en-US",
+              "confidence": 0.99999934,
+              "source": "+fallback"
+            }
+          },
+          "matches": [],
+          "sentenceRanges": [
+            [
+              0,
+              34
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 34,
+              "detectedLanguages": [
+                {
+                  "language": "en",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "edit": {
+          "rule_id": "en_v2_article_an",
+          "corruption_type": "article_onset",
+          "start": 12,
+          "end": 14,
+          "original": "an",
+          "replacement": "a",
+          "protected_tokens": [
+            2,
+            3
+          ]
+        },
+        "reason": "checker_missed_edit",
+        "evidence": null,
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "English (US)",
+            "code": "en-US",
+            "detectedLanguage": {
+              "name": "English (US)",
+              "code": "en-US",
+              "confidence": 0.99999017,
+              "source": "+fallback"
+            }
+          },
+          "matches": [
+            {
+              "message": "Use “an” instead of ‘a’ if the following word starts with a vowel sound, e.g. ‘an article’, ‘an hour’.",
+              "shortMessage": "Wrong article",
+              "replacements": [
+                {
+                  "value": "an"
+                }
+              ],
+              "offset": 12,
+              "length": 1,
+              "context": {
+                "text": "She offered a apple to the child.",
+                "offset": 12,
+                "length": 1
+              },
+              "sentence": "She offered a apple to the child.",
+              "type": {
+                "typeName": "Other"
+              },
+              "rule": {
+                "id": "EN_A_VS_AN",
+                "description": "Use of 'a' vs. 'an'",
+                "issueType": "misspelling",
+                "urls": [
+                  {
+                    "value": "https://languagetool.org/insights/post/indefinite-articles/"
+                  }
+                ],
+                "category": {
+                  "id": "MISC",
+                  "name": "Miscellaneous"
+                }
+              },
+              "ignoreForIncompleteSentence": false,
+              "contextForSureMatch": 1
+            }
+          ],
+          "sentenceRanges": [
+            [
+              0,
+              33
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 33,
+              "detectedLanguages": [
+                {
+                  "language": "en",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "text": "They admired our house during their visit.",
+    "source_rejection": "length",
+    "edits": [
+      {
+        "edit": {
+          "rule_id": "en_v2_subject_pronoun",
+          "corruption_type": "pronoun_case",
+          "start": 0,
+          "end": 4,
+          "original": "They",
+          "replacement": "Them",
+          "protected_tokens": [
+            0,
+            1
+          ]
+        },
+        "reason": "checker_missed_edit",
+        "evidence": null,
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "English (US)",
+            "code": "en-US",
+            "detectedLanguage": {
+              "name": "English (US)",
+              "code": "en-US",
+              "confidence": 0.9999981,
+              "source": "+fallback"
+            }
+          },
+          "matches": [
+            {
+              "message": "Did you mean “Then”?",
+              "shortMessage": "Possible typo",
+              "replacements": [
+                {
+                  "value": "Then"
+                }
+              ],
+              "offset": 0,
+              "length": 4,
+              "context": {
+                "text": "Them admired our house during their visit.",
+                "offset": 0,
+                "length": 4
+              },
+              "sentence": "Them admired our house during their visit.",
+              "type": {
+                "typeName": "Other"
+              },
+              "rule": {
+                "id": "SENT_START_THEM",
+                "subId": "1",
+                "sourceFile": "grammar.xml",
+                "description": "'Them (Then)' at sentence start",
+                "issueType": "misspelling",
+                "category": {
+                  "id": "TYPOS",
+                  "name": "Possible Typo"
+                }
+              },
+              "ignoreForIncompleteSentence": true,
+              "contextForSureMatch": 7
+            }
+          ],
+          "sentenceRanges": [
+            [
+              0,
+              42
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 42,
+              "detectedLanguages": [
+                {
+                  "language": "en",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "edit": {
+          "rule_id": "en_v2_possessive_slot",
+          "corruption_type": "possessive_agreement",
+          "start": 13,
+          "end": 16,
+          "original": "our",
+          "replacement": "ours",
+          "protected_tokens": [
+            2,
+            3
+          ]
+        },
+        "reason": "checker_missed_edit",
+        "evidence": null,
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "English (US)",
+            "code": "en-US",
+            "detectedLanguage": {
+              "name": "English (US)",
+              "code": "en-US",
+              "confidence": 0.9999924,
+              "source": "+fallback"
+            }
+          },
+          "matches": [],
+          "sentenceRanges": [
+            [
+              0,
+              43
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 43,
+              "detectedLanguages": [
+                {
+                  "language": "en",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "edit": {
+          "rule_id": "en_v2_possessive_slot",
+          "corruption_type": "possessive_agreement",
+          "start": 30,
+          "end": 35,
+          "original": "their",
+          "replacement": "theirs",
+          "protected_tokens": [
+            5,
+            6
+          ]
+        },
+        "reason": "checker_missed_edit",
+        "evidence": null,
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "English (US)",
+            "code": "en-US",
+            "detectedLanguage": {
+              "name": "English (US)",
+              "code": "en-US",
+              "confidence": 0.9999924,
+              "source": "+fallback"
+            }
+          },
+          "matches": [],
+          "sentenceRanges": [
+            [
+              0,
+              43
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 43,
+              "detectedLanguages": [
+                {
+                  "language": "en",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

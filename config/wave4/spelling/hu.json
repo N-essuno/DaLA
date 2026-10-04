@@ -1,0 +1,218 @@
+{
+  "language": "hu",
+  "accepted": [
+    {
+      "correct": "híreket",
+      "incorrect": "hireket"
+    },
+    {
+      "correct": "cselekvés",
+      "incorrect": "cslekvés"
+    },
+    {
+      "correct": "fókuszban",
+      "incorrect": "fokúszban"
+    },
+    {
+      "correct": "különbség",
+      "incorrect": "külömbség"
+    },
+    {
+      "correct": "nehézség",
+      "incorrect": "nehezség"
+    },
+    {
+      "correct": "nehézségek",
+      "incorrect": "nehezségek"
+    },
+    {
+      "correct": "problémát",
+      "incorrect": "problemát"
+    },
+    {
+      "correct": "ragozást",
+      "incorrect": "rágozást"
+    },
+    {
+      "correct": "vízumot",
+      "incorrect": "vizumot"
+    },
+    {
+      "correct": "írásban",
+      "incorrect": "irásban"
+    },
+    {
+      "correct": "anyanyelvünk",
+      "incorrect": "anyányelvünk"
+    },
+    {
+      "correct": "aprópénzt",
+      "incorrect": "aprópénzet"
+    },
+    {
+      "correct": "asszociációkat",
+      "incorrect": "asszociácókat"
+    },
+    {
+      "correct": "barátaim",
+      "incorrect": "baratáim"
+    },
+    {
+      "correct": "bébiszitter",
+      "incorrect": "bébisziter"
+    },
+    {
+      "correct": "büszkeség",
+      "incorrect": "büskeség"
+    },
+    {
+      "correct": "dokumentumokra",
+      "incorrect": "dokumetumokra"
+    },
+    {
+      "correct": "együttesben",
+      "incorrect": "együttésben"
+    },
+    {
+      "correct": "eltűnése",
+      "incorrect": "eltünése"
+    },
+    {
+      "correct": "fejfájásokat",
+      "incorrect": "fejfajásokat"
+    },
+    {
+      "correct": "fogalmazásban",
+      "incorrect": "fogalmazásbam"
+    },
+    {
+      "correct": "fordító",
+      "incorrect": "forditó"
+    },
+    {
+      "correct": "gyakorlat",
+      "incorrect": "gykorlat"
+    },
+    {
+      "correct": "gyakorlatokon",
+      "incorrect": "gyokorlatokon"
+    },
+    {
+      "correct": "gyerekeknek",
+      "incorrect": "gyrekeknek"
+    },
+    {
+      "correct": "használatukat",
+      "incorrect": "használátukat"
+    },
+    {
+      "correct": "helyzetek",
+      "incorrect": "heyzetek"
+    },
+    {
+      "correct": "hirdetést",
+      "incorrect": "hírdetést"
+    },
+    {
+      "correct": "hídjai",
+      "incorrect": "hidjai"
+    },
+    {
+      "correct": "hónapot",
+      "incorrect": "honapot"
+    },
+    {
+      "correct": "információk",
+      "incorrect": "informaciók"
+    },
+    {
+      "correct": "információkat",
+      "incorrect": "informáciokat"
+    },
+    {
+      "correct": "irodista",
+      "incorrect": "írodista"
+    },
+    {
+      "correct": "iskolában",
+      "incorrect": "iskolaban"
+    },
+    {
+      "correct": "kapcsolatban",
+      "incorrect": "kapcsolátban"
+    },
+    {
+      "correct": "koldus",
+      "incorrect": "koluds"
+    },
+    {
+      "correct": "korrupcióval",
+      "incorrect": "korupcióval"
+    },
+    {
+      "correct": "külföldre",
+      "incorrect": "külfödre"
+    },
+    {
+      "correct": "lehetőségek",
+      "incorrect": "leheőségek"
+    },
+    {
+      "correct": "magánhangzók",
+      "incorrect": "magánhagzók"
+    },
+    {
+      "correct": "mondatrész",
+      "incorrect": "mondatsrész"
+    },
+    {
+      "correct": "mássalhangzó",
+      "incorrect": "másssalhangzó"
+    },
+    {
+      "correct": "nagynénijétől",
+      "incorrect": "nagynénijetől"
+    },
+    {
+      "correct": "nehézsége",
+      "incorrect": "nehezsége"
+    },
+    {
+      "correct": "nehézségeim",
+      "incorrect": "neházségeim"
+    },
+    {
+      "correct": "nehézségeket",
+      "incorrect": "nehezségeket"
+    },
+    {
+      "correct": "nyelvben",
+      "incorrect": "nyelben"
+    },
+    {
+      "correct": "nyelvekben",
+      "incorrect": "nyelvekbek"
+    },
+    {
+      "correct": "nyelvnek",
+      "incorrect": "nylvnek"
+    },
+    {
+      "correct": "nyelvészet",
+      "incorrect": "nyelvászet"
+    },
+    {
+      "correct": "nyelvünkben",
+      "incorrect": "nyelvunkben"
+    },
+    {
+      "correct": "pedagógián",
+      "incorrect": "pedagogián"
+    }
+  ],
+  "candidates_sha256": "ecb22b6f96bbda61068b6bb4d19922f7667db388e729a403901d7feaf525ecb9",
+  "evidence_kind": "observed_correction_agent_reviewed_nonword",
+  "license": "not_identified_research_only",
+  "release_restriction": "Explicit redistribution terms not found on download page. CPU research candidate only; resolve before HF upload.",
+  "review": "Agent inspected native learner noun corrections. Excluded names, semantic replacements, unclear form corrections and register variants. No native human validation."
+}

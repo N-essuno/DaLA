@@ -1,0 +1,385 @@
+{
+  "examples": [
+    {
+      "language": "ca",
+      "rule_id": "ca_verb_person_agreement_v2_nominal_subject_person",
+      "original": "A causa del seu contingut de mercuri, el cinabri és tòxic per als éssers humans.",
+      "before": "és",
+      "after": "sóc",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "ca",
+      "rule_id": "ca_subordinate_mood_v2_required_subjunctive",
+      "original": "Per tal que tots tinguin les mateixes igualtats, aquest projecte facilitarà l'accés a les TIC durant el període de convalescència.",
+      "before": "tinguin",
+      "after": "tenen",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "cs",
+      "rule_id": "cs_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Populace města je 16 716 obyvatel, zatímco obec má 36 879 obyvatel.",
+      "before": "má",
+      "after": "mám",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "da",
+      "rule_id": "da_v2_finite_negation_order",
+      "original": "Hun mener ikke, at der er noget galt i, at hun har betalt kontingentet på knap 500 kroner for hver af denye medlemmer.",
+      "before": "mener ikke",
+      "after": "ikke mener",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "de",
+      "rule_id": "de_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Die Westalpen (Dreiteilung) entwässern gänzlich zum Mittelmeer, hier bildet der Alpenhauptkamm die Wasserscheide zwischen westlichem Mittelmeer (Rhone zum Golfe du Lion und zum Ligurischen Meer) und dem östlichen (Po zur Adria).",
+      "before": "bildet",
+      "after": "bildest",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "de",
+      "rule_id": "de_v2_finite_negation_order",
+      "original": "Er wusste nicht, dass Clavière bereits in der Nacht vom 1. auf den 2. Juni 1793 verhaftet worden war.",
+      "before": "wusste nicht",
+      "after": "nicht wusste",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "de",
+      "rule_id": "de_verb_governed_case_v2_dative_recipient",
+      "original": "B, der ihm beim Umzug hilft, findet nach Überqueren der deutschen Grenze sein Buch und verlangt nun von A die Herausgabe.",
+      "before": "ihm",
+      "after": "er",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "el",
+      "rule_id": "el_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Μόλις είναι έτοιμο το σιρόπι, τα φρούτα τοποθετούνται σε αποστειρωμένα βάζα με βιδωτό μεταλλικό καπάκι.",
+      "before": "είναι",
+      "after": "είμαι",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "el",
+      "rule_id": "el_preposition_case_v2_accusative",
+      "original": "Το 1864 του απονεμήθηκε από τον βασιλιά Γεώργιο Α' ο τιμητικός τίτλος του αρχηγού του Επιτελείου.",
+      "before": "βασιλιά",
+      "after": "βασιλιάς",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "en",
+      "rule_id": "en_v2_subject_pronoun",
+      "original": "Jose suggested creating projects to help kids digitize the art they are already creating – theater, dance, music – so that they have the means of reaching wider audiences.",
+      "before": "they",
+      "after": "them",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "en",
+      "rule_id": "en_v2_possessive_slot",
+      "original": "We need to support the Tibetans in their quest for freedom.",
+      "before": "their",
+      "after": "theirs",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "en",
+      "rule_id": "en_v2_prepositional_pronoun",
+      "original": "Rescue teams from Malawi and from the Netherlands spent several weeks searching for her, but she was never found.",
+      "before": "her",
+      "after": "she",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "en",
+      "rule_id": "en_v2_article_an",
+      "original": "While the ruling is not binding for any other country, it sets an example and, as such, is a landmark for the world.",
+      "before": "an",
+      "after": "a",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "en",
+      "rule_id": "en_v2_article_a",
+      "original": "Online forums in Russian cities are in a certain sense a unique phenomenon.",
+      "before": "a",
+      "after": "an",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "es",
+      "rule_id": "es_verb_person_agreement_v2_nominal_subject_person",
+      "original": "En matemáticas, la dinámica cuántica es el estudio de las matemáticas detrás de la mecánica cuántica.",
+      "before": "es",
+      "after": "soy",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "es",
+      "rule_id": "es_subordinate_mood_v2_required_subjunctive",
+      "original": "Su objetivo es modificar la legislación que rige los asuntos marítimos para que los buques de armadores estonios regresen a la bandera de Estonia.",
+      "before": "regresen",
+      "after": "regresan",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "et",
+      "rule_id": "et_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Bänd on kogunud suure hulga populaarsust nii kristlikes kui ka mittekristlikes ringkondades.",
+      "before": "on",
+      "after": "oled",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "et",
+      "rule_id": "et_preposition_case_v2_genitive",
+      "original": "Ja sellepärast ei ole meie aru ühe asja kohta paljusid asju kontsipeerides väär ega asjatu, sest see Jumala lihtne olemine on niisugune, et mingid asjad saavad temaga sarnaneda mitmesuguste vormide tõttu, nagu ülalpool näidatud.",
+      "before": "vormide",
+      "after": "vormid",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "et",
+      "rule_id": "et_verb_governed_case_v2_lexical_government",
+      "original": "Mõõdiku või selle tüübi valimine sõltub sellest, kui ulatuslikke andmeid on plaanis koguda ning millised on uuringu läbiviimiseks planeeritud aeg ja tingimused.",
+      "before": "sellest",
+      "after": "seegi",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "fi",
+      "rule_id": "fi_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Radiokanavien studioissa lähetyssuunnittelijat käyttävät kuulokkeita puhuessaan mikrofoniin, jotta taustanauha ei kiertäisi nauhoituksessa ja parantaakseen oman äänensä tarkkailumahdollisuutta.",
+      "before": "käyttävät",
+      "after": "käytätte",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "fi",
+      "rule_id": "fi_preposition_case_v2_genitive",
+      "original": "Häntä seurasi puolueen johdossa Lee Teng-hui ja tästä tuli myös maan presidentti perustuslain mukaan Tšiang Tšing-kuon kuoleman jälkeen.",
+      "before": "kuoleman",
+      "after": "kuolema",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "fi",
+      "rule_id": "fi_preposition_case_v2_partitive",
+      "original": "Se rynnäköi heti taistelun alussa vihollisen keskiseen ryhmitykseen ja ajoi vastustajan pakosalle ilman omia menetyksiä.",
+      "before": "menetyksiä",
+      "after": "menetykset",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "fi",
+      "rule_id": "fi_verb_governed_case_v2_lexical_government",
+      "original": "Hän on korviaan myöten rakastunut serkkuunsa Orestesiin, joka myös rakastaa häntä.",
+      "before": "häntä",
+      "after": "hän",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "fo",
+      "rule_id": "fo_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Ein talsmaður fyri týska fíggjarmálaráðið sigur, at lánsgjaldið eigur at verða lagað eftir, hvussu nógvar nýskipanir Grikkaland hevur sett í verk.",
+      "before": "sigur",
+      "after": "sigi",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "fr",
+      "rule_id": "fr_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Classée monument historique dès 1840, la cathédrale gothique est le plus important monument de la cité.",
+      "before": "est",
+      "after": "suis",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "fr",
+      "rule_id": "fr_subordinate_mood_v2_required_subjunctive",
+      "original": "Une grande partie de cette augmentation des ventes est attribuable aux autorités locales insistant pour que les taxis utilisés dans leur circonscription soient accessibles aux fauteuils roulants.",
+      "before": "soient",
+      "after": "sont",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "is",
+      "rule_id": "is_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Aðskilnaður skal ekki standa lengur en nauðsyn krefur og aldrei lengur en 24 tíma.",
+      "before": "skal",
+      "after": "skalt",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "it",
+      "rule_id": "it_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Meno di un giorno dopo, il 21 marzo, i funzionari hanno annunciato un blocco di due settimane.",
+      "before": "hanno",
+      "after": "avete",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "it",
+      "rule_id": "it_subordinate_mood_v2_required_subjunctive",
+      "original": "Quindi lo sviluppatore scrive il codice funzionale più semplice possibile affinché il test sia eseguito con successo.",
+      "before": "sia",
+      "after": "è",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "nb",
+      "rule_id": "nb_v2_finite_negation_order",
+      "original": "Jeg fikk ikke noe hjelp i boligen min først.",
+      "before": "fikk ikke",
+      "after": "ikke fikk",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "nb",
+      "rule_id": "nb_v2_prepositional_pronoun",
+      "original": "At vitenskapelig tilsatte og ansatte i barnehagene i Stavanger har direkte tilgang til feltarbeidene, gir barnehageprosjektet nytteverdi også for dem.",
+      "before": "dem",
+      "after": "de",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "nl",
+      "rule_id": "nl_v2_subject_pronoun",
+      "original": "Wij baseren ons op de gedachte dat de minister van BZK een centrale rol vervult in de rijksbrede bedrijfsvoering, net als de minister van Financiën voor het rijksbrede begrotingsbeheer.",
+      "before": "Wij",
+      "after": "Ons",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "nl",
+      "rule_id": "nl_v2_productive_dt",
+      "original": "De rechtbank heeft vervolgens laten weten dat zij het niet nodig vindt om in deze zaak een nadere zitting te houden.",
+      "before": "vindt",
+      "after": "vind",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "nl",
+      "rule_id": "nl_v2_prepositional_pronoun",
+      "original": "U vertelt mij dat u ijzer, koper en kabels uit de auto in beslag heeft genomen, die dus van ons zijn.",
+      "before": "ons",
+      "after": "wij",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "nn",
+      "rule_id": "nn_v2_finite_negation_order",
+      "original": "Han ønskte ikkje at menneske skulle snakke om han og flytta derfor frå Rostov til ein skog i Vologda.",
+      "before": "ønskte ikkje",
+      "after": "ikkje ønskte",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "nn",
+      "rule_id": "nn_v2_prepositional_pronoun",
+      "original": "I det følgjande vil vi drøfte ulike sider ved kunnskapsbehovet ved å ta for oss nokre av områda der mangelen på kunnskap og kompetanse er blitt framheva.",
+      "before": "oss",
+      "after": "vi",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "pl",
+      "rule_id": "pl_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Sieć ta obejmie obszary o wielkości wystarczającej do uzyskania całkowitej ochrony przed wszelką eksploatacją, w celu ochrony między innymi tarlisk, wylęgarni i żerowisk i umożliwienia zachowania lub odbudowy integralności, struktury i funkcjonowania ekosystemów.",
+      "before": "obejmie",
+      "after": "obejmiesz",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "pl",
+      "rule_id": "pl_verb_governed_case_v2_dative_recipient",
+      "original": "Od wdrożenia systemu w październiku Straż Graniczna zarejestrowała już 600 tys. cudzoziemców, co pomaga jej funkcjonariuszom w walce z próbami nielegalnego przedostania się na terytorium naszego kraju za pomocą fałszerstwa lub kradzieży tożsamości.",
+      "before": "funkcjonariuszom",
+      "after": "funkcjonariusze",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "pt-PT",
+      "rule_id": "pt-PT_verb_person_agreement_v2_nominal_subject_person",
+      "original": "No que se refere a esta questão, a Comissão prefere o texto da posição comum.",
+      "before": "prefere",
+      "after": "preferes",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "pt-PT",
+      "rule_id": "pt-PT_subordinate_mood_v2_required_subjunctive",
+      "original": "Essa lei irá também contribuir para que se consiga evitar, de futuro, outros surtos da doença como este.",
+      "before": "consiga",
+      "after": "consegue",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "ro",
+      "rule_id": "ro_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Vegetația are un rol important în determinarea compoziției solului.",
+      "before": "are",
+      "after": "am",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "ro",
+      "rule_id": "ro_v2_relative_object_marker",
+      "original": "Orice concurent trebuie să aibă o fișă de control pe care o prezintă la start, o validează în fiecare post și o predă la sosire.",
+      "before": "pe care",
+      "after": "care",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "ro",
+      "rule_id": "ro_subordinate_mood_v2_required_subjunctive",
+      "original": "Cifrele mă ajută să fiu organizată, dar nu-mi hrănesc sufletul.",
+      "before": "fiu",
+      "after": "sunt",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "sv",
+      "rule_id": "sv_v2_finite_negation_order",
+      "original": "Jag instämmer inte i den bedömning som nämnda intervenienter har gjort.",
+      "before": "instämmer inte",
+      "after": "inte instämmer",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "sv",
+      "rule_id": "sv_v2_prepositional_pronoun",
+      "original": "Era kommentarer och idéer är viktiga för oss.",
+      "before": "oss",
+      "after": "vi",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "uk",
+      "rule_id": "uk_verb_governed_case_v2_dative_recipient",
+      "original": "Через два десятиліття, в 1448 році, правитель Молдавії Петро II передав фортецю Яношу Гуньяді, який допоміг йому у боротьбі за відновлення правління Романа II.",
+      "before": "йому",
+      "after": "він",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    },
+    {
+      "language": "uk",
+      "rule_id": "uk_verb_person_agreement_v2_nominal_subject_person",
+      "original": "Мусони зазвичай приходять з південного заходу в останній тиждень травня.",
+      "before": "приходять",
+      "after": "приходимо",
+      "status": "agent_structural_spot_inspection_not_native_validation"
+    }
+  ],
+  "notes": [
+    "Injected contrasts inspected against implemented licenses; not a statistical precision estimate.",
+    "Danish denye in a sampled source demonstrates need for deferred source correctness audit."
+  ],
+  "human_validation": false
+}

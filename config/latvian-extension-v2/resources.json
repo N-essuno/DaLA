@@ -1,0 +1,110 @@
+{
+  "language": "lv",
+  "files": [
+    {
+      "path": "unimorph-lav",
+      "url": "https://raw.githubusercontent.com/unimorph/lav/0103e8ae2f0921378763c7d7875765a3ca3dc8df/lav",
+      "sha256": "87e2fa40a690c1f6ea4f020065a4c30518eccc6e270daf91df33a730d6ae9e41"
+    },
+    {
+      "path": "europarl-lv.zip",
+      "url": "https://opus.nlpl.eu/legacy/download.php?f=Europarl/v8/raw/lv.zip",
+      "sha256": "e3583511836dc453fd129bd4cedff47ce5c383c9f3712f4477912ddc3b1b6e78"
+    },
+    {
+      "path": "advice/absolvents-pret-apsolvents.html",
+      "url": "https://skrivanek.lv/absolvents-pret-apsolvents/",
+      "sha256": "7072ad98a615641de744e8f40b564371c7a2016b82d5a713b7e82cb2969871e6"
+    },
+    {
+      "path": "advice/acetons-vai-acitons.html",
+      "url": "https://skrivanek.lv/acetons-vai-acitons/",
+      "sha256": "905b269bc626d32cd55309c64a698e462558232f5f32295166e0b4f0778a7fa0"
+    },
+    {
+      "path": "advice/akardions-akardeons-vai-akordeons.html",
+      "url": "https://skrivanek.lv/akardions-akardeons-vai-akordeons/",
+      "sha256": "fd4cd53a96453f5cf663d2f4562e90405507dfe5bfafa0b94aae113129724ea6"
+    },
+    {
+      "path": "advice/aklimatizeties-pret-atklimatizeties.html",
+      "url": "https://skrivanek.lv/aklimatizeties-pret-atklimatizeties/",
+      "sha256": "8cec22c04feae3387239fd897297d91c6c5524972a306f543d3cd3b64fb13a20"
+    },
+    {
+      "path": "advice/alkahols-pret-alkohols.html",
+      "url": "https://skrivanek.lv/alkahols-pret-alkohols/",
+      "sha256": "12291df7f3bdef70aac2e9c45ae52f5d402b785a7e44febc5ff1d21d01fb7c67"
+    },
+    {
+      "path": "advice/antibakterials-vai-antibaktrials-vai-antibaktreals.html",
+      "url": "https://skrivanek.lv/antibakterials-vai-antibaktrials-vai-antibaktreals/",
+      "sha256": "06a5f69c34963707a879fc75ef8870a3c4553f934bb9d2d60fa0287880b95de5"
+    },
+    {
+      "path": "advice/aperativs-pret-aperetivs-pret-aperitivs.html",
+      "url": "https://skrivanek.lv/aperativs-pret-aperetivs-pret-aperitivs/",
+      "sha256": "8341a17fd0e3cd103b8efb4208f99dfa63711fc61532c047ec10161f9a2b0518"
+    },
+    {
+      "path": "advice/aplaudet-pret-applaudet.html",
+      "url": "https://skrivanek.lv/aplaudet-pret-applaudet/",
+      "sha256": "dc2d49d17102418f939805b3fec05cfe8ea1840e080745b9976610fc766e136e"
+    },
+    {
+      "path": "advice/appreceties-vai-apreceties.html",
+      "url": "https://skrivanek.lv/appreceties-vai-apreceties/",
+      "sha256": "40be4c3adadfbc573ee2fb40849ed71f1a823559d3f4485dca42ea4a68c3bffd"
+    },
+    {
+      "path": "advice/asistants-pret-asistents.html",
+      "url": "https://skrivanek.lv/asistants-pret-asistents/",
+      "sha256": "dce3588aa3bee71f6b6b26f4fa20837377dc33463a4ae402130fb31a8d1d54ea"
+    },
+    {
+      "path": "advice/atainojums-pret-attainojums.html",
+      "url": "https://skrivanek.lv/atainojums-pret-attainojums/",
+      "sha256": "ef3a79d02de825b2cc0552778931466fa8099e775092cec34df092518a9cb4d0"
+    },
+    {
+      "path": "advice/atvilkne-pret-atvilktne.html",
+      "url": "https://skrivanek.lv/atvilkne-pret-atvilktne/",
+      "sha256": "2c16a26067e3c0a86e8d5783c9f3a9dcabaf8c9572bdefb02b61b30d6d811208"
+    },
+    {
+      "path": "advice/batereja-pret-baterija.html",
+      "url": "https://skrivanek.lv/batereja-pret-baterija/",
+      "sha256": "0caa1fd12b6ef147941807351a8e6b87c150e67f7972cd98a59eed7c98c70ce7"
+    },
+    {
+      "path": "advice/bendzins-pret-benzins.html",
+      "url": "https://skrivanek.lv/bendzins-pret-benzins/",
+      "sha256": "96d5b51ab4850d6c5d4a16c47230c9423f5d8368fc81984fba6ab53672687b96"
+    },
+    {
+      "path": "advice/brunurupucis-vai-brunrupucis.html",
+      "url": "https://skrivanek.lv/brunurupucis-vai-brunrupucis/",
+      "sha256": "147e2dfb56413ffdc28ae9117a75037fa6e592f603f2986716c44cd1a805cf4a"
+    },
+    {
+      "path": "advice/zelatins-pret-zelantins.html",
+      "url": "https://skrivanek.lv/zelatins-pret-zelantins/",
+      "sha256": "73c0c32ca3f7cfdb2c484bab2f59df5880c0309a68323849f4b26d7ecb41d7cf"
+    },
+    {
+      "path": "advice/originals-pret-orginals.html",
+      "url": "https://skrivanek.lv/originals-pret-orginals/",
+      "sha256": "32fe38d94a1803f683ef8e299ad3ebcc22341be0c6fc53fb43550ffe725def1e"
+    },
+    {
+      "path": "advice/dilema-pret-dilemma.html",
+      "url": "https://skrivanek.lv/dilema-pret-dilemma/",
+      "sha256": "bf2c64e8c820de713adcbe97cbfc649c1f6124d90822b46401087f3ff2807692"
+    },
+    {
+      "path": "advice/lva-976.html",
+      "url": "https://www.valodaskonsultacijas.lv/en/questions/976",
+      "sha256": "034435e04ee3eea291c378d0b593e649ef2b9aebacbb0574b0a96a15141faf37"
+    }
+  ]
+}

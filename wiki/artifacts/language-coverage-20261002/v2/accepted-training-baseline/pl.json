@@ -1,0 +1,175 @@
+{
+  "status": "accepted_correction_training_exact_join",
+  "coverage": {
+    "pl/train/representative": {
+      "pairs": 363094,
+      "families": {
+        "grammar.adjective_gender": 47506,
+        "spelling.duplicate_consonant": 21053,
+        "spelling.delete_internal": 21376,
+        "spelling.transpose_internal": 21392,
+        "grammar.determiner_number": 20200,
+        "grammar.determiner_case": 28614,
+        "grammar.adjective_number": 63472,
+        "grammar.determiner_gender": 14151,
+        "grammar.preposition_case": 26206,
+        "grammar.adjective_case": 76732,
+        "grammar.governed_infinitive": 10914,
+        "spelling.substitute_character": 6868,
+        "grammar.verb_person_agreement": 1803,
+        "grammar.verb_number_agreement": 2546,
+        "spelling.delete_doubled_consonant": 216,
+        "grammar.pronoun_case": 45
+      },
+      "categories": {
+        "grammar": 292189,
+        "spelling": 70905
+      },
+      "error_counts": {
+        "1": 363094
+      },
+      "error_count_target": {
+        "1": 181547,
+        "2": 90773,
+        "3": 45387,
+        "4": 22693,
+        "5": 11347,
+        "6": 11347
+      },
+      "sources": {
+        "eurlex": 190413,
+        "samorzad_gov_pl": 41365,
+        "govpl": 77708,
+        "biblioteka_nauki": 53608
+      },
+      "evidence_edit_counts": {
+        "contextual_rule": 292189,
+        "generated": 70905
+      },
+      "violations": [
+        "family:grammar.adjective_case",
+        "category:grammar",
+        "error_count_distribution"
+      ],
+      "family_diversity": {
+        "grammar.adjective_gender": {
+          "words": 7023,
+          "documents": 19923,
+          "substitutions": 8384,
+          "top_substitution_edits": 858
+        },
+        "spelling.duplicate_consonant": {
+          "words": 10782,
+          "documents": 13806,
+          "substitutions": 14556,
+          "top_substitution_edits": 36
+        },
+        "spelling.delete_internal": {
+          "words": 11173,
+          "documents": 13872,
+          "substitutions": 16291,
+          "top_substitution_edits": 29
+        },
+        "spelling.transpose_internal": {
+          "words": 11115,
+          "documents": 13912,
+          "substitutions": 15954,
+          "top_substitution_edits": 22
+        },
+        "grammar.determiner_number": {
+          "words": 174,
+          "documents": 10292,
+          "substitutions": 297,
+          "top_substitution_edits": 1542
+        },
+        "grammar.determiner_case": {
+          "words": 181,
+          "documents": 13220,
+          "substitutions": 328,
+          "top_substitution_edits": 3323
+        },
+        "grammar.adjective_number": {
+          "words": 9045,
+          "documents": 23788,
+          "substitutions": 11868,
+          "top_substitution_edits": 514
+        },
+        "grammar.determiner_gender": {
+          "words": 136,
+          "documents": 8226,
+          "substitutions": 201,
+          "top_substitution_edits": 2064
+        },
+        "grammar.preposition_case": {
+          "words": 3070,
+          "documents": 14008,
+          "substitutions": 3103,
+          "top_substitution_edits": 1271
+        },
+        "grammar.adjective_case": {
+          "words": 9835,
+          "documents": 27058,
+          "substitutions": 12708,
+          "top_substitution_edits": 1394
+        },
+        "grammar.governed_infinitive": {
+          "words": 1156,
+          "documents": 5453,
+          "substitutions": 1162,
+          "top_substitution_edits": 589
+        },
+        "spelling.substitute_character": {
+          "words": 3690,
+          "documents": 5531,
+          "substitutions": 3969,
+          "top_substitution_edits": 32
+        },
+        "grammar.verb_person_agreement": {
+          "words": 490,
+          "documents": 1457,
+          "substitutions": 540,
+          "top_substitution_edits": 156
+        },
+        "grammar.verb_number_agreement": {
+          "words": 989,
+          "documents": 2060,
+          "substitutions": 1023,
+          "top_substitution_edits": 121
+        },
+        "spelling.delete_doubled_consonant": {
+          "words": 122,
+          "documents": 210,
+          "substitutions": 122,
+          "top_substitution_edits": 17
+        },
+        "grammar.pronoun_case": {
+          "words": 4,
+          "documents": 43,
+          "substitutions": 4,
+          "top_substitution_edits": 23
+        }
+      }
+    }
+  },
+  "clean_rows": 366071,
+  "corrupted_rows": 363094,
+  "matched": 363094,
+  "unmatched": 0,
+  "source_sha256": {
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00000.jsonl.gz": "7110628e73e26b4f772913f042f2cc54db8c1baefce458b28a82d16e20b95406",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00001.jsonl.gz": "bf511ab110234695125eb536a7a9655e8d70e3b16d6ca12885eb91516ab5f70b",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00002.jsonl.gz": "601feb638055517318ea653e1cde6f6d8d507a737feaa35de7ec0d17ff484d80",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00003.jsonl.gz": "1e0faaabc2e76695ceb0e2c3d1c3637f7e0bd5c075510a7cad7c208f1b689a5c",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00004.jsonl.gz": "4d1ba65aafbfb7bb60a0cc09ea39ce5f1487cfba43184decf7db39df7ca225d9",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00005.jsonl.gz": "f890a366f2341f4e302b27fff6ba9d7e9f3384046fa2a4708daf3acd7dad164c",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00006.jsonl.gz": "eb7b2fb9b3d1047e63909dd7616a09b8f29095e7f0cf02c70f2a327d43eee8ed",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00007.jsonl.gz": "0e6dee3e95719d013951148d505d8463d5320a9bec28796d7576d2680666552c",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00008.jsonl.gz": "4951648899bbf9d8124c2804da2b7c6563b19e2d1399272907211263f42dce48",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00009.jsonl.gz": "0a9811cadae75f3309f34e998f16bd3627f9159b70323afa24b7a61d473d30fd",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00010.jsonl.gz": "94ec33bcf8d763d9e4c5a6a7da67846575791e682850e2c1b7351b07ef2c4ea6",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00011.jsonl.gz": "c6b9f8bbe1fe6cb15441d3a69792f21e642f65898efd16dbe0f0ec71ba39e9ef",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00012.jsonl.gz": "f2faee414074490aa92c0d45619e653c8e0ffc2aa7a9b2741bad828bb7f67d99",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00013.jsonl.gz": "af1b5695001817a335feffbf18c3d263730f09fffb48d2656ce104ae654eb6de",
+    "/work/mimir/HRM-Text/exports_dfm12/dfm12-dala-pl-correction/data/train-00014.jsonl.gz": "b594ad7cd7300226f2ea164d17e0df408705f52f36d2d571eb7670f623c443d7"
+  }
+}

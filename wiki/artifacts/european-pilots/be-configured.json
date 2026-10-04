@@ -1,0 +1,99 @@
+{
+  "language": "be",
+  "source_counts": {
+    "total": 22852,
+    "eligible": 21049
+  },
+  "rules": [
+    {
+      "id": "be_adjective_number_ud",
+      "family": "adjective_number",
+      "active": false,
+      "mappings": 0
+    },
+    {
+      "id": "be_adjective_gender_ud",
+      "family": "adjective_gender",
+      "active": true,
+      "mappings": 323
+    },
+    {
+      "id": "be_adjective_case_ud",
+      "family": "adjective_case",
+      "active": true,
+      "mappings": 791
+    },
+    {
+      "id": "be_determiner_number_ud",
+      "family": "determiner_number",
+      "active": false,
+      "mappings": 0
+    },
+    {
+      "id": "be_determiner_gender_ud",
+      "family": "determiner_gender",
+      "active": true,
+      "mappings": 110
+    },
+    {
+      "id": "be_determiner_case_ud",
+      "family": "determiner_case",
+      "active": true,
+      "mappings": 306
+    },
+    {
+      "id": "be_verb_number_agreement_ud",
+      "family": "verb_number_agreement",
+      "active": true,
+      "mappings": 293
+    },
+    {
+      "id": "be_verb_person_agreement_ud",
+      "family": "verb_person_agreement",
+      "active": true,
+      "mappings": 235
+    },
+    {
+      "id": "be_preposition_case_gen",
+      "family": "preposition_case",
+      "active": true,
+      "mappings": 669
+    },
+    {
+      "id": "be_preposition_case_ins",
+      "family": "preposition_case",
+      "active": true,
+      "mappings": 230
+    },
+    {
+      "id": "be_spelling_delete_internal",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "be_spelling_transpose_internal",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "be_spelling_substitute_character",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "be_spelling_duplicate_consonant",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "be_spelling_delete_doubled_consonant",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    }
+  ]
+}

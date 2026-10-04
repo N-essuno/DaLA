@@ -1,0 +1,373 @@
+{
+  "language": "bs",
+  "candidates_sha256": "1122ade164e123fb7c16d69595dfa281bc50288304b8f98d1afeae3272ebf65b",
+  "accepted": [
+    {
+      "correct": "žirija",
+      "incorrect": "žiria"
+    },
+    {
+      "correct": "radijus",
+      "incorrect": "radius"
+    },
+    {
+      "correct": "gimnazijski",
+      "incorrect": "gimnaziski"
+    },
+    {
+      "correct": "izdajica",
+      "incorrect": "izdaica"
+    },
+    {
+      "correct": "orhideja",
+      "incorrect": "orhidea"
+    },
+    {
+      "correct": "dijagonala",
+      "incorrect": "diagonala"
+    },
+    {
+      "correct": "cio",
+      "incorrect": "cijo"
+    },
+    {
+      "correct": "želio",
+      "incorrect": "želijo"
+    },
+    {
+      "correct": "avion",
+      "incorrect": "avijon"
+    },
+    {
+      "correct": "iole",
+      "incorrect": "ijole"
+    },
+    {
+      "correct": "kaiš",
+      "incorrect": "kajiš"
+    },
+    {
+      "correct": "najjači",
+      "incorrect": "najači"
+    },
+    {
+      "correct": "teorijski",
+      "incorrect": "teoriski"
+    },
+    {
+      "correct": "dijaliza",
+      "incorrect": "dializa"
+    },
+    {
+      "correct": "dioba",
+      "incorrect": "dijoba"
+    },
+    {
+      "correct": "mislio",
+      "incorrect": "mislijo"
+    },
+    {
+      "correct": "sociologija",
+      "incorrect": "socijologija"
+    },
+    {
+      "correct": "džamija",
+      "incorrect": "đamija"
+    },
+    {
+      "correct": "pidžama",
+      "incorrect": "piđama"
+    },
+    {
+      "correct": "udžbenik",
+      "incorrect": "uđbenik"
+    },
+    {
+      "correct": "hadžija",
+      "incorrect": "hađija"
+    },
+    {
+      "correct": "najslađe",
+      "incorrect": "najsladže"
+    },
+    {
+      "correct": "predodžba",
+      "incorrect": "predođba"
+    },
+    {
+      "correct": "bašča",
+      "incorrect": "bašca"
+    },
+    {
+      "correct": "brijačnica",
+      "incorrect": "brijacnica"
+    },
+    {
+      "correct": "skraćen",
+      "incorrect": "skracen"
+    },
+    {
+      "correct": "čarapa",
+      "incorrect": "carapa"
+    },
+    {
+      "correct": "jučer",
+      "incorrect": "jucer"
+    },
+    {
+      "correct": "domaćica",
+      "incorrect": "domacica"
+    },
+    {
+      "correct": "domaćici",
+      "incorrect": "domacici"
+    },
+    {
+      "correct": "čitalac",
+      "incorrect": "citalac"
+    },
+    {
+      "correct": "četvero",
+      "incorrect": "cetvero"
+    },
+    {
+      "correct": "čamac",
+      "incorrect": "camac"
+    },
+    {
+      "correct": "računica",
+      "incorrect": "racunica"
+    },
+    {
+      "correct": "tačka",
+      "incorrect": "tacka"
+    },
+    {
+      "correct": "stravičan",
+      "incorrect": "stravican"
+    },
+    {
+      "correct": "pruće",
+      "incorrect": "pruce"
+    },
+    {
+      "correct": "kraljević",
+      "incorrect": "kraljevic"
+    },
+    {
+      "correct": "djevojčica",
+      "incorrect": "djevojcica"
+    },
+    {
+      "correct": "hemičarka",
+      "incorrect": "hemicarka"
+    },
+    {
+      "correct": "pitajući",
+      "incorrect": "pitajuci"
+    },
+    {
+      "correct": "turistički",
+      "incorrect": "turisticki"
+    },
+    {
+      "correct": "ključić",
+      "incorrect": "kljucic"
+    },
+    {
+      "correct": "sendvič",
+      "incorrect": "sendvic"
+    },
+    {
+      "correct": "čistoća",
+      "incorrect": "cistoca"
+    },
+    {
+      "correct": "dječurlija",
+      "incorrect": "djecurlija"
+    },
+    {
+      "correct": "balončić",
+      "incorrect": "baloncic"
+    },
+    {
+      "correct": "skakućem",
+      "incorrect": "skakucem"
+    },
+    {
+      "correct": "tvrdoća",
+      "incorrect": "tvrdoca"
+    },
+    {
+      "correct": "sebičan",
+      "incorrect": "sebican"
+    },
+    {
+      "correct": "zadaća",
+      "incorrect": "zadaca"
+    },
+    {
+      "correct": "osjećanje",
+      "incorrect": "osjecanje"
+    },
+    {
+      "correct": "ljudstvo",
+      "incorrect": "ljutstvo"
+    },
+    {
+      "correct": "podšišati",
+      "incorrect": "potšišati"
+    }
+  ],
+  "rejected": [
+    {
+      "correct": "zmijolik",
+      "incorrect": "zmiolik",
+      "source": "bs_halilovic_school_2004",
+      "location": "25-26 margins",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "biatlon",
+      "incorrect": "bijatlon",
+      "source": "bs_halilovic_school_2004",
+      "location": "25-26 margins",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "paranoik",
+      "incorrect": "paranojik",
+      "source": "bs_halilovic_school_2004",
+      "location": "25-26 margins",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "vannastavni",
+      "incorrect": "vanastavni",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercises 5,7,10; 213 answer key",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "tridesettrećina",
+      "incorrect": "tridesetrećina",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercises 5,7,10; 213 answer key",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "amidžić",
+      "incorrect": "amiđić",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercises 5,7,10; 213 answer key",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "šaldžija",
+      "incorrect": "šalđija",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercises 5,7,10; 213 answer key",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "đerđef",
+      "incorrect": "džerdžef",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercises 5,7,10; 213 answer key",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "uviđaj",
+      "incorrect": "uvidžaj",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercises 5,7,10; 213 answer key",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "općina",
+      "incorrect": "opcina",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercise 9; 213 answer key (deliberately missing diacritics)",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "lahkoća",
+      "incorrect": "lahkoca",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercise 9; 213 answer key (deliberately missing diacritics)",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "ožalošćen",
+      "incorrect": "ožalošcen",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercise 9; 213 answer key (deliberately missing diacritics)",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "balkončićem",
+      "incorrect": "balkoncicem",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercise 9; 213 answer key (deliberately missing diacritics)",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "crvićem",
+      "incorrect": "crvicem",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercise 9; 213 answer key (deliberately missing diacritics)",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "presječen",
+      "incorrect": "presjecen",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercise 9; 213 answer key (deliberately missing diacritics)",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "skupljačica",
+      "incorrect": "skupljacica",
+      "source": "bs_halilovic_school_2004",
+      "location": "35-36 exercise 9; 213 answer key (deliberately missing diacritics)",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    },
+    {
+      "correct": "zbratimiti",
+      "incorrect": "sbratimiti",
+      "source": "bs_halilovic_school_2004",
+      "location": "40 exercise 14; 213 answer key",
+      "upstream_count": null,
+      "reason": "correct_not_in_native_dictionary"
+    }
+  ],
+  "evidence_kind": "published_curated_spelling_examples",
+  "source_receipts": [
+    {
+      "id": "bs_halilovic_school_2004",
+      "language": "bs",
+      "url": "https://bih.fi/pub/pdf/Pravopis_bosanskog_jezika.pdf",
+      "title": "Senahid Halilović: Pravopis bosanskoga jezika za osnovne i srednje škole, 2004",
+      "sha256": "09bfca0864ababd231533a54e2870a329ab116e5e5c4a855b328f4b3beb7ed53",
+      "license": "No blanket redistribution license asserted; extracted short factual spelling correspondences for local research",
+      "scope": "Native Bosnian explicit error contrasts and exercise/answer-key pairs. Excludes names, h-based standard preferences, variant spellings and style."
+    }
+  ],
+  "review": "Agent extracted explicit native textbook errors and exercise distractors. Not observed learner frequency. Original error/correction facts independently screened by Bosnian dictionary and selected Bosnian lexical variant. No Croatian/Serbian lists reused; no human linguistic validation."
+}

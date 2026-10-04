@@ -1,0 +1,25 @@
+{
+  "pid": 1796631,
+  "thread_cpu_seconds": {
+    "Reference Handler": 0.01031,
+    "Finalizer": 0.00027,
+    "Signal Dispatcher": 0.00022,
+    "Service Thread": 0.00583,
+    "Monitor Deflation Thread": 0.01094,
+    "C2 CompilerThread0": 14.40792,
+    "C1 CompilerThread0": 2.14968,
+    "Sweeper thread": 0.08325,
+    "Notification Thread": 5e-05,
+    "Common-Cleaner": 0.01767,
+    "LtThreadPoolMonitor": 0.055659999999999994,
+    "LtThreadPoolExecutorMonitor": 0.012960000000000001,
+    "idle-timeout-task": 0.00505,
+    "HTTP-Dispatcher": 0.12502,
+    "DestroyJavaVM": 1.33777,
+    "lt-server-thread-0": 1.10656,
+    "lt-text-checker-thread-0": 96.10493,
+    "VM Periodic Task Thread": 0.06902,
+    "VM Thread": 6.18443
+  },
+  "note": "Serial GC runs within VM thread; no parallel G1/GC worker swarm. Java checker uses one effective CPU."
+}

@@ -1,0 +1,99 @@
+{
+  "language": "lt",
+  "waivers": [
+    {
+      "scope": "validation/representative",
+      "family": "spelling.insert_character",
+      "observed": 9,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 2 exact source forms (melodijas, supainioja); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/resources/lithuanian-extension-v7/lt/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "spelling.insert_character",
+      "observed": 3,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 2 exact source forms (melodijas, supainioja); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/resources/lithuanian-extension-v7/lt/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "spelling.insert_character",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 2 exact source forms (melodijas, supainioja); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/resources/lithuanian-extension-v7/lt/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "spelling.insert_character",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 2 exact source forms (melodijas, supainioja); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/resources/lithuanian-extension-v7/lt/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.verb_governed_case",
+      "observed": 21,
+      "nominal_floor": 100,
+      "status": "waived",
+      "reason": "No retained coverage gain across the observed campaign window or the completed targeted source-paragraph replay. Close this split-specific floor for this production run as an uneconomic tail under the current source, parser, lexical and exclusion constraints; keep the rule and all observed examples. This bounded recovery does not establish linguistic or whole-corpus impossibility.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/after.json",
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/lt-retrieval/report.json",
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/priority-completion.json"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.verb_governed_case",
+      "observed": 4,
+      "nominal_floor": 100,
+      "status": "waived",
+      "reason": "No retained coverage gain across the observed campaign window or the completed targeted source-paragraph replay. Close this split-specific floor for this production run as an uneconomic tail under the current source, parser, lexical and exclusion constraints; keep the rule and all observed examples. This bounded recovery does not establish linguistic or whole-corpus impossibility.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/after.json",
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/lt-retrieval/report.json",
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/priority-completion.json"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.verb_governed_case",
+      "observed": 11,
+      "nominal_floor": 100,
+      "status": "waived",
+      "reason": "No retained coverage gain across the observed campaign window or the completed targeted source-paragraph replay. Close this split-specific floor for this production run as an uneconomic tail under the current source, parser, lexical and exclusion constraints; keep the rule and all observed examples. This bounded recovery does not establish linguistic or whole-corpus impossibility.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/before.json",
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/after.json",
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/lt-retrieval/report.json",
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/priority-completion.json"
+      ]
+    }
+  ]
+}

@@ -23,6 +23,9 @@ def forms(lemma, tag):
 
 
 def permits(rule, edit):
+    if rule.get("operator")=="contextual_mapping":
+        from ..contextual_mappings import permits as licensed
+        return licensed(rule,edit)
     if rule.get('operator') == 'character_edit':
         return edit.replacement.lower() in character_replacements(edit.original, rule)
     if rule.get('operator') == 'guarded_token':
@@ -75,6 +78,9 @@ class EnglishPack:
                         or any(e not in {x['id'] for x in book['rules']} for e in r['evidence_rule_ids'])
                         or r['operation'] not in {'transpose_internal', 'delete_doubled_consonant', 'duplicate_consonant'}):
                     raise ValueError('Character rule lacks evidence or lexical guard')
+            elif r.get('operator') == 'contextual_mapping':
+                from ..contextual_mappings import validate_rule
+                validate_rule(r,'en')
             elif r.get('operator') == 'guarded_token':
                 if r.get('evidence_kind') != 'synthetic_syntax' or r['operation'] not in {'delete_progressive_auxiliary', 'swap_article_noun'}:
                     raise ValueError('Unsupported token fallback')
@@ -110,7 +116,7 @@ class EnglishPack:
         g=self.grammar
         lookup={}
         for r in book['rules']:
-            if r.get('operator') in {'character_edit', 'guarded_token'}:
+            if r.get('operator') in {'character_edit', 'guarded_token', 'contextual_mapping'}:
                 continue
             lookup.setdefault(r['family'],[]).append(r)
         out=[]
@@ -169,6 +175,10 @@ class EnglishPack:
                 expected='is' if singular else 'am' if t.lower_=='i' else 'are'
                 if v.lower_!=expected:continue
             add('subject_verb_agreement',v,protect)
+        from ..contextual_mappings import candidates as extra_candidates
+        out.extend(extra_candidates(sent,book,"en"))
+        if self.profile['selection'].get('supplement_progressive_deletion'):
+            out.extend(e for e in fallback_candidates(sent,book['rules']) if e.corruption_type=='word_deletion')
         # Token fallback is considered only when the attested lexical/grammar
         # inventory abstains. Productive character noise is a separate extension.
         if not out and self.profile['selection'].get('token_fallback') == 'no_targeted_grammar_or_lexical':

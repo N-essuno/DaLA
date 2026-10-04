@@ -1,0 +1,31 @@
+{
+  "path": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v19/inventory-expanded.json",
+  "sha256": "29dd86d88d8d8f5f99801581ad85b261847610bfc8cb8f701f71d3ccb622e190",
+  "languages": [
+    "da",
+    "en",
+    "nl",
+    "nb",
+    "nn",
+    "sv",
+    "is",
+    "fo",
+    "pl",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "cs",
+    "pt-PT",
+    "fi",
+    "et",
+    "ca",
+    "el",
+    "ro",
+    "uk"
+  ],
+  "tests": 257,
+  "passed": 257,
+  "skipped": 0,
+  "compiled_book_equivalence_to_measured_inputs": true
+}

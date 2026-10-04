@@ -1,0 +1,161 @@
+{
+  "language": "fa",
+  "resource": "fas",
+  "files": [
+    "fas"
+  ],
+  "tags": {
+    "V": {
+      "pos": "VERB"
+    },
+    "V.PTCP": {
+      "pos": "VERB",
+      "VerbForm": "Part"
+    },
+    "NFIN": {
+      "VerbForm": "Inf"
+    },
+    "SG": {
+      "Number": "Sing"
+    },
+    "PL": {
+      "Number": "Plur"
+    },
+    "1": {
+      "Person": "1"
+    },
+    "2": {
+      "Person": "2"
+    },
+    "3": {
+      "Person": "3"
+    },
+    "IMP": {
+      "Mood": "Imp"
+    },
+    "SBJV": {
+      "Mood": "Sub"
+    },
+    "PRS": {
+      "Tense": "Pres"
+    },
+    "PST": {
+      "Tense": "Past"
+    },
+    "FUT": {
+      "Tense": "Fut"
+    },
+    "PRF": {
+      "Aspect": "Perf"
+    },
+    "IPFV": {
+      "Aspect": "Imp"
+    },
+    "PFV": {
+      "Aspect": "Perf"
+    }
+  },
+  "conditions": [
+    {
+      "all": [
+        "V"
+      ],
+      "none": [
+        "NFIN",
+        "V.PTCP",
+        "V.CVB",
+        "V.MSDR"
+      ],
+      "set": {
+        "VerbForm": "Fin"
+      }
+    },
+    {
+      "all": [
+        "V"
+      ],
+      "none": [
+        "NFIN",
+        "V.PTCP",
+        "V.CVB",
+        "V.MSDR",
+        "IMP",
+        "SBJV"
+      ],
+      "set": {
+        "Mood": "Ind"
+      }
+    }
+  ],
+  "defaults": {
+    "ADJ": {
+      "Degree": "Pos"
+    }
+  },
+  "scope": "Native UD training lemmas only; unknown tags remain ambiguity vetoes; normative dictionary screening mandatory",
+  "references": [
+    "https://github.com/unimorph/fas",
+    "https://universaldependencies.org/fa/index.html",
+    "https://unimorph.github.io/doc/unimorph-schema.pdf",
+    "https://universaldependencies.org/treebanks/fa_seraji/index.html"
+  ],
+  "word_internal_characters": [
+    "‌"
+  ],
+  "verb_infinitive_suffix": "ن",
+  "compound_light_verbs": [
+    "کردن",
+    "دادن",
+    "شدن",
+    "گرفتن",
+    "داشتن",
+    "زدن",
+    "رفتن",
+    "آمدن",
+    "آوردن"
+  ],
+  "form_rewrites": [
+    {
+      "language": "fa",
+      "pos": [
+        "VERB"
+      ],
+      "features": {
+        "Mood": [
+          "Ind"
+        ],
+        "Aspect": [
+          "Imp"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "pattern": "^نمی(?!‌)",
+      "replacement": "نمی‌",
+      "source": "https://universaldependencies.org/treebanks/fa_seraji/index.html",
+      "scope": "Native written imperfective prefix joiner, only explicitly imperfective finite indicative paradigms. Original UniMorph spelling retained in provenance."
+    },
+    {
+      "language": "fa",
+      "pos": [
+        "VERB"
+      ],
+      "features": {
+        "Mood": [
+          "Ind"
+        ],
+        "Aspect": [
+          "Imp"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "pattern": "^می(?!‌)",
+      "replacement": "می‌",
+      "source": "https://universaldependencies.org/treebanks/fa_seraji/index.html",
+      "scope": "Native written imperfective prefix joiner, only explicitly imperfective finite indicative paradigms. Original UniMorph spelling retained in provenance."
+    }
+  ]
+}

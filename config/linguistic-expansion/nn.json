@@ -1,0 +1,115 @@
+{
+  "language": "nn",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [],
+  "sources": {
+    "pronoun_case_evidence": {
+      "language": "nn",
+      "url": "https://ordbokene.no/nn/meg",
+      "scope": "Uncoordinated object pronouns under explicit prepositions; exclude comparative conjunctions, dislocation and ellipsis"
+    },
+    "word_order_evidence": {
+      "language": "nn",
+      "url": "https://nynorsksenteret.no/uploads/documents/Heile_grammatikken_1.pdf",
+      "scope": "Pronoun-initial independent declarative: finite verb before negation; no subordinate clause, inversion, ellipsis or quotation"
+    },
+    "boundary_evidence": {
+      "language": "nn",
+      "url": "https://sprakradet.no/godt-og-korrekt-sprak/rettskriving-og-grammatikk/eitt-eller-fleire-ord/",
+      "scope": "Closed standard multiword expressions only. No optional merged forms, arbitrary compound splitting or adjective+noun reinterpretation."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "nn_v2_prepositional_pronoun",
+      "language": "nn",
+      "family": "preposition_case",
+      "operator": "contextual_mapping",
+      "context": "adposition_pronoun",
+      "pos": [
+        "PRON"
+      ],
+      "mappings": {
+        "meg": [
+          "eg"
+        ],
+        "deg": [
+          "du"
+        ],
+        "henne": [
+          "ho"
+        ],
+        "oss": [
+          "vi"
+        ]
+      },
+      "controllers": [
+        "med",
+        "utan",
+        "for",
+        "frå"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "nn_v2_finite_negation_order",
+      "language": "nn",
+      "family": "finite_verb_placement",
+      "operator": "contextual_mapping",
+      "context": "finite_negation_swap",
+      "subjects": [
+        "eg",
+        "du",
+        "han",
+        "ho",
+        "vi",
+        "me",
+        "dei"
+      ],
+      "negators": [
+        "ikkje"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "nn_v2_word_boundaries",
+      "family": "word_boundary_spelling",
+      "context": "phrase_boundary",
+      "mappings": {
+        "i dag": [
+          "idag"
+        ],
+        "i går": [
+          "igår"
+        ],
+        "i morgon": [
+          "imorgon"
+        ],
+        "i gang": [
+          "igang"
+        ],
+        "til slutt": [
+          "tilslutt"
+        ],
+        "til dømes": [
+          "tildømes"
+        ]
+      },
+      "language": "nn",
+      "operator": "contextual_mapping",
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "at": "2026-10-03T06:06:11.935246+00:00",
+  "kind": "agent_inspection_not_native_validation",
+  "scope": "Three printed government examples, three first/second-person agreement examples per pilot, five nominal-person examples per final pilot; all23 authored spelling candidates and five newly admitted UD corrections.",
+  "findings": [
+    "Sampled new grammatical corruptions produce overt case/person/number conflicts.",
+    "Third-person number remains uncorrupted; nominal-person corruption is guarded by nominative common-noun subject with independently unambiguous lexical number.",
+    "bruņurupucis/bruņrupucis excluded from spelling inventory because the source explicitly accepts both.",
+    "Morphological/parser screening is not independent grammaticality certification; originals and errors still require GPU audit.",
+    "Targeted government support18 originals across15sittings and5governors; zero uniform government support reported without extrapolation."
+  ],
+  "no_human_validation": true,
+  "no_GPU_audit": true
+}

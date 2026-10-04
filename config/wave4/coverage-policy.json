@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "min_sentences_per_family": 25,
+  "min_forms_per_family": 5,
+  "min_spelling_families": 5,
+  "min_observed_spelling_mappings": 30,
+  "min_negative_probes": 12,
+  "comparison": "All 23 existing language inventories; actual supported families mandatory, not just configured rule counts.",
+  "production_gate_waivers_allowed": false,
+  "languages": {
+    "fa": {
+      "min_grammar_families": 5,
+      "required_grammar_families": [
+        "grammar.noun_number",
+        "grammar.object_marking",
+        "grammar.subordinate_mood",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto",
+        "zwnj_preservation",
+        "arabic_persian_letter_variants",
+        "inanimate_plural_agreement",
+        "honorific_agreement"
+      ],
+      "coverage_rationale": "Persian counted-noun number is a documented grammatical constraint. Possessive clitic substitutions often change meaning without becoming ungrammatical, so clitic agreement is not an artificial mandatory family. Maintain five independently supported grammar families."
+    },
+    "sk": {
+      "min_grammar_families": 8,
+      "required_grammar_families": [
+        "grammar.adjective_case",
+        "grammar.adjective_gender",
+        "grammar.adjective_number",
+        "grammar.determiner_case",
+        "grammar.determiner_gender",
+        "grammar.determiner_number",
+        "grammar.preposition_case",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto"
+      ]
+    },
+    "lb": {
+      "min_grammar_families": 6,
+      "required_grammar_families": [
+        "grammar.adjective_gender",
+        "grammar.adjective_number",
+        "grammar.determiner_gender",
+        "grammar.determiner_number",
+        "grammar.finite_verb_placement",
+        "grammar.preposition_case",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto"
+      ]
+    },
+    "bs": {
+      "min_grammar_families": 8,
+      "required_grammar_families": [
+        "grammar.adjective_case",
+        "grammar.adjective_gender",
+        "grammar.adjective_number",
+        "grammar.determiner_case",
+        "grammar.determiner_gender",
+        "grammar.determiner_number",
+        "grammar.preposition_case",
+        "grammar.verb_governed_case",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto"
+      ]
+    },
+    "hr": {
+      "min_grammar_families": 8,
+      "required_grammar_families": [
+        "grammar.adjective_case",
+        "grammar.adjective_gender",
+        "grammar.adjective_number",
+        "grammar.determiner_case",
+        "grammar.determiner_gender",
+        "grammar.determiner_number",
+        "grammar.preposition_case",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto"
+      ]
+    },
+    "sr": {
+      "min_grammar_families": 8,
+      "required_grammar_families": [
+        "grammar.adjective_case",
+        "grammar.adjective_gender",
+        "grammar.adjective_number",
+        "grammar.determiner_case",
+        "grammar.determiner_gender",
+        "grammar.determiner_number",
+        "grammar.preposition_case",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto",
+        "latin_script",
+        "cyrillic_script",
+        "no_cross_standard_lexical_substitution"
+      ]
+    },
+    "bg": {
+      "min_grammar_families": 7,
+      "required_grammar_families": [
+        "grammar.adjective_gender",
+        "grammar.adjective_number",
+        "grammar.definite_article_form",
+        "grammar.determiner_gender",
+        "grammar.determiner_number",
+        "grammar.relative_pronoun_agreement",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto"
+      ],
+      "closed_form_inventories": {
+        "grammar.relative_pronoun_agreement": {
+          "language": "bg",
+          "forms": [
+            "който",
+            "която",
+            "което",
+            "които"
+          ],
+          "source": "https://refugee-integration.bg/wp-content/uploads/2023/04/A2-English.pdf",
+          "rationale": "Subject relative pronoun paradigm has exactly four gender/number forms. Require all four plus the unchanged 25 distinct-sentence minimum, rather than inventing a fifth form."
+        }
+      }
+    },
+    "be": {
+      "min_grammar_families": 8,
+      "required_grammar_families": [
+        "grammar.adjective_case",
+        "grammar.adjective_gender",
+        "grammar.adjective_number",
+        "grammar.determiner_case",
+        "grammar.determiner_gender",
+        "grammar.determiner_number",
+        "grammar.preposition_case",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto",
+        "russian_contamination",
+        "orthography_standard_variants"
+      ]
+    },
+    "sl": {
+      "min_grammar_families": 8,
+      "required_grammar_families": [
+        "grammar.adjective_case",
+        "grammar.adjective_gender",
+        "grammar.adjective_number",
+        "grammar.determiner_case",
+        "grammar.determiner_gender",
+        "grammar.determiner_number",
+        "grammar.preposition_case",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto"
+      ]
+    },
+    "hu": {
+      "min_grammar_families": 6,
+      "required_grammar_families": [
+        "grammar.determiner_case",
+        "grammar.determiner_number",
+        "grammar.object_definiteness",
+        "grammar.possessor_agreement",
+        "grammar.verb_governed_case",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto",
+        "attributive_adjectives_invariant",
+        "vowel_harmony",
+        "object_definiteness"
+      ]
+    },
+    "sq": {
+      "min_grammar_families": 8,
+      "required_grammar_families": [
+        "grammar.adjective_case",
+        "grammar.adjective_gender",
+        "grammar.adjective_number",
+        "grammar.determiner_case",
+        "grammar.determiner_gender",
+        "grammar.determiner_number",
+        "grammar.preposition_case",
+        "grammar.verb_governed_case",
+        "grammar.verb_number_agreement",
+        "grammar.verb_person_agreement"
+      ],
+      "required_safety_cases": [
+        "identity_no_edit",
+        "licensed_alternative_veto",
+        "proper_name_protection",
+        "coordination_ambiguity",
+        "cross_language_rejection",
+        "dictionary_valid_replacement_veto"
+      ],
+      "closed_form_inventories": {
+        "grammar.adjective_gender": {
+          "language": "sq",
+          "forms": [
+            "i",
+            "e"
+          ],
+          "source": "https://files.eric.ed.gov/fulltext/ED195133.pdf",
+          "rationale": "This bounded operator corrupts nominative singular adjectival linking articles, whose full source-form inventory is i/e. Both source forms and at least25 distinct supporting sentences remain mandatory. Native noun contexts, not invented marker forms, supply lexical variation."
+        },
+        "grammar.adjective_case": {
+          "language": "sq",
+          "forms": [
+            "i",
+            "e"
+          ],
+          "source": "https://files.eric.ed.gov/fulltext/ED195133.pdf",
+          "rationale": "This bounded operator corrupts nominative singular adjectival linking articles, whose full source-form inventory is i/e. Both source forms and at least25 distinct supporting sentences remain mandatory. Native noun contexts, not invented marker forms, supply lexical variation."
+        }
+      },
+      "adjective_number_coverage_note": "Expanded beyond closed i/e linkers to14 independently attested adjective-base paradigms; ordinary >=5 original forms and >=25 sentences now apply. Not a lowered threshold."
+    }
+  }
+}

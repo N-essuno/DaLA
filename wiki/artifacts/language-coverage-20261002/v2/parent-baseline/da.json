@@ -1,0 +1,9 @@
+{
+  "status": "needs_exact_edit_and_document_lineage_recovery",
+  "input_status": "legacy_originals_unknown_document_lineage",
+  "source_sha256": {
+    "train": "4a0eb71ad8d554eed09069f5f3d6dd1edc202c1f904d4fb5ecef3de7fecc432e",
+    "validation": "380a7edf34147eea4eac3a11cc5d6ea3233bca8d6b8e1331d68215fa16d832f5",
+    "test": "e9469d34f3d085e6c96dfeb9c6851f4c9310ef8854aee43b6543fb137704744d"
+  }
+}

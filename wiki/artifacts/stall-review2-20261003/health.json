@@ -1,0 +1,128 @@
+{
+  "da": {
+    "pid": 1948585,
+    "workers": 18,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "en": {
+    "pid": 1916473,
+    "workers": 26,
+    "affinity": 320,
+    "status": "fallback",
+    "waiver_hash_matches": null
+  },
+  "nl": {
+    "pid": 1964140,
+    "workers": 94,
+    "affinity": 320,
+    "status": "starting",
+    "waiver_hash_matches": true
+  },
+  "nb": {
+    "pid": 1955808,
+    "workers": 10,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "nn": {
+    "pid": 1961211,
+    "workers": 13,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "sv": {
+    "pid": 1952787,
+    "workers": 6,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "is": {
+    "pid": 1963103,
+    "workers": 28,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "pl": {
+    "pid": 1961254,
+    "workers": 13,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "de": {
+    "pid": 1952918,
+    "workers": 6,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "fr": {
+    "pid": 1953016,
+    "workers": 22,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "es": {
+    "pid": 1907162,
+    "workers": 6,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": null
+  },
+  "it": {
+    "pid": 1953064,
+    "workers": 8,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "cs": {
+    "pid": 1959296,
+    "workers": 12,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "ca": {
+    "pid": 1955916,
+    "workers": 10,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "el": {
+    "pid": 1959341,
+    "workers": 14,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "uk": {
+    "pid": 1959408,
+    "workers": 22,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  },
+  "lv": {
+    "pid": 1907101,
+    "workers": 6,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": null
+  },
+  "lt": {
+    "pid": 1963109,
+    "workers": 6,
+    "affinity": 320,
+    "status": "fresh",
+    "waiver_hash_matches": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "nl": {
+    "spelling_only": 776238,
+    "mixed": 43448,
+    "grammar_only": 45310
+  },
+  "fa": {
+    "spelling_only": 907293,
+    "mixed": 37705,
+    "grammar_only": 14687
+  }
+}

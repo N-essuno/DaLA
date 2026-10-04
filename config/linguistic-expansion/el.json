@@ -1,0 +1,1360 @@
+{
+  "language": "el",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "preposition_case",
+      "suffix": "v2_accusative",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "Acc"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controllers": [
+        "από",
+        "με",
+        "χωρίς"
+      ],
+      "marker_order": "before",
+      "required_features": {
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "suffix": "v3_nominal_subject_number",
+      "context": "nominal_subject_number",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sing",
+        "Plur"
+      ],
+      "to_values": [
+        "Sing",
+        "Plur"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Person": [
+          "3"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "grammar_evidence": {
+      "language": "el",
+      "url": "https://universaldependencies.org/el/dep/case.html",
+      "scope": "Modern Greek accusative prepositional nouns to nominative; preserve syncretism veto, disallow contracted or compound markers"
+    },
+    "spelling_principle": {
+      "language": "el",
+      "url": "https://www.greek-language.gr/digitalResources/modern_greek/tools/lexica/glossology_edu/iframe.html?heading=6&id=71",
+      "scope": "Language-specific orthographic confusion, independently rejected nonwords only; synthetic generator, no attested mistake-frequency claim"
+    },
+    "nominal_subject_agreement": {
+      "language": "el",
+      "url": "https://universaldependencies.org/el/index.html",
+      "additional_urls": [
+        "https://universaldependencies.org/el/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    },
+    "present_paradigms": {
+      "language": "el",
+      "url": "https://www.greek-language.gr/greekLang/files/document/modern_greek/grammatiki.triantafyllidi.pdf",
+      "additional_urls": [
+        "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=γράφω"
+      ],
+      "scope": "Closed independently dictionary-screened present active first/third singular paradigms, agent-entered from Greek conjugation patterns; not observed error frequencies or translated templates. Both endpoints must be recognized by the Greek dictionary."
+    }
+  },
+  "spelling_generators": [
+    {
+      "operation": "substitute_grapheme",
+      "suffix": "v2_orthographic_confusions",
+      "min_length": 5,
+      "max_length": 24,
+      "unicode_letters": true,
+      "substitutions": {
+        "ι": [
+          "η",
+          "υ",
+          "ει",
+          "οι"
+        ],
+        "η": [
+          "ι",
+          "υ",
+          "ει",
+          "οι"
+        ],
+        "υ": [
+          "ι",
+          "η",
+          "ει",
+          "οι"
+        ],
+        "ει": [
+          "ι",
+          "η",
+          "υ",
+          "οι"
+        ],
+        "οι": [
+          "ι",
+          "η",
+          "υ",
+          "ει"
+        ],
+        "ί": [
+          "ή",
+          "ύ",
+          "εί",
+          "οί"
+        ],
+        "ή": [
+          "ί",
+          "ύ",
+          "εί",
+          "οί"
+        ],
+        "ύ": [
+          "ί",
+          "ή",
+          "εί",
+          "οί"
+        ],
+        "εί": [
+          "ί",
+          "ή",
+          "ύ",
+          "οί"
+        ],
+        "οί": [
+          "ί",
+          "ή",
+          "ύ",
+          "εί"
+        ],
+        "ε": [
+          "αι"
+        ],
+        "αι": [
+          "ε"
+        ],
+        "έ": [
+          "αί"
+        ],
+        "αί": [
+          "έ"
+        ],
+        "ο": [
+          "ω"
+        ],
+        "ω": [
+          "ο"
+        ],
+        "ό": [
+          "ώ"
+        ],
+        "ώ": [
+          "ό"
+        ]
+      },
+      "protected_graphemes": [
+        "ου",
+        "ού",
+        "αυ",
+        "αύ",
+        "ευ",
+        "εύ",
+        "ηυ",
+        "ηύ",
+        "υι"
+      ]
+    }
+  ],
+  "supplemental_paradigms": [
+    {
+      "lemma": "ακούω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "ακούει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "ακούω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "ακούω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "γράφω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "γράφει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "γράφω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "γράφω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "διαβάζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "διαβάζει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "διαβάζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "διαβάζω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "μένω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "μένει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "μένω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "μένω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "παίζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "παίζει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "παίζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "παίζω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "θέλω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "θέλει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "θέλω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "θέλω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "κάνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "κάνει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "κάνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "κάνω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "βλέπω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "βλέπει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "βλέπω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "βλέπω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "λέω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "λέει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "λέω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "λέω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "ξέρω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "ξέρει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "ξέρω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "ξέρω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "δουλεύω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "δουλεύει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "δουλεύω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "δουλεύω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "μαθαίνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "μαθαίνει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "μαθαίνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "μαθαίνω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "φέρνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "φέρνει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "φέρνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "φέρνω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "περιμένω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "περιμένει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "περιμένω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "περιμένω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "πιστεύω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "πιστεύει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "πιστεύω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "πιστεύω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "δίνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "δίνει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "δίνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "δίνω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "παίρνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "παίρνει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "παίρνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "παίρνω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "πληρώνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "πληρώνει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "πληρώνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "πληρώνω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "αρχίζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "αρχίζει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "αρχίζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "αρχίζω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "συνεχίζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "συνεχίζει"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "συνεχίζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Sing",
+        "Person": "1",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "συνεχίζω"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "ακούω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "ακούν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "γράφω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "γράφουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "διαβάζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "διαβάζουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "μένω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "μένουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "παίζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "παίζουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "θέλω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "θέλουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "κάνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "κάνουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "βλέπω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "βλέπουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "λέω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "λένε"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "ξέρω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "ξέρουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "δουλεύω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "δουλεύουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "μαθαίνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "μαθαίνουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "φέρνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "φέρνουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "περιμένω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "περιμένουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "πιστεύω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "πιστεύουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "δίνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "δίνουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "παίρνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "παίρνουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "πληρώνω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "πληρώνουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "αρχίζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "αρχίζουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    },
+    {
+      "lemma": "συνεχίζω",
+      "pos": "VERB",
+      "features": {
+        "Aspect": "Imp",
+        "Mood": "Ind",
+        "Number": "Plur",
+        "Person": "3",
+        "Tense": "Pres",
+        "VerbForm": "Fin",
+        "Voice": "Act"
+      },
+      "forms": [
+        "συνεχίζουν"
+      ],
+      "normative": true,
+      "evidence_kind": "explicit_language_paradigm"
+    }
+  ]
+}

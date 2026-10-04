@@ -1,0 +1,31 @@
+{
+  "language": "el",
+  "waivers": [
+    {
+      "scope": "validation/challenge",
+      "family": "spelling.insert_character",
+      "observed": 17,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 2 exact source forms (αμνηστία, πωλούνται); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v24/el/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "spelling.insert_character",
+      "observed": 2,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 2 exact source forms (αμνηστία, πωλούνται); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v24/el/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    }
+  ]
+}

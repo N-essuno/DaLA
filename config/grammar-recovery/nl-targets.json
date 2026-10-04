@@ -1,0 +1,15 @@
+{
+  "language": "nl",
+  "additional_family_targets": {
+    "grammar.demonstrative_agreement": 60000,
+    "grammar.subject_verb_agreement": 60000,
+    "grammar.adjective_inflection": 10000,
+    "grammar.possessive_agreement": 5000,
+    "grammar.relative_pronoun_agreement": 5000,
+    "grammar.verb_dt": 10000,
+    "grammar.pronoun_case": 10000,
+    "grammar.preposition_case": 5000
+  },
+  "note": "Additional family memberships, not accepted-pair targets. Stop pursuing unrelated families. Preserve existing pools. Source-limited outcomes require explicit evidence.",
+  "target_rationale": "Pure grammar supply, not grammar-bearing mixed pairs, must support the 2/3 spelling-membership cap. More supply is targeted only inside already licensed families; retain source-exhaustion limits."
+}

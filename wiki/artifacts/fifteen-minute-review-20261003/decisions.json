@@ -1,0 +1,35 @@
+{
+  "da": [],
+  "en": [],
+  "nl": [
+    {
+      "scope": "train/representative",
+      "family": "grammar.demonstrative_agreement",
+      "observed": 475,
+      "nominal_floor": 1000,
+      "recent_gain": 20,
+      "window_seconds": 926.1104967594147,
+      "eta_hours": 6.752889038870732
+    }
+  ],
+  "nb": [],
+  "nn": [],
+  "sv": [],
+  "is": [],
+  "fo": [],
+  "pl": [],
+  "de": [],
+  "fr": [],
+  "es": [],
+  "it": [],
+  "cs": [],
+  "pt-PT": [],
+  "fi": [],
+  "et": [],
+  "ca": [],
+  "el": [],
+  "ro": [],
+  "uk": [],
+  "lv": [],
+  "lt": []
+}

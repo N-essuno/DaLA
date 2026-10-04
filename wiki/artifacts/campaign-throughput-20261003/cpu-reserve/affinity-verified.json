@@ -1,0 +1,6 @@
+{
+  "processes": 590,
+  "threads": 5202,
+  "threads_outside_dala_cpu_set": [],
+  "assigned_workers": 318
+}

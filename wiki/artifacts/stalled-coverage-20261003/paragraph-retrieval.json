@@ -1,0 +1,30 @@
+{
+  "nb": {
+    "source_chunks": 539,
+    "selected_paragraphs": 741,
+    "source_chars": 15700080,
+    "selected_chars": 4306443,
+    "source_offsets_verified": true
+  },
+  "nn": {
+    "source_chunks": 506,
+    "selected_paragraphs": 528,
+    "source_chars": 2846746,
+    "selected_chars": 1747707,
+    "source_offsets_verified": true
+  },
+  "pl": {
+    "source_chunks": 953,
+    "selected_paragraphs": 1261,
+    "source_chars": 3920160,
+    "selected_chars": 545790,
+    "source_offsets_verified": true
+  },
+  "ca": {
+    "source_chunks": 651,
+    "selected_paragraphs": 664,
+    "source_chars": 8507546,
+    "selected_chars": 422766,
+    "source_offsets_verified": true
+  }
+}

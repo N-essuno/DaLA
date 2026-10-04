@@ -1,0 +1,14 @@
+{
+  "language": "fo",
+  "reviewer": "agent_inspection",
+  "human_validation": false,
+  "model_audit": false,
+  "reviews": [
+    {
+      "sentence_sha256": "4423353cb350c77b39c103299b43a2f745a638faf00cb17f4c2ec77fb4110b96",
+      "original": "Møguligt álit í dag Fundurin hjá Rættarnevndini í gjár gjørdist drúgvur.",
+      "judgment": "reject",
+      "reason": "Heading/body concatenation and adjective parsed as subject noun."
+    }
+  ]
+}

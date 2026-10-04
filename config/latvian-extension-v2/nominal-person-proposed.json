@@ -1,0 +1,58 @@
+{
+  "family": "verb_person_agreement",
+  "suffix": "nominal_syncretic_number_v2",
+  "context": "nominal_subject_person",
+  "feature": "Person",
+  "pos": [
+    "VERB",
+    "AUX"
+  ],
+  "from_values": [
+    "3"
+  ],
+  "to_values": [
+    "1",
+    "2"
+  ],
+  "required_features": {
+    "VerbForm": [
+      "Fin"
+    ],
+    "Mood": [
+      "Ind"
+    ],
+    "Person": [
+      "3"
+    ]
+  },
+  "feature_applicability": {
+    "Number": {
+      "Person": [
+        "3"
+      ]
+    }
+  },
+  "recover_syncretic_third_person_number": true,
+  "subject_policy": {
+    "pos": [
+      "NOUN"
+    ],
+    "reject_dependents": [
+      "nummod",
+      "conj",
+      "cc",
+      "appos",
+      "acl",
+      "nmod"
+    ],
+    "reject_clause_dependents": [
+      "expl",
+      "csubj",
+      "conj",
+      "cc"
+    ],
+    "allow_nominal_case": [
+      "Nom"
+    ]
+  }
+}

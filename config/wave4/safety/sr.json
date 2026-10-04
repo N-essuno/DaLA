@@ -1,0 +1,57 @@
+{
+  "language": "sr",
+  "sources": [
+    "https://www.unicode.org/wg2/docs/n5124R-CD6th-3-DOC.pdf"
+  ],
+  "cases": [
+    {
+      "id": "latin_script",
+      "probe": "source_transform_examples",
+      "specification": "config/wave4/source-transforms/sr-cyrillic-latin.json",
+      "examples": [
+        {
+          "original": "Ljudi čitaju knjige.",
+          "expected": "Ljudi čitaju knjige."
+        },
+        {
+          "original": "Đak vidi džep.",
+          "expected": "Đak vidi džep."
+        }
+      ]
+    },
+    {
+      "id": "cyrillic_script",
+      "probe": "source_transform_examples",
+      "specification": "config/wave4/source-transforms/sr-cyrillic-latin.json",
+      "examples": [
+        {
+          "original": "Људи читају књиге.",
+          "expected": "Ljudi čitaju knjige."
+        },
+        {
+          "original": "ЊЕГОШ Ђак Џеп",
+          "expected": "NJEGOŠ Đak Džep"
+        }
+      ]
+    },
+    {
+      "id": "no_cross_standard_lexical_substitution",
+      "probe": "source_transform_examples",
+      "specification": "config/wave4/source-transforms/sr-cyrillic-latin.json",
+      "examples": [
+        {
+          "original": "Хлеб, млеко, воз и општина.",
+          "expected": "Hleb, mleko, voz i opština."
+        },
+        {
+          "original": "Хљеб и млијеко.",
+          "expected": "Hljeb i mlijeko."
+        },
+        {
+          "original": "eBay Python ABC Бeоград",
+          "expected": "eBay Python ABC Бeоград"
+        }
+      ]
+    }
+  ]
+}

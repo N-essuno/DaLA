@@ -1,0 +1,62 @@
+{
+  "language": "be",
+  "sources": [
+    "https://pravilna.by/",
+    "https://github.com/languagetool-org/languagetool/tree/bd0b8ccdedbe426094049e2ccda5230ce36fc4c4/languagetool-language-modules/be"
+  ],
+  "cases": [
+    {
+      "id": "russian_contamination",
+      "probe": "source_text_rejection_examples",
+      "examples": [
+        "Этот небольшой город находится на правом берегу большой реки.",
+        "Молодые студенты читают интересные книги в университетской библиотеке."
+      ],
+      "allowed_reasons": [
+        "source_dictionary_unknown",
+        "source_morphology_conflict",
+        "source_nominal_agreement_conflict",
+        "nonprose_or_quotation"
+      ],
+      "require_native_dictionary_unknown": true
+    },
+    {
+      "id": "orthography_standard_variants",
+      "probe": "forbidden_observed_pairs",
+      "pairs": [
+        [
+          "свет",
+          "сьвет"
+        ],
+        [
+          "песня",
+          "песьня"
+        ],
+        [
+          "змена",
+          "зьмена"
+        ],
+        [
+          "супрацоўніцтва",
+          "супраца"
+        ],
+        [
+          "кірунак",
+          "накірунак"
+        ],
+        [
+          "машын",
+          "машынаў"
+        ],
+        [
+          "мужчын",
+          "мужчынаў"
+        ],
+        [
+          "перакладчык",
+          "перакладнік"
+        ]
+      ]
+    }
+  ]
+}

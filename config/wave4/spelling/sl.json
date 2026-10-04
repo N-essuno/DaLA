@@ -1,0 +1,221 @@
+{
+  "language": "sl",
+  "candidates_sha256": "6458071bf6c626b68f41040fc3e923dce9f95aff8d105746873e01bb0ceb34c1",
+  "accepted": [
+    {
+      "correct": "bližnjih",
+      "incorrect": "bližnih"
+    },
+    {
+      "correct": "bojazljiv",
+      "incorrect": "bojezljiv"
+    },
+    {
+      "correct": "denarjem",
+      "incorrect": "denarjen"
+    },
+    {
+      "correct": "determinizem",
+      "incorrect": "detarminizem"
+    },
+    {
+      "correct": "dobili",
+      "incorrect": "dobilili"
+    },
+    {
+      "correct": "dobimo",
+      "incorrect": "dobino"
+    },
+    {
+      "correct": "domišljije",
+      "incorrect": "domišlije"
+    },
+    {
+      "correct": "etnološki",
+      "incorrect": "etmološki"
+    },
+    {
+      "correct": "hobi",
+      "incorrect": "hobbi"
+    },
+    {
+      "correct": "izzove",
+      "incorrect": "izove"
+    },
+    {
+      "correct": "jima",
+      "incorrect": "jina"
+    },
+    {
+      "correct": "kuhinji",
+      "incorrect": "kihinji"
+    },
+    {
+      "correct": "manjkal",
+      "incorrect": "mankal"
+    },
+    {
+      "correct": "menim",
+      "incorrect": "menimim"
+    },
+    {
+      "correct": "mišljenje",
+      "incorrect": "mišlenje"
+    },
+    {
+      "correct": "nadaljevati",
+      "incorrect": "nadeljevati"
+    },
+    {
+      "correct": "nadaljnja",
+      "incorrect": "nadaljna"
+    },
+    {
+      "correct": "najboljšega",
+      "incorrect": "najbolšega"
+    },
+    {
+      "correct": "najmanj",
+      "incorrect": "najmajn"
+    },
+    {
+      "correct": "nima",
+      "incorrect": "nina"
+    },
+    {
+      "correct": "njim",
+      "incorrect": "njin"
+    },
+    {
+      "correct": "obupan",
+      "incorrect": "obbupan"
+    },
+    {
+      "correct": "obupu",
+      "incorrect": "obbupu"
+    },
+    {
+      "correct": "oddahnejo",
+      "incorrect": "odahnejo"
+    },
+    {
+      "correct": "oddaje",
+      "incorrect": "odaje"
+    },
+    {
+      "correct": "odigrali",
+      "incorrect": "oddigrali"
+    },
+    {
+      "correct": "oditi",
+      "incorrect": "odditi"
+    },
+    {
+      "correct": "pamet",
+      "incorrect": "panet"
+    },
+    {
+      "correct": "peljala",
+      "incorrect": "pelala"
+    },
+    {
+      "correct": "poln",
+      "incorrect": "polm"
+    },
+    {
+      "correct": "pomanjkanje",
+      "incorrect": "pomankanje"
+    },
+    {
+      "correct": "pomočnik",
+      "incorrect": "ponočnik"
+    },
+    {
+      "correct": "posebej",
+      "incorrect": "posebaj"
+    },
+    {
+      "correct": "poveljnik",
+      "incorrect": "povelnik"
+    },
+    {
+      "correct": "pravšnja",
+      "incorrect": "pravnjša"
+    },
+    {
+      "correct": "prejšnja",
+      "incorrect": "prejšna"
+    },
+    {
+      "correct": "primer",
+      "incorrect": "priner"
+    },
+    {
+      "correct": "prosim",
+      "incorrect": "prosin"
+    },
+    {
+      "correct": "razidejo",
+      "incorrect": "razzidejo"
+    },
+    {
+      "correct": "razjarjena",
+      "incorrect": "razzjarjena"
+    },
+    {
+      "correct": "septembru",
+      "incorrect": "septenbru"
+    },
+    {
+      "correct": "staršem",
+      "incorrect": "staršen"
+    },
+    {
+      "correct": "suknjiča",
+      "incorrect": "sukniča"
+    },
+    {
+      "correct": "tekmo",
+      "incorrect": "tekno"
+    },
+    {
+      "correct": "trpljenje",
+      "incorrect": "trplenje"
+    },
+    {
+      "correct": "zadnjič",
+      "incorrect": "zadnič"
+    },
+    {
+      "correct": "zberejo",
+      "incorrect": "zberejejo"
+    },
+    {
+      "correct": "zmanjka",
+      "incorrect": "zmanka"
+    },
+    {
+      "correct": "zmanjkalo",
+      "incorrect": "zmankalo"
+    },
+    {
+      "correct": "zvonjenje",
+      "incorrect": "zvonenje"
+    },
+    {
+      "correct": "čevlji",
+      "incorrect": "čevli"
+    },
+    {
+      "correct": "življenjska",
+      "incorrect": "življenska"
+    },
+    {
+      "correct": "življenjsko",
+      "incorrect": "življensko"
+    }
+  ],
+  "review": "Agent inspected exact nonword substitutions after dictionary screening; no native human validation. Excludes names, style, standard variants, spacing and register changes.",
+  "evidence_kind": "observed_correction_manually_reviewed_upstream",
+  "license": "CC-BY-NC-SA-4.0"
+}

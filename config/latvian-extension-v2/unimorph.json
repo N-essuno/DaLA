@@ -1,0 +1,89 @@
+{
+  "language": "lv",
+  "tags": {
+    "V": {
+      "pos": "VERB"
+    },
+    "V.PTCP": {
+      "VerbForm": "Part"
+    },
+    "V.MSDR": {
+      "VerbForm": "Vnoun"
+    },
+    "NFIN": {
+      "VerbForm": "Inf"
+    },
+    "SG": {
+      "Number": "Sing"
+    },
+    "PL": {
+      "Number": "Plur"
+    },
+    "1": {
+      "Person": "1"
+    },
+    "2": {
+      "Person": "2"
+    },
+    "3": {
+      "Person": "3"
+    },
+    "IND": {
+      "Mood": "Ind"
+    },
+    "IMP": {
+      "Mood": "Imp"
+    },
+    "COND": {
+      "Mood": "Cnd"
+    },
+    "PRS": {
+      "Tense": "Pres"
+    },
+    "PST": {
+      "Tense": "Past"
+    },
+    "FUT": {
+      "Tense": "Fut"
+    },
+    "NEG": {
+      "Polarity": "Neg"
+    },
+    "ACT": {
+      "Voice": "Act"
+    },
+    "PASS": {
+      "Voice": "Pass"
+    }
+  },
+  "conditions": [
+    {
+      "all": [
+        "V"
+      ],
+      "none": [
+        "NFIN",
+        "V.PTCP",
+        "V.MSDR"
+      ],
+      "set": {
+        "VerbForm": "Fin"
+      }
+    },
+    {
+      "all": [
+        "IND"
+      ],
+      "set": {
+        "Evident": "Fh"
+      }
+    }
+  ],
+  "defaults": {
+    "VERB": {
+      "Voice": "Act",
+      "Polarity": "Pos"
+    }
+  },
+  "scope": "Only Latvian UD-training verb lemmas; unknown tags veto-only; separate lexical forms never borrowed across languages"
+}

@@ -1,0 +1,136 @@
+{
+  "language": "lt",
+  "production_profile": "la_output/resources/lithuanian-extension/production-observed/lt/profile.json",
+  "pilot_profile": "la_output/resources/lithuanian-extension/production/lt/profile.json",
+  "pilot_includes_observed_overlay": false,
+  "source": {
+    "counts": {
+      "documents_scanned": 211292,
+      "outside_pilot_length_window": 87442,
+      "selected_documents": 123850,
+      "selected_characters": 265831481
+    },
+    "recipe": {
+      "language": "lt",
+      "format": "wikipedia_parquet",
+      "name": "Wikipedia_lt",
+      "dataset": "wikimedia/wikipedia:lt",
+      "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+      "file": "20231101.lt/train-00000-of-00001.parquet",
+      "parquet_sha256": "ea5d0fc4e8d742ff8300dbb3607ba6f84a45ee8ac243cec8b6ea14746fda2f4b",
+      "receipt": "sources/lt-wikipedia.json",
+      "license": "CC-BY-SA-3.0; GFDL",
+      "min_chars": 600,
+      "max_chars": 60000
+    },
+    "output_sha256": "36614aea235d351c348ca90dcad0fed03f9460127cf0fe582427e5cacf6c602d",
+    "target_rulebook_sha256": null,
+    "target_families": [],
+    "quality": "source candidates; sentence screening still required"
+  },
+  "pilot_documents": 200,
+  "parsed_sentences": 4307,
+  "prepared_candidates": 308,
+  "screened_pairs": 307,
+  "splits": {
+    "test": 52,
+    "train": 247,
+    "validation": 8
+  },
+  "families": {
+    "spelling": 276,
+    "adjective_case": 3,
+    "preposition_case": 11,
+    "determiner_number": 5,
+    "determiner_case": 8,
+    "determiner_gender": 4
+  },
+  "rules": {
+    "lt_spelling_transpose_internal": 92,
+    "lt_spelling_substitute_character": 98,
+    "lt_adjective_case_ud": 3,
+    "lt_spelling_delete_internal": 86,
+    "lt_preposition_case_genitive": 5,
+    "lt_determiner_number_ud": 5,
+    "lt_determiner_case_ud": 8,
+    "lt_preposition_case_accusative": 6,
+    "lt_determiner_gender_ud": 4
+  },
+  "documents_with_pairs": 97,
+  "unique_originals": 307,
+  "files": [
+    {
+      "path": "la_output/european_pilots/lithuanian_wikipedia_cpu_v1/lt/test/pairs.jsonl",
+      "sha256": "6da1eb789c937837096583d7d91127c49eea81be93c58b264dd2a2caef931704"
+    },
+    {
+      "path": "la_output/european_pilots/lithuanian_wikipedia_cpu_v1/lt/train/pairs.jsonl",
+      "sha256": "f02ef0ebc418da6a6eaa17263c388f798e3446b2201e1e4b43406ab8bc97b93d"
+    },
+    {
+      "path": "la_output/european_pilots/lithuanian_wikipedia_cpu_v1/lt/validation/pairs.jsonl",
+      "sha256": "a7e685d1c84fac5402fd12c73af3a5f7fc3bf17a42f8435809bace206544ab60"
+    }
+  ],
+  "status": "CPU screened, not model audited or release balanced",
+  "observed_spelling": {
+    "language": "lt",
+    "evidence_sha256": "691200dae8cbbd60dd4ba6fdea810b055feeef80175af8239f92aecd0d204ac7",
+    "accepted": [
+      {
+        "correct": "sąvokas",
+        "incorrect": "savokas"
+      },
+      {
+        "correct": "įdomu",
+        "incorrect": "idomu"
+      },
+      {
+        "correct": "pirmąja",
+        "incorrect": "pirmaja"
+      },
+      {
+        "correct": "didžiąsias",
+        "incorrect": "didžiasias"
+      },
+      {
+        "correct": "pirmąsias",
+        "incorrect": "pirmasias"
+      },
+      {
+        "correct": "ypatingai",
+        "incorrect": "ipatingai"
+      },
+      {
+        "correct": "ypatingai",
+        "incorrect": "įpatingai"
+      },
+      {
+        "correct": "taisyklingai",
+        "incorrect": "taisiklingai"
+      },
+      {
+        "correct": "žodžiuose",
+        "incorrect": "žodžiose"
+      },
+      {
+        "correct": "skiriamas",
+        "incorrect": "skiremas"
+      }
+    ],
+    "rejected": [
+      {
+        "correct": "nesusimąsto",
+        "incorrect": "nesusimasto",
+        "reason": "original_unrecognized_or_replacement_recognized"
+      },
+      {
+        "correct": "buvimo",
+        "incorrect": "būvimo",
+        "reason": "original_unrecognized_or_replacement_recognized"
+      }
+    ],
+    "rulebook_sha256": "7cc9116219de572649cac4327222b3236f8b1591c147ddf1d4515f02b2b53aa0"
+  },
+  "tests_passed": 7
+}

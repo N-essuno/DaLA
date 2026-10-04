@@ -1,0 +1,560 @@
+{
+  "evidence": "Local-screened candidates only; not model acceptance or natural error frequencies",
+  "languages": [
+    {
+      "language": "ca",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.transpose_internal": 50,
+        "spelling.delete_internal": 50,
+        "spelling.substitute_character": 28,
+        "grammar.determiner_number": 32,
+        "grammar.adjective_number": 7,
+        "grammar.determiner_gender": 27,
+        "grammar.adjective_gender": 2,
+        "grammar.verb_person_agreement": 1,
+        "grammar.perfect_verb_form": 3,
+        "grammar.verb_number_agreement": 1
+      },
+      "error_count_candidates": {
+        "1": 201,
+        "5": 34,
+        "2": 185,
+        "3": 122,
+        "4": 64,
+        "6": 6
+      },
+      "candidates": 612,
+      "input_sha256": "9b6386a865e6bcd898cdb3141de82cd6deb10d2dcaf1fa15f3ace40ac6b47ed3"
+    },
+    {
+      "language": "cs",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.delete_internal": 49,
+        "grammar.adjective_case": 9,
+        "spelling.substitute_character": 47,
+        "spelling.transpose_internal": 49,
+        "grammar.verb_number_agreement": 1,
+        "grammar.determiner_case": 3,
+        "grammar.preposition_case": 7,
+        "grammar.governed_infinitive": 2,
+        "grammar.adjective_gender": 1,
+        "grammar.adjective_number": 2
+      },
+      "error_count_candidates": {
+        "2": 132,
+        "3": 94,
+        "1": 170,
+        "5": 18,
+        "6": 14,
+        "4": 38
+      },
+      "candidates": 466,
+      "input_sha256": "93a4f21c1af287fac97b4a080f5ecadc8591d5c6e67ad6fdf499ee6a0677ced4"
+    },
+    {
+      "language": "da",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {},
+      "error_count_candidates": {},
+      "candidates": 0,
+      "input_sha256": "7476823f2aed9f99aa5dad44a42653a81704b65832cf2854d351311e99d90c16"
+    },
+    {
+      "language": "de",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "grammar.verb_person_agreement": 10,
+        "spelling.substitute_character": 27,
+        "spelling.delete_internal": 49,
+        "grammar.determiner_gender": 11,
+        "grammar.determiner_case": 2,
+        "grammar.perfect_verb_form": 1,
+        "grammar.verb_number_agreement": 11,
+        "spelling.transpose_internal": 49,
+        "grammar.adjective_gender": 2
+      },
+      "error_count_candidates": {
+        "1": 162,
+        "2": 109,
+        "4": 18,
+        "3": 44,
+        "5": 6
+      },
+      "candidates": 339,
+      "input_sha256": "d82eab6fc7bc0ec93fb193fec9085a0294546b3ea0783e34d5b55295e6617fff"
+    },
+    {
+      "language": "el",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.delete_internal": 99,
+        "spelling.substitute_character": 98,
+        "grammar.determiner_number": 60,
+        "spelling.transpose_internal": 99,
+        "grammar.determiner_case": 64,
+        "grammar.determiner_gender": 19,
+        "grammar.adjective_case": 5,
+        "grammar.adjective_number": 4
+      },
+      "error_count_candidates": {
+        "2": 340,
+        "1": 451,
+        "4": 124,
+        "3": 214,
+        "5": 64,
+        "6": 28
+      },
+      "candidates": 1221,
+      "input_sha256": "1ca8d614859b39eb5b037fff7efff6f161442a57809e0eccc477d8fef4093fc1"
+    },
+    {
+      "language": "en",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.duplicate_consonant": 92,
+        "spelling.transpose_internal": 92,
+        "spelling.delete_doubled_consonant": 14,
+        "grammar.modal_verb_form": 11,
+        "spelling.delete_internal": 8,
+        "grammar.demonstrative_number": 3,
+        "grammar.perfect_participle": 5,
+        "grammar.subject_verb_agreement": 19,
+        "spelling.lexical_other": 2,
+        "spelling.substitute_character": 8,
+        "grammar.do_support_form": 4,
+        "grammar.word_swap": 3
+      },
+      "error_count_candidates": {
+        "2": 242,
+        "4": 167,
+        "1": 262,
+        "5": 150,
+        "6": 105,
+        "3": 206
+      },
+      "candidates": 1132,
+      "input_sha256": "e20286499388574964100e8beb6500c2ad473d4f9aa76c7d3e4c49d6b43a3aab"
+    },
+    {
+      "language": "es",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.delete_internal": 50,
+        "spelling.substitute_character": 31,
+        "grammar.determiner_number": 45,
+        "spelling.transpose_internal": 50,
+        "grammar.determiner_gender": 39,
+        "grammar.adjective_gender": 6,
+        "grammar.adjective_number": 9,
+        "grammar.perfect_verb_form": 2,
+        "grammar.verb_number_agreement": 1
+      },
+      "error_count_candidates": {
+        "2": 223,
+        "1": 233,
+        "3": 164,
+        "5": 42,
+        "4": 96,
+        "6": 18
+      },
+      "candidates": 776,
+      "input_sha256": "31cc3eed2c16177772f0dd77a2a68fd8ba7e305e0bae0fef2ec467a9b775d11d"
+    },
+    {
+      "language": "et",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.transpose_internal": 50,
+        "spelling.substitute_character": 31,
+        "spelling.delete_internal": 50,
+        "grammar.verb_person_agreement": 3,
+        "grammar.determiner_case": 4,
+        "grammar.determiner_number": 4,
+        "grammar.adjective_case": 4,
+        "grammar.adjective_number": 3,
+        "grammar.verb_number_agreement": 1
+      },
+      "error_count_candidates": {
+        "3": 58,
+        "6": 12,
+        "1": 150,
+        "2": 98,
+        "4": 22,
+        "5": 18
+      },
+      "candidates": 358,
+      "input_sha256": "29928a2fabdb8f6ad61b060e705a98f028dbb77bf204070adb657c2d3a136f96"
+    },
+    {
+      "language": "fi",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.delete_internal": 100,
+        "spelling.transpose_internal": 100,
+        "grammar.adjective_number": 10,
+        "grammar.adjective_case": 11,
+        "spelling.substitute_character": 68,
+        "grammar.verb_number_agreement": 6,
+        "grammar.verb_person_agreement": 5
+      },
+      "error_count_candidates": {
+        "2": 206,
+        "1": 300,
+        "5": 18,
+        "3": 116,
+        "4": 56,
+        "6": 4
+      },
+      "candidates": 700,
+      "input_sha256": "bb94c2dc1e29224bf2509057fa4f9e42a3e32a74eff6225937f86902a5792fe7"
+    },
+    {
+      "language": "fo",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "grammar.verb_number_agreement": 19,
+        "spelling.substitute_character": 47,
+        "spelling.duplicate_consonant": 50,
+        "grammar.verb_person_agreement": 7,
+        "grammar.determiner_case": 8,
+        "spelling.delete_doubled_consonant": 25,
+        "spelling.delete_internal": 50,
+        "grammar.governed_infinitive": 14,
+        "grammar.perfect_verb_form": 4,
+        "spelling.transpose_internal": 50,
+        "grammar.determiner_number": 9,
+        "grammar.determiner_gender": 9,
+        "grammar.adjective_definite": 1,
+        "grammar.preposition_case": 1,
+        "grammar.adjective_gender": 2,
+        "grammar.adjective_case": 4
+      },
+      "error_count_candidates": {
+        "1": 300,
+        "3": 88,
+        "2": 162,
+        "5": 24,
+        "4": 50,
+        "6": 2
+      },
+      "candidates": 626,
+      "input_sha256": "773aad3f8896f21faa2a37f573ce59885edcef67644e8234bb476a1e8439aa17"
+    },
+    {
+      "language": "fr",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.transpose_internal": 50,
+        "spelling.delete_internal": 50,
+        "grammar.adjective_number": 14,
+        "spelling.substitute_character": 37,
+        "grammar.governed_infinitive": 2,
+        "grammar.determiner_gender": 5,
+        "grammar.perfect_verb_form": 2,
+        "grammar.verb_person_agreement": 4,
+        "grammar.adjective_gender": 2,
+        "grammar.verb_number_agreement": 5
+      },
+      "error_count_candidates": {
+        "4": 48,
+        "1": 171,
+        "2": 131,
+        "5": 22,
+        "6": 14,
+        "3": 92
+      },
+      "candidates": 478,
+      "input_sha256": "6e5eff28752c48266c72f6ff77bd9bcc1b8f119ecb742d2523ea970ae66ebcb9"
+    },
+    {
+      "language": "is",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.duplicate_consonant": 50,
+        "spelling.substitute_character": 45,
+        "spelling.transpose_internal": 50,
+        "grammar.determiner_number": 6,
+        "grammar.governed_infinitive": 17,
+        "grammar.determiner_case": 9,
+        "spelling.delete_doubled_consonant": 30,
+        "spelling.delete_internal": 50,
+        "grammar.determiner_gender": 7,
+        "grammar.adjective_gender": 4,
+        "grammar.verb_number_agreement": 5,
+        "grammar.adjective_case": 4,
+        "grammar.verb_person_agreement": 1,
+        "grammar.adjective_number": 2,
+        "grammar.perfect_verb_form": 2
+      },
+      "error_count_candidates": {
+        "3": 90,
+        "2": 148,
+        "1": 282,
+        "5": 22,
+        "4": 50,
+        "6": 8
+      },
+      "candidates": 600,
+      "input_sha256": "c21450978632a349eee4e45f1b406c18c967eb91289e2557f840231e3ddd08b8"
+    },
+    {
+      "language": "it",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.transpose_internal": 50,
+        "spelling.delete_internal": 50,
+        "grammar.determiner_number": 22,
+        "grammar.determiner_gender": 28,
+        "grammar.adjective_number": 6,
+        "grammar.adjective_gender": 6,
+        "grammar.perfect_verb_form": 2
+      },
+      "error_count_candidates": {
+        "3": 140,
+        "1": 164,
+        "2": 187,
+        "5": 54,
+        "6": 22,
+        "4": 106
+      },
+      "candidates": 673,
+      "input_sha256": "a4022c81f856aa5ee098c4cd5dbffef73f6b7552238fe16831e2c0a7c5245d2b"
+    },
+    {
+      "language": "nb",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.duplicate_consonant": 46,
+        "spelling.delete_internal": 46,
+        "grammar.governed_infinitive": 23,
+        "grammar.determiner_gender": 16,
+        "spelling.transpose_internal": 46,
+        "spelling.substitute_character": 30,
+        "grammar.adjective_number": 5,
+        "spelling.delete_doubled_consonant": 37,
+        "grammar.adjective_gender": 7,
+        "grammar.pronoun_case": 2,
+        "grammar.adjective_definite": 3,
+        "grammar.perfect_verb_form": 2
+      },
+      "error_count_candidates": {
+        "1": 280,
+        "2": 198,
+        "3": 129,
+        "5": 34,
+        "4": 82,
+        "6": 16
+      },
+      "candidates": 739,
+      "input_sha256": "c29882606ad21258be206b5209611ae819d0bba4f9bcd2b47bc4b5640638a68b"
+    },
+    {
+      "language": "nl",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.transpose_internal": 95,
+        "grammar.article_number": 2,
+        "spelling.duplicate_consonant": 95,
+        "spelling.delete_doubled_consonant": 37,
+        "grammar.article_gender": 38,
+        "grammar.adjective_inflection": 3,
+        "spelling.substitute_character": 8,
+        "grammar.subject_verb_agreement": 1,
+        "grammar.demonstrative_agreement": 3,
+        "spelling.insert_character": 4
+      },
+      "error_count_candidates": {
+        "1": 282,
+        "5": 193,
+        "2": 279,
+        "3": 249,
+        "4": 223,
+        "6": 155
+      },
+      "candidates": 1381,
+      "input_sha256": "a68a0dded666f27d08fcd2e4ba59352d4d3d25d03b25d0d137224d154d30ca9f"
+    },
+    {
+      "language": "nn",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "grammar.adjective_number": 3,
+        "spelling.duplicate_consonant": 50,
+        "spelling.delete_internal": 50,
+        "grammar.determiner_gender": 10,
+        "spelling.substitute_character": 25,
+        "spelling.transpose_internal": 50,
+        "grammar.adjective_definite": 1,
+        "spelling.delete_doubled_consonant": 26,
+        "grammar.governed_infinitive": 8,
+        "grammar.perfect_verb_form": 3,
+        "grammar.adjective_gender": 2
+      },
+      "error_count_candidates": {
+        "2": 134,
+        "4": 32,
+        "3": 74,
+        "1": 228,
+        "5": 8,
+        "6": 2
+      },
+      "candidates": 478,
+      "input_sha256": "0be068b686dff3e16d7ebf190a5bd277b9a302579eeb75394b9040796ee75d94"
+    },
+    {
+      "language": "pl",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "grammar.adjective_gender": 17,
+        "grammar.governed_infinitive": 6,
+        "grammar.determiner_case": 13,
+        "spelling.duplicate_consonant": 49,
+        "spelling.substitute_character": 46,
+        "grammar.adjective_case": 27,
+        "spelling.transpose_internal": 49,
+        "grammar.determiner_number": 10,
+        "grammar.determiner_gender": 9,
+        "grammar.adjective_number": 19,
+        "spelling.delete_internal": 49,
+        "grammar.preposition_case": 11,
+        "spelling.delete_doubled_consonant": 6,
+        "grammar.verb_number_agreement": 1,
+        "grammar.verb_person_agreement": 1
+      },
+      "error_count_candidates": {
+        "2": 216,
+        "4": 116,
+        "1": 320,
+        "5": 88,
+        "3": 168,
+        "6": 54
+      },
+      "candidates": 962,
+      "input_sha256": "dbb1a8b7454cbe4685afbee63fd46c88394f8c653dfc4b0fcfe4307c38ab8d3a"
+    },
+    {
+      "language": "pt-PT",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.substitute_character": 47,
+        "spelling.delete_internal": 50,
+        "grammar.determiner_number": 24,
+        "spelling.transpose_internal": 50,
+        "grammar.determiner_gender": 21,
+        "grammar.verb_person_agreement": 1,
+        "grammar.verb_number_agreement": 1
+      },
+      "error_count_candidates": {
+        "1": 194,
+        "3": 111,
+        "2": 172,
+        "5": 40,
+        "4": 76,
+        "6": 12
+      },
+      "candidates": 605,
+      "input_sha256": "6595a6f8bcc7f606f4f7cea2f20db4a106d67ca6e85463cf1d3eb6d7919d398e"
+    },
+    {
+      "language": "ro",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "grammar.determiner_case": 9,
+        "grammar.determiner_gender": 13,
+        "grammar.determiner_number": 6,
+        "spelling.transpose_internal": 50,
+        "spelling.delete_internal": 50,
+        "spelling.substitute_character": 39,
+        "grammar.adjective_gender": 4,
+        "grammar.verb_person_agreement": 1
+      },
+      "error_count_candidates": {
+        "5": 26,
+        "1": 172,
+        "4": 44,
+        "2": 132,
+        "3": 94,
+        "6": 8
+      },
+      "candidates": 476,
+      "input_sha256": "8bdfd71d51d74712e81862abb1b2e9fb0c4569a27eeb3430b1a7051df8eaa7d2"
+    },
+    {
+      "language": "sv",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.duplicate_consonant": 50,
+        "spelling.transpose_internal": 50,
+        "grammar.adjective_definite": 4,
+        "grammar.determiner_number": 27,
+        "spelling.delete_internal": 50,
+        "grammar.governed_infinitive": 26,
+        "grammar.determiner_gender": 21,
+        "grammar.adjective_number": 4,
+        "grammar.adjective_gender": 8,
+        "spelling.delete_doubled_consonant": 42,
+        "spelling.substitute_character": 46,
+        "grammar.perfect_verb_form": 4
+      },
+      "error_count_candidates": {
+        "4": 128,
+        "6": 30,
+        "3": 162,
+        "2": 223,
+        "5": 68,
+        "1": 332
+      },
+      "candidates": 943,
+      "input_sha256": "3b5c9ec248b993e15a3b32fccea3449a37ba46f8d449b9318dd7bad27dc5dd0f"
+    },
+    {
+      "language": "uk",
+      "evidence": "local_screening_not_audit_acceptance",
+      "scope": "train only; distinct supporting documents",
+      "family_support": {
+        "spelling.delete_internal": 50,
+        "grammar.determiner_case": 9,
+        "grammar.determiner_gender": 2,
+        "spelling.transpose_internal": 50,
+        "grammar.determiner_number": 8,
+        "grammar.adjective_case": 7,
+        "grammar.preposition_case": 9,
+        "grammar.adjective_number": 3,
+        "spelling.substitute_character": 13,
+        "grammar.adjective_gender": 2
+      },
+      "error_count_candidates": {
+        "4": 72,
+        "2": 148,
+        "1": 153,
+        "3": 118,
+        "6": 12,
+        "5": 26
+      },
+      "candidates": 529,
+      "input_sha256": "1c0307b4f7548e109bb387bbb81e281cce6843c2ee2a1aab8dde62c67b4fbfff"
+    }
+  ]
+}

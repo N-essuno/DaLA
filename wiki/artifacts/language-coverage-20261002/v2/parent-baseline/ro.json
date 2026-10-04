@@ -1,0 +1,566 @@
+{
+  "status": "parent_pool_baseline",
+  "input_status": "v1_pair_audited_not_v2_composition_audited",
+  "coverage": {
+    "ro/test/challenge": {
+      "pairs": 14355,
+      "families": {
+        "grammar.determiner_gender": 2792,
+        "grammar.determiner_case": 1367,
+        "spelling.transpose_internal": 4251,
+        "spelling.delete_internal": 3937,
+        "grammar.determiner_number": 861,
+        "grammar.adjective_gender": 210,
+        "spelling.substitute_character": 532,
+        "grammar.adjective_case": 40,
+        "grammar.adjective_number": 192,
+        "grammar.verb_person_agreement": 113,
+        "grammar.verb_number_agreement": 60
+      },
+      "categories": {
+        "grammar": 5635,
+        "spelling": 8720
+      },
+      "error_counts": {
+        "1": 14355
+      },
+      "error_count_target": {
+        "1": 7177,
+        "2": 3589,
+        "3": 1794,
+        "4": 897,
+        "5": 449,
+        "6": 449
+      },
+      "sources": {
+        "Wikipedia_ro": 14355
+      },
+      "evidence_edit_counts": {
+        "contextual_rule": 5635,
+        "generated": 8720
+      },
+      "violations": [
+        "family:spelling.transpose_internal",
+        "family:spelling.delete_internal",
+        "error_count_distribution"
+      ],
+      "family_diversity": {
+        "grammar.determiner_gender": {
+          "words": 28,
+          "documents": 1676,
+          "substitutions": 28,
+          "top_substitution_edits": 1544
+        },
+        "grammar.determiner_case": {
+          "words": 9,
+          "documents": 956,
+          "substitutions": 9,
+          "top_substitution_edits": 1176
+        },
+        "spelling.transpose_internal": {
+          "words": 3160,
+          "documents": 2144,
+          "substitutions": 3750,
+          "top_substitution_edits": 13
+        },
+        "spelling.delete_internal": {
+          "words": 2942,
+          "documents": 2020,
+          "substitutions": 3497,
+          "top_substitution_edits": 13
+        },
+        "grammar.determiner_number": {
+          "words": 24,
+          "documents": 587,
+          "substitutions": 24,
+          "top_substitution_edits": 215
+        },
+        "grammar.adjective_gender": {
+          "words": 71,
+          "documents": 186,
+          "substitutions": 71,
+          "top_substitution_edits": 13
+        },
+        "spelling.substitute_character": {
+          "words": 411,
+          "documents": 452,
+          "substitutions": 417,
+          "top_substitution_edits": 8
+        },
+        "grammar.adjective_case": {
+          "words": 12,
+          "documents": 38,
+          "substitutions": 12,
+          "top_substitution_edits": 12
+        },
+        "grammar.adjective_number": {
+          "words": 35,
+          "documents": 165,
+          "substitutions": 35,
+          "top_substitution_edits": 51
+        },
+        "grammar.verb_person_agreement": {
+          "words": 51,
+          "documents": 95,
+          "substitutions": 51,
+          "top_substitution_edits": 20
+        },
+        "grammar.verb_number_agreement": {
+          "words": 26,
+          "documents": 57,
+          "substitutions": 26,
+          "top_substitution_edits": 15
+        }
+      }
+    },
+    "ro/test/representative": {
+      "pairs": 15001,
+      "families": {
+        "grammar.determiner_gender": 2905,
+        "spelling.delete_internal": 4058,
+        "spelling.transpose_internal": 4513,
+        "grammar.determiner_case": 1413,
+        "grammar.adjective_gender": 206,
+        "grammar.verb_person_agreement": 148,
+        "grammar.determiner_number": 864,
+        "grammar.adjective_number": 198,
+        "spelling.substitute_character": 578,
+        "grammar.adjective_case": 51,
+        "grammar.verb_number_agreement": 67
+      },
+      "categories": {
+        "grammar": 5852,
+        "spelling": 9149
+      },
+      "error_counts": {
+        "1": 15001
+      },
+      "error_count_target": {
+        "1": 7500,
+        "2": 3750,
+        "3": 1875,
+        "4": 938,
+        "5": 469,
+        "6": 469
+      },
+      "sources": {
+        "Wikipedia_ro": 15001
+      },
+      "evidence_edit_counts": {
+        "contextual_rule": 5852,
+        "generated": 9149
+      },
+      "violations": [
+        "family:spelling.delete_internal",
+        "family:spelling.transpose_internal",
+        "error_count_distribution"
+      ],
+      "family_diversity": {
+        "grammar.determiner_gender": {
+          "words": 27,
+          "documents": 1702,
+          "substitutions": 27,
+          "top_substitution_edits": 1542
+        },
+        "spelling.delete_internal": {
+          "words": 2993,
+          "documents": 2114,
+          "substitutions": 3635,
+          "top_substitution_edits": 15
+        },
+        "spelling.transpose_internal": {
+          "words": 3339,
+          "documents": 2224,
+          "substitutions": 3983,
+          "top_substitution_edits": 11
+        },
+        "grammar.determiner_case": {
+          "words": 7,
+          "documents": 984,
+          "substitutions": 7,
+          "top_substitution_edits": 1261
+        },
+        "grammar.adjective_gender": {
+          "words": 64,
+          "documents": 184,
+          "substitutions": 65,
+          "top_substitution_edits": 21
+        },
+        "grammar.verb_person_agreement": {
+          "words": 61,
+          "documents": 135,
+          "substitutions": 61,
+          "top_substitution_edits": 33
+        },
+        "grammar.determiner_number": {
+          "words": 25,
+          "documents": 581,
+          "substitutions": 25,
+          "top_substitution_edits": 217
+        },
+        "grammar.adjective_number": {
+          "words": 34,
+          "documents": 185,
+          "substitutions": 34,
+          "top_substitution_edits": 57
+        },
+        "spelling.substitute_character": {
+          "words": 435,
+          "documents": 467,
+          "substitutions": 447,
+          "top_substitution_edits": 10
+        },
+        "grammar.adjective_case": {
+          "words": 15,
+          "documents": 49,
+          "substitutions": 15,
+          "top_substitution_edits": 11
+        },
+        "grammar.verb_number_agreement": {
+          "words": 27,
+          "documents": 62,
+          "substitutions": 27,
+          "top_substitution_edits": 13
+        }
+      }
+    },
+    "ro/train/representative": {
+      "pairs": 241194,
+      "families": {
+        "spelling.delete_internal": 65032,
+        "grammar.determiner_case": 22699,
+        "grammar.determiner_gender": 46683,
+        "grammar.determiner_number": 14138,
+        "spelling.transpose_internal": 72585,
+        "grammar.adjective_gender": 3338,
+        "grammar.verb_person_agreement": 2174,
+        "spelling.substitute_character": 9111,
+        "grammar.adjective_case": 695,
+        "grammar.adjective_number": 3710,
+        "grammar.verb_number_agreement": 1029
+      },
+      "categories": {
+        "spelling": 146728,
+        "grammar": 94466
+      },
+      "error_counts": {
+        "1": 241194
+      },
+      "error_count_target": {
+        "1": 120597,
+        "2": 60299,
+        "3": 30149,
+        "4": 15075,
+        "5": 7537,
+        "6": 7537
+      },
+      "sources": {
+        "Wikipedia_ro": 241194
+      },
+      "evidence_edit_counts": {
+        "generated": 146728,
+        "contextual_rule": 94466
+      },
+      "violations": [
+        "family:spelling.delete_internal",
+        "family:spelling.transpose_internal",
+        "error_count_distribution"
+      ],
+      "family_diversity": {
+        "spelling.delete_internal": {
+          "words": 21188,
+          "documents": 33385,
+          "substitutions": 36805,
+          "top_substitution_edits": 190
+        },
+        "grammar.determiner_case": {
+          "words": 15,
+          "documents": 16083,
+          "substitutions": 15,
+          "top_substitution_edits": 19775
+        },
+        "grammar.determiner_gender": {
+          "words": 38,
+          "documents": 27490,
+          "substitutions": 39,
+          "top_substitution_edits": 25477
+        },
+        "grammar.determiner_number": {
+          "words": 29,
+          "documents": 10078,
+          "substitutions": 29,
+          "top_substitution_edits": 3465
+        },
+        "spelling.transpose_internal": {
+          "words": 23007,
+          "documents": 35883,
+          "substitutions": 39182,
+          "top_substitution_edits": 188
+        },
+        "grammar.adjective_gender": {
+          "words": 139,
+          "documents": 3004,
+          "substitutions": 142,
+          "top_substitution_edits": 209
+        },
+        "grammar.verb_person_agreement": {
+          "words": 195,
+          "documents": 1929,
+          "substitutions": 195,
+          "top_substitution_edits": 552
+        },
+        "spelling.substitute_character": {
+          "words": 3466,
+          "documents": 7503,
+          "substitutions": 3628,
+          "top_substitution_edits": 123
+        },
+        "grammar.adjective_case": {
+          "words": 34,
+          "documents": 669,
+          "substitutions": 34,
+          "top_substitution_edits": 165
+        },
+        "grammar.adjective_number": {
+          "words": 57,
+          "documents": 3273,
+          "substitutions": 57,
+          "top_substitution_edits": 1047
+        },
+        "grammar.verb_number_agreement": {
+          "words": 129,
+          "documents": 977,
+          "substitutions": 130,
+          "top_substitution_edits": 191
+        }
+      }
+    },
+    "ro/validation/challenge": {
+      "pairs": 14652,
+      "families": {
+        "spelling.delete_internal": 4007,
+        "spelling.transpose_internal": 4296,
+        "grammar.determiner_gender": 2895,
+        "spelling.substitute_character": 573,
+        "grammar.determiner_case": 1404,
+        "grammar.adjective_gender": 191,
+        "grammar.determiner_number": 802,
+        "grammar.adjective_number": 237,
+        "grammar.verb_person_agreement": 150,
+        "grammar.adjective_case": 40,
+        "grammar.verb_number_agreement": 57
+      },
+      "categories": {
+        "spelling": 8876,
+        "grammar": 5776
+      },
+      "error_counts": {
+        "1": 14652
+      },
+      "error_count_target": {
+        "1": 7326,
+        "2": 3663,
+        "3": 1831,
+        "4": 916,
+        "5": 458,
+        "6": 458
+      },
+      "sources": {
+        "Wikipedia_ro": 14652
+      },
+      "evidence_edit_counts": {
+        "generated": 8876,
+        "contextual_rule": 5776
+      },
+      "violations": [
+        "family:spelling.delete_internal",
+        "family:spelling.transpose_internal",
+        "error_count_distribution"
+      ],
+      "family_diversity": {
+        "spelling.delete_internal": {
+          "words": 2949,
+          "documents": 2113,
+          "substitutions": 3555,
+          "top_substitution_edits": 12
+        },
+        "spelling.transpose_internal": {
+          "words": 3211,
+          "documents": 2180,
+          "substitutions": 3812,
+          "top_substitution_edits": 12
+        },
+        "grammar.determiner_gender": {
+          "words": 24,
+          "documents": 1746,
+          "substitutions": 24,
+          "top_substitution_edits": 1567
+        },
+        "spelling.substitute_character": {
+          "words": 447,
+          "documents": 481,
+          "substitutions": 452,
+          "top_substitution_edits": 9
+        },
+        "grammar.determiner_case": {
+          "words": 11,
+          "documents": 986,
+          "substitutions": 11,
+          "top_substitution_edits": 1220
+        },
+        "grammar.adjective_gender": {
+          "words": 57,
+          "documents": 178,
+          "substitutions": 57,
+          "top_substitution_edits": 14
+        },
+        "grammar.determiner_number": {
+          "words": 23,
+          "documents": 616,
+          "substitutions": 23,
+          "top_substitution_edits": 214
+        },
+        "grammar.adjective_number": {
+          "words": 39,
+          "documents": 208,
+          "substitutions": 39,
+          "top_substitution_edits": 55
+        },
+        "grammar.verb_person_agreement": {
+          "words": 54,
+          "documents": 138,
+          "substitutions": 54,
+          "top_substitution_edits": 46
+        },
+        "grammar.adjective_case": {
+          "words": 14,
+          "documents": 37,
+          "substitutions": 14,
+          "top_substitution_edits": 10
+        },
+        "grammar.verb_number_agreement": {
+          "words": 27,
+          "documents": 54,
+          "substitutions": 27,
+          "top_substitution_edits": 12
+        }
+      }
+    },
+    "ro/validation/representative": {
+      "pairs": 14702,
+      "families": {
+        "grammar.determiner_gender": 2891,
+        "spelling.transpose_internal": 4396,
+        "grammar.verb_person_agreement": 106,
+        "spelling.delete_internal": 3925,
+        "grammar.adjective_number": 235,
+        "grammar.determiner_number": 888,
+        "grammar.determiner_case": 1406,
+        "grammar.verb_number_agreement": 53,
+        "grammar.adjective_gender": 241,
+        "spelling.substitute_character": 517,
+        "grammar.adjective_case": 44
+      },
+      "categories": {
+        "grammar": 5864,
+        "spelling": 8838
+      },
+      "error_counts": {
+        "1": 14702
+      },
+      "error_count_target": {
+        "1": 7351,
+        "2": 3676,
+        "3": 1838,
+        "4": 919,
+        "5": 459,
+        "6": 459
+      },
+      "sources": {
+        "Wikipedia_ro": 14702
+      },
+      "evidence_edit_counts": {
+        "contextual_rule": 5864,
+        "generated": 8838
+      },
+      "violations": [
+        "family:spelling.transpose_internal",
+        "family:spelling.delete_internal",
+        "error_count_distribution"
+      ],
+      "family_diversity": {
+        "grammar.determiner_gender": {
+          "words": 28,
+          "documents": 1689,
+          "substitutions": 28,
+          "top_substitution_edits": 1544
+        },
+        "spelling.transpose_internal": {
+          "words": 3223,
+          "documents": 2195,
+          "substitutions": 3850,
+          "top_substitution_edits": 13
+        },
+        "grammar.verb_person_agreement": {
+          "words": 44,
+          "documents": 102,
+          "substitutions": 44,
+          "top_substitution_edits": 21
+        },
+        "spelling.delete_internal": {
+          "words": 2901,
+          "documents": 2088,
+          "substitutions": 3512,
+          "top_substitution_edits": 14
+        },
+        "grammar.adjective_number": {
+          "words": 36,
+          "documents": 204,
+          "substitutions": 36,
+          "top_substitution_edits": 68
+        },
+        "grammar.determiner_number": {
+          "words": 24,
+          "documents": 629,
+          "substitutions": 24,
+          "top_substitution_edits": 202
+        },
+        "grammar.determiner_case": {
+          "words": 8,
+          "documents": 1017,
+          "substitutions": 8,
+          "top_substitution_edits": 1228
+        },
+        "grammar.verb_number_agreement": {
+          "words": 23,
+          "documents": 52,
+          "substitutions": 23,
+          "top_substitution_edits": 13
+        },
+        "grammar.adjective_gender": {
+          "words": 66,
+          "documents": 215,
+          "substitutions": 67,
+          "top_substitution_edits": 19
+        },
+        "spelling.substitute_character": {
+          "words": 406,
+          "documents": 442,
+          "substitutions": 417,
+          "top_substitution_edits": 12
+        },
+        "grammar.adjective_case": {
+          "words": 14,
+          "documents": 42,
+          "substitutions": 14,
+          "top_substitution_edits": 9
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "train": "15bc050f0981c6e6775fd93511fdc9d99675c9ae6c7c3801b4e3d594f7d3f3e2",
+    "validation": "526412d8e5d17f19a51638b715b2009cbaeb3f300256ebefd9353974a35f2a11",
+    "test": "0489683609cef1a2fab6a2bcd0eb2976f92754740c3e0092143be5926c64727c"
+  }
+}

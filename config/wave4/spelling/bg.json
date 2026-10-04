@@ -1,0 +1,278 @@
+{
+  "language": "bg",
+  "accepted": [
+    {
+      "correct": "абсурд",
+      "incorrect": "апсурт"
+    },
+    {
+      "correct": "адрес",
+      "incorrect": "адрез"
+    },
+    {
+      "correct": "акумулатор",
+      "incorrect": "акомулатор"
+    },
+    {
+      "correct": "актуално",
+      "incorrect": "актоално"
+    },
+    {
+      "correct": "анцуг",
+      "incorrect": "анцунг"
+    },
+    {
+      "correct": "аргумент",
+      "incorrect": "аргомент"
+    },
+    {
+      "correct": "асфалт",
+      "incorrect": "асвалт"
+    },
+    {
+      "correct": "астигматизъм",
+      "incorrect": "астегматизъм"
+    },
+    {
+      "correct": "абитуриент",
+      "incorrect": "абитурент"
+    },
+    {
+      "correct": "безследно",
+      "incorrect": "безледно"
+    },
+    {
+      "correct": "безопасност",
+      "incorrect": "безопастност"
+    },
+    {
+      "correct": "безспорно",
+      "incorrect": "безпорно"
+    },
+    {
+      "correct": "бетон",
+      "incorrect": "битон"
+    },
+    {
+      "correct": "брезент",
+      "incorrect": "бризент"
+    },
+    {
+      "correct": "биберон",
+      "incorrect": "беберон"
+    },
+    {
+      "correct": "витрина",
+      "incorrect": "ветрина"
+    },
+    {
+      "correct": "военно",
+      "incorrect": "воено"
+    },
+    {
+      "correct": "вулкан",
+      "incorrect": "волкан"
+    },
+    {
+      "correct": "впечатление",
+      "incorrect": "впечетление"
+    },
+    {
+      "correct": "временно",
+      "incorrect": "времено"
+    },
+    {
+      "correct": "въстание",
+      "incorrect": "възстание"
+    },
+    {
+      "correct": "данъчен",
+      "incorrect": "даначен"
+    },
+    {
+      "correct": "двоеточие",
+      "incorrect": "двуеточие"
+    },
+    {
+      "correct": "детски",
+      "incorrect": "децки"
+    },
+    {
+      "correct": "еликсир",
+      "incorrect": "елексир"
+    },
+    {
+      "correct": "експлодирам",
+      "incorrect": "експлоадирам"
+    },
+    {
+      "correct": "експлоатация",
+      "incorrect": "експлотация"
+    },
+    {
+      "correct": "евтин",
+      "incorrect": "ефтин"
+    },
+    {
+      "correct": "загадка",
+      "incorrect": "загатка"
+    },
+    {
+      "correct": "заместник",
+      "incorrect": "замесник"
+    },
+    {
+      "correct": "сборник",
+      "incorrect": "зборник"
+    },
+    {
+      "correct": "сграда",
+      "incorrect": "зграда"
+    },
+    {
+      "correct": "известно",
+      "incorrect": "извесно"
+    },
+    {
+      "correct": "именно",
+      "incorrect": "имено"
+    },
+    {
+      "correct": "инженер",
+      "incorrect": "инжинер"
+    },
+    {
+      "correct": "интелигентен",
+      "incorrect": "интелегентен"
+    },
+    {
+      "correct": "искрено",
+      "incorrect": "искренно"
+    },
+    {
+      "correct": "изпит",
+      "incorrect": "испит"
+    },
+    {
+      "correct": "източник",
+      "incorrect": "источник"
+    },
+    {
+      "correct": "италиански",
+      "incorrect": "италиянски"
+    },
+    {
+      "correct": "коригирам",
+      "incorrect": "корегирам"
+    },
+    {
+      "correct": "косвено",
+      "incorrect": "косвенно"
+    },
+    {
+      "correct": "маршрут",
+      "incorrect": "маршерут"
+    },
+    {
+      "correct": "надменност",
+      "incorrect": "надменост"
+    },
+    {
+      "correct": "наистина",
+      "incorrect": "наистинна"
+    },
+    {
+      "correct": "непременно",
+      "incorrect": "непремено"
+    },
+    {
+      "correct": "несъмнено",
+      "incorrect": "несъмненно"
+    },
+    {
+      "correct": "обяснявам",
+      "incorrect": "обеснявам"
+    },
+    {
+      "correct": "опасност",
+      "incorrect": "опастност"
+    },
+    {
+      "correct": "осигурявам",
+      "incorrect": "осигорявам"
+    },
+    {
+      "correct": "особено",
+      "incorrect": "особенно"
+    },
+    {
+      "correct": "отвертка",
+      "incorrect": "отверка"
+    },
+    {
+      "correct": "относно",
+      "incorrect": "отностно"
+    },
+    {
+      "correct": "писменост",
+      "incorrect": "писменност"
+    },
+    {
+      "correct": "пневмония",
+      "incorrect": "плевмония"
+    },
+    {
+      "correct": "посланик",
+      "incorrect": "посланник"
+    },
+    {
+      "correct": "празник",
+      "incorrect": "праздник"
+    },
+    {
+      "correct": "пунктуация",
+      "incorrect": "пунктоация"
+    },
+    {
+      "correct": "радиус",
+      "incorrect": "радиос"
+    },
+    {
+      "correct": "сватба",
+      "incorrect": "свадба"
+    },
+    {
+      "correct": "сигурно",
+      "incorrect": "сигорно"
+    },
+    {
+      "correct": "съжалявам",
+      "incorrect": "съжелявам"
+    },
+    {
+      "correct": "участвам",
+      "incorrect": "учавствам"
+    },
+    {
+      "correct": "чувствам",
+      "incorrect": "чуствам"
+    },
+    {
+      "correct": "щастлив",
+      "incorrect": "щаслив"
+    }
+  ],
+  "candidates_sha256": "6fed6cffaef652aa0904fea85170dd5a5259b96fc28c9baa9271974f54d64f7e",
+  "evidence_kind": "published_curated_spelling_examples",
+  "source_receipts": [
+    {
+      "language": "bg",
+      "url": "https://bg.wiktionary.org/wiki/Уикиречник:Български/Правописни_грешки",
+      "revision": 1118233,
+      "sha256": "51b3dcdbeac6745b17c1850e5597cca8aa9f162b54a0e3201da9461904936818",
+      "license": "CC-BY-SA; page also attributes original GFDL Wikipedia contribution history",
+      "kind": "published_curated_spelling_examples"
+    }
+  ],
+  "review": "Agent-selected common single-word spelling confusions from native community reference, excluding valid variants, real-word meaning changes, inflection-only examples, names and contested entries. Not natural occurrence counts or native human validation."
+}

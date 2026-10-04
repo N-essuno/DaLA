@@ -1,0 +1,14 @@
+{
+  "language": "da",
+  "reviewer": "agent_inspection",
+  "human_validation": false,
+  "model_audit": false,
+  "reviews": [
+    {
+      "sentence_sha256": "9a63dd3f1fbb91ff6a0b9b47d42b90073c27076625b800f130f47481195a1f34",
+      "original": "Hun mener ikke, at der er noget galt i, at hun har betalt kontingentet på knap 500 kroner for hver af denye medlemmer.",
+      "judgment": "reject",
+      "reason": "Merged words denye; source is not a clean control."
+    }
+  ]
+}

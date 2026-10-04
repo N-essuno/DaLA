@@ -1,0 +1,357 @@
+{
+  "language": "ro",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "subordinate_mood",
+      "suffix": "v2_required_subjunctive",
+      "context": "subordinate_mood",
+      "feature": "Mood",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sub",
+        "Subj"
+      ],
+      "to_values": [
+        "Ind"
+      ],
+      "marker_phrases": [
+        [
+          "să"
+        ]
+      ],
+      "clause_relations": [
+        "advcl",
+        "ccomp",
+        "xcomp"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Tense": [
+          "Pres"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Person": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "family": "subordinate_mood",
+      "suffix": "v2_explicit_third_person_subjunctive",
+      "context": "subordinate_mood",
+      "feature": "Mood",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sub",
+        "Subj"
+      ],
+      "to_values": [
+        "Ind"
+      ],
+      "marker_phrases": [
+        [
+          "să"
+        ]
+      ],
+      "clause_relations": [
+        "advcl",
+        "ccomp",
+        "xcomp"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Tense": [
+          "Pres"
+        ],
+        "Person": [
+          "3"
+        ]
+      },
+      "feature_applicability": {
+        "Number": {
+          "Mood": [
+            "Sub",
+            "Subj"
+          ]
+        }
+      },
+      "replacement_agreement_subjects": [
+        "el",
+        "ea",
+        "ei",
+        "ele"
+      ],
+      "replacement_noun_subject": {
+        "pos": [
+          "NOUN"
+        ],
+        "person": "3",
+        "require_unambiguous_lexical_number": true
+      }
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "suffix": "v3_nominal_subject_number",
+      "context": "nominal_subject_number",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sing",
+        "Plur"
+      ],
+      "to_values": [
+        "Sing",
+        "Plur"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Person": [
+          "3"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    },
+    {
+      "family": "subordinate_mood",
+      "suffix": "v3_mood_non_syncretic_prodrop",
+      "context": "subordinate_mood",
+      "feature": "Mood",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sub",
+        "Subj"
+      ],
+      "to_values": [
+        "Ind"
+      ],
+      "marker_phrases": [
+        [
+          "să"
+        ]
+      ],
+      "clause_relations": [
+        "advcl",
+        "ccomp",
+        "xcomp",
+        "csubj"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Tense": [
+          "Pres"
+        ],
+        "Person": [
+          "3"
+        ]
+      },
+      "feature_applicability": {
+        "Number": {
+          "Mood": [
+            "Sub",
+            "Subj"
+          ]
+        }
+      },
+      "replacement_mood_veto": [
+        "Sub",
+        "Subj"
+      ],
+      "replacement_required_features": {
+        "Person": "3",
+        "Number": "Sing"
+      },
+      "replacement_forms": [
+        "merge",
+        "face",
+        "spune",
+        "vede",
+        "poate",
+        "are",
+        "este",
+        "dă",
+        "vine",
+        "ține",
+        "pune",
+        "stă",
+        "aduce",
+        "ajunge",
+        "trece",
+        "rămâne"
+      ]
+    }
+  ],
+  "sources": {
+    "grammar_evidence": {
+      "language": "ro",
+      "url": "https://universaldependencies.org/ro/index.html",
+      "scope": "Required subjunctive under explicit listed marker; indicative alternative, same lemma/person/number/tense. No mood-changing causal or factual alternatives. Third-person subjunctive forms may lack lexical Number; an explicit allowlisted subject must independently fix replacement Number and Person."
+    },
+    "relative_object_evidence": {
+      "language": "ro",
+      "url": "https://media.cna.ro/raport_de_monitorizare_limba_romana_sept_2008_c44ba5c927.pdf",
+      "scope": "Romanian Academy monitoring report September 2008, PDF page 10: required pe before direct-object relative care. Exclude subject relatives, interrogatives and unlicensed marker deletion."
+    },
+    "nominal_subject_agreement": {
+      "language": "ro",
+      "url": "https://universaldependencies.org/ro/index.html",
+      "additional_urls": [
+        "https://universaldependencies.org/ro/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    },
+    "v3_mood_closed_forms": {
+      "language": "ro",
+      "url": "https://dexonline.ro/definitie/vrea",
+      "additional_urls": [
+        "https://dexonline.ro/definitie/lua",
+        "https://dexonline.ro/definitie/%C8%99ti"
+      ],
+      "scope": "Exclude ia, știe and vrea because they have grammatical subjunctive readings; also exclude fac and merg, which can be first-person subjunctives. Allow only closed third-singular indicative targets plus the lexical all-reading mood veto."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "ro_v2_relative_object_marker",
+      "language": "ro",
+      "family": "relative_object_marker",
+      "operator": "contextual_mapping",
+      "context": "relative_object_marker",
+      "relative_forms": [
+        "care"
+      ],
+      "markers": [
+        "pe"
+      ],
+      "object_clitics": [
+        "o",
+        "îl",
+        "l",
+        "îi",
+        "i",
+        "le"
+      ],
+      "clitic_relations": [
+        "obj",
+        "expl",
+        "expl:pv"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending",
+      "clause_relations": [
+        "acl",
+        "acl:relcl"
+      ]
+    }
+  ],
+  "source_morphology_options": {
+    "reject_case_marked_nominal_subject": true
+  }
+}

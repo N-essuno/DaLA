@@ -1,0 +1,400 @@
+{
+  "status": "candidate_yield_not_accepted_or_native_validated",
+  "reports": [
+    {
+      "language": "de",
+      "status": "unaudited_candidate_support",
+      "candidate_rows": 5422,
+      "generation_sha256": "500e606c62d8ecf764d4ee9f44ada385a3becb847b9c45035b16eefe3bae4be0",
+      "rules": [
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_1372124d9daf",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_15516f9adf0a",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_192bb77dc669",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_1ca4ffb434ef",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_1f61ea1a3040",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_55e2e71e3fd8",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_77fec3a67715",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_7d80339435b3",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_834a05fc552b",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_89343f5cb26f",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_afc24ef864c0",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_b0f5b6802850",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_c369db2fcb2e",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_d283e57d5671",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_curated_spelling_ff52d3e6e919",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_v2_finite_negation_order",
+          "family": "grammar.finite_verb_placement",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "test",
+          "rule_id": "de_verb_governed_case_v2_dative_recipient",
+          "family": "grammar.verb_governed_case",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_0fb6303a933c",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_1372124d9daf",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_15516f9adf0a",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_192bb77dc669",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_1ca4ffb434ef",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_1f61ea1a3040",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_43d43c74641e",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_4afe03101154",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_727544501ade",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_7d80339435b3",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_81135d07a908",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_afc24ef864c0",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_b0f5b6802850",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_d283e57d5671",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_d70f9f71d747",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_curated_spelling_ea1ccad7a844",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "train",
+          "rule_id": "de_v2_finite_negation_order",
+          "family": "grammar.finite_verb_placement",
+          "distinct_originals": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 4
+        },
+        {
+          "split": "train",
+          "rule_id": "de_verb_governed_case_v2_dative_recipient",
+          "family": "grammar.verb_governed_case",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_15516f9adf0a",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_192bb77dc669",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_1ca4ffb434ef",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_1f61ea1a3040",
+          "family": "spelling.lexical_other",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_275a8bdd76bd",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_727544501ade",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_7d80339435b3",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_834a05fc552b",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_89343f5cb26f",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_b0f5b6802850",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_c369db2fcb2e",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_d3f9ef82add2",
+          "family": "spelling.transpose_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        },
+        {
+          "split": "validation",
+          "rule_id": "de_v2_curated_spelling_d70f9f71d747",
+          "family": "spelling.delete_internal",
+          "distinct_originals": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1
+        }
+      ]
+    }
+  ],
+  "completed_languages": 1,
+  "source": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v8/perfect-refinement-yield",
+  "human_validation": false
+}

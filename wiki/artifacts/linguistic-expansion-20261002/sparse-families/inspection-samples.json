@@ -1,0 +1,1950 @@
+[
+  {
+    "language": "el",
+    "family": "verb_number_agreement",
+    "split": "train",
+    "original": "Υπάρχουν επίσης καθυστερήσεις στην ανάπτυξη της κίνησης, με ηλικίες περπατήματος που κυμαίνονται από 16 μήνες έως 4,5 χρόνια.",
+    "edit": {
+      "rule_id": "el_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 0,
+      "end": 8,
+      "original": "Υπάρχουν",
+      "replacement": "Υπάρχει",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        20
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 7,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "υπάρχω"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "el",
+    "family": "verb_number_agreement",
+    "split": "train",
+    "original": "Έκτοτε η χώρα δεν έχει επιστρέψει στον διαγωνισμό.",
+    "edit": {
+      "rule_id": "el_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 18,
+      "end": 22,
+      "original": "έχει",
+      "replacement": "έχουν",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "corrupted_start": 18,
+      "corrupted_end": 23,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "έχω"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "el",
+    "family": "verb_number_agreement",
+    "split": "test",
+    "original": "Η υπόθεση αποτελεί θεμελιώδη δικαστική ερμηνεία του άρθρου 34 της Συνθήκης για τη Λειτουργία της Ευρωπαϊκής Ένωσης.",
+    "edit": {
+      "rule_id": "el_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 10,
+      "end": 18,
+      "original": "αποτελεί",
+      "replacement": "αποτελούν",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        5,
+        17
+      ],
+      "corrupted_start": 10,
+      "corrupted_end": 19,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "αποτελώ"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "cs",
+    "family": "verb_number_agreement",
+    "split": "train",
+    "original": "Sociální reklama bojuje za dobrou věc i image agentur.",
+    "edit": {
+      "rule_id": "cs_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 17,
+      "end": 23,
+      "original": "bojuje",
+      "replacement": "bojují",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        5,
+        9
+      ],
+      "corrupted_start": 17,
+      "corrupted_end": 23,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "bojovat"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "cs",
+    "family": "verb_number_agreement",
+    "split": "test",
+    "original": "Kirk mu během souboje říká, že bude nadále získávat další a další emoce a až loď dorazí do cíle, její posádka bude už plně lidská.",
+    "edit": {
+      "rule_id": "cs_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 110,
+      "end": 114,
+      "original": "bude",
+      "replacement": "budou",
+      "protected_tokens": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "corrupted_start": 110,
+      "corrupted_end": 115,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "být"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "cs",
+    "family": "verb_number_agreement",
+    "split": "validation",
+    "original": "Osídlení z pozdní doby halštatské dokládají nálezy získané při výkopu pro elektrické vedení z roku 2007.",
+    "edit": {
+      "rule_id": "cs_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 34,
+      "end": 43,
+      "original": "dokládají",
+      "replacement": "dokládá",
+      "protected_tokens": [
+        0,
+        5,
+        6,
+        7,
+        16
+      ],
+      "corrupted_start": 34,
+      "corrupted_end": 41,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "dokládat"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "pt-PT",
+    "family": "verb_number_agreement",
+    "split": "train",
+    "original": "Existe um acordo para que ao Tribunal de Justiça seja concedida competência de orientação em matéria de litígios.",
+    "edit": {
+      "rule_id": "pt-PT_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 0,
+      "end": 6,
+      "original": "Existe",
+      "replacement": "Existem",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        11,
+        19
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 7,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "existir"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "pt-PT",
+    "family": "verb_number_agreement",
+    "split": "validation",
+    "original": "Existem, sem dúvida, alguns pontos, no âmbito do mercado único e da concorrência, relativamente aos quais sou a favor.",
+    "edit": {
+      "rule_id": "pt-PT_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 0,
+      "end": 7,
+      "original": "Existem",
+      "replacement": "Existe",
+      "protected_tokens": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        20,
+        27
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "existir"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "pt-PT",
+    "family": "verb_number_agreement",
+    "split": "train",
+    "original": "O texto abre caminhos positivos para que o transporte marítimo se possa desenvolver até 2018 nas melhores condições possíveis.",
+    "edit": {
+      "rule_id": "pt-PT_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 8,
+      "end": 12,
+      "original": "abre",
+      "replacement": "abrem",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        11,
+        20
+      ],
+      "corrupted_start": 8,
+      "corrupted_end": 13,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "abrir"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "it",
+    "family": "verb_number_agreement",
+    "split": "test",
+    "original": "Erano però presenti anche piccolissimi movimenti federati.",
+    "edit": {
+      "rule_id": "it_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 0,
+      "end": 5,
+      "original": "Erano",
+      "replacement": "Era",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 3,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "essere"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "it",
+    "family": "verb_number_agreement",
+    "split": "test",
+    "original": "Il disco arriva ai primi posti in classifica.",
+    "edit": {
+      "rule_id": "it_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 9,
+      "end": 15,
+      "original": "arriva",
+      "replacement": "arrivano",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        6,
+        9
+      ],
+      "corrupted_start": 9,
+      "corrupted_end": 17,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "arrivare"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "it",
+    "family": "verb_number_agreement",
+    "split": "validation",
+    "original": "Al 31 marzo 2007 il gioco aveva venduto oltre quattro milioni di copie in tutto il mondo.",
+    "edit": {
+      "rule_id": "it_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 26,
+      "end": 31,
+      "original": "aveva",
+      "replacement": "avevano",
+      "protected_tokens": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        11,
+        17,
+        18
+      ],
+      "corrupted_start": 26,
+      "corrupted_end": 33,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "avere"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "ro",
+    "family": "verb_number_agreement",
+    "split": "validation",
+    "original": "Ajunge în cele din urmă ministru, dovedindu-se incapabil să-și îndeplinească atribuțiile.",
+    "edit": {
+      "rule_id": "ro_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 0,
+      "end": 6,
+      "original": "Ajunge",
+      "replacement": "Ajung",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        14
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "ajunge"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "ro",
+    "family": "verb_number_agreement",
+    "split": "train",
+    "original": "În multe limbi, cuvintele apar în mai multe forme flexionare.",
+    "edit": {
+      "rule_id": "ro_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 26,
+      "end": 30,
+      "original": "apar",
+      "replacement": "apare",
+      "protected_tokens": [
+        2,
+        4,
+        5,
+        9,
+        11
+      ],
+      "corrupted_start": 26,
+      "corrupted_end": 31,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "apărea"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "ro",
+    "family": "verb_number_agreement",
+    "split": "train",
+    "original": "Vegetația are un rol important în determinarea compoziției solului.",
+    "edit": {
+      "rule_id": "ro_verb_number_agreement_v3_nominal_subject_number",
+      "corruption_type": "verb_number_agreement",
+      "start": 10,
+      "end": 13,
+      "original": "are",
+      "replacement": "au",
+      "protected_tokens": [
+        0,
+        1,
+        3,
+        6,
+        9
+      ],
+      "corrupted_start": 10,
+      "corrupted_end": 12,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_number_agreement",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "avea"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "ro",
+    "family": "adjective_case",
+    "split": "train",
+    "original": "Noua lege prevede un salariu minim de 8,50 € pe oră.",
+    "edit": {
+      "rule_id": "ro_adjective_case_ud",
+      "corruption_type": "adjective_case",
+      "start": 0,
+      "end": 4,
+      "original": "Noua",
+      "replacement": "Noilor",
+      "protected_tokens": [
+        0,
+        1
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "nou"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "ro",
+    "family": "adjective_case",
+    "split": "validation",
+    "original": "Principala problemă este întoarcerea refugiaților sârbi care au părăsit țara în timpul războiului din anii 1990.",
+    "edit": {
+      "rule_id": "ro_adjective_case_ud",
+      "corruption_type": "adjective_case",
+      "start": 0,
+      "end": 10,
+      "original": "Principala",
+      "replacement": "Principalilor",
+      "protected_tokens": [
+        160,
+        161,
+        162
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 13,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_case",
+        "evidence": "contextual_rule"
+      }
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "ro",
+    "family": "adjective_case",
+    "split": "train",
+    "original": "Soldații pot beneficia în egală măsură de schema de corupție revenind la ocupația și rutina civilă în timp ce câștigă venituri marginale.",
+    "edit": {
+      "rule_id": "ro_adjective_case_ud",
+      "corruption_type": "adjective_case",
+      "start": 26,
+      "end": 31,
+      "original": "egală",
+      "replacement": "egalilor",
+      "protected_tokens": [
+        4,
+        5
+      ],
+      "corrupted_start": 26,
+      "corrupted_end": 34,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_case",
+        "evidence": "contextual_rule"
+      }
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "fr",
+    "family": "adjective_gender",
+    "split": "test",
+    "original": "Seul un dixième des habitants a survécu en quittant la planète.",
+    "edit": {
+      "rule_id": "fr_adjective_gender_v3_determiner_gender",
+      "corruption_type": "adjective_gender",
+      "start": 0,
+      "end": 4,
+      "original": "Seul",
+      "replacement": "Seule",
+      "protected_tokens": [
+        0,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "seul"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "fr",
+    "family": "adjective_gender",
+    "split": "validation",
+    "original": "Le manoir actuel est une ancienne métairie noble qui se distingue de l’habitat paysan par la présence d’une tour, symbole de la noblesse de ses propriétaires.",
+    "edit": {
+      "rule_id": "fr_adjective_gender_v3_determiner_gender",
+      "corruption_type": "adjective_gender",
+      "start": 10,
+      "end": 16,
+      "original": "actuel",
+      "replacement": "actuelle",
+      "protected_tokens": [
+        1,
+        2
+      ],
+      "corrupted_start": 10,
+      "corrupted_end": 18,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "actuel"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "fr",
+    "family": "adjective_gender",
+    "split": "train",
+    "original": "Le public américain est impatient d'apercevoir les Amérindiens capturés.",
+    "edit": {
+      "rule_id": "fr_adjective_gender_v3_determiner_gender",
+      "corruption_type": "adjective_gender",
+      "start": 10,
+      "end": 19,
+      "original": "américain",
+      "replacement": "américaine",
+      "protected_tokens": [
+        1,
+        2
+      ],
+      "corrupted_start": 10,
+      "corrupted_end": 20,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "américain"
+      ]
+    },
+    "run": "sparse-pilots-v22"
+  },
+  {
+    "language": "de",
+    "family": "adjective_number",
+    "split": "validation",
+    "original": "Aktuelle Schätzungen gehen für Velika Hoča von einer Bevölkerungszahl zwischen 500 und 700 aus.",
+    "edit": {
+      "rule_id": "de_adjective_number_v3_nominative_subject",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 8,
+      "original": "Aktuelle",
+      "replacement": "Aktuelles",
+      "protected_tokens": [
+        0,
+        1
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 9,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "aktuell"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "de",
+    "family": "adjective_number",
+    "split": "validation",
+    "original": "Deutsche Gründungsmitglieder waren der Deutsche Gewerkschaftsbund und die Friedrich-Ebert-Stiftung.",
+    "edit": {
+      "rule_id": "de_adjective_number_ud",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 8,
+      "original": "Deutsche",
+      "replacement": "Deutsches",
+      "protected_tokens": [
+        0,
+        1
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 9,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      }
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "de",
+    "family": "adjective_number",
+    "split": "train",
+    "original": "Verschiedene Einrichtungen meldeten ihr Nutzungsinteresse an der Villa an.",
+    "edit": {
+      "rule_id": "de_adjective_number_v3_nominative_subject",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 12,
+      "original": "Verschiedene",
+      "replacement": "Verschiedenes",
+      "protected_tokens": [
+        0,
+        1
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 13,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "verschieden"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "de",
+    "family": "adjective_case",
+    "split": "test",
+    "original": "Regelmäßige rechteckige oder quadratische Grundrisse ergaben sich dadurch, dass man in der Mitte der neuen Orte einen oder mehrere Baublöcke aussparte, solche Flächen waren meist zwischen 0,3 und einem Hektar groß.",
+    "edit": {
+      "rule_id": "de_adjective_case_v3_nominative_subject",
+      "corruption_type": "adjective_case",
+      "start": 0,
+      "end": 11,
+      "original": "Regelmäßige",
+      "replacement": "Regelmäßigen",
+      "protected_tokens": [
+        0,
+        4
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 12,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "regelmäßig"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "de",
+    "family": "adjective_case",
+    "split": "validation",
+    "original": "Zu seinen akademischen Schülern gehören unter anderem Andreas Büttner, Benjamin Müsegades, Julia Dücker, Alexander Schubert, Klaus Oschema, Jörg Peltzer und Klaus van Eickels.",
+    "edit": {
+      "rule_id": "de_adjective_case_ud",
+      "corruption_type": "adjective_case",
+      "start": 10,
+      "end": 22,
+      "original": "akademischen",
+      "replacement": "akademische",
+      "protected_tokens": [
+        2,
+        3
+      ],
+      "corrupted_start": 10,
+      "corrupted_end": 21,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_case",
+        "evidence": "contextual_rule"
+      }
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "de",
+    "family": "adjective_case",
+    "split": "train",
+    "original": "Der alte Standort trägt seitdem den Namen La Viefville = vieille ville (alte Stadt).",
+    "edit": {
+      "rule_id": "de_adjective_case_v3_nominative_subject",
+      "corruption_type": "adjective_case",
+      "start": 4,
+      "end": 8,
+      "original": "alte",
+      "replacement": "altem",
+      "protected_tokens": [
+        1,
+        2
+      ],
+      "corrupted_start": 4,
+      "corrupted_end": 9,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "alt"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fi",
+    "family": "verb_governed_case",
+    "split": "train",
+    "original": "Keskeisessä roolissa on rikoskirjailija Maija Kokko, joka etsii aihetta uudelle kirjalle.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 64,
+      "end": 71,
+      "original": "aihetta",
+      "replacement": "aihe",
+      "protected_tokens": [
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        21
+      ],
+      "corrupted_start": 64,
+      "corrupted_end": 68,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "aihe"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fi",
+    "family": "verb_governed_case",
+    "split": "train",
+    "original": "Palvelijat kuuntelevat esitystä oven ulkopuolella ja portaissa.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 23,
+      "end": 31,
+      "original": "esitystä",
+      "replacement": "esitys",
+      "protected_tokens": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13
+      ],
+      "corrupted_start": 23,
+      "corrupted_end": 29,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "esitys"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fi",
+    "family": "verb_governed_case",
+    "split": "train",
+    "original": "Kevin Richardson katsoo asunnossaan vanhanaikaista filmiä itsestään ja isästään.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 51,
+      "end": 57,
+      "original": "filmiä",
+      "replacement": "filmi",
+      "protected_tokens": [
+        0,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12,
+        17
+      ],
+      "corrupted_start": 51,
+      "corrupted_end": 56,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "filmi"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fo",
+    "family": "adjective_number",
+    "split": "test",
+    "original": "Sterk arbeiðarafeløg førdu sjálvstýrispolitikk, umframt at tey stríddist fyri at bøta um kor arbeiðaranna.",
+    "edit": {
+      "rule_id": "fo_adjective_number_ud",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 5,
+      "original": "Sterk",
+      "replacement": "Sterkan",
+      "protected_tokens": [
+        293,
+        294,
+        295
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 7,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      }
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fo",
+    "family": "adjective_number",
+    "split": "test",
+    "original": "Sterk arbeiðarafeløg førdu sjálvstýrispolitikk, umframt at tey stríddist fyri at bøta um kor arbeiðaranna.",
+    "edit": {
+      "rule_id": "fo_adjective_number_ud",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 5,
+      "original": "Sterk",
+      "replacement": "Sterkt",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Sterk"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fo",
+    "family": "adjective_number",
+    "split": "validation",
+    "original": "Villur knubbsvanur eigur sjáldan norðarlaga í Evropa, men tamur livir hann víða hvar á tjørnum og vøtnum, reiðrast og fær ungar og rýmir ikki burtur um veturin.",
+    "edit": {
+      "rule_id": "fo_adjective_number_ud",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 6,
+      "original": "Villur",
+      "replacement": "Villir",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Villur"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fo",
+    "family": "adjective_gender",
+    "split": "test",
+    "original": "Møguligt álit í dag Fundurin hjá Rættarnevndini í gjár gjørdist drúgvur.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_ud",
+      "corruption_type": "adjective_gender",
+      "start": 0,
+      "end": 8,
+      "original": "Møguligt",
+      "replacement": "Møguligan",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 9,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Møguligt"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fo",
+    "family": "adjective_gender",
+    "split": "validation",
+    "original": "Villur knubbsvanur eigur sjáldan norðarlaga í Evropa, men tamur livir hann víða hvar á tjørnum og vøtnum, reiðrast og fær ungar og rýmir ikki burtur um veturin.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_v3_lexically_disambiguated",
+      "corruption_type": "adjective_gender",
+      "start": 0,
+      "end": 6,
+      "original": "Villur",
+      "replacement": "Vill",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 4,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Villur"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fo",
+    "family": "adjective_gender",
+    "split": "validation",
+    "original": "Hon fekk alstóran leiklut sum týðari, ráðgevi, íbirtari og rithøvundur í føroyskum bókmentum.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_ud",
+      "corruption_type": "adjective_gender",
+      "start": 9,
+      "end": 17,
+      "original": "alstóran",
+      "replacement": "alstórt",
+      "protected_tokens": [
+        4,
+        5,
+        6
+      ],
+      "corrupted_start": 9,
+      "corrupted_end": 16,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      }
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fo",
+    "family": "adjective_definite",
+    "split": "train",
+    "original": "Heiti Stólurin setur einum gesti persónligar spurningar.",
+    "edit": {
+      "rule_id": "fo_adjective_definite_ud",
+      "corruption_type": "adjective_definite",
+      "start": 0,
+      "end": 5,
+      "original": "Heiti",
+      "replacement": "Heit",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 4,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_definite",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Heiti"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fo",
+    "family": "adjective_definite",
+    "split": "train",
+    "original": "Heiti Stólurin setur einum gesti persónligar spurningar.",
+    "edit": {
+      "rule_id": "fo_adjective_definite_ud",
+      "corruption_type": "adjective_definite",
+      "start": 0,
+      "end": 5,
+      "original": "Heiti",
+      "replacement": "Heitt",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_definite",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Heiti"
+      ]
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "fo",
+    "family": "adjective_definite",
+    "split": "train",
+    "original": "Heiti Stólurin setur einum gesti persónligar spurningar.",
+    "edit": {
+      "rule_id": "fo_adjective_definite_ud",
+      "corruption_type": "adjective_definite",
+      "start": 0,
+      "end": 5,
+      "original": "Heiti",
+      "replacement": "Heitur",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_definite",
+        "evidence": "contextual_rule"
+      }
+    },
+    "run": "sparse-deep-pilots-v23"
+  },
+  {
+    "language": "ca",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "S'han afegit nous personatges i escenaris diferents, i un mode d'un sol jugador en què aquest ha de destruir tantes dianes com pugui abans que s'acabi el temps.",
+    "edit": {
+      "rule_id": "ca_subordinate_mood_v2_required_subjunctive",
+      "corruption_type": "subordinate_mood",
+      "start": 145,
+      "end": 150,
+      "original": "acabi",
+      "replacement": "acaba",
+      "protected_tokens": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        31
+      ],
+      "corrupted_start": 145,
+      "corrupted_end": 150,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "acabar"
+      ]
+    },
+    "run": "surface-fixed-pilots-v24"
+  },
+  {
+    "language": "ca",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "La clau per a una defensa reeixida consisteix a destruir les plataformes de llançament abans que aconsegueixin disparar, eliminant d'un sol cop una o més amenaces de míssil.",
+    "edit": {
+      "rule_id": "ca_subordinate_mood_v2_required_subjunctive",
+      "corruption_type": "subordinate_mood",
+      "start": 97,
+      "end": 110,
+      "original": "aconsegueixin",
+      "replacement": "aconsegueixen",
+      "protected_tokens": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "corrupted_start": 97,
+      "corrupted_end": 110,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "aconseguir"
+      ]
+    },
+    "run": "surface-fixed-pilots-v24"
+  },
+  {
+    "language": "ca",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "Van Helsing crea un cercle de foc al voltant d'ells per tal que els vampirs no s'acostin més.",
+    "edit": {
+      "rule_id": "ca_subordinate_mood_v2_required_subjunctive",
+      "corruption_type": "subordinate_mood",
+      "start": 81,
+      "end": 88,
+      "original": "acostin",
+      "replacement": "acosten",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        4,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "corrupted_start": 81,
+      "corrupted_end": 88,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "acostar"
+      ]
+    },
+    "run": "surface-fixed-pilots-v24"
+  },
+  {
+    "language": "fr",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "Pour que le projet aboutisse malgré les oppositions, la Commission européenne a dû débourser 46 millions d'euros à titre de mesures compensatoires pour l'environnement.",
+    "edit": {
+      "rule_id": "fr_subordinate_mood_v2_required_subjunctive",
+      "corruption_type": "subordinate_mood",
+      "start": 19,
+      "end": 28,
+      "original": "aboutisse",
+      "replacement": "aboutit",
+      "protected_tokens": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        10,
+        12,
+        13,
+        14,
+        27
+      ],
+      "corrupted_start": 19,
+      "corrupted_end": 26,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "aboutir"
+      ]
+    },
+    "run": "surface-fixed-pilots-v24"
+  },
+  {
+    "language": "fr",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "Il aurait donc été condamné le 3 novembre 1982 à 12, ou 15 années selon les sources, de camp pour crime passionnel, sans que les autorités n'aient démasqué son activité d'espionnage au profit de la France.",
+    "edit": {
+      "rule_id": "fr_subordinate_mood_v2_required_subjunctive",
+      "corruption_type": "subordinate_mood",
+      "start": 141,
+      "end": 146,
+      "original": "aient",
+      "replacement": "ont",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        10,
+        14,
+        17,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        33,
+        38,
+        42
+      ],
+      "corrupted_start": 141,
+      "corrupted_end": 144,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "avoir"
+      ]
+    },
+    "run": "surface-fixed-pilots-v24"
+  },
+  {
+    "language": "fr",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "Par la suite, Will et April s'embrassent, bien qu'ayant une relation amoureuse chacun de leur côté, mais Will préfère quitter l'appartement avant que leur relation aille plus loin.",
+    "edit": {
+      "rule_id": "fr_subordinate_mood_v2_required_subjunctive",
+      "corruption_type": "subordinate_mood",
+      "start": 164,
+      "end": 169,
+      "original": "aille",
+      "replacement": "va",
+      "protected_tokens": [
+        24,
+        26,
+        27,
+        28,
+        30,
+        31,
+        33
+      ],
+      "corrupted_start": 164,
+      "corrupted_end": 166,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "aller"
+      ]
+    },
+    "run": "surface-fixed-pilots-v24"
+  },
+  {
+    "language": "it",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "L'ultimo segno riguarda i rapporti, e tradimenti, nei confronti delle altre protagoniste: si ha la sensazione che le due possano affrontare qualsiasi difficoltà, purché agiscano insieme.",
+    "edit": {
+      "rule_id": "it_subordinate_mood_v2_required_subjunctive",
+      "corruption_type": "subordinate_mood",
+      "start": 169,
+      "end": 177,
+      "original": "agiscano",
+      "replacement": "agiscono",
+      "protected_tokens": [
+        22,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "corrupted_start": 169,
+      "corrupted_end": 177,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "agire"
+      ]
+    },
+    "run": "surface-fixed-pilots-v24"
+  },
+  {
+    "language": "it",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "Il brano Nessuno escluso è una riflessione di fronte a una realtà diversa da quella che ognuno desidera e un invito rivolto a tutti, affinché ciascuno si assuma almeno una parte della colpa.",
+    "edit": {
+      "rule_id": "it_subordinate_mood_v2_required_subjunctive",
+      "corruption_type": "subordinate_mood",
+      "start": 154,
+      "end": 160,
+      "original": "assuma",
+      "replacement": "assume",
+      "protected_tokens": [
+        15,
+        16,
+        17,
+        20,
+        24,
+        25,
+        26,
+        27,
+        28,
+        31
+      ],
+      "corrupted_start": 154,
+      "corrupted_end": 160,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "assumere"
+      ]
+    },
+    "run": "surface-fixed-pilots-v24"
+  },
+  {
+    "language": "it",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "Gesù stesso ha due nature, umana e divina, e la prima è stata predestinata ad accogliere il Verbo senza che avesse alcun merito, cioè solo per grazia incondizionata, indebita e irresistibile.",
+    "edit": {
+      "rule_id": "it_subordinate_mood_v2_required_subjunctive",
+      "corruption_type": "subordinate_mood",
+      "start": 108,
+      "end": 114,
+      "original": "avesse",
+      "replacement": "aveva",
+      "protected_tokens": [
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        29
+      ],
+      "corrupted_start": 108,
+      "corrupted_end": 113,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "avere"
+      ]
+    },
+    "run": "surface-fixed-pilots-v24"
+  },
+  {
+    "language": "pl",
+    "family": "verb_governed_case",
+    "split": "validation",
+    "original": "Fenomenowi grupy towarzyszy czasem zjawisko grupowego myślenia.",
+    "edit": {
+      "rule_id": "pl_verb_governed_case_v2_dative_recipient",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 10,
+      "original": "Fenomenowi",
+      "replacement": "Fenomen",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        13
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 7,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "fenomen"
+      ]
+    },
+    "run": "case-pilots-v24"
+  },
+  {
+    "language": "pl",
+    "family": "verb_governed_case",
+    "split": "test",
+    "original": "Informacjom tym towarzyszy załącznik, w którym zostaną wyraźnie wyszczególnione projekty i programy, które przekraczają 1 milion ECU.",
+    "edit": {
+      "rule_id": "pl_verb_governed_case_v2_dative_recipient",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 11,
+      "original": "Informacjom",
+      "replacement": "Informacje",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        35
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 10,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "informacja"
+      ]
+    },
+    "run": "case-pilots-v24"
+  },
+  {
+    "language": "pl",
+    "family": "verb_governed_case",
+    "split": "train",
+    "original": "Interwencjom tym towarzyszą reformy, które powinny uprościć dostęp do niektórych usług socjalnych, takie jak ustawa ramowa o osobach z niepełnosprawnościami oraz reforma związana z upowszechnieniem telemedycyny i rozbudową sieci bliskiego zasięgu.",
+    "edit": {
+      "rule_id": "pl_verb_governed_case_v2_dative_recipient",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 12,
+      "original": "Interwencjom",
+      "replacement": "Interwencje",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        63
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 11,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "interwencja"
+      ]
+    },
+    "run": "case-pilots-v24"
+  },
+  {
+    "language": "et",
+    "family": "verb_governed_case",
+    "split": "train",
+    "original": "Sellest tuleneb liidu kirjutamata üldpõhimõte, mille kohaselt ei tohi inimesi vanuse alusel diskrimineerida.",
+    "edit": {
+      "rule_id": "et_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 7,
+      "original": "Sellest",
+      "replacement": "See",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        14
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 3,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "see"
+      ]
+    },
+    "run": "case-pilots-v24"
+  },
+  {
+    "language": "et",
+    "family": "verb_governed_case",
+    "split": "train",
+    "original": "Sellest tuleneb liidu kirjutamata üldpõhimõte, mille kohaselt ei tohi inimesi vanuse alusel diskrimineerida.",
+    "edit": {
+      "rule_id": "et_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 7,
+      "original": "Sellest",
+      "replacement": "Seegi",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        14
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "see"
+      ]
+    },
+    "run": "case-pilots-v24"
+  },
+  {
+    "language": "et",
+    "family": "verb_governed_case",
+    "split": "train",
+    "original": "Siiski sõltub see suuresti aastast: kui kevad on varane, saabuvad käodki varem.",
+    "edit": {
+      "rule_id": "et_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 27,
+      "end": 34,
+      "original": "aastast",
+      "replacement": "aasta",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        11,
+        14
+      ],
+      "corrupted_start": 27,
+      "corrupted_end": 32,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "aasta"
+      ]
+    },
+    "run": "case-pilots-v24"
+  },
+  {
+    "language": "de",
+    "family": "verb_governed_case",
+    "split": "validation",
+    "original": "Dem Abgeordnetenhaus gehörte er bis zur Auflösung 2001 an.",
+    "edit": {
+      "rule_id": "de_verb_governed_case_v3_governed_determiner",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 3,
+      "original": "Dem",
+      "replacement": "Das",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        9,
+        10
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 3,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "der"
+      ]
+    },
+    "run": "de-case-pilots-v25"
+  },
+  {
+    "language": "de",
+    "family": "verb_governed_case",
+    "split": "train",
+    "original": "Diesen Gremien gehören unter anderem auch Mitarbeitende der jeweiligen Behörde, Fachleute und andere Personen als stimmberechtigte und nichtstimmberechtigte Mitglieder an.",
+    "edit": {
+      "rule_id": "de_verb_governed_case_v3_governed_determiner",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 6,
+      "original": "Diesen",
+      "replacement": "Diese",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        19,
+        20,
+        21
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "dieser"
+      ]
+    },
+    "run": "de-case-pilots-v25"
+  },
+  {
+    "language": "de",
+    "family": "verb_governed_case",
+    "split": "train",
+    "original": "Der fehlende Rückschwingspiegel gab dem Fotografen bereits beim ersten Auslösen das Gefühl, ein antiquiertes Gerät in den Händen zu halten.",
+    "edit": {
+      "rule_id": "de_verb_governed_case_v2_dative_recipient",
+      "corruption_type": "verb_governed_case",
+      "start": 40,
+      "end": 50,
+      "original": "Fotografen",
+      "replacement": "Fotograf",
+      "protected_tokens": [
+        2,
+        3,
+        4,
+        5,
+        10,
+        12,
+        22
+      ],
+      "corrupted_start": 40,
+      "corrupted_end": 48,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Fotograf"
+      ]
+    },
+    "run": "de-case-pilots-v25"
+  },
+  {
+    "language": "ro",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "Deci Bănățenii, trebuie să-i aducă o vie mulțumire acestui om de mare valoare artistică, fiind și fiu al Banatului.",
+    "edit": {
+      "rule_id": "ro_subordinate_mood_v3_mood_non_syncretic_prodrop",
+      "corruption_type": "subordinate_mood",
+      "start": 29,
+      "end": 34,
+      "original": "aducă",
+      "replacement": "aduce",
+      "protected_tokens": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        9,
+        19,
+        22
+      ],
+      "corrupted_start": 29,
+      "corrupted_end": 34,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "aduce"
+      ]
+    },
+    "run": "ro-mood-pilots-v26"
+  },
+  {
+    "language": "ro",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "Încă din secolul al XVIII-lea, locuitorii Aradului au încercat să obțină statut de oraș liber regesc, dar numai în 1826 au reușit să aibă acest privilegiu.",
+    "edit": {
+      "rule_id": "ro_subordinate_mood_v3_mood_non_syncretic_prodrop",
+      "corruption_type": "subordinate_mood",
+      "start": 133,
+      "end": 137,
+      "original": "aibă",
+      "replacement": "are",
+      "protected_tokens": [
+        18,
+        19,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "corrupted_start": 133,
+      "corrupted_end": 136,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "avea"
+      ]
+    },
+    "run": "ro-mood-pilots-v26"
+  },
+  {
+    "language": "ro",
+    "family": "subordinate_mood",
+    "split": "train",
+    "original": "Cauza îmbătrânirii accelerate trebuie să fie identificată înainte ca oamenii de știință dintr-o colonie de cercetare să aibă parte de aceeași soartă.",
+    "edit": {
+      "rule_id": "ro_subordinate_mood_v2_explicit_third_person_subjunctive",
+      "corruption_type": "subordinate_mood",
+      "start": 120,
+      "end": 124,
+      "original": "aibă",
+      "replacement": "au",
+      "protected_tokens": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        9,
+        14,
+        17,
+        18,
+        19,
+        22
+      ],
+      "corrupted_start": 120,
+      "corrupted_end": 122,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.subordinate_mood",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "avea"
+      ]
+    },
+    "run": "ro-mood-pilots-v26"
+  }
+]

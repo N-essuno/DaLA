@@ -1,0 +1,36 @@
+{
+  "language": "nn",
+  "seconds": 27.866904735565186,
+  "stop_reason": "source_exhausted",
+  "counts": {
+    "chunks_scanned": 140165,
+    "already_processed": 458
+  },
+  "matching_chunks": {
+    "train/representative|grammar.finite_verb_placement": 999,
+    "train/representative|grammar.preposition_case": 650,
+    "validation/challenge|grammar.finite_verb_placement": 66,
+    "test/challenge|grammar.finite_verb_placement": 75,
+    "test/challenge|grammar.preposition_case": 56,
+    "test/representative|grammar.finite_verb_placement": 69,
+    "test/representative|grammar.preposition_case": 40,
+    "validation/representative|grammar.finite_verb_placement": 71,
+    "validation/representative|grammar.preposition_case": 30,
+    "validation/challenge|grammar.preposition_case": 37
+  },
+  "selected_chunks": {
+    "train/representative|grammar.finite_verb_placement": 104,
+    "train/representative|grammar.preposition_case": 100,
+    "validation/representative|grammar.finite_verb_placement": 61,
+    "test/challenge|grammar.preposition_case": 34,
+    "test/challenge|grammar.finite_verb_placement": 56,
+    "validation/challenge|grammar.finite_verb_placement": 49,
+    "validation/challenge|grammar.preposition_case": 23,
+    "test/representative|grammar.finite_verb_placement": 52,
+    "validation/representative|grammar.preposition_case": 26,
+    "test/representative|grammar.preposition_case": 30
+  },
+  "unique_selected_chunks": 506,
+  "per_cell_budget": 100,
+  "quality": "Unmodified source chunks; retrieval hints only, not grammatical validation"
+}

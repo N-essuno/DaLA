@@ -1,0 +1,187 @@
+{
+  "language": "is",
+  "waivers": [
+    {
+      "scope": "train/representative",
+      "family": "spelling.lexical_other",
+      "observed": 30,
+      "status": "waived",
+      "nominal_floor": 1000,
+      "reason": "This active family has only 5 exact source forms (einhver, einhverja, einhverjum, sannanir, ímynda); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "spelling.lexical_other",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 5 exact source forms (einhver, einhverja, einhverjum, sannanir, ímynda); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "spelling.lexical_other",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 5 exact source forms (einhver, einhverja, einhverjum, sannanir, ímynda); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "spelling.lexical_other",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 5 exact source forms (einhver, einhverja, einhverjum, sannanir, ímynda); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "spelling.lexical_other",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 5 exact source forms (einhver, einhverja, einhverjum, sannanir, ímynda); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "train/representative",
+      "family": "grammar.verb_governed_case",
+      "observed": 5,
+      "status": "waived",
+      "nominal_floor": 1000,
+      "reason": "Two earlier targeted hjálpa-government retrievals found only a few licensed source opportunities; only five family candidates have been screened and the family remains unchanged across two observation windows. Uniform 1000/100 floors are not supported by this conservative governor/parser inventory; retain those candidates without relaxing ambiguity guards.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.verb_governed_case",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "Two earlier targeted hjálpa-government retrievals found only a few licensed source opportunities; only five family candidates have been screened and the family remains unchanged across two observation windows. Uniform 1000/100 floors are not supported by this conservative governor/parser inventory; retain those candidates without relaxing ambiguity guards.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.verb_governed_case",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "Two earlier targeted hjálpa-government retrievals found only a few licensed source opportunities; only five family candidates have been screened and the family remains unchanged across two observation windows. Uniform 1000/100 floors are not supported by this conservative governor/parser inventory; retain those candidates without relaxing ambiguity guards.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.verb_governed_case",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "Two earlier targeted hjálpa-government retrievals found only a few licensed source opportunities; only five family candidates have been screened and the family remains unchanged across two observation windows. Uniform 1000/100 floors are not supported by this conservative governor/parser inventory; retain those candidates without relaxing ambiguity guards.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.verb_governed_case",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "Two earlier targeted hjálpa-government retrievals found only a few licensed source opportunities; only five family candidates have been screened and the family remains unchanged across two observation windows. Uniform 1000/100 floors are not supported by this conservative governor/parser inventory; retain those candidates without relaxing ambiguity guards.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/representative",
+      "family": "spelling.insert_character",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 4 exact source forms (dróst, eftirlitsins, mánaðamóta, þróaðra); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "spelling.insert_character",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 4 exact source forms (dróst, eftirlitsins, mánaðamóta, þróaðra); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/representative",
+      "family": "spelling.insert_character",
+      "observed": 9,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 4 exact source forms (dróst, eftirlitsins, mánaðamóta, þróaðra); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    },
+    {
+      "scope": "test/challenge",
+      "family": "spelling.insert_character",
+      "observed": 0,
+      "status": "waived",
+      "nominal_floor": 100,
+      "reason": "This active family has only 4 exact source forms (dróst, eftirlitsins, mánaðamóta, þróaðra); enforcing uniform per-split floors after sustained zero progress would overconcentrate the data on this tiny lexical inventory. Retain existing examples and waive only stalled cells.",
+      "evidence": [
+        "/work/mimir/DaLA/la_output/v2/stall-review2-20261003/classification.json",
+        "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz",
+        "/work/mimir/DaLA/wiki/pages/campaign-throughput-and-family-repair.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "language": "fo",
+  "reviewer": "agent_inspection",
+  "human_validation": false,
+  "model_audit": false,
+  "reviews": [
+    {
+      "sentence_sha256": "4423353cb350c77b39c103299b43a2f745a638faf00cb17f4c2ec77fb4110b96",
+      "original": "Møguligt álit í dag Fundurin hjá Rættarnevndini í gjár gjørdist drúgvur.",
+      "judgment": "reject",
+      "reason": "Heading/body concatenation and adjective parsed as subject noun."
+    },
+    {
+      "original": "Heiti Stólurin setur einum gesti persónligar spurningar.",
+      "sentence_sha256": "a42055e35a6c58067b5f836b28ca818b81143b9475f187378a88f400f9d29359",
+      "judgment": "reject",
+      "reason": "Title-like proper-name phrase previously corrupted as ordinary adjective agreement. Conservative source quarantine; not an assertion the original is ungrammatical."
+    },
+    {
+      "original": "Heilsumálaráðið er framvegis ikki liðugt at viðgera kæruna, sum ljósmøðurnar á Landssjúkrahúsinum sendu Heilsumálaráðnum 15.",
+      "sentence_sha256": "f2d67c6d5efc2f164f611c30e31dd8b307a5278d767ec0e9fc9ca1264ce9401a",
+      "judgment": "reject",
+      "reason": "Source terminates at a day-of-month numeral; suspected truncated date. Quarantined conservatively."
+    }
+  ]
+}

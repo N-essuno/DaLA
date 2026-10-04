@@ -57,20 +57,44 @@ def prepare_runtime(directory='la_output/tools'):
 
 @contextmanager
 def local_server(directory='la_output/tools', threads=8, heap='2g', instance=None):
+    # Reserve individual ports while Java starts, without serializing hundreds
+    # of independent JVM startups. Keep the lock through the server lifetime.
+    # The temporary socket alone cannot cover the handoff to the Java child.
+    import fcntl
+    root=Path(directory).resolve()
+    for _ in range(1000):
+        with socket.socket() as sock:
+            sock.bind(('127.0.0.1',0));port=sock.getsockname()[1]
+            lock=(root/f'server-port-{port}.lock').open('a')
+            try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            except BlockingIOError:
+                lock.close();continue
+        try:
+            with _local_server(directory,threads,heap,instance,reserved_port=port) as url:
+                yield url
+        finally:lock.close()
+        return
+    raise RuntimeError('Unable to reserve a local checker port')
+
+
+@contextmanager
+def _local_server(directory='la_output/tools', threads=8, heap='2g', instance=None,reserved_port=None):
     root = Path(directory).resolve()
     java = root / 'jdk-17.0.16+8-jre/bin/java'
     server = root / 'LanguageTool-6.6/languagetool-server.jar'
     if not java.exists() or not server.exists():
         raise RuntimeError('Install local checker with: python -m dala.language_check --setup')
-    with socket.socket() as sock:
-        sock.bind(('127.0.0.1', 0))
-        port = sock.getsockname()[1]
+    if reserved_port is None:
+        with socket.socket() as sock:
+            sock.bind(('127.0.0.1', 0))
+            port = sock.getsockname()[1]
+    else:port=reserved_port
     stem = 'server' if instance is None else f'server-{instance}-{port}'
     config = root / f'{stem}.properties'
     config.write_text(f'cacheSize=10000\nmaxCheckThreads={int(threads)}\n')
     log_path = root / f'{stem}.log'
     with log_path.open('w') as log:
-        process = subprocess.Popen([str(java), f'-Xmx{heap}', '-cp', str(server),
+        process = subprocess.Popen([str(java), f'-Xmx{heap}', f'-XX:ActiveProcessorCount={max(1,int(threads))}', '-cp', str(server),
             'org.languagetool.server.HTTPServer', '--config', str(config), '--port', str(port)],
             stdout=log, stderr=subprocess.STDOUT, cwd=server.parent)
         url = f'http://127.0.0.1:{port}'
@@ -119,6 +143,19 @@ class IncompleteCheck(RuntimeError):
     pass
 
 
+def _local_post(session, url, **kwargs):
+    """Buffer the reply, then discard connections closed by the local server.
+
+    LanguageTool may omit a close response header, leaving a stale connection
+    in requests' pool even when the request asked for Connection: close.
+    Reusing it causes spurious connection errors and retry backoff.
+    """
+    try:
+        return session.post(url, **kwargs)
+    finally:
+        session.close()
+
+
 class LanguageCheck:
     def __init__(self, url, cache='la_output/cache/languagetool.sqlite3', dialects=None, commit_batch_size=1, lexical_carrier='The word is ', hard_rule_ids=(), failure_policy=None):
         self.failure_policy = failure_policy or {}
@@ -151,12 +188,16 @@ class LanguageCheck:
         self.sessions = []
         self.db.execute('CREATE TABLE IF NOT EXISTS checks (key TEXT PRIMARY KEY, response TEXT NOT NULL)')
         self.session = requests.Session()
+        # LanguageTool's local HTTP keep-alive can incur a delayed-ACK pause
+        # on every small response. Closing each loopback connection avoids
+        # that transport delay without changing checks or cache semantics.
+        self.session.headers.update({'Connection': 'close'})
         self.sessions.append(self.session)
-        probe = self.session.post(self.url + '/v2/check', data={'language': self.dialects[0], 'text': 'This is a sentence.'}, timeout=60)
+        probe = _local_post(self.session, self.url + '/v2/check', data={'language': self.dialects[0], 'text': 'This is a sentence.'}, timeout=60)
         probe.raise_for_status()
         self.software = probe.json()['software']
         for endpoint in self.urls[1:]:
-            other = self.session.post(endpoint + '/v2/check', data={'language': self.dialects[0], 'text': 'This is a sentence.'}, timeout=60)
+            other = _local_post(self.session, endpoint + '/v2/check', data={'language': self.dialects[0], 'text': 'This is a sentence.'}, timeout=60)
             other.raise_for_status()
             if other.json()['software'] != self.software:
                 self.close()
@@ -171,6 +212,7 @@ class LanguageCheck:
             return json.loads(cached[0])
         if not hasattr(self.local, 'session'):
             self.local.session = requests.Session()
+            self.local.session.headers.update({'Connection': 'close'})
             with self.lock:
                 self.sessions.append(self.local.session)
                 self.local.url = self.urls[self.next_server % len(self.urls)]
@@ -180,7 +222,7 @@ class LanguageCheck:
         else:
             for attempt in range(4):
                 try:
-                    response = self.local.session.post(self.local.url + '/v2/check', data={'language': language, 'text': text}, timeout=60)
+                    response = _local_post(self.local.session, self.local.url + '/v2/check', data={'language': language, 'text': text}, timeout=60)
                     break
                 except (requests.ConnectionError, requests.Timeout):
                     self.local.session.close()
@@ -236,7 +278,7 @@ class LanguageCheck:
         for attempt in range(self.failure_policy.get('attempts',3)):
             endpoint=self.urls[(start+attempt)%len(self.urls)]
             try:
-                response=self.local.session.post(endpoint+'/v2/check',data={'language':language,'text':text},timeout=60)
+                response=_local_post(self.local.session,endpoint+'/v2/check',data={'language':language,'text':text},timeout=60)
                 data=self._complete_response(response)
                 with self.lock:
                     if self.circuit_open:raise CheckerUnavailable('Checker failure circuit is open')
@@ -255,7 +297,7 @@ class LanguageCheck:
         health_ok=False
         for endpoint in dict.fromkeys(a['endpoint'] for a in attempts):
             try:
-                control=self.local.session.post(endpoint+'/v2/check',data={'language':language,
+                control=_local_post(self.local.session,endpoint+'/v2/check',data={'language':language,
                     'text':self.failure_policy.get('health_text','This is a sentence.')},timeout=15)
                 self._complete_response(control);health_ok=True;break
             except (requests.RequestException,IncompleteCheck):continue

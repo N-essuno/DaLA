@@ -1,0 +1,82 @@
+[
+  {
+    "language": "fi",
+    "splits": {
+      "train": {
+        "sentences": 259,
+        "edits": 104,
+        "mechanisms": 7
+      },
+      "validation": {
+        "sentences": 145,
+        "edits": 67,
+        "mechanisms": 7
+      },
+      "test": {
+        "sentences": 146,
+        "edits": 64,
+        "mechanisms": 7
+      }
+    }
+  },
+  {
+    "language": "et",
+    "splits": {
+      "train": {
+        "sentences": 416,
+        "edits": 162,
+        "mechanisms": 7
+      },
+      "validation": {
+        "sentences": 244,
+        "edits": 109,
+        "mechanisms": 7
+      },
+      "test": {
+        "sentences": 230,
+        "edits": 105,
+        "mechanisms": 7
+      }
+    }
+  },
+  {
+    "language": "el",
+    "splits": {
+      "train": {
+        "sentences": 170,
+        "edits": 64,
+        "mechanisms": 7
+      },
+      "validation": {
+        "sentences": 116,
+        "edits": 45,
+        "mechanisms": 7
+      },
+      "test": {
+        "sentences": 117,
+        "edits": 48,
+        "mechanisms": 6
+      }
+    }
+  },
+  {
+    "language": "nn",
+    "splits": {
+      "train": {
+        "sentences": 77,
+        "edits": 28,
+        "mechanisms": 6
+      },
+      "validation": {
+        "sentences": 50,
+        "edits": 20,
+        "mechanisms": 5
+      },
+      "test": {
+        "sentences": 48,
+        "edits": 20,
+        "mechanisms": 6
+      }
+    }
+  }
+]

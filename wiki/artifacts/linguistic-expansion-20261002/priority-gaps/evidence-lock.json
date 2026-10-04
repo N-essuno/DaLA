@@ -1,0 +1,18 @@
+{
+  "files": [
+    {
+      "language": "ro",
+      "url": "https://media.cna.ro/raport_de_monitorizare_limba_romana_sept_2008_c44ba5c927.pdf",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/ro-academy-monitoring-2008.pdf",
+      "sha256": "1d7407e367c6d28c2c6de1bbff793023847930c83bf1f8e0023ae6f91ce5eb5e",
+      "use": "Grammatical constraints only; no textbook exercises or report sentence corpora imported"
+    },
+    {
+      "language": "uk",
+      "url": "https://nncpig.pdmu.edu.ua/storage/resources/files/WXcqHard4rkIrMrUOHk4zj1hCzR7cik8eABZIsdp.pdf",
+      "path": "/work/mimir/DaLA/la_output/resources/linguistic-expansion/uk-pdmu-dative-textbook.pdf",
+      "sha256": "9a15f9d7cdc60b473f6399af44c9c70775211884285cf8eb40cb25613549a74c",
+      "use": "Grammatical constraints only; no textbook exercises or report sentence corpora imported"
+    }
+  ]
+}

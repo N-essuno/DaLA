@@ -1,0 +1,171 @@
+{
+  "language": "lt",
+  "grammar": [
+    {
+      "family": "verb_governed_case",
+      "suffix": "v4_genitive",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "Gen"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "ieškoti",
+        "norėti",
+        "laukti",
+        "mokytis"
+      ],
+      "required_subject_case": "Nom"
+    },
+    {
+      "family": "verb_governed_case",
+      "suffix": "v4_dative_theme",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "Dat"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "pasakyti",
+        "paskirti",
+        "nupirkti"
+      ],
+      "required_other_object_case": {
+        "pasakyti": "Acc",
+        "paskirti": "Acc",
+        "nupirkti": "Acc"
+      },
+      "required_subject_case": "Nom"
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v4_third_pronoun",
+      "context": "finite_agreement",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "subjects": [
+        "jis",
+        "ji",
+        "jie",
+        "jos"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Person": [
+          "3"
+        ]
+      },
+      "feature_applicability": {
+        "Number": {
+          "Person": [
+            "3"
+          ]
+        }
+      }
+    },
+    {
+      "family": "verb_governed_case",
+      "suffix": "v6_dative",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "Dat"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "padėti",
+        "priklausyti",
+        "vadovauti"
+      ],
+      "required_subject_case": "Nom"
+    }
+  ],
+  "grammar_source": "https://lrc.la.utexas.edu/eieol/litol/50",
+  "spelling": [
+    {
+      "operation": "substitute_grapheme",
+      "min_length": 5,
+      "max_length": 24,
+      "unicode_letters": true,
+      "protected_graphemes": [
+        "uo",
+        "ie",
+        "ia",
+        "dz",
+        "dž"
+      ],
+      "substitutions": {
+        "uo": [
+          "o",
+          "ou"
+        ],
+        "ie": [
+          "e",
+          "ei"
+        ],
+        "ia": [
+          "e"
+        ],
+        "e": [
+          "ia"
+        ]
+      }
+    },
+    {
+      "operation": "duplicate_consonant",
+      "min_length": 5,
+      "max_length": 24,
+      "unicode_letters": true,
+      "consonants": "bcčdfghjklmnprsštvzž"
+    },
+    {
+      "operation": "delete_doubled_consonant",
+      "min_length": 5,
+      "max_length": 24,
+      "unicode_letters": true,
+      "consonants": "bcčdfghjklmnprsštvzž"
+    }
+  ],
+  "spelling_source": "https://github.com/LukasStankevicius/Towards-Lithuanian-Grammatical-Error-Correction/blob/main/mistake_generator.py",
+  "europarl": {
+    "url": "https://object.pouta.csc.fi/OPUS-Europarl/v8/raw/lt.zip",
+    "sha256": "6838848c2d8ce94f7c33912e7f4329b9c332be68fe1871af240659400bfd3d6b"
+  },
+  "dative_sources": [
+    "https://en.wiktionary.org/wiki/pad%C4%97ti",
+    "https://en.wiktionary.org/wiki/priklausyti",
+    "https://en.wiktionary.org/wiki/vadovauti"
+  ]
+}

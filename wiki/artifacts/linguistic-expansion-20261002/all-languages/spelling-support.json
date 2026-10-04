@@ -1,0 +1,3587 @@
+{
+  "status": "candidate_support_not_linguistic_validation",
+  "source": "/work/mimir/DaLA/la_output/v2/all-gap-spelling-v15",
+  "reports": [
+    {
+      "language": "ca",
+      "status": "unaudited_candidates",
+      "candidate_rows": 14793,
+      "generation_sha256": "ca0ef7403faad25b3062fb9dd89851977422f174fea02c98c7740e81f6f10d9a",
+      "families": [
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 29,
+          "distinct_documents": 28,
+          "distinct_edits": 25,
+          "rules": [
+            "ca_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 46,
+          "distinct_documents": 42,
+          "distinct_edits": 35,
+          "rules": [
+            "ca_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 177,
+          "distinct_documents": 161,
+          "distinct_edits": 6,
+          "rules": [
+            "ca_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 216,
+          "distinct_documents": 195,
+          "distinct_edits": 15,
+          "rules": [
+            "ca_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 13,
+          "rules": [
+            "ca_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 18,
+          "distinct_documents": 18,
+          "distinct_edits": 18,
+          "rules": [
+            "ca_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.subordinate_mood",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "ca_subordinate_mood_v2_required_subjunctive"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 5,
+          "rules": [
+            "ca_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 85,
+          "distinct_documents": 80,
+          "distinct_edits": 61,
+          "rules": [
+            "ca_verb_person_agreement_ud",
+            "ca_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 88,
+          "distinct_documents": 82,
+          "distinct_edits": 31,
+          "rules": [
+            "ca_v2_curated_spelling_021cfea9c2aa",
+            "ca_v2_curated_spelling_0d5330d75f51",
+            "ca_v2_curated_spelling_1164f066bc45",
+            "ca_v2_curated_spelling_1cbbb27af5ef",
+            "ca_v2_curated_spelling_1f74dbe499f4",
+            "ca_v2_curated_spelling_39d4b5881e0c",
+            "ca_v2_curated_spelling_3bbbf8e2fa3a",
+            "ca_v2_curated_spelling_3caf6ac9ceeb",
+            "ca_v2_curated_spelling_400337e7da13",
+            "ca_v2_curated_spelling_40601cf9b74a",
+            "ca_v2_curated_spelling_439f13cab0bd",
+            "ca_v2_curated_spelling_4646cf0ade68",
+            "ca_v2_curated_spelling_46a72a65acd3",
+            "ca_v2_curated_spelling_5237cbe2c339",
+            "ca_v2_curated_spelling_53cf75e745bf",
+            "ca_v2_curated_spelling_5729f73f547a",
+            "ca_v2_curated_spelling_58f2212fffe8",
+            "ca_v2_curated_spelling_596e3d94cfbe",
+            "ca_v2_curated_spelling_59c4ca337cb3",
+            "ca_v2_curated_spelling_6d9d162a94cd",
+            "ca_v2_curated_spelling_7919bd27cfc2",
+            "ca_v2_curated_spelling_7bd2702c7e2c",
+            "ca_v2_curated_spelling_86b4437efe53",
+            "ca_v2_curated_spelling_beafa378a280",
+            "ca_v2_curated_spelling_cdf3add2d409",
+            "ca_v2_curated_spelling_d276ded35bd6",
+            "ca_v2_curated_spelling_e29cc90d1db4",
+            "ca_v2_curated_spelling_eb01abe355e5",
+            "ca_v2_curated_spelling_eed6626baf90",
+            "ca_v2_curated_spelling_f698951eb786",
+            "ca_v2_curated_spelling_fe5221d1a374"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 270,
+          "distinct_documents": 238,
+          "distinct_edits": 848,
+          "rules": [
+            "ca_spelling_delete_internal",
+            "ca_v2_curated_spelling_04a395954649",
+            "ca_v2_curated_spelling_e1e322ef8075"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "ca_v2_curated_spelling_c787c900f89e"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 1,
+          "rules": [
+            "ca_v2_curated_spelling_84a2c3d2e927"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 3,
+          "rules": [
+            "ca_v2_curated_spelling_09cc213862b1",
+            "ca_v2_curated_spelling_839588562c3d",
+            "ca_v2_curated_spelling_c20c0d92bad3"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 220,
+          "distinct_documents": 196,
+          "distinct_edits": 159,
+          "rules": [
+            "ca_spelling_substitute_character",
+            "ca_v2_curated_spelling_00ea27d40db7",
+            "ca_v2_curated_spelling_0e7978e30e9a",
+            "ca_v2_curated_spelling_195a6709bbbc",
+            "ca_v2_curated_spelling_1f38c1df2d0a",
+            "ca_v2_curated_spelling_20318d53e719",
+            "ca_v2_curated_spelling_2899367af0e8",
+            "ca_v2_curated_spelling_2c3f3ccd5450",
+            "ca_v2_curated_spelling_2e11c0a545e4",
+            "ca_v2_curated_spelling_3632485be597",
+            "ca_v2_curated_spelling_36d8bf687592",
+            "ca_v2_curated_spelling_483b8f8adfcc",
+            "ca_v2_curated_spelling_4c6b6aa90ce2",
+            "ca_v2_curated_spelling_50473b226fca",
+            "ca_v2_curated_spelling_5108744c8a31",
+            "ca_v2_curated_spelling_521babc0ab65",
+            "ca_v2_curated_spelling_522ef2e2c13e",
+            "ca_v2_curated_spelling_5b35d98d0f67",
+            "ca_v2_curated_spelling_613d82f23e5b",
+            "ca_v2_curated_spelling_64843e625299",
+            "ca_v2_curated_spelling_64cdb02569f0",
+            "ca_v2_curated_spelling_65a89f1377ba",
+            "ca_v2_curated_spelling_67270b8550e7",
+            "ca_v2_curated_spelling_69b4021f3b56",
+            "ca_v2_curated_spelling_6cc4db1e1e6d",
+            "ca_v2_curated_spelling_7ae967657282",
+            "ca_v2_curated_spelling_8012f5b88bce",
+            "ca_v2_curated_spelling_832c3a2eef20",
+            "ca_v2_curated_spelling_8683633246d1",
+            "ca_v2_curated_spelling_89411876846d",
+            "ca_v2_curated_spelling_8a50921380d3",
+            "ca_v2_curated_spelling_8c77f2e0fbdf",
+            "ca_v2_curated_spelling_8e48417aaf19",
+            "ca_v2_curated_spelling_8e4c2011a299",
+            "ca_v2_curated_spelling_920d0dc4d156",
+            "ca_v2_curated_spelling_936c46e27509",
+            "ca_v2_curated_spelling_961cd120d8ee",
+            "ca_v2_curated_spelling_97a59a747abf",
+            "ca_v2_curated_spelling_9a5e8a8829d5",
+            "ca_v2_curated_spelling_9dc0f76a9607",
+            "ca_v2_curated_spelling_a61bbd7c879d",
+            "ca_v2_curated_spelling_a703772e6a2e",
+            "ca_v2_curated_spelling_af4bf001fc34",
+            "ca_v2_curated_spelling_ba0b11996c16",
+            "ca_v2_curated_spelling_c3b25052847a",
+            "ca_v2_curated_spelling_ca1cff3be285",
+            "ca_v2_curated_spelling_d9485c16a5d7",
+            "ca_v2_curated_spelling_e262162b6c30",
+            "ca_v2_curated_spelling_e8dbd4ef24ab",
+            "ca_v2_curated_spelling_e919d92ec0be",
+            "ca_v2_curated_spelling_f16c1e8f4ff1",
+            "ca_v2_curated_spelling_f393cf90fd6e",
+            "ca_v2_curated_spelling_f409d2191ab4",
+            "ca_v2_curated_spelling_f793d2fc71aa",
+            "ca_v2_curated_spelling_f9a0cffe97b4",
+            "ca_v2_curated_spelling_fdb34a1793c8"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 270,
+          "distinct_documents": 238,
+          "distinct_edits": 826,
+          "rules": [
+            "ca_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 25,
+          "distinct_documents": 24,
+          "distinct_edits": 23,
+          "rules": [
+            "ca_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 52,
+          "distinct_documents": 52,
+          "distinct_edits": 39,
+          "rules": [
+            "ca_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 202,
+          "distinct_documents": 201,
+          "distinct_edits": 8,
+          "rules": [
+            "ca_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 239,
+          "distinct_documents": 236,
+          "distinct_edits": 19,
+          "rules": [
+            "ca_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 17,
+          "rules": [
+            "ca_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 10,
+          "rules": [
+            "ca_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.subordinate_mood",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "ca_subordinate_mood_v2_required_subjunctive"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 2,
+          "rules": [
+            "ca_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 76,
+          "distinct_documents": 76,
+          "distinct_edits": 39,
+          "rules": [
+            "ca_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 88,
+          "distinct_documents": 88,
+          "distinct_edits": 31,
+          "rules": [
+            "ca_v2_curated_spelling_021cfea9c2aa",
+            "ca_v2_curated_spelling_0d5330d75f51",
+            "ca_v2_curated_spelling_1164f066bc45",
+            "ca_v2_curated_spelling_1cbbb27af5ef",
+            "ca_v2_curated_spelling_1f74dbe499f4",
+            "ca_v2_curated_spelling_39d4b5881e0c",
+            "ca_v2_curated_spelling_3bbbf8e2fa3a",
+            "ca_v2_curated_spelling_3caf6ac9ceeb",
+            "ca_v2_curated_spelling_400337e7da13",
+            "ca_v2_curated_spelling_40601cf9b74a",
+            "ca_v2_curated_spelling_439f13cab0bd",
+            "ca_v2_curated_spelling_4646cf0ade68",
+            "ca_v2_curated_spelling_46a72a65acd3",
+            "ca_v2_curated_spelling_5237cbe2c339",
+            "ca_v2_curated_spelling_53cf75e745bf",
+            "ca_v2_curated_spelling_5729f73f547a",
+            "ca_v2_curated_spelling_58f2212fffe8",
+            "ca_v2_curated_spelling_596e3d94cfbe",
+            "ca_v2_curated_spelling_59c4ca337cb3",
+            "ca_v2_curated_spelling_6d9d162a94cd",
+            "ca_v2_curated_spelling_7919bd27cfc2",
+            "ca_v2_curated_spelling_7bd2702c7e2c",
+            "ca_v2_curated_spelling_86b4437efe53",
+            "ca_v2_curated_spelling_beafa378a280",
+            "ca_v2_curated_spelling_cdf3add2d409",
+            "ca_v2_curated_spelling_d276ded35bd6",
+            "ca_v2_curated_spelling_e29cc90d1db4",
+            "ca_v2_curated_spelling_eb01abe355e5",
+            "ca_v2_curated_spelling_eed6626baf90",
+            "ca_v2_curated_spelling_f698951eb786",
+            "ca_v2_curated_spelling_fe5221d1a374"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 302,
+          "distinct_documents": 295,
+          "distinct_edits": 948,
+          "rules": [
+            "ca_spelling_delete_internal",
+            "ca_v2_curated_spelling_04a395954649",
+            "ca_v2_curated_spelling_e1e322ef8075"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 6,
+          "distinct_documents": 4,
+          "distinct_edits": 2,
+          "rules": [
+            "ca_v2_curated_spelling_c787c900f89e",
+            "ca_v2_curated_spelling_fc056c08d1a7"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 1,
+          "rules": [
+            "ca_v2_curated_spelling_84a2c3d2e927"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 3,
+          "rules": [
+            "ca_v2_curated_spelling_09cc213862b1",
+            "ca_v2_curated_spelling_839588562c3d",
+            "ca_v2_curated_spelling_c20c0d92bad3"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 252,
+          "distinct_documents": 246,
+          "distinct_edits": 184,
+          "rules": [
+            "ca_spelling_substitute_character",
+            "ca_v2_curated_spelling_00ea27d40db7",
+            "ca_v2_curated_spelling_0e7978e30e9a",
+            "ca_v2_curated_spelling_195a6709bbbc",
+            "ca_v2_curated_spelling_1f38c1df2d0a",
+            "ca_v2_curated_spelling_20318d53e719",
+            "ca_v2_curated_spelling_263a26766550",
+            "ca_v2_curated_spelling_2899367af0e8",
+            "ca_v2_curated_spelling_2c3f3ccd5450",
+            "ca_v2_curated_spelling_2ce894cd33b4",
+            "ca_v2_curated_spelling_2e11c0a545e4",
+            "ca_v2_curated_spelling_3632485be597",
+            "ca_v2_curated_spelling_36d8bf687592",
+            "ca_v2_curated_spelling_483b8f8adfcc",
+            "ca_v2_curated_spelling_4c6b6aa90ce2",
+            "ca_v2_curated_spelling_50473b226fca",
+            "ca_v2_curated_spelling_5108744c8a31",
+            "ca_v2_curated_spelling_521babc0ab65",
+            "ca_v2_curated_spelling_522ef2e2c13e",
+            "ca_v2_curated_spelling_5b35d98d0f67",
+            "ca_v2_curated_spelling_613d82f23e5b",
+            "ca_v2_curated_spelling_64843e625299",
+            "ca_v2_curated_spelling_64cdb02569f0",
+            "ca_v2_curated_spelling_65a89f1377ba",
+            "ca_v2_curated_spelling_67270b8550e7",
+            "ca_v2_curated_spelling_69b4021f3b56",
+            "ca_v2_curated_spelling_6cc4db1e1e6d",
+            "ca_v2_curated_spelling_79481e8d32fb",
+            "ca_v2_curated_spelling_7ae10765660c",
+            "ca_v2_curated_spelling_7ae967657282",
+            "ca_v2_curated_spelling_8012f5b88bce",
+            "ca_v2_curated_spelling_832c3a2eef20",
+            "ca_v2_curated_spelling_8683633246d1",
+            "ca_v2_curated_spelling_89411876846d",
+            "ca_v2_curated_spelling_8a50921380d3",
+            "ca_v2_curated_spelling_8c77f2e0fbdf",
+            "ca_v2_curated_spelling_8e48417aaf19",
+            "ca_v2_curated_spelling_8e4c2011a299",
+            "ca_v2_curated_spelling_920d0dc4d156",
+            "ca_v2_curated_spelling_936c46e27509",
+            "ca_v2_curated_spelling_961cd120d8ee",
+            "ca_v2_curated_spelling_97a59a747abf",
+            "ca_v2_curated_spelling_9a5e8a8829d5",
+            "ca_v2_curated_spelling_9dc0f76a9607",
+            "ca_v2_curated_spelling_a61bbd7c879d",
+            "ca_v2_curated_spelling_a703772e6a2e",
+            "ca_v2_curated_spelling_af4bf001fc34",
+            "ca_v2_curated_spelling_ba0b11996c16",
+            "ca_v2_curated_spelling_c3b25052847a",
+            "ca_v2_curated_spelling_ca1cff3be285",
+            "ca_v2_curated_spelling_d20908c85bf4",
+            "ca_v2_curated_spelling_d9485c16a5d7",
+            "ca_v2_curated_spelling_e262162b6c30",
+            "ca_v2_curated_spelling_e8dbd4ef24ab",
+            "ca_v2_curated_spelling_e919d92ec0be",
+            "ca_v2_curated_spelling_f16c1e8f4ff1",
+            "ca_v2_curated_spelling_f393cf90fd6e",
+            "ca_v2_curated_spelling_f409d2191ab4",
+            "ca_v2_curated_spelling_f793d2fc71aa",
+            "ca_v2_curated_spelling_f9a0cffe97b4",
+            "ca_v2_curated_spelling_fdb34a1793c8"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 302,
+          "distinct_documents": 295,
+          "distinct_edits": 989,
+          "rules": [
+            "ca_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 38,
+          "distinct_documents": 34,
+          "distinct_edits": 31,
+          "rules": [
+            "ca_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 65,
+          "distinct_documents": 61,
+          "distinct_edits": 51,
+          "rules": [
+            "ca_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 183,
+          "distinct_documents": 167,
+          "distinct_edits": 7,
+          "rules": [
+            "ca_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 208,
+          "distinct_documents": 190,
+          "distinct_edits": 15,
+          "rules": [
+            "ca_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 10,
+          "distinct_documents": 9,
+          "distinct_edits": 16,
+          "rules": [
+            "ca_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 20,
+          "distinct_documents": 20,
+          "distinct_edits": 17,
+          "rules": [
+            "ca_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 7,
+          "distinct_documents": 7,
+          "distinct_edits": 7,
+          "rules": [
+            "ca_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 80,
+          "distinct_documents": 79,
+          "distinct_edits": 54,
+          "rules": [
+            "ca_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 84,
+          "distinct_documents": 82,
+          "distinct_edits": 30,
+          "rules": [
+            "ca_v2_curated_spelling_021cfea9c2aa",
+            "ca_v2_curated_spelling_0d5330d75f51",
+            "ca_v2_curated_spelling_1164f066bc45",
+            "ca_v2_curated_spelling_1cbbb27af5ef",
+            "ca_v2_curated_spelling_1f74dbe499f4",
+            "ca_v2_curated_spelling_39d4b5881e0c",
+            "ca_v2_curated_spelling_3bbbf8e2fa3a",
+            "ca_v2_curated_spelling_3caf6ac9ceeb",
+            "ca_v2_curated_spelling_400337e7da13",
+            "ca_v2_curated_spelling_40601cf9b74a",
+            "ca_v2_curated_spelling_439f13cab0bd",
+            "ca_v2_curated_spelling_4646cf0ade68",
+            "ca_v2_curated_spelling_46a72a65acd3",
+            "ca_v2_curated_spelling_5237cbe2c339",
+            "ca_v2_curated_spelling_53cf75e745bf",
+            "ca_v2_curated_spelling_58f2212fffe8",
+            "ca_v2_curated_spelling_596e3d94cfbe",
+            "ca_v2_curated_spelling_59c4ca337cb3",
+            "ca_v2_curated_spelling_6d9d162a94cd",
+            "ca_v2_curated_spelling_7919bd27cfc2",
+            "ca_v2_curated_spelling_7bd2702c7e2c",
+            "ca_v2_curated_spelling_86b4437efe53",
+            "ca_v2_curated_spelling_beafa378a280",
+            "ca_v2_curated_spelling_cdf3add2d409",
+            "ca_v2_curated_spelling_d276ded35bd6",
+            "ca_v2_curated_spelling_e29cc90d1db4",
+            "ca_v2_curated_spelling_eb01abe355e5",
+            "ca_v2_curated_spelling_eed6626baf90",
+            "ca_v2_curated_spelling_f698951eb786",
+            "ca_v2_curated_spelling_fe5221d1a374"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 274,
+          "distinct_documents": 248,
+          "distinct_edits": 860,
+          "rules": [
+            "ca_spelling_delete_internal",
+            "ca_v2_curated_spelling_04a395954649",
+            "ca_v2_curated_spelling_e1e322ef8075"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 7,
+          "distinct_documents": 7,
+          "distinct_edits": 1,
+          "rules": [
+            "ca_v2_curated_spelling_84a2c3d2e927"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 3,
+          "rules": [
+            "ca_v2_curated_spelling_09cc213862b1",
+            "ca_v2_curated_spelling_839588562c3d",
+            "ca_v2_curated_spelling_c20c0d92bad3"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 228,
+          "distinct_documents": 206,
+          "distinct_edits": 183,
+          "rules": [
+            "ca_spelling_substitute_character",
+            "ca_v2_curated_spelling_00ea27d40db7",
+            "ca_v2_curated_spelling_0e7978e30e9a",
+            "ca_v2_curated_spelling_195a6709bbbc",
+            "ca_v2_curated_spelling_1f38c1df2d0a",
+            "ca_v2_curated_spelling_20318d53e719",
+            "ca_v2_curated_spelling_224db41f53d7",
+            "ca_v2_curated_spelling_263a26766550",
+            "ca_v2_curated_spelling_2899367af0e8",
+            "ca_v2_curated_spelling_2c3f3ccd5450",
+            "ca_v2_curated_spelling_2e11c0a545e4",
+            "ca_v2_curated_spelling_3632485be597",
+            "ca_v2_curated_spelling_36d8bf687592",
+            "ca_v2_curated_spelling_483b8f8adfcc",
+            "ca_v2_curated_spelling_4c6b6aa90ce2",
+            "ca_v2_curated_spelling_50473b226fca",
+            "ca_v2_curated_spelling_5108744c8a31",
+            "ca_v2_curated_spelling_521babc0ab65",
+            "ca_v2_curated_spelling_522ef2e2c13e",
+            "ca_v2_curated_spelling_5b35d98d0f67",
+            "ca_v2_curated_spelling_613d82f23e5b",
+            "ca_v2_curated_spelling_64843e625299",
+            "ca_v2_curated_spelling_64cdb02569f0",
+            "ca_v2_curated_spelling_65a89f1377ba",
+            "ca_v2_curated_spelling_67270b8550e7",
+            "ca_v2_curated_spelling_69b4021f3b56",
+            "ca_v2_curated_spelling_6cc4db1e1e6d",
+            "ca_v2_curated_spelling_7ae10765660c",
+            "ca_v2_curated_spelling_7ae967657282",
+            "ca_v2_curated_spelling_8012f5b88bce",
+            "ca_v2_curated_spelling_832c3a2eef20",
+            "ca_v2_curated_spelling_8683633246d1",
+            "ca_v2_curated_spelling_89411876846d",
+            "ca_v2_curated_spelling_8a50921380d3",
+            "ca_v2_curated_spelling_8c77f2e0fbdf",
+            "ca_v2_curated_spelling_8e48417aaf19",
+            "ca_v2_curated_spelling_8e4c2011a299",
+            "ca_v2_curated_spelling_920d0dc4d156",
+            "ca_v2_curated_spelling_936c46e27509",
+            "ca_v2_curated_spelling_961cd120d8ee",
+            "ca_v2_curated_spelling_97a59a747abf",
+            "ca_v2_curated_spelling_9a5e8a8829d5",
+            "ca_v2_curated_spelling_9dc0f76a9607",
+            "ca_v2_curated_spelling_a61bbd7c879d",
+            "ca_v2_curated_spelling_a703772e6a2e",
+            "ca_v2_curated_spelling_af4bf001fc34",
+            "ca_v2_curated_spelling_ba0b11996c16",
+            "ca_v2_curated_spelling_c3b25052847a",
+            "ca_v2_curated_spelling_ca1cff3be285",
+            "ca_v2_curated_spelling_d9485c16a5d7",
+            "ca_v2_curated_spelling_e262162b6c30",
+            "ca_v2_curated_spelling_e8dbd4ef24ab",
+            "ca_v2_curated_spelling_e919d92ec0be",
+            "ca_v2_curated_spelling_f16c1e8f4ff1",
+            "ca_v2_curated_spelling_f393cf90fd6e",
+            "ca_v2_curated_spelling_f409d2191ab4",
+            "ca_v2_curated_spelling_f793d2fc71aa",
+            "ca_v2_curated_spelling_f9a0cffe97b4",
+            "ca_v2_curated_spelling_fdb34a1793c8"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 274,
+          "distinct_documents": 248,
+          "distinct_edits": 881,
+          "rules": [
+            "ca_spelling_transpose_internal"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "es",
+      "status": "unaudited_candidates",
+      "candidate_rows": 26838,
+      "generation_sha256": "a3ec981e815f7bdb9dc45b6891971902e898937b189aa322bd667de069a2aa41",
+      "families": [
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 61,
+          "distinct_documents": 59,
+          "distinct_edits": 47,
+          "rules": [
+            "es_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 149,
+          "distinct_documents": 131,
+          "distinct_edits": 121,
+          "rules": [
+            "es_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 339,
+          "distinct_documents": 282,
+          "distinct_edits": 16,
+          "rules": [
+            "es_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 395,
+          "distinct_documents": 325,
+          "distinct_edits": 31,
+          "rules": [
+            "es_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 15,
+          "distinct_documents": 15,
+          "distinct_edits": 27,
+          "rules": [
+            "es_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 10,
+          "distinct_documents": 9,
+          "distinct_edits": 9,
+          "rules": [
+            "es_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.subordinate_mood",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3,
+          "rules": [
+            "es_subordinate_mood_v2_required_subjunctive"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 13,
+          "distinct_documents": 13,
+          "distinct_edits": 11,
+          "rules": [
+            "es_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 80,
+          "distinct_documents": 75,
+          "distinct_edits": 54,
+          "rules": [
+            "es_verb_person_agreement_ud",
+            "es_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 16,
+          "distinct_documents": 16,
+          "distinct_edits": 6,
+          "rules": [
+            "es_v2_curated_spelling_288e13be48b8",
+            "es_v2_curated_spelling_53ccff51acfe",
+            "es_v2_curated_spelling_64e97cb44ab4",
+            "es_v2_curated_spelling_8b82345b8f3c",
+            "es_v2_curated_spelling_a9e7592970b9",
+            "es_v2_curated_spelling_b3ece400e010"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 481,
+          "distinct_documents": 377,
+          "distinct_edits": 1527,
+          "rules": [
+            "es_spelling_delete_internal",
+            "es_v2_curated_spelling_00e1e0a1da99",
+            "es_v2_curated_spelling_1aeecfaecd76",
+            "es_v2_curated_spelling_2cf561da5c71",
+            "es_v2_curated_spelling_2d7ec4562ee2",
+            "es_v2_curated_spelling_31c8f6361808",
+            "es_v2_curated_spelling_4ee09de385bd",
+            "es_v2_curated_spelling_53bcde1d1c03",
+            "es_v2_curated_spelling_635eed2c0540",
+            "es_v2_curated_spelling_b758d742ac4c",
+            "es_v2_curated_spelling_c52ecc2f781f",
+            "es_v2_curated_spelling_dfdaad3c5283",
+            "es_v2_curated_spelling_e01049169b65",
+            "es_v2_curated_spelling_f25260ff6545",
+            "es_v2_curated_spelling_f56c04373c5a",
+            "es_v2_curated_spelling_f7b128d1d798",
+            "es_v2_curated_spelling_fc7876bb7838"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 8,
+          "distinct_documents": 8,
+          "distinct_edits": 3,
+          "rules": [
+            "es_v2_curated_spelling_59ad4ca7d7f6",
+            "es_v2_curated_spelling_c3b57f20dcdc",
+            "es_v2_curated_spelling_e2ba51d59634"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 32,
+          "distinct_documents": 31,
+          "distinct_edits": 9,
+          "rules": [
+            "es_v2_curated_spelling_0968c21e6d25",
+            "es_v2_curated_spelling_27cfda4fbcf5",
+            "es_v2_curated_spelling_313a31ce786a",
+            "es_v2_curated_spelling_4c6acebfc46f",
+            "es_v2_curated_spelling_55a07eb26f69",
+            "es_v2_curated_spelling_591d41f01436",
+            "es_v2_curated_spelling_595b97bf058e",
+            "es_v2_curated_spelling_ab8607709c5c",
+            "es_v2_curated_spelling_db36165fd0c5"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 417,
+          "distinct_documents": 338,
+          "distinct_edits": 367,
+          "rules": [
+            "es_spelling_substitute_character",
+            "es_v2_curated_spelling_03b99a00555d",
+            "es_v2_curated_spelling_06e4b50c770e",
+            "es_v2_curated_spelling_0815b07e8751",
+            "es_v2_curated_spelling_0c36c096bf06",
+            "es_v2_curated_spelling_0f89f170f024",
+            "es_v2_curated_spelling_0f8f7f401ffc",
+            "es_v2_curated_spelling_15c5edcd0f6e",
+            "es_v2_curated_spelling_1a594e254fd6",
+            "es_v2_curated_spelling_1afe8316488e",
+            "es_v2_curated_spelling_1dd913c88d84",
+            "es_v2_curated_spelling_1fa477e88794",
+            "es_v2_curated_spelling_24425eac9882",
+            "es_v2_curated_spelling_261daf010238",
+            "es_v2_curated_spelling_266ba6e99fc7",
+            "es_v2_curated_spelling_2781d3f42619",
+            "es_v2_curated_spelling_279f3931a130",
+            "es_v2_curated_spelling_2ad1eb065ff9",
+            "es_v2_curated_spelling_2bb8b7b7faf1",
+            "es_v2_curated_spelling_2d014865ac2e",
+            "es_v2_curated_spelling_2dfaaf6d6d2b",
+            "es_v2_curated_spelling_345a7c063c6b",
+            "es_v2_curated_spelling_356e7f1554d6",
+            "es_v2_curated_spelling_35c675ac8880",
+            "es_v2_curated_spelling_35e78f98400a",
+            "es_v2_curated_spelling_3891d2e743b7",
+            "es_v2_curated_spelling_3b11736f8b8d",
+            "es_v2_curated_spelling_3b9b24330880",
+            "es_v2_curated_spelling_42e57643bd40",
+            "es_v2_curated_spelling_43d596da453a",
+            "es_v2_curated_spelling_49b5af993cea",
+            "es_v2_curated_spelling_4a129e1db100",
+            "es_v2_curated_spelling_4a2a69fb1bd8",
+            "es_v2_curated_spelling_4ba8bf70baff",
+            "es_v2_curated_spelling_50a8801da171",
+            "es_v2_curated_spelling_50aebd7750ec",
+            "es_v2_curated_spelling_51049647c05e",
+            "es_v2_curated_spelling_52d68f8e328f",
+            "es_v2_curated_spelling_55fc79bf04ed",
+            "es_v2_curated_spelling_5610968ac447",
+            "es_v2_curated_spelling_57969321a9b9",
+            "es_v2_curated_spelling_582e599d1d5b",
+            "es_v2_curated_spelling_599b1043fbc1",
+            "es_v2_curated_spelling_5d626c85d340",
+            "es_v2_curated_spelling_5d962faa7471",
+            "es_v2_curated_spelling_5db179e9640f",
+            "es_v2_curated_spelling_629da7cb5d2f",
+            "es_v2_curated_spelling_63eb4f9964d7",
+            "es_v2_curated_spelling_66789cd58c34",
+            "es_v2_curated_spelling_68fc33361e1b",
+            "es_v2_curated_spelling_6a207201afec",
+            "es_v2_curated_spelling_6a9d861fae58",
+            "es_v2_curated_spelling_6b635e015d63",
+            "es_v2_curated_spelling_742ec53e25bc",
+            "es_v2_curated_spelling_744434299032",
+            "es_v2_curated_spelling_746824695aaa",
+            "es_v2_curated_spelling_76437b5b4bf0",
+            "es_v2_curated_spelling_7831f9cbd99d",
+            "es_v2_curated_spelling_7979e9424bc2",
+            "es_v2_curated_spelling_7ae967657282",
+            "es_v2_curated_spelling_7b8d4bb3a060",
+            "es_v2_curated_spelling_7ba820e94972",
+            "es_v2_curated_spelling_831dfece6f6d",
+            "es_v2_curated_spelling_874c1972695a",
+            "es_v2_curated_spelling_8af3b85af248",
+            "es_v2_curated_spelling_8c1a337b2cd2",
+            "es_v2_curated_spelling_8fb1d559270e",
+            "es_v2_curated_spelling_9139af621386",
+            "es_v2_curated_spelling_91eede8a68e7",
+            "es_v2_curated_spelling_947b7fb79542",
+            "es_v2_curated_spelling_97f2573a9e7e",
+            "es_v2_curated_spelling_9b7fe1c28aaa",
+            "es_v2_curated_spelling_9d573b0e2400",
+            "es_v2_curated_spelling_a2d4ea0ab609",
+            "es_v2_curated_spelling_a49422c11b3e",
+            "es_v2_curated_spelling_a9eaaace61ba",
+            "es_v2_curated_spelling_ac1143f1f350",
+            "es_v2_curated_spelling_acf2950ec167",
+            "es_v2_curated_spelling_acf6c8db84ed",
+            "es_v2_curated_spelling_b6a05677a675",
+            "es_v2_curated_spelling_b7c3ba6d39a0",
+            "es_v2_curated_spelling_b833ab220dd7",
+            "es_v2_curated_spelling_bbff72077d8e",
+            "es_v2_curated_spelling_c6dbe1b895c3",
+            "es_v2_curated_spelling_cae10fe8d9bd",
+            "es_v2_curated_spelling_cb55d5524106",
+            "es_v2_curated_spelling_ccbb1b19452c",
+            "es_v2_curated_spelling_cf27889374c6",
+            "es_v2_curated_spelling_cfc4c3c4cd8b",
+            "es_v2_curated_spelling_d4364955a072",
+            "es_v2_curated_spelling_dc40dc723299",
+            "es_v2_curated_spelling_e0a3d408ea92",
+            "es_v2_curated_spelling_e2c7c97a2fc9",
+            "es_v2_curated_spelling_e3cd6dd4e767",
+            "es_v2_curated_spelling_e4abc62ab6e9",
+            "es_v2_curated_spelling_e4d7d07bd24d",
+            "es_v2_curated_spelling_e58aa9d267ce",
+            "es_v2_curated_spelling_eb4b165e596d",
+            "es_v2_curated_spelling_ebd058d3e820",
+            "es_v2_curated_spelling_ec60129f8133",
+            "es_v2_curated_spelling_efe513573798",
+            "es_v2_curated_spelling_f1e5926ab414",
+            "es_v2_curated_spelling_f6d3e06d8563",
+            "es_v2_curated_spelling_f8bdf79f927a",
+            "es_v2_curated_spelling_f9a675da5048",
+            "es_v2_curated_spelling_feb2b484e529"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 481,
+          "distinct_documents": 377,
+          "distinct_edits": 1403,
+          "rules": [
+            "es_spelling_transpose_internal",
+            "es_v2_curated_spelling_00535e55ca3e",
+            "es_v2_curated_spelling_05b123911343",
+            "es_v2_curated_spelling_090ed0b542db",
+            "es_v2_curated_spelling_0dbe1990557f",
+            "es_v2_curated_spelling_10c5709d3f90",
+            "es_v2_curated_spelling_11ac8e48e304",
+            "es_v2_curated_spelling_129e52cc37e4",
+            "es_v2_curated_spelling_1cd0f06e1b8a",
+            "es_v2_curated_spelling_22dcd72ce69f",
+            "es_v2_curated_spelling_2a1783e2ac01",
+            "es_v2_curated_spelling_2c3929c94721",
+            "es_v2_curated_spelling_35c6a62c4003",
+            "es_v2_curated_spelling_371edc98da4a",
+            "es_v2_curated_spelling_3d9909e4dfc1",
+            "es_v2_curated_spelling_3dc71edd3a42",
+            "es_v2_curated_spelling_3dfba9b22fa1",
+            "es_v2_curated_spelling_406f876f95f4",
+            "es_v2_curated_spelling_40d521fb33eb",
+            "es_v2_curated_spelling_43791b7c3799",
+            "es_v2_curated_spelling_47a728f0eb06",
+            "es_v2_curated_spelling_49512c6ff64f",
+            "es_v2_curated_spelling_51fead7a8dcc",
+            "es_v2_curated_spelling_58f3bfaaa06d",
+            "es_v2_curated_spelling_6184e17cb7e2",
+            "es_v2_curated_spelling_61ed48beadb4",
+            "es_v2_curated_spelling_662285f57b28",
+            "es_v2_curated_spelling_69d1fedc3aa5",
+            "es_v2_curated_spelling_6bb05f1e030b",
+            "es_v2_curated_spelling_6f3678046f86",
+            "es_v2_curated_spelling_6fc74834f221",
+            "es_v2_curated_spelling_718e191afb14",
+            "es_v2_curated_spelling_7326156e71ca",
+            "es_v2_curated_spelling_75afc6703a86",
+            "es_v2_curated_spelling_783432ba49e9",
+            "es_v2_curated_spelling_792fb3624578",
+            "es_v2_curated_spelling_7c4cfab476cc",
+            "es_v2_curated_spelling_7e1b09d9e3c8",
+            "es_v2_curated_spelling_7f5f14e73ef2",
+            "es_v2_curated_spelling_85242f4e37a2",
+            "es_v2_curated_spelling_863786205259",
+            "es_v2_curated_spelling_875be4cb627a",
+            "es_v2_curated_spelling_899393d41f1e",
+            "es_v2_curated_spelling_9446d0b0a794",
+            "es_v2_curated_spelling_9551b1374eec",
+            "es_v2_curated_spelling_959b9d6152ec",
+            "es_v2_curated_spelling_9990d24ca94b",
+            "es_v2_curated_spelling_9b935ebb5a0e",
+            "es_v2_curated_spelling_9c4055bf7fd2",
+            "es_v2_curated_spelling_a8e8628cc422",
+            "es_v2_curated_spelling_a9b02e32c052",
+            "es_v2_curated_spelling_ade373a7f07b",
+            "es_v2_curated_spelling_b18bc9be956c",
+            "es_v2_curated_spelling_b4da1beb3c2c",
+            "es_v2_curated_spelling_b7d7b95459d6",
+            "es_v2_curated_spelling_bf99bc3c27d1",
+            "es_v2_curated_spelling_c3bbb6374098",
+            "es_v2_curated_spelling_c5085c0eaa12",
+            "es_v2_curated_spelling_c528a5524e7b",
+            "es_v2_curated_spelling_caaee40790f6",
+            "es_v2_curated_spelling_cb67622147da",
+            "es_v2_curated_spelling_da61029527b0",
+            "es_v2_curated_spelling_da81dd936740",
+            "es_v2_curated_spelling_dcaa987152c0",
+            "es_v2_curated_spelling_df03651aeafb",
+            "es_v2_curated_spelling_e1184e540d90",
+            "es_v2_curated_spelling_e2ad0f78e840",
+            "es_v2_curated_spelling_e78a8e23b8d3",
+            "es_v2_curated_spelling_e8182dcad6a1",
+            "es_v2_curated_spelling_e954ac4414ff",
+            "es_v2_curated_spelling_ec72bb89c33f",
+            "es_v2_curated_spelling_ed564a313776",
+            "es_v2_curated_spelling_edc0b2a66a4f",
+            "es_v2_curated_spelling_f55c2fca7f20",
+            "es_v2_curated_spelling_f88b346a344e"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 53,
+          "distinct_documents": 53,
+          "distinct_edits": 38,
+          "rules": [
+            "es_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 140,
+          "distinct_documents": 140,
+          "distinct_edits": 107,
+          "rules": [
+            "es_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 372,
+          "distinct_documents": 367,
+          "distinct_edits": 16,
+          "rules": [
+            "es_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 443,
+          "distinct_documents": 436,
+          "distinct_edits": 29,
+          "rules": [
+            "es_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 24,
+          "distinct_documents": 24,
+          "distinct_edits": 47,
+          "rules": [
+            "es_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 13,
+          "distinct_documents": 13,
+          "distinct_edits": 12,
+          "rules": [
+            "es_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.subordinate_mood",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "es_subordinate_mood_v2_required_subjunctive"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 12,
+          "distinct_documents": 12,
+          "distinct_edits": 11,
+          "rules": [
+            "es_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 101,
+          "distinct_documents": 101,
+          "distinct_edits": 65,
+          "rules": [
+            "es_verb_person_agreement_ud",
+            "es_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 19,
+          "distinct_documents": 19,
+          "distinct_edits": 7,
+          "rules": [
+            "es_v2_curated_spelling_288e13be48b8",
+            "es_v2_curated_spelling_53ccff51acfe",
+            "es_v2_curated_spelling_64e97cb44ab4",
+            "es_v2_curated_spelling_8b82345b8f3c",
+            "es_v2_curated_spelling_a9e7592970b9",
+            "es_v2_curated_spelling_b37e65b3ca40",
+            "es_v2_curated_spelling_b3ece400e010"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 531,
+          "distinct_documents": 519,
+          "distinct_edits": 1620,
+          "rules": [
+            "es_spelling_delete_internal",
+            "es_v2_curated_spelling_00e1e0a1da99",
+            "es_v2_curated_spelling_1aeecfaecd76",
+            "es_v2_curated_spelling_2cf561da5c71",
+            "es_v2_curated_spelling_2d7ec4562ee2",
+            "es_v2_curated_spelling_31c8f6361808",
+            "es_v2_curated_spelling_4ee09de385bd",
+            "es_v2_curated_spelling_53bcde1d1c03",
+            "es_v2_curated_spelling_635eed2c0540",
+            "es_v2_curated_spelling_b758d742ac4c",
+            "es_v2_curated_spelling_c52ecc2f781f",
+            "es_v2_curated_spelling_dfdaad3c5283",
+            "es_v2_curated_spelling_e01049169b65",
+            "es_v2_curated_spelling_f25260ff6545",
+            "es_v2_curated_spelling_f56c04373c5a",
+            "es_v2_curated_spelling_f7b128d1d798",
+            "es_v2_curated_spelling_fc7876bb7838"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 3,
+          "rules": [
+            "es_v2_curated_spelling_59ad4ca7d7f6",
+            "es_v2_curated_spelling_c3b57f20dcdc",
+            "es_v2_curated_spelling_e2ba51d59634"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 25,
+          "distinct_documents": 24,
+          "distinct_edits": 11,
+          "rules": [
+            "es_v2_curated_spelling_0968c21e6d25",
+            "es_v2_curated_spelling_1028e8411eb4",
+            "es_v2_curated_spelling_27cfda4fbcf5",
+            "es_v2_curated_spelling_313a31ce786a",
+            "es_v2_curated_spelling_4c6acebfc46f",
+            "es_v2_curated_spelling_55a07eb26f69",
+            "es_v2_curated_spelling_591d41f01436",
+            "es_v2_curated_spelling_595b97bf058e",
+            "es_v2_curated_spelling_89c853fe0908",
+            "es_v2_curated_spelling_ab8607709c5c",
+            "es_v2_curated_spelling_db36165fd0c5"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 442,
+          "distinct_documents": 436,
+          "distinct_edits": 391,
+          "rules": [
+            "es_spelling_substitute_character",
+            "es_v2_curated_spelling_0057876d2556",
+            "es_v2_curated_spelling_03b99a00555d",
+            "es_v2_curated_spelling_06e4b50c770e",
+            "es_v2_curated_spelling_0815b07e8751",
+            "es_v2_curated_spelling_0c36c096bf06",
+            "es_v2_curated_spelling_0f89f170f024",
+            "es_v2_curated_spelling_0f8f7f401ffc",
+            "es_v2_curated_spelling_133ea5dc75be",
+            "es_v2_curated_spelling_1460baf76346",
+            "es_v2_curated_spelling_15c5edcd0f6e",
+            "es_v2_curated_spelling_1a594e254fd6",
+            "es_v2_curated_spelling_1afe8316488e",
+            "es_v2_curated_spelling_1dd913c88d84",
+            "es_v2_curated_spelling_1fa477e88794",
+            "es_v2_curated_spelling_24425eac9882",
+            "es_v2_curated_spelling_261daf010238",
+            "es_v2_curated_spelling_266ba6e99fc7",
+            "es_v2_curated_spelling_2781d3f42619",
+            "es_v2_curated_spelling_279f3931a130",
+            "es_v2_curated_spelling_2ad1eb065ff9",
+            "es_v2_curated_spelling_2bb8b7b7faf1",
+            "es_v2_curated_spelling_2d014865ac2e",
+            "es_v2_curated_spelling_2dfaaf6d6d2b",
+            "es_v2_curated_spelling_345a7c063c6b",
+            "es_v2_curated_spelling_356e7f1554d6",
+            "es_v2_curated_spelling_35c675ac8880",
+            "es_v2_curated_spelling_35e78f98400a",
+            "es_v2_curated_spelling_3891d2e743b7",
+            "es_v2_curated_spelling_3b11736f8b8d",
+            "es_v2_curated_spelling_3b9b24330880",
+            "es_v2_curated_spelling_42e57643bd40",
+            "es_v2_curated_spelling_43d596da453a",
+            "es_v2_curated_spelling_49b5af993cea",
+            "es_v2_curated_spelling_4a129e1db100",
+            "es_v2_curated_spelling_4a2a69fb1bd8",
+            "es_v2_curated_spelling_4ba8bf70baff",
+            "es_v2_curated_spelling_4ced8b37eac3",
+            "es_v2_curated_spelling_4fa91986cbe5",
+            "es_v2_curated_spelling_50a8801da171",
+            "es_v2_curated_spelling_50aebd7750ec",
+            "es_v2_curated_spelling_51049647c05e",
+            "es_v2_curated_spelling_52d68f8e328f",
+            "es_v2_curated_spelling_55fc79bf04ed",
+            "es_v2_curated_spelling_5610968ac447",
+            "es_v2_curated_spelling_582e599d1d5b",
+            "es_v2_curated_spelling_599b1043fbc1",
+            "es_v2_curated_spelling_5d626c85d340",
+            "es_v2_curated_spelling_5d962faa7471",
+            "es_v2_curated_spelling_5db179e9640f",
+            "es_v2_curated_spelling_63eb4f9964d7",
+            "es_v2_curated_spelling_66789cd58c34",
+            "es_v2_curated_spelling_68fc33361e1b",
+            "es_v2_curated_spelling_6a207201afec",
+            "es_v2_curated_spelling_6a9d861fae58",
+            "es_v2_curated_spelling_6b635e015d63",
+            "es_v2_curated_spelling_742ec53e25bc",
+            "es_v2_curated_spelling_744434299032",
+            "es_v2_curated_spelling_746824695aaa",
+            "es_v2_curated_spelling_76437b5b4bf0",
+            "es_v2_curated_spelling_7831f9cbd99d",
+            "es_v2_curated_spelling_7ae967657282",
+            "es_v2_curated_spelling_7b8d4bb3a060",
+            "es_v2_curated_spelling_7ba820e94972",
+            "es_v2_curated_spelling_80f8081481bd",
+            "es_v2_curated_spelling_831dfece6f6d",
+            "es_v2_curated_spelling_874c1972695a",
+            "es_v2_curated_spelling_8af3b85af248",
+            "es_v2_curated_spelling_8c1a337b2cd2",
+            "es_v2_curated_spelling_8fb1d559270e",
+            "es_v2_curated_spelling_9139af621386",
+            "es_v2_curated_spelling_91eede8a68e7",
+            "es_v2_curated_spelling_947b7fb79542",
+            "es_v2_curated_spelling_97f2573a9e7e",
+            "es_v2_curated_spelling_9b7fe1c28aaa",
+            "es_v2_curated_spelling_9d573b0e2400",
+            "es_v2_curated_spelling_a2d4ea0ab609",
+            "es_v2_curated_spelling_a49422c11b3e",
+            "es_v2_curated_spelling_a9eaaace61ba",
+            "es_v2_curated_spelling_ac1143f1f350",
+            "es_v2_curated_spelling_acf2950ec167",
+            "es_v2_curated_spelling_acf6c8db84ed",
+            "es_v2_curated_spelling_b6a05677a675",
+            "es_v2_curated_spelling_b7c3ba6d39a0",
+            "es_v2_curated_spelling_b833ab220dd7",
+            "es_v2_curated_spelling_bbff72077d8e",
+            "es_v2_curated_spelling_c23c80cbe202",
+            "es_v2_curated_spelling_c6dbe1b895c3",
+            "es_v2_curated_spelling_cae10fe8d9bd",
+            "es_v2_curated_spelling_cb55d5524106",
+            "es_v2_curated_spelling_ccbb1b19452c",
+            "es_v2_curated_spelling_cf27889374c6",
+            "es_v2_curated_spelling_cfc4c3c4cd8b",
+            "es_v2_curated_spelling_d4364955a072",
+            "es_v2_curated_spelling_d72ff7d5ff7a",
+            "es_v2_curated_spelling_dc40dc723299",
+            "es_v2_curated_spelling_e0a3d408ea92",
+            "es_v2_curated_spelling_e2c7c97a2fc9",
+            "es_v2_curated_spelling_e3cd6dd4e767",
+            "es_v2_curated_spelling_e4abc62ab6e9",
+            "es_v2_curated_spelling_e4d7d07bd24d",
+            "es_v2_curated_spelling_e58aa9d267ce",
+            "es_v2_curated_spelling_eb4b165e596d",
+            "es_v2_curated_spelling_ebd058d3e820",
+            "es_v2_curated_spelling_ec60129f8133",
+            "es_v2_curated_spelling_efe513573798",
+            "es_v2_curated_spelling_f1e5926ab414",
+            "es_v2_curated_spelling_f6d3e06d8563",
+            "es_v2_curated_spelling_f8bdf79f927a",
+            "es_v2_curated_spelling_f9a675da5048",
+            "es_v2_curated_spelling_feb2b484e529"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 531,
+          "distinct_documents": 519,
+          "distinct_edits": 1438,
+          "rules": [
+            "es_spelling_transpose_internal",
+            "es_v2_curated_spelling_00535e55ca3e",
+            "es_v2_curated_spelling_05b123911343",
+            "es_v2_curated_spelling_090ed0b542db",
+            "es_v2_curated_spelling_0adf29b2d38b",
+            "es_v2_curated_spelling_0fbd43f0b34f",
+            "es_v2_curated_spelling_10c5709d3f90",
+            "es_v2_curated_spelling_11ac8e48e304",
+            "es_v2_curated_spelling_129e52cc37e4",
+            "es_v2_curated_spelling_1cd0f06e1b8a",
+            "es_v2_curated_spelling_22dcd72ce69f",
+            "es_v2_curated_spelling_2a1783e2ac01",
+            "es_v2_curated_spelling_2c3929c94721",
+            "es_v2_curated_spelling_35c6a62c4003",
+            "es_v2_curated_spelling_371edc98da4a",
+            "es_v2_curated_spelling_3d9909e4dfc1",
+            "es_v2_curated_spelling_3dc71edd3a42",
+            "es_v2_curated_spelling_3dfba9b22fa1",
+            "es_v2_curated_spelling_406f876f95f4",
+            "es_v2_curated_spelling_40d521fb33eb",
+            "es_v2_curated_spelling_43791b7c3799",
+            "es_v2_curated_spelling_47a728f0eb06",
+            "es_v2_curated_spelling_49512c6ff64f",
+            "es_v2_curated_spelling_51fead7a8dcc",
+            "es_v2_curated_spelling_58f3bfaaa06d",
+            "es_v2_curated_spelling_6184e17cb7e2",
+            "es_v2_curated_spelling_61ed48beadb4",
+            "es_v2_curated_spelling_662285f57b28",
+            "es_v2_curated_spelling_69d1fedc3aa5",
+            "es_v2_curated_spelling_6bb05f1e030b",
+            "es_v2_curated_spelling_6f3678046f86",
+            "es_v2_curated_spelling_6fc74834f221",
+            "es_v2_curated_spelling_718e191afb14",
+            "es_v2_curated_spelling_7326156e71ca",
+            "es_v2_curated_spelling_75afc6703a86",
+            "es_v2_curated_spelling_783432ba49e9",
+            "es_v2_curated_spelling_792fb3624578",
+            "es_v2_curated_spelling_7c4cfab476cc",
+            "es_v2_curated_spelling_7e1b09d9e3c8",
+            "es_v2_curated_spelling_7f5f14e73ef2",
+            "es_v2_curated_spelling_85242f4e37a2",
+            "es_v2_curated_spelling_863786205259",
+            "es_v2_curated_spelling_875be4cb627a",
+            "es_v2_curated_spelling_899393d41f1e",
+            "es_v2_curated_spelling_8bdb4b1c3959",
+            "es_v2_curated_spelling_9446d0b0a794",
+            "es_v2_curated_spelling_9551b1374eec",
+            "es_v2_curated_spelling_959b9d6152ec",
+            "es_v2_curated_spelling_9990d24ca94b",
+            "es_v2_curated_spelling_9b935ebb5a0e",
+            "es_v2_curated_spelling_9c4055bf7fd2",
+            "es_v2_curated_spelling_a8e8628cc422",
+            "es_v2_curated_spelling_a9b02e32c052",
+            "es_v2_curated_spelling_ade373a7f07b",
+            "es_v2_curated_spelling_b18bc9be956c",
+            "es_v2_curated_spelling_b4da1beb3c2c",
+            "es_v2_curated_spelling_b7d7b95459d6",
+            "es_v2_curated_spelling_bf99bc3c27d1",
+            "es_v2_curated_spelling_c3bbb6374098",
+            "es_v2_curated_spelling_c5085c0eaa12",
+            "es_v2_curated_spelling_c528a5524e7b",
+            "es_v2_curated_spelling_caaee40790f6",
+            "es_v2_curated_spelling_cb67622147da",
+            "es_v2_curated_spelling_da61029527b0",
+            "es_v2_curated_spelling_da81dd936740",
+            "es_v2_curated_spelling_df03651aeafb",
+            "es_v2_curated_spelling_e1184e540d90",
+            "es_v2_curated_spelling_e2ad0f78e840",
+            "es_v2_curated_spelling_e78a8e23b8d3",
+            "es_v2_curated_spelling_e8182dcad6a1",
+            "es_v2_curated_spelling_e954ac4414ff",
+            "es_v2_curated_spelling_ec72bb89c33f",
+            "es_v2_curated_spelling_ed564a313776",
+            "es_v2_curated_spelling_edc0b2a66a4f",
+            "es_v2_curated_spelling_f55c2fca7f20",
+            "es_v2_curated_spelling_f88b346a344e"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 62,
+          "distinct_documents": 61,
+          "distinct_edits": 44,
+          "rules": [
+            "es_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 150,
+          "distinct_documents": 139,
+          "distinct_edits": 121,
+          "rules": [
+            "es_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 363,
+          "distinct_documents": 313,
+          "distinct_edits": 15,
+          "rules": [
+            "es_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 424,
+          "distinct_documents": 357,
+          "distinct_edits": 30,
+          "rules": [
+            "es_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 16,
+          "distinct_documents": 16,
+          "distinct_edits": 27,
+          "rules": [
+            "es_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 15,
+          "distinct_documents": 15,
+          "distinct_edits": 13,
+          "rules": [
+            "es_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.subordinate_mood",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 3,
+          "rules": [
+            "es_subordinate_mood_v2_required_subjunctive"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 15,
+          "distinct_documents": 14,
+          "distinct_edits": 14,
+          "rules": [
+            "es_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 86,
+          "distinct_documents": 83,
+          "distinct_edits": 73,
+          "rules": [
+            "es_verb_person_agreement_ud",
+            "es_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 18,
+          "distinct_documents": 17,
+          "distinct_edits": 7,
+          "rules": [
+            "es_v2_curated_spelling_288e13be48b8",
+            "es_v2_curated_spelling_53ccff51acfe",
+            "es_v2_curated_spelling_64e97cb44ab4",
+            "es_v2_curated_spelling_8b82345b8f3c",
+            "es_v2_curated_spelling_a9e7592970b9",
+            "es_v2_curated_spelling_b37e65b3ca40",
+            "es_v2_curated_spelling_b3ece400e010"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 488,
+          "distinct_documents": 403,
+          "distinct_edits": 1458,
+          "rules": [
+            "es_spelling_delete_internal",
+            "es_v2_curated_spelling_00e1e0a1da99",
+            "es_v2_curated_spelling_1aeecfaecd76",
+            "es_v2_curated_spelling_2cf561da5c71",
+            "es_v2_curated_spelling_2d7ec4562ee2",
+            "es_v2_curated_spelling_31c8f6361808",
+            "es_v2_curated_spelling_4ee09de385bd",
+            "es_v2_curated_spelling_53bcde1d1c03",
+            "es_v2_curated_spelling_635eed2c0540",
+            "es_v2_curated_spelling_b758d742ac4c",
+            "es_v2_curated_spelling_c52ecc2f781f",
+            "es_v2_curated_spelling_dfdaad3c5283",
+            "es_v2_curated_spelling_e01049169b65",
+            "es_v2_curated_spelling_f25260ff6545",
+            "es_v2_curated_spelling_f7b128d1d798",
+            "es_v2_curated_spelling_fc7876bb7838"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 6,
+          "distinct_documents": 5,
+          "distinct_edits": 2,
+          "rules": [
+            "es_v2_curated_spelling_59ad4ca7d7f6",
+            "es_v2_curated_spelling_e2ba51d59634"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 26,
+          "distinct_documents": 26,
+          "distinct_edits": 10,
+          "rules": [
+            "es_v2_curated_spelling_0968c21e6d25",
+            "es_v2_curated_spelling_1028e8411eb4",
+            "es_v2_curated_spelling_27cfda4fbcf5",
+            "es_v2_curated_spelling_313a31ce786a",
+            "es_v2_curated_spelling_4c6acebfc46f",
+            "es_v2_curated_spelling_55a07eb26f69",
+            "es_v2_curated_spelling_591d41f01436",
+            "es_v2_curated_spelling_595b97bf058e",
+            "es_v2_curated_spelling_ab8607709c5c",
+            "es_v2_curated_spelling_db36165fd0c5"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 408,
+          "distinct_documents": 349,
+          "distinct_edits": 337,
+          "rules": [
+            "es_spelling_substitute_character",
+            "es_v2_curated_spelling_0057876d2556",
+            "es_v2_curated_spelling_03b99a00555d",
+            "es_v2_curated_spelling_06e4b50c770e",
+            "es_v2_curated_spelling_0815b07e8751",
+            "es_v2_curated_spelling_0c36c096bf06",
+            "es_v2_curated_spelling_0f89f170f024",
+            "es_v2_curated_spelling_0f8f7f401ffc",
+            "es_v2_curated_spelling_133ea5dc75be",
+            "es_v2_curated_spelling_1460baf76346",
+            "es_v2_curated_spelling_14abc8b354df",
+            "es_v2_curated_spelling_15c5edcd0f6e",
+            "es_v2_curated_spelling_1a594e254fd6",
+            "es_v2_curated_spelling_1afe8316488e",
+            "es_v2_curated_spelling_1b76c089423c",
+            "es_v2_curated_spelling_1fa477e88794",
+            "es_v2_curated_spelling_24425eac9882",
+            "es_v2_curated_spelling_261daf010238",
+            "es_v2_curated_spelling_266ba6e99fc7",
+            "es_v2_curated_spelling_2781d3f42619",
+            "es_v2_curated_spelling_279f3931a130",
+            "es_v2_curated_spelling_2ad1eb065ff9",
+            "es_v2_curated_spelling_2bb8b7b7faf1",
+            "es_v2_curated_spelling_2d014865ac2e",
+            "es_v2_curated_spelling_2dfaaf6d6d2b",
+            "es_v2_curated_spelling_345a7c063c6b",
+            "es_v2_curated_spelling_356e7f1554d6",
+            "es_v2_curated_spelling_35c675ac8880",
+            "es_v2_curated_spelling_35e78f98400a",
+            "es_v2_curated_spelling_3891d2e743b7",
+            "es_v2_curated_spelling_3b11736f8b8d",
+            "es_v2_curated_spelling_3b9b24330880",
+            "es_v2_curated_spelling_42e57643bd40",
+            "es_v2_curated_spelling_43d596da453a",
+            "es_v2_curated_spelling_49b5af993cea",
+            "es_v2_curated_spelling_4a129e1db100",
+            "es_v2_curated_spelling_4a2a69fb1bd8",
+            "es_v2_curated_spelling_4ba8bf70baff",
+            "es_v2_curated_spelling_4ced8b37eac3",
+            "es_v2_curated_spelling_4fa91986cbe5",
+            "es_v2_curated_spelling_50a8801da171",
+            "es_v2_curated_spelling_50aebd7750ec",
+            "es_v2_curated_spelling_51049647c05e",
+            "es_v2_curated_spelling_52d68f8e328f",
+            "es_v2_curated_spelling_55fc79bf04ed",
+            "es_v2_curated_spelling_5610968ac447",
+            "es_v2_curated_spelling_582e599d1d5b",
+            "es_v2_curated_spelling_599b1043fbc1",
+            "es_v2_curated_spelling_5d626c85d340",
+            "es_v2_curated_spelling_5d962faa7471",
+            "es_v2_curated_spelling_5db179e9640f",
+            "es_v2_curated_spelling_63eb4f9964d7",
+            "es_v2_curated_spelling_66789cd58c34",
+            "es_v2_curated_spelling_68fc33361e1b",
+            "es_v2_curated_spelling_6a207201afec",
+            "es_v2_curated_spelling_6a9d861fae58",
+            "es_v2_curated_spelling_6b635e015d63",
+            "es_v2_curated_spelling_742ec53e25bc",
+            "es_v2_curated_spelling_744434299032",
+            "es_v2_curated_spelling_746824695aaa",
+            "es_v2_curated_spelling_76437b5b4bf0",
+            "es_v2_curated_spelling_7831f9cbd99d",
+            "es_v2_curated_spelling_7ae967657282",
+            "es_v2_curated_spelling_7b8d4bb3a060",
+            "es_v2_curated_spelling_7ba820e94972",
+            "es_v2_curated_spelling_80f8081481bd",
+            "es_v2_curated_spelling_831dfece6f6d",
+            "es_v2_curated_spelling_874c1972695a",
+            "es_v2_curated_spelling_8af3b85af248",
+            "es_v2_curated_spelling_8c1a337b2cd2",
+            "es_v2_curated_spelling_8fb1d559270e",
+            "es_v2_curated_spelling_9139af621386",
+            "es_v2_curated_spelling_947b7fb79542",
+            "es_v2_curated_spelling_97f2573a9e7e",
+            "es_v2_curated_spelling_9b7fe1c28aaa",
+            "es_v2_curated_spelling_9d573b0e2400",
+            "es_v2_curated_spelling_a2d4ea0ab609",
+            "es_v2_curated_spelling_a49422c11b3e",
+            "es_v2_curated_spelling_a9eaaace61ba",
+            "es_v2_curated_spelling_ac1143f1f350",
+            "es_v2_curated_spelling_acf2950ec167",
+            "es_v2_curated_spelling_acf6c8db84ed",
+            "es_v2_curated_spelling_b6a05677a675",
+            "es_v2_curated_spelling_b7c3ba6d39a0",
+            "es_v2_curated_spelling_b833ab220dd7",
+            "es_v2_curated_spelling_bbff72077d8e",
+            "es_v2_curated_spelling_c6dbe1b895c3",
+            "es_v2_curated_spelling_cae10fe8d9bd",
+            "es_v2_curated_spelling_cb55d5524106",
+            "es_v2_curated_spelling_ccbb1b19452c",
+            "es_v2_curated_spelling_cf27889374c6",
+            "es_v2_curated_spelling_cfc4c3c4cd8b",
+            "es_v2_curated_spelling_d4364955a072",
+            "es_v2_curated_spelling_d72ff7d5ff7a",
+            "es_v2_curated_spelling_dc40dc723299",
+            "es_v2_curated_spelling_e0a3d408ea92",
+            "es_v2_curated_spelling_e3cd6dd4e767",
+            "es_v2_curated_spelling_e4abc62ab6e9",
+            "es_v2_curated_spelling_e4d7d07bd24d",
+            "es_v2_curated_spelling_e58aa9d267ce",
+            "es_v2_curated_spelling_eb4b165e596d",
+            "es_v2_curated_spelling_ebd058d3e820",
+            "es_v2_curated_spelling_ec60129f8133",
+            "es_v2_curated_spelling_efe513573798",
+            "es_v2_curated_spelling_f1e5926ab414",
+            "es_v2_curated_spelling_f6d3e06d8563",
+            "es_v2_curated_spelling_f9a675da5048",
+            "es_v2_curated_spelling_feb2b484e529"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 489,
+          "distinct_documents": 403,
+          "distinct_edits": 1385,
+          "rules": [
+            "es_spelling_transpose_internal",
+            "es_v2_curated_spelling_00535e55ca3e",
+            "es_v2_curated_spelling_05b123911343",
+            "es_v2_curated_spelling_090ed0b542db",
+            "es_v2_curated_spelling_0adf29b2d38b",
+            "es_v2_curated_spelling_0dbe1990557f",
+            "es_v2_curated_spelling_10c5709d3f90",
+            "es_v2_curated_spelling_11ac8e48e304",
+            "es_v2_curated_spelling_129e52cc37e4",
+            "es_v2_curated_spelling_1cd0f06e1b8a",
+            "es_v2_curated_spelling_22dcd72ce69f",
+            "es_v2_curated_spelling_2a1783e2ac01",
+            "es_v2_curated_spelling_2c3929c94721",
+            "es_v2_curated_spelling_35c6a62c4003",
+            "es_v2_curated_spelling_371edc98da4a",
+            "es_v2_curated_spelling_3d9909e4dfc1",
+            "es_v2_curated_spelling_3dc71edd3a42",
+            "es_v2_curated_spelling_3dfba9b22fa1",
+            "es_v2_curated_spelling_406f876f95f4",
+            "es_v2_curated_spelling_40d521fb33eb",
+            "es_v2_curated_spelling_43791b7c3799",
+            "es_v2_curated_spelling_47a728f0eb06",
+            "es_v2_curated_spelling_49512c6ff64f",
+            "es_v2_curated_spelling_51fead7a8dcc",
+            "es_v2_curated_spelling_58f3bfaaa06d",
+            "es_v2_curated_spelling_6184e17cb7e2",
+            "es_v2_curated_spelling_61ed48beadb4",
+            "es_v2_curated_spelling_662285f57b28",
+            "es_v2_curated_spelling_69d1fedc3aa5",
+            "es_v2_curated_spelling_6bb05f1e030b",
+            "es_v2_curated_spelling_6f3678046f86",
+            "es_v2_curated_spelling_6fc74834f221",
+            "es_v2_curated_spelling_718e191afb14",
+            "es_v2_curated_spelling_7326156e71ca",
+            "es_v2_curated_spelling_75afc6703a86",
+            "es_v2_curated_spelling_783432ba49e9",
+            "es_v2_curated_spelling_792fb3624578",
+            "es_v2_curated_spelling_7c4cfab476cc",
+            "es_v2_curated_spelling_7e1b09d9e3c8",
+            "es_v2_curated_spelling_7f5f14e73ef2",
+            "es_v2_curated_spelling_85242f4e37a2",
+            "es_v2_curated_spelling_863786205259",
+            "es_v2_curated_spelling_875be4cb627a",
+            "es_v2_curated_spelling_899393d41f1e",
+            "es_v2_curated_spelling_9446d0b0a794",
+            "es_v2_curated_spelling_9551b1374eec",
+            "es_v2_curated_spelling_959b9d6152ec",
+            "es_v2_curated_spelling_9b935ebb5a0e",
+            "es_v2_curated_spelling_9c4055bf7fd2",
+            "es_v2_curated_spelling_a8e8628cc422",
+            "es_v2_curated_spelling_a9b02e32c052",
+            "es_v2_curated_spelling_ade373a7f07b",
+            "es_v2_curated_spelling_b18bc9be956c",
+            "es_v2_curated_spelling_b4da1beb3c2c",
+            "es_v2_curated_spelling_b7d7b95459d6",
+            "es_v2_curated_spelling_bf99bc3c27d1",
+            "es_v2_curated_spelling_c3bbb6374098",
+            "es_v2_curated_spelling_c5085c0eaa12",
+            "es_v2_curated_spelling_c528a5524e7b",
+            "es_v2_curated_spelling_caaee40790f6",
+            "es_v2_curated_spelling_cb67622147da",
+            "es_v2_curated_spelling_da61029527b0",
+            "es_v2_curated_spelling_dcaa987152c0",
+            "es_v2_curated_spelling_df03651aeafb",
+            "es_v2_curated_spelling_e1184e540d90",
+            "es_v2_curated_spelling_e2ad0f78e840",
+            "es_v2_curated_spelling_e8182dcad6a1",
+            "es_v2_curated_spelling_e954ac4414ff",
+            "es_v2_curated_spelling_ec72bb89c33f",
+            "es_v2_curated_spelling_ed564a313776",
+            "es_v2_curated_spelling_edc0b2a66a4f",
+            "es_v2_curated_spelling_f55c2fca7f20",
+            "es_v2_curated_spelling_f88b346a344e"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "fi",
+      "status": "unaudited_candidates",
+      "candidate_rows": 1019,
+      "generation_sha256": "e1bb829a66065b229a55be15620a4eac38e7f9e4b363d73e098dbd85c3d5a017",
+      "families": [
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 10,
+          "rules": [
+            "fi_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 5,
+          "rules": [
+            "fi_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.preposition_case",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3,
+          "rules": [
+            "fi_preposition_case_v2_genitive",
+            "fi_preposition_case_v2_partitive"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_governed_case",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_verb_governed_case_v2_lexical_government"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "fi_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3,
+          "rules": [
+            "fi_verb_person_agreement_ud",
+            "fi_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_v2_curated_spelling_d1b1386de459"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 27,
+          "distinct_documents": 26,
+          "distinct_edits": 71,
+          "rules": [
+            "fi_spelling_delete_internal"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_v2_curated_spelling_2efbde9bcaf4"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 20,
+          "distinct_documents": 19,
+          "distinct_edits": 30,
+          "rules": [
+            "fi_spelling_substitute_character",
+            "fi_v2_curated_spelling_ee77ebedb17b",
+            "fi_v2_curated_spelling_f951460d367e"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 27,
+          "distinct_documents": 26,
+          "distinct_edits": 62,
+          "rules": [
+            "fi_v2_quantity_confusions"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 27,
+          "distinct_documents": 26,
+          "distinct_edits": 66,
+          "rules": [
+            "fi_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 9,
+          "rules": [
+            "fi_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 6,
+          "rules": [
+            "fi_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.preposition_case",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 4,
+          "rules": [
+            "fi_preposition_case_v2_genitive",
+            "fi_preposition_case_v2_partitive"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "fi_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 4,
+          "rules": [
+            "fi_verb_person_agreement_ud",
+            "fi_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 2,
+          "rules": [
+            "fi_v2_curated_spelling_7e4f9d3916c5",
+            "fi_v2_curated_spelling_d1b1386de459"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 32,
+          "distinct_documents": 32,
+          "distinct_edits": 73,
+          "rules": [
+            "fi_spelling_delete_internal"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "fi_v2_curated_spelling_3f21e8ad14dc",
+            "fi_v2_curated_spelling_f563c08684b1"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_v2_curated_spelling_2efbde9bcaf4"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 27,
+          "distinct_documents": 27,
+          "distinct_edits": 32,
+          "rules": [
+            "fi_spelling_substitute_character",
+            "fi_v2_curated_spelling_ee77ebedb17b",
+            "fi_v2_curated_spelling_f951460d367e"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 31,
+          "distinct_documents": 31,
+          "distinct_edits": 69,
+          "rules": [
+            "fi_v2_quantity_confusions"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 31,
+          "distinct_documents": 31,
+          "distinct_edits": 81,
+          "rules": [
+            "fi_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 6,
+          "rules": [
+            "fi_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 3,
+          "rules": [
+            "fi_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 2,
+          "rules": [
+            "fi_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_governed_case",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_verb_governed_case_v2_lexical_government"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3,
+          "rules": [
+            "fi_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 8,
+          "distinct_documents": 8,
+          "distinct_edits": 12,
+          "rules": [
+            "fi_verb_person_agreement_ud",
+            "fi_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 2,
+          "rules": [
+            "fi_v2_curated_spelling_7e4f9d3916c5",
+            "fi_v2_curated_spelling_d1b1386de459"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 28,
+          "distinct_documents": 27,
+          "distinct_edits": 68,
+          "rules": [
+            "fi_spelling_delete_internal"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 1,
+          "rules": [
+            "fi_v2_curated_spelling_2efbde9bcaf4"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 23,
+          "distinct_documents": 22,
+          "distinct_edits": 31,
+          "rules": [
+            "fi_spelling_substitute_character",
+            "fi_v2_curated_spelling_ee77ebedb17b",
+            "fi_v2_curated_spelling_f951460d367e"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 28,
+          "distinct_documents": 27,
+          "distinct_edits": 60,
+          "rules": [
+            "fi_v2_quantity_confusions"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 28,
+          "distinct_documents": 27,
+          "distinct_edits": 70,
+          "rules": [
+            "fi_spelling_transpose_internal"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "it",
+      "status": "unaudited_candidates",
+      "candidate_rows": 5879,
+      "generation_sha256": "1a0a091f061ef5b10fbab0783cb8c346d27dc65081cc4bcac7b729577e822d3d",
+      "families": [
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 11,
+          "distinct_documents": 11,
+          "distinct_edits": 8,
+          "rules": [
+            "it_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 22,
+          "distinct_documents": 22,
+          "distinct_edits": 19,
+          "rules": [
+            "it_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 64,
+          "distinct_documents": 62,
+          "distinct_edits": 8,
+          "rules": [
+            "it_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 48,
+          "distinct_documents": 48,
+          "distinct_edits": 17,
+          "rules": [
+            "it_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 4,
+          "rules": [
+            "it_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "it_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.subordinate_mood",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "it_subordinate_mood_v2_required_subjunctive"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "it_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 28,
+          "distinct_documents": 27,
+          "distinct_edits": 21,
+          "rules": [
+            "it_verb_person_agreement_ud",
+            "it_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 11,
+          "distinct_documents": 11,
+          "distinct_edits": 4,
+          "rules": [
+            "it_v2_curated_spelling_1c9faa7aa3ea",
+            "it_v2_curated_spelling_3ee391075ba2",
+            "it_v2_curated_spelling_a865c7db2572",
+            "it_v2_curated_spelling_e1196b26be5d"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 114,
+          "distinct_documents": 111,
+          "distinct_edits": 418,
+          "rules": [
+            "it_spelling_delete_internal",
+            "it_v2_curated_spelling_434d39df5022",
+            "it_v2_curated_spelling_4931eeb8a0e4",
+            "it_v2_curated_spelling_6f1f8a3bfeb6",
+            "it_v2_curated_spelling_77bde4738c3d",
+            "it_v2_curated_spelling_7dcc1f36c70c",
+            "it_v2_curated_spelling_b61d0d1a3b66",
+            "it_v2_curated_spelling_bbe8c31c8668",
+            "it_v2_curated_spelling_bfb7cb665db2",
+            "it_v2_curated_spelling_c72ea16286e4"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 11,
+          "distinct_documents": 11,
+          "distinct_edits": 4,
+          "rules": [
+            "it_v2_curated_spelling_8350659ce077",
+            "it_v2_curated_spelling_85c29dba246c",
+            "it_v2_curated_spelling_ce2aa6f4a95d",
+            "it_v2_curated_spelling_ec79154032a1"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 2,
+          "rules": [
+            "it_v2_curated_spelling_1c3cdaf793db",
+            "it_v2_curated_spelling_b2159f0f4d57"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 5,
+          "distinct_documents": 4,
+          "distinct_edits": 2,
+          "rules": [
+            "it_v2_curated_spelling_c2eca64e49ed",
+            "it_v2_curated_spelling_e6cdc0fc48d7"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 16,
+          "distinct_documents": 16,
+          "distinct_edits": 6,
+          "rules": [
+            "it_v2_curated_spelling_1f7fb33cdb75",
+            "it_v2_curated_spelling_23b64f4ce59a",
+            "it_v2_curated_spelling_4cc1c5087e1a",
+            "it_v2_curated_spelling_6470ddaceea2",
+            "it_v2_curated_spelling_93c84fcab21d",
+            "it_v2_curated_spelling_ff49dd317cfe"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 115,
+          "distinct_documents": 112,
+          "distinct_edits": 419,
+          "rules": [
+            "it_spelling_transpose_internal",
+            "it_v2_curated_spelling_0e3d5b72f63b"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 13,
+          "distinct_documents": 13,
+          "distinct_edits": 9,
+          "rules": [
+            "it_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 21,
+          "distinct_documents": 21,
+          "distinct_edits": 16,
+          "rules": [
+            "it_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 71,
+          "distinct_documents": 70,
+          "distinct_edits": 9,
+          "rules": [
+            "it_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 56,
+          "distinct_documents": 55,
+          "distinct_edits": 15,
+          "rules": [
+            "it_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 4,
+          "rules": [
+            "it_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 4,
+          "rules": [
+            "it_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.subordinate_mood",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "it_subordinate_mood_v2_required_subjunctive"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "it_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 23,
+          "distinct_documents": 22,
+          "distinct_edits": 16,
+          "rules": [
+            "it_verb_person_agreement_ud",
+            "it_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 11,
+          "distinct_documents": 11,
+          "distinct_edits": 4,
+          "rules": [
+            "it_v2_curated_spelling_1c9faa7aa3ea",
+            "it_v2_curated_spelling_3ee391075ba2",
+            "it_v2_curated_spelling_a865c7db2572",
+            "it_v2_curated_spelling_e1196b26be5d"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 145,
+          "distinct_documents": 144,
+          "distinct_edits": 516,
+          "rules": [
+            "it_spelling_delete_internal",
+            "it_v2_curated_spelling_434d39df5022",
+            "it_v2_curated_spelling_4931eeb8a0e4",
+            "it_v2_curated_spelling_565fd276d002",
+            "it_v2_curated_spelling_6f1f8a3bfeb6",
+            "it_v2_curated_spelling_77bde4738c3d",
+            "it_v2_curated_spelling_7dcc1f36c70c",
+            "it_v2_curated_spelling_8a9fa67e42e6",
+            "it_v2_curated_spelling_a8b640b944dd",
+            "it_v2_curated_spelling_b61d0d1a3b66",
+            "it_v2_curated_spelling_bbe8c31c8668",
+            "it_v2_curated_spelling_bfb7cb665db2",
+            "it_v2_curated_spelling_c72ea16286e4",
+            "it_v2_curated_spelling_c72f255b9a2b",
+            "it_v2_curated_spelling_ef4bd23f2b20"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 12,
+          "distinct_documents": 12,
+          "distinct_edits": 4,
+          "rules": [
+            "it_v2_curated_spelling_8350659ce077",
+            "it_v2_curated_spelling_85c29dba246c",
+            "it_v2_curated_spelling_ce2aa6f4a95d",
+            "it_v2_curated_spelling_ec79154032a1"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 2,
+          "rules": [
+            "it_v2_curated_spelling_1c3cdaf793db",
+            "it_v2_curated_spelling_b2159f0f4d57"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 7,
+          "distinct_documents": 7,
+          "distinct_edits": 3,
+          "rules": [
+            "it_v2_curated_spelling_bd3bbec9bcd0",
+            "it_v2_curated_spelling_c2eca64e49ed",
+            "it_v2_curated_spelling_e6cdc0fc48d7"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 23,
+          "distinct_documents": 23,
+          "distinct_edits": 8,
+          "rules": [
+            "it_v2_curated_spelling_23b64f4ce59a",
+            "it_v2_curated_spelling_4cc1c5087e1a",
+            "it_v2_curated_spelling_6470ddaceea2",
+            "it_v2_curated_spelling_6cf3b9ca065a",
+            "it_v2_curated_spelling_93c84fcab21d",
+            "it_v2_curated_spelling_9f3e6ff674be",
+            "it_v2_curated_spelling_d90578e48333",
+            "it_v2_curated_spelling_ff49dd317cfe"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 145,
+          "distinct_documents": 144,
+          "distinct_edits": 532,
+          "rules": [
+            "it_spelling_transpose_internal",
+            "it_v2_curated_spelling_0e3d5b72f63b",
+            "it_v2_curated_spelling_5b3932e25862",
+            "it_v2_curated_spelling_82ba0fa3ee30",
+            "it_v2_curated_spelling_8f6832fc4694",
+            "it_v2_curated_spelling_b421c396a6f5",
+            "it_v2_curated_spelling_b6cdfb3ba6ca"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 7,
+          "distinct_documents": 7,
+          "distinct_edits": 5,
+          "rules": [
+            "it_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 13,
+          "distinct_documents": 13,
+          "distinct_edits": 10,
+          "rules": [
+            "it_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 62,
+          "distinct_documents": 59,
+          "distinct_edits": 8,
+          "rules": [
+            "it_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 53,
+          "distinct_documents": 52,
+          "distinct_edits": 14,
+          "rules": [
+            "it_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 7,
+          "rules": [
+            "it_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "it_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.subordinate_mood",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "it_subordinate_mood_v2_required_subjunctive"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "it_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 22,
+          "distinct_documents": 22,
+          "distinct_edits": 21,
+          "rules": [
+            "it_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 12,
+          "distinct_documents": 12,
+          "distinct_edits": 4,
+          "rules": [
+            "it_v2_curated_spelling_1c9faa7aa3ea",
+            "it_v2_curated_spelling_3ee391075ba2",
+            "it_v2_curated_spelling_a865c7db2572",
+            "it_v2_curated_spelling_e1196b26be5d"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 120,
+          "distinct_documents": 112,
+          "distinct_edits": 442,
+          "rules": [
+            "it_spelling_delete_internal",
+            "it_v2_curated_spelling_101d726e3d67",
+            "it_v2_curated_spelling_434d39df5022",
+            "it_v2_curated_spelling_4931eeb8a0e4",
+            "it_v2_curated_spelling_565fd276d002",
+            "it_v2_curated_spelling_6f1f8a3bfeb6",
+            "it_v2_curated_spelling_77bde4738c3d",
+            "it_v2_curated_spelling_7dcc1f36c70c",
+            "it_v2_curated_spelling_8a9fa67e42e6",
+            "it_v2_curated_spelling_b61d0d1a3b66",
+            "it_v2_curated_spelling_bbe8c31c8668",
+            "it_v2_curated_spelling_bfb7cb665db2",
+            "it_v2_curated_spelling_c72ea16286e4",
+            "it_v2_curated_spelling_f0a7d44e770a"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 12,
+          "distinct_documents": 12,
+          "distinct_edits": 4,
+          "rules": [
+            "it_v2_curated_spelling_8350659ce077",
+            "it_v2_curated_spelling_85c29dba246c",
+            "it_v2_curated_spelling_ce2aa6f4a95d",
+            "it_v2_curated_spelling_ec79154032a1"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 2,
+          "rules": [
+            "it_v2_curated_spelling_1c3cdaf793db",
+            "it_v2_curated_spelling_b2159f0f4d57"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 2,
+          "rules": [
+            "it_v2_curated_spelling_c2eca64e49ed",
+            "it_v2_curated_spelling_e6cdc0fc48d7"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 17,
+          "distinct_documents": 15,
+          "distinct_edits": 6,
+          "rules": [
+            "it_v2_curated_spelling_23b64f4ce59a",
+            "it_v2_curated_spelling_4cc1c5087e1a",
+            "it_v2_curated_spelling_6470ddaceea2",
+            "it_v2_curated_spelling_6cf3b9ca065a",
+            "it_v2_curated_spelling_93c84fcab21d",
+            "it_v2_curated_spelling_d90578e48333"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 120,
+          "distinct_documents": 112,
+          "distinct_edits": 449,
+          "rules": [
+            "it_spelling_transpose_internal",
+            "it_v2_curated_spelling_0e3d5b72f63b",
+            "it_v2_curated_spelling_5b3932e25862",
+            "it_v2_curated_spelling_82ba0fa3ee30",
+            "it_v2_curated_spelling_b421c396a6f5"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "nn",
+      "status": "unaudited_candidates",
+      "candidate_rows": 1813,
+      "generation_sha256": "23f214c5eec1a03935efd22a77d41019d1523745ec04fa4d9f1c8fb57a668970",
+      "families": [
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_definite",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_adjective_definite_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 5,
+          "distinct_documents": 3,
+          "distinct_edits": 5,
+          "rules": [
+            "nn_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 7,
+          "distinct_documents": 6,
+          "distinct_edits": 10,
+          "rules": [
+            "nn_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 6,
+          "rules": [
+            "nn_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 17,
+          "distinct_documents": 15,
+          "distinct_edits": 32,
+          "rules": [
+            "nn_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 9,
+          "rules": [
+            "nn_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.pronoun_case",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_subject_pronoun_case"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 29,
+          "distinct_documents": 24,
+          "distinct_edits": 33,
+          "rules": [
+            "nn_spelling_delete_doubled_consonant",
+            "nn_v2_curated_spelling_30b048a9056f",
+            "nn_v2_curated_spelling_898e7c251d2f"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 42,
+          "distinct_documents": 33,
+          "distinct_edits": 77,
+          "rules": [
+            "nn_spelling_delete_internal",
+            "nn_v2_curated_spelling_8347846bc140",
+            "nn_v2_curated_spelling_fb6891beeba6"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 42,
+          "distinct_documents": 33,
+          "distinct_edits": 103,
+          "rules": [
+            "nn_spelling_duplicate_consonant",
+            "nn_v2_curated_spelling_8990a1b0260a"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 7,
+          "distinct_documents": 7,
+          "distinct_edits": 3,
+          "rules": [
+            "nn_v2_curated_spelling_8ee4f8d7e825",
+            "nn_v2_curated_spelling_9470a5d3714d",
+            "nn_v2_curated_spelling_b0a5cb48b026"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_v2_curated_spelling_772f9e87f0de",
+            "nn_v2_curated_spelling_facab344e44d"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 29,
+          "distinct_documents": 22,
+          "distinct_edits": 26,
+          "rules": [
+            "nn_spelling_substitute_character",
+            "nn_v2_curated_spelling_038ce7cf2be0",
+            "nn_v2_curated_spelling_697a85a1439e",
+            "nn_v2_curated_spelling_bb61e9965171"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 42,
+          "distinct_documents": 33,
+          "distinct_edits": 97,
+          "rules": [
+            "nn_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.word_boundary",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_v2_word_boundaries"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_definite",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_adjective_definite_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 5,
+          "rules": [
+            "nn_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 6,
+          "distinct_documents": 6,
+          "distinct_edits": 10,
+          "rules": [
+            "nn_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 7,
+          "distinct_documents": 7,
+          "distinct_edits": 6,
+          "rules": [
+            "nn_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.finite_verb_placement",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3,
+          "rules": [
+            "nn_v2_finite_negation_order"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 18,
+          "distinct_documents": 17,
+          "distinct_edits": 34,
+          "rules": [
+            "nn_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.pronoun_case",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "nn_subject_pronoun_case"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 35,
+          "distinct_documents": 34,
+          "distinct_edits": 39,
+          "rules": [
+            "nn_spelling_delete_doubled_consonant",
+            "nn_v2_curated_spelling_30b048a9056f",
+            "nn_v2_curated_spelling_898e7c251d2f"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 48,
+          "distinct_documents": 47,
+          "distinct_edits": 117,
+          "rules": [
+            "nn_spelling_delete_internal",
+            "nn_v2_curated_spelling_8347846bc140",
+            "nn_v2_curated_spelling_fb6891beeba6"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 48,
+          "distinct_documents": 47,
+          "distinct_edits": 114,
+          "rules": [
+            "nn_spelling_duplicate_consonant",
+            "nn_v2_curated_spelling_8990a1b0260a"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 3,
+          "rules": [
+            "nn_v2_curated_spelling_491b47cd3db9",
+            "nn_v2_curated_spelling_8ee4f8d7e825",
+            "nn_v2_curated_spelling_9470a5d3714d"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 7,
+          "distinct_documents": 6,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_v2_curated_spelling_772f9e87f0de",
+            "nn_v2_curated_spelling_facab344e44d"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 29,
+          "distinct_documents": 29,
+          "distinct_edits": 24,
+          "rules": [
+            "nn_spelling_substitute_character",
+            "nn_v2_curated_spelling_038ce7cf2be0",
+            "nn_v2_curated_spelling_191b35953202",
+            "nn_v2_curated_spelling_697a85a1439e",
+            "nn_v2_curated_spelling_bb61e9965171"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 48,
+          "distinct_documents": 47,
+          "distinct_edits": 114,
+          "rules": [
+            "nn_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.word_boundary",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 3,
+          "rules": [
+            "nn_v2_word_boundaries"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_definite",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_adjective_definite_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 4,
+          "rules": [
+            "nn_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 5,
+          "rules": [
+            "nn_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 6,
+          "rules": [
+            "nn_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.finite_verb_placement",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "nn_v2_finite_negation_order"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 19,
+          "rules": [
+            "nn_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.perfect_verb_form",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 5,
+          "rules": [
+            "nn_perfect_verb_form_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.pronoun_case",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_subject_pronoun_case"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 25,
+          "distinct_documents": 22,
+          "distinct_edits": 28,
+          "rules": [
+            "nn_spelling_delete_doubled_consonant"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 43,
+          "distinct_documents": 38,
+          "distinct_edits": 82,
+          "rules": [
+            "nn_spelling_delete_internal",
+            "nn_v2_curated_spelling_8347846bc140",
+            "nn_v2_curated_spelling_fb6891beeba6"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 43,
+          "distinct_documents": 38,
+          "distinct_edits": 84,
+          "rules": [
+            "nn_spelling_duplicate_consonant",
+            "nn_v2_curated_spelling_8990a1b0260a"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 4,
+          "rules": [
+            "nn_v2_curated_spelling_491b47cd3db9",
+            "nn_v2_curated_spelling_8ee4f8d7e825",
+            "nn_v2_curated_spelling_9470a5d3714d",
+            "nn_v2_curated_spelling_a8f0f15366e3"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 6,
+          "distinct_documents": 5,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_v2_curated_spelling_772f9e87f0de",
+            "nn_v2_curated_spelling_facab344e44d"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 25,
+          "distinct_documents": 21,
+          "distinct_edits": 20,
+          "rules": [
+            "nn_spelling_substitute_character",
+            "nn_v2_curated_spelling_038ce7cf2be0",
+            "nn_v2_curated_spelling_697a85a1439e"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 43,
+          "distinct_documents": 38,
+          "distinct_edits": 85,
+          "rules": [
+            "nn_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.word_boundary",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 2,
+          "rules": [
+            "nn_v2_word_boundaries"
+          ]
+        }
+      ]
+    }
+  ]
+}

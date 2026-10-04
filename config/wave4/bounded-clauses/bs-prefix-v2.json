@@ -1,0 +1,114 @@
+{
+  "language": "bs",
+  "source": "https://github.com/apertium/apertium-hbs",
+  "source_revision": "5cdea19d229f3a4f6bc9e2a7596e93d71c008c29",
+  "native_variant": "hbs_BS/ijek",
+  "scope": "Diagnostic lexical POS evidence and bounded initial subject/finite-verb recognition; no native statistical tagger or full dependency parse claim.",
+  "closed_forms": {},
+  "max_subject_tokens": 4,
+  "max_attributive_adjectives": 2,
+  "copula_lemmas": [
+    "biti"
+  ],
+  "adposition_cases": {
+    "bez": "Gen",
+    "iz": "Gen",
+    "od": "Gen",
+    "do": "Gen",
+    "kod": "Gen",
+    "zbog": "Gen",
+    "prema": "Dat",
+    "uprkos": "Dat"
+  },
+  "adverbs": [],
+  "clause_scope": "native_pos_prefix",
+  "native_pos_tags": {
+    "": [
+      "NOUN",
+      "ADJ",
+      "VERB",
+      "AUX",
+      "PRON",
+      "DET",
+      "ADV",
+      "ADP",
+      "SCONJ",
+      "CCONJ",
+      "PART",
+      "NUM"
+    ]
+  },
+  "excluded_subject_forms": [
+    "kada",
+    "kad",
+    "što",
+    "šta",
+    "dok",
+    "ako",
+    "jer",
+    "kako",
+    "gdje",
+    "i",
+    "da"
+  ],
+  "recognize_simple_adposition_nouns": true,
+  "recognize_simple_adposition_pronouns": true,
+  "immediate_object_frames": {
+    "imati": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "pozivati": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "moliti": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "iščetkati": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "čuti": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "vidjeti": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "gledati": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "jesti": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "čitati": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "nuditi": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "oblačiti": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "pozdravljati": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "brisati": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    },
+    "voziti": {
+      "Case": "Acc",
+      "source": "bs_native_objects"
+    }
+  }
+}

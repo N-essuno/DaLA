@@ -1,0 +1,252 @@
+[
+  {
+    "text": "Hij werkt met mij aan een nieuw project in de stad.",
+    "source_rejection": null,
+    "edits": [
+      {
+        "edit": {
+          "rule_id": "nl_v2_prepositional_pronoun",
+          "corruption_type": "preposition_case",
+          "start": 14,
+          "end": 17,
+          "original": "mij",
+          "replacement": "ik",
+          "protected_tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        "reason": "checker_missed_edit",
+        "evidence": null,
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "Dutch",
+            "code": "nl",
+            "detectedLanguage": {
+              "name": "Dutch",
+              "code": "nl",
+              "confidence": 0.9999992,
+              "source": "+fallback"
+            }
+          },
+          "matches": [],
+          "sentenceRanges": [
+            [
+              0,
+              50
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 50,
+              "detectedLanguages": [
+                {
+                  "language": "nl",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "edit": {
+          "rule_id": "nl_v2_subject_pronoun",
+          "corruption_type": "pronoun_case",
+          "start": 0,
+          "end": 3,
+          "original": "Hij",
+          "replacement": "Hem",
+          "protected_tokens": [
+            0,
+            1
+          ]
+        },
+        "reason": "checker_missed_edit",
+        "evidence": null,
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "Dutch",
+            "code": "nl",
+            "detectedLanguage": {
+              "name": "Dutch",
+              "code": "nl",
+              "confidence": 0.9999981,
+              "source": "+fallback"
+            }
+          },
+          "matches": [],
+          "sentenceRanges": [
+            [
+              0,
+              51
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 51,
+              "detectedLanguages": [
+                {
+                  "language": "nl",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "text": "Wij werken zonder hem aan het nieuwe project in de stad.",
+    "source_rejection": null,
+    "edits": [
+      {
+        "edit": {
+          "rule_id": "nl_v2_prepositional_pronoun",
+          "corruption_type": "preposition_case",
+          "start": 18,
+          "end": 21,
+          "original": "hem",
+          "replacement": "hij",
+          "protected_tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        "reason": "checker_missed_edit",
+        "evidence": null,
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "Dutch",
+            "code": "nl",
+            "detectedLanguage": {
+              "name": "Dutch",
+              "code": "nl",
+              "confidence": 0.99999815,
+              "source": "+fallback"
+            }
+          },
+          "matches": [],
+          "sentenceRanges": [
+            [
+              0,
+              56
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 56,
+              "detectedLanguages": [
+                {
+                  "language": "nl",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "edit": {
+          "rule_id": "nl_v2_subject_pronoun",
+          "corruption_type": "pronoun_case",
+          "start": 0,
+          "end": 3,
+          "original": "Wij",
+          "replacement": "Ons",
+          "protected_tokens": [
+            0,
+            1
+          ]
+        },
+        "reason": "checker_missed_edit",
+        "evidence": null,
+        "raw_check": {
+          "software": {
+            "name": "LanguageTool",
+            "version": "6.6",
+            "buildDate": "2025-03-27 20:50:25 +0100",
+            "apiVersion": 1,
+            "premium": false,
+            "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+            "status": ""
+          },
+          "warnings": {
+            "incompleteResults": false
+          },
+          "language": {
+            "name": "Dutch",
+            "code": "nl",
+            "detectedLanguage": {
+              "name": "Dutch",
+              "code": "nl",
+              "confidence": 0.99999666,
+              "source": "+fallback"
+            }
+          },
+          "matches": [],
+          "sentenceRanges": [
+            [
+              0,
+              56
+            ]
+          ],
+          "extendedSentenceRanges": [
+            {
+              "from": 0,
+              "to": 56,
+              "detectedLanguages": [
+                {
+                  "language": "nl",
+                  "rate": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,294 @@
+{
+  "language": "lt",
+  "status": "revised CPU production input; not GPU audited or human linguistically validated",
+  "profile": "/work/mimir/DaLA/la_output/resources/lithuanian-extension-v7/lt/profile.json",
+  "files": [
+    {
+      "path": "/work/mimir/DaLA/la_output/resources/lithuanian-extension-v7/lt/profile.json",
+      "sha256": "2f84a741268651510e4a0617f3ee4c7f9950a8fe85dfb1456de3bebce1874e42"
+    },
+    {
+      "path": "/work/mimir/DaLA/la_output/resources/lithuanian-extension-v7/lt/rules.json.gz",
+      "sha256": "d4ab478072cb3875626822f337b3e81b4fb60c1f031bfbda452d8cc445e00bf8"
+    },
+    {
+      "path": "/work/mimir/DaLA/la_output/resources/lithuanian-extension-v7/lt/sources.json",
+      "sha256": "2b7af343ac0db1f0c7852ce2d493b5dfc5f373709a5be464736403860cfd551a"
+    },
+    {
+      "path": "/work/mimir/DaLA/config/lithuanian-v7.json",
+      "sha256": "46947b6c5a56d29e46fe3c6a59d051dc43a4fea3086bbab3eb14022b495a749c"
+    },
+    {
+      "path": "/work/mimir/DaLA/config/lithuanian-observed-spelling-v4.json",
+      "sha256": "c7667b63a165915bd2603a0179254fb7430264cae5ed74a4271c6fdabb69dad6"
+    },
+    {
+      "path": "/work/mimir/DaLA/scripts/prepare_lithuanian_v4.py",
+      "sha256": "602d2e7a741b2656c3663bdbb239baf4c6390b76a90da55dab45c88b2a0183be"
+    },
+    {
+      "path": "/work/mimir/DaLA/scripts/diagnose_lithuanian_v4.py",
+      "sha256": "800581b4715fcef6bf381df4ea64c2e013a0672fd79220e4e1deb11581250c97"
+    }
+  ],
+  "configured": {
+    "grammar_rules": 16,
+    "grammar_families": 10,
+    "observed_spelling_mappings": 31,
+    "productive_spelling_mechanisms": 6
+  },
+  "source_order": [
+    "Europarl_lt",
+    "Wikipedia_lt"
+  ],
+  "sources": {
+    "Europarl_lt": {
+      "sittings": 403,
+      "chapters": 9766,
+      "characters": 88737346
+    },
+    "Wikipedia_lt": {
+      "documents": 123850,
+      "characters": 265831481
+    }
+  },
+  "targeted_support": {
+    "status": "targeted CPU corpus diagnostic; not representative production proportions or model audited",
+    "selected_paragraphs": 1202,
+    "retrievable_paragraphs": {
+      "third_person": 144532,
+      "observed": 34796,
+      "government": 72708,
+      "first_second": 46484
+    },
+    "counts": {
+      "source_nonprose_or_quotation": 877,
+      "source_source_morphology_conflict": 865,
+      "source_length": 721,
+      "eligible_sentences": 502,
+      "source_no_main_subject": 473,
+      "source_no_finite_main_verb": 122,
+      "source_fragment_or_format": 334,
+      "source_punctuation_spacing": 4,
+      "source_source_dictionary_unknown": 240,
+      "source_source_extraction_risk": 34,
+      "source_source_nominal_agreement_conflict": 56,
+      "parse_rejected": 1,
+      "source_standalone_subordinate": 7,
+      "source_truncated_initial_reference": 2
+    },
+    "families": {
+      "spelling": {
+        "pairs": 35,
+        "sentences": 33,
+        "documents": 33,
+        "lemmas": [
+          "jaunuolis",
+          "muziejus",
+          "pirmas",
+          "praeiti",
+          "reikėti",
+          "skirti",
+          "sritis",
+          "svetis",
+          "taisyklingai",
+          "ypatingai"
+        ],
+        "controllers": [
+          "aiškus",
+          "akivaizdus",
+          "atakas",
+          "atsiverti",
+          "atvejis",
+          "būti",
+          "civilizacija",
+          "daug",
+          "faktas",
+          "manyti",
+          "naudotis",
+          "negauti",
+          "neviliojas",
+          "nustatyti",
+          "pretendentas",
+          "prisidėti",
+          "reikėti",
+          "sakyti",
+          "skirti",
+          "sudaryti",
+          "sugriūti",
+          "technologija",
+          "tekstilė",
+          "tikslas",
+          "todėl",
+          "toks",
+          "trūkumas",
+          "valstybė",
+          "vieta",
+          "įgyvendinti",
+          "šalis"
+        ],
+        "splits": {
+          "train": 26,
+          "validation": 3,
+          "test": 4
+        }
+      },
+      "verb_number_agreement": {
+        "pairs": 21,
+        "sentences": 21,
+        "documents": 19,
+        "lemmas": [
+          "būti",
+          "galėti",
+          "kalbėti",
+          "laukti",
+          "norėti",
+          "pritarti",
+          "suprasti",
+          "sveikinti",
+          "turėti"
+        ],
+        "controllers": [
+          "aiškus",
+          "apgailėti",
+          "dėkingti",
+          "galėti",
+          "kalbėti",
+          "norėti",
+          "pirmas",
+          "pritarti",
+          "suprasti",
+          "sveikinti",
+          "turėti",
+          "vienas",
+          "čempionas",
+          "įsipareigti",
+          "žinoti"
+        ],
+        "splits": {
+          "train": 15,
+          "validation": 5,
+          "test": 1
+        }
+      },
+      "verb_person_agreement": {
+        "pairs": 157,
+        "sentences": 71,
+        "documents": 62,
+        "lemmas": [
+          "ateiti",
+          "būti",
+          "duoti",
+          "galėti",
+          "geisti",
+          "kalbėti",
+          "kurti",
+          "laukti",
+          "manyti",
+          "norėti",
+          "pradėti",
+          "pritarti",
+          "sakyti",
+          "suprasti",
+          "sveikinti",
+          "sėdėti",
+          "turėti"
+        ],
+        "controllers": [
+          "aiškus",
+          "apgailėti",
+          "apsaugoti",
+          "ateiti",
+          "atrasti",
+          "atsainis",
+          "bandymas",
+          "didis",
+          "duoti",
+          "dėkingti",
+          "galėti",
+          "išsiaiškinti",
+          "kalbėti",
+          "klausimas",
+          "kurti",
+          "laukti",
+          "manyti",
+          "naudingas",
+          "naudotis",
+          "neviliojas",
+          "norėti",
+          "nublokštas",
+          "numatyti",
+          "paleisti",
+          "pasmerkti",
+          "pavyzdys",
+          "pigus",
+          "pirmas",
+          "pradėti",
+          "priimti",
+          "priklausyti",
+          "pritaikyti",
+          "pritarti",
+          "reikšti",
+          "sakyti",
+          "statyti",
+          "suformuoti",
+          "suprasti",
+          "susiformuoti",
+          "sutrumpinti",
+          "svarbus",
+          "sveikinti",
+          "sėdėti",
+          "tautybė",
+          "turėti",
+          "vienas",
+          "čempionas",
+          "įrašinėti",
+          "įsipareigoti",
+          "įsipareigti",
+          "žinoti"
+        ],
+        "splits": {
+          "train": 53,
+          "validation": 13,
+          "test": 5
+        }
+      }
+    }
+  },
+  "government_revalidated": {
+    "status": "fresh CPU parser/source-filter/dictionary revalidation against finalv7 of earlier actual corpus diagnostics",
+    "sentences": 6,
+    "documents": 6,
+    "lemmas": [
+      "darbas",
+      "grupė",
+      "liuteronas",
+      "sutartis",
+      "tarnyba",
+      "veiksmas"
+    ],
+    "controllers": [
+      "ieškoti",
+      "laukti",
+      "priklausyti",
+      "vadovauti"
+    ],
+    "splits": {
+      "train": 4,
+      "test": 2
+    }
+  },
+  "tests": {
+    "language_specific": 12,
+    "shared_syncretic_person": 5,
+    "total_passed": 17,
+    "live_parser_positive_negative_checks": 6
+  },
+  "limitations": [
+    "Government family is realized but sparse: six distinct corpus sentences, four governors, and no validation example in the bounded diagnostic.",
+    "Targeted support is not a representative selected dataset distribution.",
+    "Dative with accusative theme is configured but no positive corpus support has been established.",
+    "Europarl redistribution source terms require review before publication."
+  ]
+}

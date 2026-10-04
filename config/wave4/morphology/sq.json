@@ -1,0 +1,118 @@
+{
+  "language": "sq",
+  "resource": "sqi",
+  "files": [
+    "sqi"
+  ],
+  "tags": {
+    "N": {
+      "pos": "NOUN"
+    },
+    "V": {
+      "pos": "VERB"
+    },
+    "V.PTCP": {
+      "pos": "VERB",
+      "VerbForm": "Part"
+    },
+    "NFIN": {
+      "VerbForm": "Inf"
+    },
+    "SG": {
+      "Number": "Sing"
+    },
+    "PL": {
+      "Number": "Plur"
+    },
+    "1": {
+      "Person": "1"
+    },
+    "2": {
+      "Person": "2"
+    },
+    "3": {
+      "Person": "3"
+    },
+    "IND": {
+      "Mood": "Ind"
+    },
+    "IMP": {
+      "Mood": "Imp"
+    },
+    "COND": {
+      "Mood": "Cnd"
+    },
+    "SBJV": {
+      "Mood": "Sub"
+    },
+    "PRS": {
+      "Tense": "Pres"
+    },
+    "PST": {
+      "Tense": "Past"
+    },
+    "FUT": {
+      "Tense": "Fut"
+    },
+    "DEF": {
+      "Definite": "Def"
+    },
+    "NDEF": {
+      "Definite": "Ind"
+    },
+    "NOM": {
+      "Case": "Nom"
+    },
+    "ACC": {
+      "Case": "Acc"
+    },
+    "DAT": {
+      "Case": "Dat"
+    },
+    "GEN": {
+      "Case": "Gen"
+    },
+    "ABL": {
+      "Case": "Abl"
+    },
+    "PRF": {
+      "Aspect": "Perf"
+    },
+    "IPFV": {
+      "Aspect": "Imp"
+    },
+    "OPT": {
+      "Mood": "Opt"
+    },
+    "ADM": {
+      "Mood": "Adm"
+    }
+  },
+  "conditions": [
+    {
+      "all": [
+        "V"
+      ],
+      "none": [
+        "NFIN",
+        "V.PTCP",
+        "V.CVB",
+        "V.MSDR"
+      ],
+      "set": {
+        "VerbForm": "Fin"
+      }
+    }
+  ],
+  "defaults": {
+    "ADJ": {
+      "Degree": "Pos"
+    }
+  },
+  "scope": "Native UD training lemmas only; unknown tags remain ambiguity vetoes; normative dictionary screening mandatory",
+  "references": [
+    "https://github.com/unimorph/sqi",
+    "https://universaldependencies.org/sq/index.html",
+    "https://unimorph.github.io/doc/unimorph-schema.pdf"
+  ]
+}

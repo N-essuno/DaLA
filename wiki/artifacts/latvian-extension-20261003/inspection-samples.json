@@ -1,0 +1,2575 @@
+{
+  "lv_observed_20261003": {
+    "spelling": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 36,
+              "corrupted_start": 30,
+              "original_recognized": true,
+              "replacement_recognized": false,
+              "rule_id": "lv_spelling_delete_internal"
+            }
+          ]
+        },
+        "corrupted": "Ir arī citi kritēriji - spēja pieņmt un adaptēt bēgļus un, galu galā, arī viņu pašu viedoklis.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "2d687225512d64f95c05666ff59623f377534f0682c2c0853f6f20d696587b3d",
+        "document_sha256": "858dcd2c899de8b980ad70fcf0735d7fb4ab3290157fff3f94779dc9fd419c68",
+        "edits": [
+          {
+            "corrupted_end": 36,
+            "corrupted_start": 30,
+            "corruption_type": "spelling",
+            "end": 37,
+            "original": "pieņemt",
+            "protected_tokens": [
+              5,
+              6,
+              8,
+              9
+            ],
+            "replacement": "pieņmt",
+            "requires_lexical_screen": true,
+            "rule_id": "lv_spelling_delete_internal",
+            "start": 30
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Ir arī citi kritēriji - spēja pieņemt un adaptēt bēgļus un, galu galā, arī viņu pašu viedoklis.",
+        "pair_id": "0046f696cc1dc1a7a5cb4773",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 95,
+        "sentence_start": 0,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p16375",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 1,
+        "source_sentence_ids_sha256": "25bbf46fa1760b68ae41b00bffb2f9660a15ce1063aa3fe2373b2b78c07e9bdd",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 40,
+              "corrupted_start": 35,
+              "original_recognized": true,
+              "replacement_recognized": false,
+              "rule_id": "lv_spelling_delete_internal"
+            }
+          ]
+        },
+        "corrupted": "Radu un veco draugu pulks priecīgi seica atnācēju, un pane Agata sirsnīgi pateicās par dāvanu un ziediem.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "7455aa9df00f14bccecac9191cbfd749d6adb1c58cb62dffe2816caa93249ec4",
+        "document_sha256": "96cdd886197ce0a4dae130d5a56b426ecc9944fa3c9ad7bd5598c680418dfa29",
+        "edits": [
+          {
+            "corrupted_end": 40,
+            "corrupted_start": 35,
+            "corruption_type": "spelling",
+            "end": 41,
+            "original": "sveica",
+            "protected_tokens": [
+              4,
+              5,
+              6,
+              7,
+              13,
+              18
+            ],
+            "replacement": "seica",
+            "requires_lexical_screen": true,
+            "rule_id": "lv_spelling_delete_internal",
+            "start": 35
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Radu un veco draugu pulks priecīgi sveica atnācēju, un pane Agata sirsnīgi pateicās par dāvanu un ziediem.",
+        "pair_id": "0047c6763cde12b87546d943",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 106,
+        "sentence_start": 0,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "d99",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 1,
+        "source_sentence_ids_sha256": "c5e200b1c2f6549a9f5b4c0324e935c97749f3603f333fbcb7d42714ff65cfc0",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 19,
+              "corrupted_start": 14,
+              "original_recognized": true,
+              "replacement_recognized": false,
+              "rule_id": "lv_spelling_delete_internal"
+            }
+          ]
+        },
+        "corrupted": "Tikai pēc tam ģiene pieņēma lēmumu pārcelties no Rīgas uz Skaistkalni un izvērst uzņēmējdarbību.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "60bc926b2a86e5ad6f657d78e212259148f73488e6a184d4af5e10768080d1f5",
+        "document_sha256": "b47c5b56432c910433b4b5d74062997cabd20a2e39b823d77040868865fa9cb5",
+        "edits": [
+          {
+            "corrupted_end": 19,
+            "corrupted_start": 14,
+            "corruption_type": "spelling",
+            "end": 20,
+            "original": "ģimene",
+            "protected_tokens": [
+              3,
+              4
+            ],
+            "replacement": "ģiene",
+            "requires_lexical_screen": true,
+            "rule_id": "lv_spelling_delete_internal",
+            "start": 14
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Tikai pēc tam ģimene pieņēma lēmumu pārcelties no Rīgas uz Skaistkalni un izvērst uzņēmējdarbību.",
+        "pair_id": "0086b9b1dea508785a415620",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 1007,
+        "sentence_start": 910,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p1927",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 10,
+        "source_sentence_ids_sha256": "53afd24227ec9827e0f050747509f13f274a14850c2d37dafddfeb49cec59853",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      }
+    ],
+    "determiner_case": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 8,
+              "corrupted_start": 0,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Vairākus slimnīcā ievietotajiem aktīvistiem iestājās īslaicīgs aklums.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "0f084118a351d3b19b587046d922ac7b30b384e4e1a36fbfddbb2123041a2e2c",
+        "document_sha256": "9381ecc5c7e1ef873ef467bfdbefccebcf9e9f071ec6e4777726d24a2ccef0e8",
+        "edits": [
+          {
+            "corrupted_end": 8,
+            "corrupted_start": 0,
+            "corruption_type": "determiner_case",
+            "end": 9,
+            "original": "Vairākiem",
+            "protected_tokens": [
+              0,
+              3
+            ],
+            "replacement": "Vairākus",
+            "rule_id": "lv_determiner_case_ud",
+            "start": 0
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Vairākiem slimnīcā ievietotajiem aktīvistiem iestājās īslaicīgs aklums.",
+        "pair_id": "00418b986ba4dae3742ecf69",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 71,
+        "sentence_start": 0,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p19848",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 1,
+        "source_sentence_ids_sha256": "80e4f63842da12c8fd7cfdff2b674601b640d3c8043b44cb52ea4bac64553cbc",
+        "source_text_normalization": "none",
+        "split": "validation",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 4,
+              "corrupted_start": 0,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Šādā pieeja nesakņojas tikai morālas dabas apsvērumos, bet ietver arī efektivitātes jautājumus, jo tieši šīs sabiedrības grupas zinās vislabāk, kas tām ir nepieciešams nedrošības mazināšanai.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "59a33e7fda44db3c24d5b7a3e28cddc69de5528a2a8dd01c55011407c1e759c1",
+        "document_sha256": "c62e75009fb5890baa3f0fd85b8148840199a5339744f2d76ec06da60d5abefd",
+        "edits": [
+          {
+            "corrupted_end": 4,
+            "corrupted_start": 0,
+            "corruption_type": "determiner_case",
+            "end": 4,
+            "original": "Šāda",
+            "protected_tokens": [
+              0,
+              1
+            ],
+            "replacement": "Šādā",
+            "rule_id": "lv_determiner_case_ud",
+            "start": 0
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Šāda pieeja nesakņojas tikai morālas dabas apsvērumos, bet ietver arī efektivitātes jautājumus, jo tieši šīs sabiedrības grupas zinās vislabāk, kas tām ir nepieciešams nedrošības mazināšanai.",
+        "pair_id": "0173481ddb1a9e19fc11a0fc",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 1501,
+        "sentence_start": 1310,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "z107",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 10,
+        "source_sentence_ids_sha256": "a476a67d636bdb2f1a9a45a8204d4aaa0121f8b4ece8090a2868cbd4318babff",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 6,
+              "corrupted_start": 0,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Daudzu gadus uz viņas kapa vietu tika rīkoti svētceļojumi.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "06f68578a97825d0f07483840af5832cc1447fd86610cda00929cdf3b1d7ccbd",
+        "document_sha256": "61d8fbba85402781120df72af07085a29370ab7c203fe95a4fc503c4a99f2f2c",
+        "edits": [
+          {
+            "corrupted_end": 6,
+            "corrupted_start": 0,
+            "corruption_type": "determiner_case",
+            "end": 7,
+            "original": "Daudzus",
+            "protected_tokens": [
+              0,
+              1
+            ],
+            "replacement": "Daudzu",
+            "rule_id": "lv_determiner_case_ud",
+            "start": 0
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Daudzus gadus uz viņas kapa vietu tika rīkoti svētceļojumi.",
+        "pair_id": "02b62c4908ad6c5242b37766",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 101,
+        "sentence_start": 42,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "d53",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 4,
+        "source_sentence_ids_sha256": "4947a6740705a003aa2ecc86d36d1797d0acd9723acdaa5c1870dcf65a411724",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      }
+    ],
+    "determiner_number": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 94,
+              "corrupted_start": 90,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Uz Katrīnas grāmatas atvēršanas svētkiem, kas notika Jāņa Rozes grāmatnīcā, bija sanākuši viss parastie šādu pasākumu apmeklētāji.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "04c68da8b970c89ed119d4a7f3ff742f51b0a785049cdc256d28abfd8ca9fd77",
+        "document_sha256": "9d91d3f0063e253dc53d882a7812c917e890016dcfea698a3d1ce38270414265",
+        "edits": [
+          {
+            "corrupted_end": 94,
+            "corrupted_start": 90,
+            "corruption_type": "determiner_number",
+            "end": 94,
+            "original": "visi",
+            "protected_tokens": [
+              14,
+              18
+            ],
+            "replacement": "viss",
+            "rule_id": "lv_determiner_number_ud",
+            "start": 90
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Uz Katrīnas grāmatas atvēršanas svētkiem, kas notika Jāņa Rozes grāmatnīcā, bija sanākuši visi parastie šādu pasākumu apmeklētāji.",
+        "pair_id": "016afebe408fd3a3c5bdf0d0",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 130,
+        "sentence_start": 0,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "d129",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 10,
+        "source_sentence_ids_sha256": "2a80f1e0ba80c158826864b59b7009b0dae01cbf5952698b4fe50f7a6ad52b0c",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 50,
+              "corrupted_start": 46,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Ja vēlēsieties izmainīt viņa pasaules uztveri pašā pamatos, jums būs pamatīgi jāpacīnās.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "f2561337a445c76792e397614e5d9689986e0060362b892ea6026efdd20d3c5e",
+        "document_sha256": "7ebb1288e18ce07e04b81cdf95d1ea427addeacbd80b17bd6f79919f402f1189",
+        "edits": [
+          {
+            "corrupted_end": 50,
+            "corrupted_start": 46,
+            "corruption_type": "determiner_number",
+            "end": 51,
+            "original": "pašos",
+            "protected_tokens": [
+              6,
+              7
+            ],
+            "replacement": "pašā",
+            "rule_id": "lv_determiner_number_ud",
+            "start": 46
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Ja vēlēsieties izmainīt viņa pasaules uztveri pašos pamatos, jums būs pamatīgi jāpacīnās.",
+        "pair_id": "02f33c46d578bbbb02e06386",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 381,
+        "sentence_start": 292,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p13228",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 8,
+        "source_sentence_ids_sha256": "330dd51b821f4eb4a85ec12e20ddc2560f3c3ae8bf5295a17c8bef8c7ac8e8c4",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 3,
+              "corrupted_start": 0,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Šie stāstiņš izraisīja plašas diskusijas literatūras stundās un sabiedrībā.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "660e1270c4ce38aaa108ae2a230f0b4988c3dea2640dcfe668edca062ec37bf4",
+        "document_sha256": "93fd9106ce707245fcedddd74b306ca47166a2455aa2ac31f9fca31bcefde3bf",
+        "edits": [
+          {
+            "corrupted_end": 3,
+            "corrupted_start": 0,
+            "corruption_type": "determiner_number",
+            "end": 3,
+            "original": "Šis",
+            "protected_tokens": [
+              0,
+              1
+            ],
+            "replacement": "Šie",
+            "rule_id": "lv_determiner_number_ud",
+            "start": 0
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Šis stāstiņš izraisīja plašas diskusijas literatūras stundās un sabiedrībā.",
+        "pair_id": "0410023ce9c2a624c7b7c42a",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 629,
+        "sentence_start": 554,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "d52",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 9,
+        "source_sentence_ids_sha256": "5b533995eccd00386bd4121e2650bf0d8bd6454fe119cc6caed3137d0d347d69",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      }
+    ],
+    "preposition_case": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 47,
+              "corrupted_start": 42,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_preposition_case_acc_sing"
+            }
+          ]
+        },
+        "corrupted": "Līdzko atvērās lifta durvis, tā Lūsēns ar mamma ātri nozuda koncertzāles gaiteņos, tā arī nepārmijis vārdu ar amata brāli.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "4265a6f450a6a10ae322f6b940a1ecff0f9f30290a75da8143d112c0852a818e",
+        "document_sha256": "feb9f7505dc8b0226eb36484336bc09b75ce31c62096715ac98fa086d7eb8560",
+        "edits": [
+          {
+            "corrupted_end": 47,
+            "corrupted_start": 42,
+            "corruption_type": "preposition_case",
+            "end": 47,
+            "original": "mammu",
+            "protected_tokens": [
+              6,
+              7,
+              8
+            ],
+            "replacement": "mamma",
+            "rule_id": "lv_preposition_case_acc_sing",
+            "start": 42
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Līdzko atvērās lifta durvis, tā Lūsēns ar mammu ātri nozuda koncertzāles gaiteņos, tā arī nepārmijis vārdu ar amata brāli.",
+        "pair_id": "034a0cca1c118ea7bd99127f",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 122,
+        "sentence_start": 0,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p8681",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 2,
+        "source_sentence_ids_sha256": "0d7db625dba22c8ece27b98cfc1192d361cc95aba1f81265ce43bdee6b42c007",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 27,
+              "corrupted_start": 23,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_preposition_case_acc_sing"
+            }
+          ]
+        },
+        "corrupted": "Jauka smarža plūst pār zeme tur, kur brauc Hēra.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "10a50d3ea2f187b9e1ece3b43d2cb9b7a735a3fa5c6c7be67a301a1d5bc2aaff",
+        "document_sha256": "1e5707fa40aa9f3b8642704326d93a509bf0c9abf54524be60279b192646551d",
+        "edits": [
+          {
+            "corrupted_end": 27,
+            "corrupted_start": 23,
+            "corruption_type": "preposition_case",
+            "end": 27,
+            "original": "zemi",
+            "protected_tokens": [
+              2,
+              3,
+              4
+            ],
+            "replacement": "zeme",
+            "rule_id": "lv_preposition_case_acc_sing",
+            "start": 23
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Jauka smarža plūst pār zemi tur, kur brauc Hēra.",
+        "pair_id": "08ba814afb9c61c59875cf84",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 48,
+        "sentence_start": 0,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "c15",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 2,
+        "source_sentence_ids_sha256": "ceb17f01b4f9ec171afa63839d13e218d9b0fb3d7c5de08e9dc06129d558b64a",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 19,
+              "corrupted_start": 13,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_preposition_case_gen_sing"
+            }
+          ]
+        },
+        "corrupted": "Aiz statujas mugurā parādījās kāds jauns vīrietis ar lūpukrāsu rokās – uzmetis mums izklaidīgu skatienu, viņš turpināja statujas izskaistināšanu.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "3e442c67ec404c92ebefe894b7a8d0dcdeea410afe381306c5be2fb8b1813381",
+        "document_sha256": "cf9e9eaefe50a2ba41e91f2949eeef00158bd7bc9c25ed6ae1d686c87374c62d",
+        "edits": [
+          {
+            "corrupted_end": 19,
+            "corrupted_start": 13,
+            "corruption_type": "preposition_case",
+            "end": 20,
+            "original": "muguras",
+            "protected_tokens": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "replacement": "mugurā",
+            "rule_id": "lv_preposition_case_gen_sing",
+            "start": 13
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Aiz statujas muguras parādījās kāds jauns vīrietis ar lūpukrāsu rokās – uzmetis mums izklaidīgu skatienu, viņš turpināja statujas izskaistināšanu.",
+        "pair_id": "0a4c4c9c505ca1c12174d66d",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 268,
+        "sentence_start": 122,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "d1027",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 15,
+        "source_sentence_ids_sha256": "0b840ddfafcd0b1f2a5aba892f17a876c3922991b31748a0b2e7f273dfd7e30d",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      }
+    ],
+    "adjective_number": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 60,
+              "corrupted_start": 52,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Svara kategorijā līdz 73 kilogramiem Fedosejenkovam pirmajās kārtā izdevās uzvarēt Monako pārstāvi Sedriku Bessi, bet pēc tam pieveikt arī Zejadu Materu no Jemenas.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "acfc07da2dd756716d56dac837abc533bbaa50c730e7e88c24acbdbfc795e3b0",
+        "document_sha256": "4ecd6177ca9b86736786191404bd8440fc9e587e768c6dbaac674bb7dfea9f81",
+        "edits": [
+          {
+            "corrupted_end": 60,
+            "corrupted_start": 52,
+            "corruption_type": "adjective_number",
+            "end": 59,
+            "original": "pirmajā",
+            "protected_tokens": [
+              6,
+              7
+            ],
+            "replacement": "pirmajās",
+            "rule_id": "lv_adjective_number_ud",
+            "start": 52
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Svara kategorijā līdz 73 kilogramiem Fedosejenkovam pirmajā kārtā izdevās uzvarēt Monako pārstāvi Sedriku Bessi, bet pēc tam pieveikt arī Zejadu Materu no Jemenas.",
+        "pair_id": "032436ba9696c51b91563aa7",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 163,
+        "sentence_start": 0,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p19028",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 1,
+        "source_sentence_ids_sha256": "149719b9d407107e96c3cb26a67d27a5140d3d86c10e8ff4abbd222ce5355c14",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 97,
+              "corrupted_start": 90,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Lai gan pēc Pirmā pasaules kara latviešus un vāciešus (gan Baltijas, gan Vācijas) vienoja kopīgas cīņa pret boļševikiem, radikāli atšķīrās viņu priekšstati par to, kādam būtu jābūt tālākajam Baltijas valstu liktenim.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "f7a0fdf795f826baad3f445dfd5ee2f201a9ee61d3b584082a7b4d5f587b816a",
+        "document_sha256": "f89cfb20a5f3bbb0c085d283100dce20cc4bb98c1715c9d9f3458c5912e7dc65",
+        "edits": [
+          {
+            "corrupted_end": 97,
+            "corrupted_start": 90,
+            "corruption_type": "adjective_number",
+            "end": 96,
+            "original": "kopīga",
+            "protected_tokens": [
+              17,
+              18
+            ],
+            "replacement": "kopīgas",
+            "rule_id": "lv_adjective_number_ud",
+            "start": 90
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Lai gan pēc Pirmā pasaules kara latviešus un vāciešus (gan Baltijas, gan Vācijas) vienoja kopīga cīņa pret boļševikiem, radikāli atšķīrās viņu priekšstati par to, kādam būtu jābūt tālākajam Baltijas valstu liktenim.",
+        "pair_id": "16976d0bab9089a3c805ef8f",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 1056,
+        "sentence_start": 841,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p151",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 15,
+        "source_sentence_ids_sha256": "809e5869393a15fef462257a176ae7b6d2fa491c6f0aa048d4b3a39c82baf902",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 22,
+              "corrupted_start": 17,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Jums ir vienlīdz liela izredzes gūt ievērojamus panākumus gan humanitārās, gan tehniskās zinātnēs.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "7fe4a394e29761ecf4490b0953278c6f2cd9d2eb8a16a99327e4c9104da74790",
+        "document_sha256": "169d02316a4c05452c839d8b0f82f4c103a9f9f867387a1f91a972f9c2f8086b",
+        "edits": [
+          {
+            "corrupted_end": 22,
+            "corrupted_start": 17,
+            "corruption_type": "adjective_number",
+            "end": 23,
+            "original": "lielas",
+            "protected_tokens": [
+              2,
+              3,
+              4
+            ],
+            "replacement": "liela",
+            "rule_id": "lv_adjective_number_ud",
+            "start": 17
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Jums ir vienlīdz lielas izredzes gūt ievērojamus panākumus gan humanitārās, gan tehniskās zinātnēs.",
+        "pair_id": "1d583e2f72cdbedddc83dc0c",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 211,
+        "sentence_start": 112,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "c23",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 2,
+        "source_sentence_ids_sha256": "51c11b27a268e5900dd19001bf0949c2babb2540718073b646a9375f5dba5273",
+        "source_text_normalization": "none",
+        "split": "test",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      }
+    ],
+    "adjective_case": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 83,
+              "corrupted_start": 77,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Deputāts Andris Bērziņš (ZZS) sacīja, ka policija varētu iesēsties mašīnā un vesela dienu izbraukt pa pilsētu, lai secinātu, ka, iespējams, pat katrs otrais vai trešais pārkāpj likumu.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "433d18827dc713a3ffd53f55ca0df091f7e6aef562d09b3304fb234670ff1917",
+        "document_sha256": "9b466baeb6de6a20545187faa5ff14af4f6c493b85e63731e4446b67a5fac358",
+        "edits": [
+          {
+            "corrupted_end": 83,
+            "corrupted_start": 77,
+            "corruption_type": "adjective_case",
+            "end": 83,
+            "original": "veselu",
+            "protected_tokens": [
+              14,
+              15
+            ],
+            "replacement": "vesela",
+            "rule_id": "lv_adjective_case_ud",
+            "start": 77
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Deputāts Andris Bērziņš (ZZS) sacīja, ka policija varētu iesēsties mašīnā un veselu dienu izbraukt pa pilsētu, lai secinātu, ka, iespējams, pat katrs otrais vai trešais pārkāpj likumu.",
+        "pair_id": "034708b60eed48e323990c06",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 184,
+        "sentence_start": 0,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p19202",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 2,
+        "source_sentence_ids_sha256": "225bc23bd44c01a20fd8a5dad35623af7cc2b397210121e671fc0048718a93b5",
+        "source_text_normalization": "none",
+        "split": "validation",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 24,
+              "corrupted_start": 16,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Pārtika, kas ir pirmajai nepieciešamības prece, inflācijas dēļ sadārdzinās pārāk strauji, un par šo niansi būtu jādomā arī politiķiem, tā uzskata LV.LV aptaujātie ekonomisti.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "44d647e465c45bab509f4a0fe09ff9413479a1fe9c481be5d28a46933d4f230e",
+        "document_sha256": "8969930cbf3615dd95b8f87114e3f0610dac7d99939aa1169460a78cb3b4b96f",
+        "edits": [
+          {
+            "corrupted_end": 24,
+            "corrupted_start": 16,
+            "corruption_type": "adjective_case",
+            "end": 22,
+            "original": "pirmās",
+            "protected_tokens": [
+              4,
+              5
+            ],
+            "replacement": "pirmajai",
+            "rule_id": "lv_adjective_case_ud",
+            "start": 16
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Pārtika, kas ir pirmās nepieciešamības prece, inflācijas dēļ sadārdzinās pārāk strauji, un par šo niansi būtu jādomā arī politiķiem, tā uzskata LV.LV aptaujātie ekonomisti.",
+        "pair_id": "038905b7535a0651e54ca8fc",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 374,
+        "sentence_start": 202,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p142",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 8,
+        "source_sentence_ids_sha256": "4188dbb97215940e8b6be6e8b93db03cefa318d6b4cb850fa22e0bcd11a1db25",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 37,
+              "corrupted_start": 30,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Viņas kaujas sauciens atklāja lielākā pakaļdzīšanos manā dzīvē.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "3e442c67ec404c92ebefe894b7a8d0dcdeea410afe381306c5be2fb8b1813381",
+        "document_sha256": "cf9e9eaefe50a2ba41e91f2949eeef00158bd7bc9c25ed6ae1d686c87374c62d",
+        "edits": [
+          {
+            "corrupted_end": 37,
+            "corrupted_start": 30,
+            "corruption_type": "adjective_case",
+            "end": 37,
+            "original": "lielāko",
+            "protected_tokens": [
+              4,
+              5
+            ],
+            "replacement": "lielākā",
+            "rule_id": "lv_adjective_case_ud",
+            "start": 30
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Viņas kaujas sauciens atklāja lielāko pakaļdzīšanos manā dzīvē.",
+        "pair_id": "06a0bf378771fb4272102a01",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 784,
+        "sentence_start": 721,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "d1027",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 15,
+        "source_sentence_ids_sha256": "0b840ddfafcd0b1f2a5aba892f17a876c3922991b31748a0b2e7f273dfd7e30d",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      }
+    ],
+    "adjective_gender": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 65,
+              "corrupted_start": 53,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_gender_ud"
+            }
+          ]
+        },
+        "corrupted": "Tā uzņēmums izmanto Eiropas Savienības struktūrfondu iepriekšējās perioda pēdējās iespējas.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "04e7907906b468ce92fc487a58ed9b59c1d9d21439d6c9ac8e8732d8049aca1c",
+        "document_sha256": "2bc95d355feabb27f5fd2c2ec61887892848f061a615372ad9d072fca1a1f65d",
+        "edits": [
+          {
+            "corrupted_end": 65,
+            "corrupted_start": 53,
+            "corruption_type": "adjective_gender",
+            "end": 64,
+            "original": "iepriekšējā",
+            "protected_tokens": [
+              6,
+              7
+            ],
+            "replacement": "iepriekšējās",
+            "rule_id": "lv_adjective_gender_ud",
+            "start": 53
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Tā uzņēmums izmanto Eiropas Savienības struktūrfondu iepriekšējā perioda pēdējās iespējas.",
+        "pair_id": "0ac5eb778e07c3f6aeea983b",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 372,
+        "sentence_start": 282,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p9551",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 5,
+        "source_sentence_ids_sha256": "46ca1870bfffc1736a8a50654765389548269e8d91482537f1ad71709fb7fac0",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 5,
+              "corrupted_start": 0,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_gender_ud"
+            }
+          ]
+        },
+        "corrupted": "Liels daļa viesu, kuri apmeklē ikvienu Modes nedēļas dienu, rada lielu apbrīnu izturības ziņā.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "005740a6df880ff27b0d52003cd2d9ddb6db7eaf96822f70743a3dd75c1b0753",
+        "document_sha256": "b61596e59e9213b7fc56ef6ddfc67ce08a5774a4e39b46ad28a749f47c5eb3d9",
+        "edits": [
+          {
+            "corrupted_end": 5,
+            "corrupted_start": 0,
+            "corruption_type": "adjective_gender",
+            "end": 5,
+            "original": "Liela",
+            "protected_tokens": [
+              0,
+              1
+            ],
+            "replacement": "Liels",
+            "rule_id": "lv_adjective_gender_ud",
+            "start": 0
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Liela daļa viesu, kuri apmeklē ikvienu Modes nedēļas dienu, rada lielu apbrīnu izturības ziņā.",
+        "pair_id": "0f41e754b4af99b32f5b365e",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 94,
+        "sentence_start": 0,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p7716",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 1,
+        "source_sentence_ids_sha256": "453a9a8369987178bd1a90bc3cd7cb348cc1d85a1ce712a4c1bed56a4d28950d",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 83,
+              "corrupted_start": 77,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_gender_ud"
+            }
+          ]
+        },
+        "corrupted": "Kino piesātināts ar komiskiem elementiem - nekad nav skaidrības, kur beidzas īstais dzīve un sākas skatuve.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "ed25b6baef6f6f483c1f7ec4edbb5c2f09aaca3376961960ec51dfab510023d1",
+        "document_sha256": "3fa2a68f41c6865a9ba2e6c0644120cb1260cb57a302f06921f6939c07342d52",
+        "edits": [
+          {
+            "corrupted_end": 83,
+            "corrupted_start": 77,
+            "corruption_type": "adjective_gender",
+            "end": 81,
+            "original": "īstā",
+            "protected_tokens": [
+              12,
+              13
+            ],
+            "replacement": "īstais",
+            "rule_id": "lv_adjective_gender_ud",
+            "start": 77
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Kino piesātināts ar komiskiem elementiem - nekad nav skaidrības, kur beidzas īstā dzīve un sākas skatuve.",
+        "pair_id": "11ea2db4d9f86e6a2d4004a1",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 318,
+        "sentence_start": 213,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p3765",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 3,
+        "source_sentence_ids_sha256": "808bc25a2b3440f6b8b18b970134598d27e668002f2eaf0175dff6cd8b855337",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      }
+    ],
+    "verb_person_agreement": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 63,
+              "corrupted_start": 59,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_verb_person_agreement_ud"
+            }
+          ]
+        },
+        "corrupted": "Mani uztrauca skolas, ne tik daudz valoda, jo mēs visi jau esat pieraduši, pielāgojušies.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "cb377751e62bbe36beefb25fd6f615fa792527c104666368756b32faf31b946d",
+        "document_sha256": "f15599351ca0b750f18ded9ca85ed11239f1e4eb66a8a9976b261af13e26ea77",
+        "edits": [
+          {
+            "corrupted_end": 63,
+            "corrupted_start": 59,
+            "corruption_type": "verb_person_agreement",
+            "end": 63,
+            "original": "esam",
+            "protected_tokens": [
+              13,
+              14
+            ],
+            "replacement": "esat",
+            "rule_id": "lv_verb_person_agreement_ud",
+            "start": 59
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Mani uztrauca skolas, ne tik daudz valoda, jo mēs visi jau esam pieraduši, pielāgojušies.",
+        "pair_id": "4b716926f694ac6ccc41f423",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 1982,
+        "sentence_start": 1893,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "z106",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 21,
+        "source_sentence_ids_sha256": "076edcb8c51a1e5adc9836aeeb602dd00c0ca76e45c1805fd737f309d47a0f73",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 10,
+              "corrupted_start": 3,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_verb_person_agreement_ud"
+            }
+          ]
+        },
+        "corrupted": "Tu saprotu, viņš saka, jā, es saprotu.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "24b752d5a89dd118184d2576767d6ef74670e008f87c5b613122ab42fa08eba4",
+        "document_sha256": "2ffe7c3c0d36b7b560d1866d1f748119a34597d1af6d5edc509712226cb229bf",
+        "edits": [
+          {
+            "corrupted_end": 10,
+            "corrupted_start": 3,
+            "corruption_type": "verb_person_agreement",
+            "end": 10,
+            "original": "saproti",
+            "protected_tokens": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "replacement": "saprotu",
+            "rule_id": "lv_verb_person_agreement_ud",
+            "start": 3
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Tu saproti, viņš saka, jā, es saprotu.",
+        "pair_id": "5b592eeca474435afb634ba0",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 3147,
+        "sentence_start": 3109,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "d198",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 78,
+        "source_sentence_ids_sha256": "a76b93a78ae64fd9b8d2758c4e43cf88082ac29f13cc0138d69020ea5f4cb2b4",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 19,
+              "corrupted_start": 15,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_verb_person_agreement_ud"
+            }
+          ]
+        },
+        "corrupted": "Kā jau Tu labi zinu, dāvana Tev būs tāda, kas Tev palīdzēs pieaugt.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "c19ab51b24ca9ca5941b0ce73412f990b0aa725602a8c012fbed12f1ab291322",
+        "document_sha256": "7818f935e8cddd2a99704680b7e6e048c94b39f9f919ce9f85132ca5865aa192",
+        "edits": [
+          {
+            "corrupted_end": 19,
+            "corrupted_start": 15,
+            "corruption_type": "verb_person_agreement",
+            "end": 19,
+            "original": "zini",
+            "protected_tokens": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              9
+            ],
+            "replacement": "zinu",
+            "rule_id": "lv_verb_person_agreement_ud",
+            "start": 15
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Kā jau Tu labi zini, dāvana Tev būs tāda, kas Tev palīdzēs pieaugt.",
+        "pair_id": "7a60d7edd35d607022aa3b36",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 531,
+        "sentence_start": 464,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "d199",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 44,
+        "source_sentence_ids_sha256": "9d64f6fed3387736e95d9bb1bd666e610c1193e21c689eefca9d10c49075cc49",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      }
+    ],
+    "verb_number_agreement": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 61,
+              "corrupted_start": 55,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_verb_number_agreement_ud"
+            }
+          ]
+        },
+        "corrupted": "Visi apkārt skrien, kaut ko dara, bet man jāsēž, un es neesam tā pieradusi.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "412ff4c1cd6a604e01855c5f1dbaf9ae985f97c1ea4f2e34241a4a046895e407",
+        "document_sha256": "58ba38c3174dca3fbc435c46b368937ee58b2600d2aefdd4cc1a9ce1008ea55f",
+        "edits": [
+          {
+            "corrupted_end": 61,
+            "corrupted_start": 55,
+            "corruption_type": "verb_number_agreement",
+            "end": 61,
+            "original": "neesmu",
+            "protected_tokens": [
+              14,
+              16
+            ],
+            "replacement": "neesam",
+            "rule_id": "lv_verb_number_agreement_ud",
+            "start": 55
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Visi apkārt skrien, kaut ko dara, bet man jāsēž, un es neesmu tā pieradusi.",
+        "pair_id": "09ad88b1afcac6ddc31abe2b",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 75,
+        "sentence_start": 0,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "p3351",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 1,
+        "source_sentence_ids_sha256": "a13e1969c0356ef0c64dd57b7d2820ae5128b00ad19e6a539d9474449657493d",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 10,
+              "corrupted_start": 4,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_verb_number_agreement_ud"
+            }
+          ]
+        },
+        "corrupted": "Mēs nevaru izprast, kādā veidā tas, ko redzam viņu darām, ir iespējams.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "c41eddb0200a8690de063a1f6b3fc2effa6632d91b858d0fc47e2abb60ff962d",
+        "document_sha256": "c16600997caa6e38973e79d3a6f66ba1205093b0f9d96909ea7458df2f50535c",
+        "edits": [
+          {
+            "corrupted_end": 10,
+            "corrupted_start": 4,
+            "corruption_type": "verb_number_agreement",
+            "end": 11,
+            "original": "nevaram",
+            "protected_tokens": [
+              0,
+              1,
+              2,
+              15
+            ],
+            "replacement": "nevaru",
+            "rule_id": "lv_verb_number_agreement_ud",
+            "start": 4
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Mēs nevaram izprast, kādā veidā tas, ko redzam viņu darām, ir iespējams.",
+        "pair_id": "2d0d8c1f0400aefb7bef926b",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 1337,
+        "sentence_start": 1265,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "d200",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 60,
+        "source_sentence_ids_sha256": "5b4931603fc0a58a77873ec2343600bc21543406567f27b3993b57dc472ffb20",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 8,
+              "corrupted_start": 3,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_verb_number_agreement_ud"
+            }
+          ]
+        },
+        "corrupted": "Es zinām, ka viņš gribēs to saņemt atpakaļ.",
+        "document_boundary_status": "source_annotated",
+        "document_id": "24b752d5a89dd118184d2576767d6ef74670e008f87c5b613122ab42fa08eba4",
+        "document_sha256": "2ffe7c3c0d36b7b560d1866d1f748119a34597d1af6d5edc509712226cb229bf",
+        "edits": [
+          {
+            "corrupted_end": 8,
+            "corrupted_start": 3,
+            "corruption_type": "verb_number_agreement",
+            "end": 7,
+            "original": "zinu",
+            "protected_tokens": [
+              0,
+              1,
+              5,
+              9
+            ],
+            "replacement": "zinām",
+            "rule_id": "lv_verb_number_agreement_ud",
+            "start": 3
+          }
+        ],
+        "language": "lv",
+        "license": "CC BY-SA 4.0",
+        "original": "Es zinu, ka viņš gribēs to saņemt atpakaļ.",
+        "pair_id": "48b32423890e2d84c5bf7dee",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 4896,
+        "sentence_start": 4854,
+        "source_dataset": "UD_Latvian-LVTB",
+        "source_document_id": "d198",
+        "source_name": "UD_Latvian-LVTB",
+        "source_revision": "362129ff3becaf341ee73fade58276c3e27455a7",
+        "source_sentence_count": 78,
+        "source_sentence_ids_sha256": "a76b93a78ae64fd9b8d2758c4e43cf88082ac29f13cc0138d69020ea5f4cb2b4",
+        "source_text_normalization": "none",
+        "split": "train",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latvian-LVTB/362129ff3becaf341ee73fade58276c3e27455a7/lv_lvtb-ud-train.conllu"
+      }
+    ]
+  },
+  "lv_wikipedia_20261003": {
+    "spelling": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 33,
+              "corrupted_start": 22,
+              "original_recognized": true,
+              "replacement_recognized": false,
+              "rule_id": "lv_spelling_delete_internal"
+            }
+          ]
+        },
+        "corrupted": "Lielāko uzplaukumu un popuaritāti tas guva 1970. gadu beigās, 1980. gadu sākumā un vidū.",
+        "document_boundary_status": "source_document",
+        "document_id": "8580b4ddfa5cbe4310330026097afbcb5a7b780837d64ed46e3e33e3d36f36e4",
+        "document_sha256": "bc4a2c447f93f57b27c3433567fbc3e5220875ad1d8625d4b91915fe338516d4",
+        "edits": [
+          {
+            "corrupted_end": 33,
+            "corrupted_start": 22,
+            "corruption_type": "spelling",
+            "end": 34,
+            "original": "popularitāti",
+            "protected_tokens": [
+              40,
+              42,
+              44,
+              45
+            ],
+            "replacement": "popuaritāti",
+            "requires_lexical_screen": true,
+            "rule_id": "lv_spelling_delete_internal",
+            "start": 22
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Lielāko uzplaukumu un popularitāti tas guva 1970. gadu beigās, 1980. gadu sākumā un vidū.",
+        "pair_id": "006ff1b8065711a2562abb3f",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 212,
+        "sentence_start": 123,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:28115",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "test",
+        "title": "Sintpops",
+        "url": "https://lv.wikipedia.org/wiki/Sintpops"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 51,
+              "corrupted_start": 41,
+              "original_recognized": true,
+              "replacement_recognized": false,
+              "rule_id": "lv_spelling_transpose_internal"
+            }
+          ]
+        },
+        "corrupted": "Dzimumgatavība iestājas 4—7 gadu vecumā, sasniezdot 23—46 cm garumu.",
+        "document_boundary_status": "source_document",
+        "document_id": "d902f12978ed420a8f1dedc9bf873c29944e04f419b741482aed22816f6ae8f0",
+        "document_sha256": "21d629c36d1128ecdab44c1c83f3154608836849c386558a84d5b00276556554",
+        "edits": [
+          {
+            "corrupted_end": 51,
+            "corrupted_start": 41,
+            "corruption_type": "spelling",
+            "end": 51,
+            "original": "sasniedzot",
+            "protected_tokens": [
+              2,
+              11,
+              13,
+              14,
+              21
+            ],
+            "replacement": "sasniezdot",
+            "requires_lexical_screen": true,
+            "rule_id": "lv_spelling_transpose_internal",
+            "start": 41
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Dzimumgatavība iestājas 4—7 gadu vecumā, sasniedzot 23—46 cm garumu.",
+        "pair_id": "0137166ce4e6f0f62378f568",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 2594,
+        "sentence_start": 2526,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:210919",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Upes nēģis",
+        "url": "https://lv.wikipedia.org/wiki/Upes%20n%C4%93%C4%A3is"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 25,
+              "corrupted_start": 21,
+              "original_recognized": true,
+              "replacement_recognized": false,
+              "rule_id": "lv_spelling_substitute_character"
+            }
+          ]
+        },
+        "corrupted": "ANO Drošības padomes sedē Ukrainas vēstnieks ANO Jurijs Sergejevs paziņoja, ka Austrumukrainā atrodas 12 000 Krievijas karavīru, 235 tanki, 720 bruņutransportieri un 263 artilērijas sistēmas.",
+        "document_boundary_status": "source_document",
+        "document_id": "2d9d0f8b36e9360ac9f755b8d4b0ecbb90d617aab40dedcd0854e415516b2f23",
+        "document_sha256": "ddba061bec65710727abec4deee869eaa61f0c610a706d69818b9fb62d875538",
+        "edits": [
+          {
+            "corrupted_end": 25,
+            "corrupted_start": 21,
+            "corruption_type": "spelling",
+            "end": 25,
+            "original": "sēdē",
+            "protected_tokens": [
+              142,
+              144,
+              145,
+              156
+            ],
+            "replacement": "sedē",
+            "requires_lexical_screen": true,
+            "rule_id": "lv_spelling_substitute_character",
+            "start": 21
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "ANO Drošības padomes sēdē Ukrainas vēstnieks ANO Jurijs Sergejevs paziņoja, ka Austrumukrainā atrodas 12 000 Krievijas karavīru, 235 tanki, 720 bruņutransportieri un 263 artilērijas sistēmas.",
+        "pair_id": "01f3349a4257fa90a6121a19",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 16395,
+        "sentence_start": 16204,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:269161",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Donbasa karš",
+        "url": "https://lv.wikipedia.org/wiki/Donbasa%20kar%C5%A1"
+      }
+    ],
+    "adjective_case": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 53,
+              "corrupted_start": 45,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Uzbrukums sākās 23. decembra (5. janvāra pēc jaunajam stila) naktī, kad vācieši to vismazāk gaidīja, jo no pārbēdzējiem bija uzzinājuši, ka VI Sibīrijas korpuss no Rīgas frontes tiks pārvietots uz Rumānijas fronti.",
+        "document_boundary_status": "source_document",
+        "document_id": "4ff7e67f5b543d52c4e7b59f9d0a5c81b9bbe5bab64611af2e6933bc5d1b8f90",
+        "document_sha256": "58b972aac2e6fab2100a8827e184ec5feaa47d3da285be5a400ac51faac2d2d6",
+        "edits": [
+          {
+            "corrupted_end": 53,
+            "corrupted_start": 45,
+            "corruption_type": "adjective_case",
+            "end": 50,
+            "original": "jaunā",
+            "protected_tokens": [
+              15,
+              16,
+              17
+            ],
+            "replacement": "jaunajam",
+            "rule_id": "lv_adjective_case_ud",
+            "start": 45
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Uzbrukums sākās 23. decembra (5. janvāra pēc jaunā stila) naktī, kad vācieši to vismazāk gaidīja, jo no pārbēdzējiem bija uzzinājuši, ka VI Sibīrijas korpuss no Rīgas frontes tiks pārvietots uz Rumānijas fronti.",
+        "pair_id": "02a74e53150577d6c9bfc512",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 3960,
+        "sentence_start": 3749,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:18716",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Ziemassvētku kaujas",
+        "url": "https://lv.wikipedia.org/wiki/Ziemassv%C4%93tku%20kaujas"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 268,
+              "corrupted_start": 257,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Bez artilērijas sagatavošanās nakts aizsegā, izmantojot apvidu un trakojošas sniega vētras virpuļu paslēpti un maskējušies savos sniega tērpos latvieši nepamanīti nokļuva līdz vācu dzeloņstiepļu aizsprostiem un izgrieza tajos ejas, pa kurām uzbrukumā devās galvenajiem spēki.",
+        "document_boundary_status": "source_document",
+        "document_id": "4ff7e67f5b543d52c4e7b59f9d0a5c81b9bbe5bab64611af2e6933bc5d1b8f90",
+        "document_sha256": "58b972aac2e6fab2100a8827e184ec5feaa47d3da285be5a400ac51faac2d2d6",
+        "edits": [
+          {
+            "corrupted_end": 268,
+            "corrupted_start": 257,
+            "corruption_type": "adjective_case",
+            "end": 265,
+            "original": "galvenie",
+            "protected_tokens": [
+              243,
+              244,
+              245
+            ],
+            "replacement": "galvenajiem",
+            "rule_id": "lv_adjective_case_ud",
+            "start": 257
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Bez artilērijas sagatavošanās nakts aizsegā, izmantojot apvidu un trakojošas sniega vētras virpuļu paslēpti un maskējušies savos sniega tērpos latvieši nepamanīti nokļuva līdz vācu dzeloņstiepļu aizsprostiem un izgrieza tajos ejas, pa kurām uzbrukumā devās galvenie spēki.",
+        "pair_id": "040089e0f9f76b2f7d6d50be",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 4606,
+        "sentence_start": 4334,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:18716",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Ziemassvētku kaujas",
+        "url": "https://lv.wikipedia.org/wiki/Ziemassv%C4%93tku%20kaujas"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 28,
+              "corrupted_start": 20,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Arlekīns bieži veic dažādiem akrobātiskus trikus, tiek atveidots fiziski veikls, lai arī ne pārāk gudrs (piemēram, Arlekīns neprot lasīt, kas tiek izmantots komiskam efektam, kad viņš saņem vēstuli un izliekas to lasām).",
+        "document_boundary_status": "source_document",
+        "document_id": "6a018113759002d720b975d81361e1fbf896694760955b24a028c5f4efade084",
+        "document_sha256": "c250def019ed63607c675b7d2ae58b891c38faf9a7f03fc5f8bc37a06409a149",
+        "edits": [
+          {
+            "corrupted_end": 28,
+            "corrupted_start": 20,
+            "corruption_type": "adjective_case",
+            "end": 27,
+            "original": "dažādus",
+            "protected_tokens": [
+              64,
+              65,
+              68
+            ],
+            "replacement": "dažādiem",
+            "rule_id": "lv_adjective_case_ud",
+            "start": 20
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Arlekīns bieži veic dažādus akrobātiskus trikus, tiek atveidots fiziski veikls, lai arī ne pārāk gudrs (piemēram, Arlekīns neprot lasīt, kas tiek izmantots komiskam efektam, kad viņš saņem vēstuli un izliekas to lasām).",
+        "pair_id": "09a34935a249c620d60375b9",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 5943,
+        "sentence_start": 5724,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:12875",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "test",
+        "title": "Delartiskā komēdija",
+        "url": "https://lv.wikipedia.org/wiki/Delartisk%C4%81%20kom%C4%93dija"
+      }
+    ],
+    "preposition_case": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 190,
+              "corrupted_start": 183,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_preposition_case_dat_sing"
+            }
+          ]
+        },
+        "corrupted": "Pēc NKVD datiem 1953. gada nogalē Latvijā darbojās vairs tikai 62 partizāni, 1954. gada vidū vairs tikai 27 (citā čekas atskaitē tomēr teikts, ka no 1954. gada aprīļa līdz 1956. gada oktobrī krituši 11 partizāni, arestēti 49, bet padevušies 39, tātad kopā 99).",
+        "document_boundary_status": "source_document",
+        "document_id": "804b15d7f1550ea28c07abfddb1212c02d4ba72831736edf20421f4e5089e864",
+        "document_sha256": "8bf414eaaac85275d035ab60ef1f5c5d5dd4a83d7de14d4ccad0292a8abbf1a2",
+        "edits": [
+          {
+            "corrupted_end": 190,
+            "corrupted_start": 183,
+            "corruption_type": "preposition_case",
+            "end": 191,
+            "original": "oktobrim",
+            "protected_tokens": [
+              76,
+              80,
+              82,
+              83,
+              84
+            ],
+            "replacement": "oktobrī",
+            "rule_id": "lv_preposition_case_dat_sing",
+            "start": 183
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Pēc NKVD datiem 1953. gada nogalē Latvijā darbojās vairs tikai 62 partizāni, 1954. gada vidū vairs tikai 27 (citā čekas atskaitē tomēr teikts, ka no 1954. gada aprīļa līdz 1956. gada oktobrim krituši 11 partizāni, arestēti 49, bet padevušies 39, tātad kopā 99).",
+        "pair_id": "0099cbcd0308cbf552463c4d",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 5496,
+        "sentence_start": 5235,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:126704",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Latvijas nacionālie partizāni",
+        "url": "https://lv.wikipedia.org/wiki/Latvijas%20nacion%C4%81lie%20partiz%C4%81ni"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 45,
+              "corrupted_start": 42,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_preposition_case_gen_sing"
+            }
+          ]
+        },
+        "corrupted": "Kāpuri ir akli, acis viņiem paslēptas zem āda, tik tikko samanāmas.",
+        "document_boundary_status": "source_document",
+        "document_id": "d902f12978ed420a8f1dedc9bf873c29944e04f419b741482aed22816f6ae8f0",
+        "document_sha256": "21d629c36d1128ecdab44c1c83f3154608836849c386558a84d5b00276556554",
+        "edits": [
+          {
+            "corrupted_end": 45,
+            "corrupted_start": 42,
+            "corruption_type": "preposition_case",
+            "end": 46,
+            "original": "ādas",
+            "protected_tokens": [
+              147,
+              149,
+              151
+            ],
+            "replacement": "āda",
+            "rule_id": "lv_preposition_case_gen_sing",
+            "start": 42
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Kāpuri ir akli, acis viņiem paslēptas zem ādas, tik tikko samanāmas.",
+        "pair_id": "01a65880b85cbd4f50fd2edb",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 4062,
+        "sentence_start": 3994,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:210919",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Upes nēģis",
+        "url": "https://lv.wikipedia.org/wiki/Upes%20n%C4%93%C4%A3is"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 13,
+              "corrupted_start": 9,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_preposition_case_gen_sing"
+            }
+          ]
+        },
+        "corrupted": "No 1920. gads viņa lugas sāk uzvest Brodvejā.",
+        "document_boundary_status": "source_document",
+        "document_id": "826a4d75b24cbb58623508b71f4db3f68b1d78a970224336bbb1475ab6438fda",
+        "document_sha256": "36be7b7d0684682ad7895867df55f35eb2a8e6fba05f00604f0e6f2229ddcdcd",
+        "edits": [
+          {
+            "corrupted_end": 13,
+            "corrupted_start": 9,
+            "corruption_type": "preposition_case",
+            "end": 13,
+            "original": "gada",
+            "protected_tokens": [
+              198,
+              200,
+              202,
+              203,
+              208
+            ],
+            "replacement": "gads",
+            "rule_id": "lv_preposition_case_gen_sing",
+            "start": 9
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "No 1920. gada viņa lugas sāk uzvest Brodvejā.",
+        "pair_id": "162570e49face1f39b10a69c",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 865,
+        "sentence_start": 820,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:161254",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Jūdžīns O'Nīls",
+        "url": "https://lv.wikipedia.org/wiki/J%C5%ABd%C5%BE%C4%ABns%20O%27N%C4%ABls"
+      }
+    ],
+    "determiner_case": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 90,
+              "corrupted_start": 85,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Turnīrs risinājās 7 kārtās pēc Šveices sistēmas ar apdomas laika kontroli 60 minūtes visas partijai plus 30 sekundes par katru izdarīto gājienu.",
+        "document_boundary_status": "source_document",
+        "document_id": "e9219cde40e6ec51c4bf931215c307ddcba0ed06afed507084c8fcd80faee26d",
+        "document_sha256": "ffeddf81c83d902cca5aac16e816383d064506e7af5fbaacc341c3aeddcfc15c",
+        "edits": [
+          {
+            "corrupted_end": 90,
+            "corrupted_start": 85,
+            "corruption_type": "determiner_case",
+            "end": 90,
+            "original": "visai",
+            "protected_tokens": [
+              130,
+              131,
+              132
+            ],
+            "replacement": "visas",
+            "rule_id": "lv_determiner_case_ud",
+            "start": 85
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Turnīrs risinājās 7 kārtās pēc Šveices sistēmas ar apdomas laika kontroli 60 minūtes visai partijai plus 30 sekundes par katru izdarīto gājienu.",
+        "pair_id": "021367cd54a2c460305d3fdf",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 1610,
+        "sentence_start": 1466,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:304277",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "2016. gada Latvijas čempionāts šahā",
+        "url": "https://lv.wikipedia.org/wiki/2016.%20gada%20Latvijas%20%C4%8Dempion%C4%81ts%20%C5%A1ah%C4%81"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 69,
+              "corrupted_start": 63,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Bunkuri bieži atradās viensētu tuvumā vai pat pašās viensētās, katras ziņā saistīti ar viensētām kā apgādes un informācijas bāzi.",
+        "document_boundary_status": "source_document",
+        "document_id": "804b15d7f1550ea28c07abfddb1212c02d4ba72831736edf20421f4e5089e864",
+        "document_sha256": "8bf414eaaac85275d035ab60ef1f5c5d5dd4a83d7de14d4ccad0292a8abbf1a2",
+        "edits": [
+          {
+            "corrupted_end": 69,
+            "corrupted_start": 63,
+            "corruption_type": "determiner_case",
+            "end": 68,
+            "original": "katrā",
+            "protected_tokens": [
+              41,
+              42,
+              43
+            ],
+            "replacement": "katras",
+            "rule_id": "lv_determiner_case_ud",
+            "start": 63
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Bunkuri bieži atradās viensētu tuvumā vai pat pašās viensētās, katrā ziņā saistīti ar viensētām kā apgādes un informācijas bāzi.",
+        "pair_id": "041358662f328d7eac666ab5",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 6542,
+        "sentence_start": 6414,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:126704",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Latvijas nacionālie partizāni",
+        "url": "https://lv.wikipedia.org/wiki/Latvijas%20nacion%C4%81lie%20partiz%C4%81ni"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 3,
+              "corrupted_start": 0,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_case_ud"
+            }
+          ]
+        },
+        "corrupted": "Šai laiku kā standarta laiku ir izmantojusi Norfolkas Sala un Jaunzēlande, bet tā vairs netiek lietota.",
+        "document_boundary_status": "source_document",
+        "document_id": "39b42ee1c2ad84e1a3971eb794334c8a869638a63534e21d9db62d79ddfb0396",
+        "document_sha256": "dad63839f5083ac4632afbfa4b652ddab801a7e734420bc8fefec264b2d525ee",
+        "edits": [
+          {
+            "corrupted_end": 3,
+            "corrupted_start": 0,
+            "corruption_type": "determiner_case",
+            "end": 2,
+            "original": "Šo",
+            "protected_tokens": [
+              23,
+              24,
+              25
+            ],
+            "replacement": "Šai",
+            "rule_id": "lv_determiner_case_ud",
+            "start": 0
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Šo laiku kā standarta laiku ir izmantojusi Norfolkas Sala un Jaunzēlande, bet tā vairs netiek lietota.",
+        "pair_id": "05372b53180aeddad6f800ca",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 163,
+        "sentence_start": 61,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:336987",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "UTC+11:30",
+        "url": "https://lv.wikipedia.org/wiki/UTC%2B11%3A30"
+      }
+    ],
+    "determiner_number": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 91,
+              "corrupted_start": 86,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Deviņas no 2015. gada FIFA Pasaules kausa sievietēm spēlēm norisinājās šajā stadionā, tajos skaitā arī turnīra finālspēle.",
+        "document_boundary_status": "source_document",
+        "document_id": "f3ec3b86f6cafa78823b24fdd9b884a2d77e0c6e0e49bbd051e6fa8bdb780931",
+        "document_sha256": "c3710907c1cc18f5480775c81dd9f149275f8d204509938201eb396361029f0a",
+        "edits": [
+          {
+            "corrupted_end": 91,
+            "corrupted_start": 86,
+            "corruption_type": "determiner_number",
+            "end": 90,
+            "original": "tajā",
+            "protected_tokens": [
+              193,
+              194,
+              195
+            ],
+            "replacement": "tajos",
+            "rule_id": "lv_determiner_number_ud",
+            "start": 86
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Deviņas no 2015. gada FIFA Pasaules kausa sievietēm spēlēm norisinājās šajā stadionā, tajā skaitā arī turnīra finālspēle.",
+        "pair_id": "02e2ec01d56d2b987fee376c",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 659,
+        "sentence_start": 538,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:373018",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "BC Place",
+        "url": "https://lv.wikipedia.org/wiki/BC%20Place"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 94,
+              "corrupted_start": 89,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Tās ir daudzgadīgi lakstaugi ar sakneņiem un sastopamas mitrās vietās mērenajos reģionos visās pasaulē.",
+        "document_boundary_status": "source_document",
+        "document_id": "e8117b064565d7a687eac4c6722fb7c137f6644172a036128c5e943066b408d9",
+        "document_sha256": "1e8686c93953df9b4f6b204a1309b63c711b649b0edacff02bfa04dd4becef10",
+        "edits": [
+          {
+            "corrupted_end": 94,
+            "corrupted_start": 89,
+            "corruption_type": "determiner_number",
+            "end": 93,
+            "original": "visā",
+            "protected_tokens": [
+              24,
+              25,
+              26
+            ],
+            "replacement": "visās",
+            "rule_id": "lv_determiner_number_ud",
+            "start": 89
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Tās ir daudzgadīgi lakstaugi ar sakneņiem un sastopamas mitrās vietās mērenajos reģionos visā pasaulē.",
+        "pair_id": "318564fe593e0a73e228ca96",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 218,
+        "sentence_start": 116,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:527970",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Ūdenszāles",
+        "url": "https://lv.wikipedia.org/wiki/%C5%AAdensz%C4%81les"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 59,
+              "corrupted_start": 54,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Krievijā Aleksandrs uzstājās 2. pusfinālā  kopā ar 18 citam savu valstu pārstāvjiem, šī bija viena no 10 dziesmām, kas kvalificējās finālam.",
+        "document_boundary_status": "source_document",
+        "document_id": "9b115a910479f4a1f0b145f9161896b0225d4540a67799f17af8ef96b7c6d669",
+        "document_sha256": "e83cad27e006abbd9a451d28515031f66f3a3ddb8128044ebff57954e1b204ee",
+        "edits": [
+          {
+            "corrupted_end": 59,
+            "corrupted_start": 54,
+            "corruption_type": "determiner_number",
+            "end": 60,
+            "original": "citiem",
+            "protected_tokens": [
+              67,
+              68,
+              73
+            ],
+            "replacement": "citam",
+            "rule_id": "lv_determiner_number_ud",
+            "start": 54
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Krievijā Aleksandrs uzstājās 2. pusfinālā  kopā ar 18 citiem savu valstu pārstāvjiem, šī bija viena no 10 dziesmām, kas kvalificējās finālam.",
+        "pair_id": "36c6fc514ffaaa43d0f0cb09",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 578,
+        "sentence_start": 437,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:85850",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Fairytale",
+        "url": "https://lv.wikipedia.org/wiki/Fairytale"
+      }
+    ],
+    "adjective_gender": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 39,
+              "corrupted_start": 34,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_gender_ud"
+            }
+          ]
+        },
+        "corrupted": "Grupas izpildīto mūziku ietekmēja plaša žanru klāsts.",
+        "document_boundary_status": "source_document",
+        "document_id": "9061c112b1d914089e553e91cb2f359b11dabe516a6df4248ffa0f0ac455cd9c",
+        "document_sha256": "c36509de2ffeaaa7f68f4775d06ea55accd29434ff5c1e0416d30aef90c12820",
+        "edits": [
+          {
+            "corrupted_end": 39,
+            "corrupted_start": 34,
+            "corruption_type": "adjective_gender",
+            "end": 39,
+            "original": "plašs",
+            "protected_tokens": [
+              73,
+              74,
+              77
+            ],
+            "replacement": "plaša",
+            "rule_id": "lv_adjective_gender_ud",
+            "start": 34
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Grupas izpildīto mūziku ietekmēja plašs žanru klāsts.",
+        "pair_id": "27c716d0df136b176530ccc3",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 285,
+        "sentence_start": 232,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:183772",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "test",
+        "title": "The Kinks",
+        "url": "https://lv.wikipedia.org/wiki/The%20Kinks"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 26,
+              "corrupted_start": 19,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_gender_ud"
+            }
+          ]
+        },
+        "corrupted": "Šī bija Norvēģijas trešais uzvara šajā konkursā.",
+        "document_boundary_status": "source_document",
+        "document_id": "9b115a910479f4a1f0b145f9161896b0225d4540a67799f17af8ef96b7c6d669",
+        "document_sha256": "e83cad27e006abbd9a451d28515031f66f3a3ddb8128044ebff57954e1b204ee",
+        "edits": [
+          {
+            "corrupted_end": 26,
+            "corrupted_start": 19,
+            "corruption_type": "adjective_gender",
+            "end": 24,
+            "original": "trešā",
+            "protected_tokens": [
+              133,
+              134,
+              135
+            ],
+            "replacement": "trešais",
+            "rule_id": "lv_adjective_gender_ud",
+            "start": 19
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Šī bija Norvēģijas trešā uzvara šajā konkursā.",
+        "pair_id": "30d9de0b8b67e2992905091c",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 720,
+        "sentence_start": 674,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:85850",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Fairytale",
+        "url": "https://lv.wikipedia.org/wiki/Fairytale"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 8,
+              "corrupted_start": 0,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_gender_ud"
+            }
+          ]
+        },
+        "corrupted": "Vidējais maksimālā gaisa temperatūra vasarā (jūnijā, jūlijā un augustā) — augstāka par 22 °C. Vidējā gada nokrišņu summa ir 661 mm. Vēja ātrums kūrortā jūlija-augusta mēnešos ir 2,4—2,6 m/s.",
+        "document_boundary_status": "source_document",
+        "document_id": "106de31e91d227154e063b7f746f69204dc484a97f243a21d214114218994b24",
+        "document_sha256": "bedb833617c29d417c79f75d3f5f91f6cb26fcf61b14524e054c69054110802b",
+        "edits": [
+          {
+            "corrupted_end": 8,
+            "corrupted_start": 0,
+            "corruption_type": "adjective_gender",
+            "end": 6,
+            "original": "Vidējā",
+            "protected_tokens": [
+              42,
+              43,
+              48
+            ],
+            "replacement": "Vidējais",
+            "rule_id": "lv_adjective_gender_ud",
+            "start": 0
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Vidējā maksimālā gaisa temperatūra vasarā (jūnijā, jūlijā un augustā) — augstāka par 22 °C. Vidējā gada nokrišņu summa ir 661 mm. Vēja ātrums kūrortā jūlija-augusta mēnešos ir 2,4—2,6 m/s.",
+        "pair_id": "33c0215f4906376942650ad9",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 2035,
+        "sentence_start": 1847,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:5724",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "validation",
+        "title": "Druskininki",
+        "url": "https://lv.wikipedia.org/wiki/Druskininki"
+      }
+    ],
+    "adjective_number": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 28,
+              "corrupted_start": 19,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Nav zināms precīzs nacionālā partizānu skaits, bet tiek minēts ka aktīvo cīnītāju varētu būt bijis ap 20 000, bet atbalstītāju skaits ap 80 000.",
+        "document_boundary_status": "source_document",
+        "document_id": "804b15d7f1550ea28c07abfddb1212c02d4ba72831736edf20421f4e5089e864",
+        "document_sha256": "8bf414eaaac85275d035ab60ef1f5c5d5dd4a83d7de14d4ccad0292a8abbf1a2",
+        "edits": [
+          {
+            "corrupted_end": 28,
+            "corrupted_start": 19,
+            "corruption_type": "adjective_number",
+            "end": 28,
+            "original": "nacionālo",
+            "protected_tokens": [
+              6,
+              7,
+              8
+            ],
+            "replacement": "nacionālā",
+            "rule_id": "lv_adjective_number_ud",
+            "start": 19
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Nav zināms precīzs nacionālo partizānu skaits, bet tiek minēts ka aktīvo cīnītāju varētu būt bijis ap 20 000, bet atbalstītāju skaits ap 80 000.",
+        "pair_id": "19d67f683e75840fdc9c5a2a",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 8462,
+        "sentence_start": 8318,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:126704",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Latvijas nacionālie partizāni",
+        "url": "https://lv.wikipedia.org/wiki/Latvijas%20nacion%C4%81lie%20partiz%C4%81ni"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 30,
+              "corrupted_start": 24,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Kopumā tas viss veidoja jaunos laikrakstu veidošanas stilu, ko radījis Pulicers.",
+        "document_boundary_status": "source_document",
+        "document_id": "2a3ac7eb8c323ea0365d4dfc73a5dc6c278b1b0841202dca0b68e0f4b1e121e5",
+        "document_sha256": "b2930f654e5ae1837eeaec66b39f6cea479f467cf67affb0a83685e27cafb930",
+        "edits": [
+          {
+            "corrupted_end": 30,
+            "corrupted_start": 24,
+            "corruption_type": "adjective_number",
+            "end": 29,
+            "original": "jauno",
+            "protected_tokens": [
+              680,
+              681,
+              686
+            ],
+            "replacement": "jaunos",
+            "rule_id": "lv_adjective_number_ud",
+            "start": 24
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Kopumā tas viss veidoja jauno laikrakstu veidošanas stilu, ko radījis Pulicers.",
+        "pair_id": "2d987b5c834c8d4469ec9d97",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 3367,
+        "sentence_start": 3288,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:168798",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Džozefs Pulicers",
+        "url": "https://lv.wikipedia.org/wiki/D%C5%BEozefs%20Pulicers"
+      },
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 8,
+              "corrupted_start": 0,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_adjective_number_ud"
+            }
+          ]
+        },
+        "corrupted": "Galvenie materiālu vākšanas veids bija ekspedīcijas, kurās no visas Latvijas savāca ap 300 000 folkloras vienību, ieskaitot fotoattēlus un skaņas materiālus.",
+        "document_boundary_status": "source_document",
+        "document_id": "6eb5abd95de3cdd8225f32b4ab6f517ae72c1c28989bde47251ef5b385f853e8",
+        "document_sha256": "44d86fc9fd5dfb640758a1536a19c1fdf1791bdf1781be7d8aa4810c25abaac4",
+        "edits": [
+          {
+            "corrupted_end": 8,
+            "corrupted_start": 0,
+            "corruption_type": "adjective_number",
+            "end": 9,
+            "original": "Galvenais",
+            "protected_tokens": [
+              0,
+              1,
+              6
+            ],
+            "replacement": "Galvenie",
+            "rule_id": "lv_adjective_number_ud",
+            "start": 0
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Galvenais materiālu vākšanas veids bija ekspedīcijas, kurās no visas Latvijas savāca ap 300 000 folkloras vienību, ieskaitot fotoattēlus un skaņas materiālus.",
+        "pair_id": "3369b39c4dfeef84753af557",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 10047,
+        "sentence_start": 9889,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:38157",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "Dainas",
+        "url": "https://lv.wikipedia.org/wiki/Dainas"
+      }
+    ],
+    "determiner_gender": [
+      {
+        "checker": {
+          "grammatical_validity": "generator_constraint_only_requires_audit",
+          "language": "lv",
+          "lexical_checks": [
+            {
+              "corrupted_end": 68,
+              "corrupted_start": 65,
+              "original_recognized": true,
+              "replacement_recognized": true,
+              "rule_id": "lv_determiner_gender_ud"
+            }
+          ]
+        },
+        "corrupted": "Pirms ziemas olimpiskajām spēlēm stadions tika renovēts, un kopš tās brīža stadiona jumtu var nolaist un aizvērt.",
+        "document_boundary_status": "source_document",
+        "document_id": "f3ec3b86f6cafa78823b24fdd9b884a2d77e0c6e0e49bbd051e6fa8bdb780931",
+        "document_sha256": "c3710907c1cc18f5480775c81dd9f149275f8d204509938201eb396361029f0a",
+        "edits": [
+          {
+            "corrupted_end": 68,
+            "corrupted_start": 65,
+            "corruption_type": "determiner_gender",
+            "end": 67,
+            "original": "tā",
+            "protected_tokens": [
+              151,
+              152,
+              153
+            ],
+            "replacement": "tās",
+            "rule_id": "lv_determiner_gender_ud",
+            "start": 65
+          }
+        ],
+        "language": "lv",
+        "license": "CC-BY-SA-3.0; GFDL",
+        "original": "Pirms ziemas olimpiskajām spēlēm stadions tika renovēts, un kopš tā brīža stadiona jumtu var nolaist un aizvērt.",
+        "pair_id": "6316f06898a1a20f0baa2d2c",
+        "quality_status": "candidate_rule_and_dictionary_screened",
+        "sentence_end": 537,
+        "sentence_start": 425,
+        "source_dataset": "wikimedia/wikipedia:lv",
+        "source_document_id": "lv:373018",
+        "source_file": "20231101.lv/train-00000-of-00001.parquet",
+        "source_name": "Wikipedia_lv",
+        "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+        "split": "train",
+        "title": "BC Place",
+        "url": "https://lv.wikipedia.org/wiki/BC%20Place"
+      }
+    ]
+  }
+}

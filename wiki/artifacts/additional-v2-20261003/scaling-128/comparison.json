@@ -1,0 +1,51 @@
+{
+  "at": 1791007775.2291176,
+  "after_window_seconds": 454.2103374004364,
+  "baseline_window_seconds": 45.220163345336914,
+  "languages": {
+    "ro": {
+      "workers": 34,
+      "before_pairs_per_second": 6.4572964447310195,
+      "after_pairs_per_second": 30.450649976745137,
+      "ratio": 4.715696458630461
+    },
+    "nl": {
+      "workers": 34,
+      "before_pairs_per_second": 3.516130598329562,
+      "after_pairs_per_second": 0.889455758123421,
+      "ratio": 0.2529643689986892
+    },
+    "pt-PT": {
+      "workers": 30,
+      "before_pairs_per_second": 16.099013053986923,
+      "after_pairs_per_second": 49.529916313125256,
+      "ratio": 3.0765809150554833
+    },
+    "is": {
+      "workers": 22,
+      "before_pairs_per_second": 14.551031029565104,
+      "after_pairs_per_second": 30.516698671655295,
+      "ratio": 2.0972189949736757
+    },
+    "da": {
+      "workers": 18,
+      "before_pairs_per_second": 26.359922473011558,
+      "after_pairs_per_second": 51.94069367734591,
+      "ratio": 1.9704418224494047
+    },
+    "en": {
+      "workers": 18,
+      "before_pairs_per_second": 14.595259087405728,
+      "after_pairs_per_second": 25.237206325170234,
+      "ratio": 1.7291372612184364
+    },
+    "el": {
+      "workers": 14,
+      "before_pairs_per_second": 23.087046192805424,
+      "after_pairs_per_second": 78.62876966737589,
+      "ratio": 3.405752689656715
+    }
+  },
+  "scope": "Retained CPU-screened candidates, not GPU-accepted pairs. Sequential observational samples on changing documents; no controlled benchmark.",
+  "note": "Dutch ordered batch result consumption can block checkpoint progress behind stragglers; extra workers have not shown a sustained throughput benefit."
+}

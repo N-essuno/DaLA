@@ -1,0 +1,123 @@
+{
+  "language": "nb",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [],
+  "sources": {
+    "pronoun_case_evidence": {
+      "language": "nb",
+      "url": "https://ordbokene.no/bm/meg",
+      "scope": "Uncoordinated object pronouns under explicit prepositions; exclude comparative conjunctions, dislocation and ellipsis"
+    },
+    "word_order_evidence": {
+      "language": "nb",
+      "url": "https://www.ntnu.edu/nowin/9/grammar",
+      "scope": "Pronoun-initial independent declarative: finite verb before negation; no subordinate clause, inversion, ellipsis or quotation"
+    },
+    "boundary_evidence": {
+      "language": "nb",
+      "url": "https://sprakradet.no/godt-og-korrekt-sprak/rettskriving-og-grammatikk/eitt-eller-fleire-ord/",
+      "scope": "Closed standard multiword expressions only. No optional merged forms, arbitrary compound splitting or adjective+noun reinterpretation."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "nb_v2_prepositional_pronoun",
+      "language": "nb",
+      "family": "preposition_case",
+      "operator": "contextual_mapping",
+      "context": "adposition_pronoun",
+      "pos": [
+        "PRON"
+      ],
+      "mappings": {
+        "meg": [
+          "jeg"
+        ],
+        "deg": [
+          "du"
+        ],
+        "ham": [
+          "han"
+        ],
+        "henne": [
+          "hun"
+        ],
+        "oss": [
+          "vi"
+        ],
+        "dem": [
+          "de"
+        ]
+      },
+      "controllers": [
+        "med",
+        "uten",
+        "for",
+        "fra"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "nb_v2_finite_negation_order",
+      "language": "nb",
+      "family": "finite_verb_placement",
+      "operator": "contextual_mapping",
+      "context": "finite_negation_swap",
+      "subjects": [
+        "jeg",
+        "du",
+        "han",
+        "hun",
+        "vi",
+        "de"
+      ],
+      "negators": [
+        "ikke"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "nb_v2_word_boundaries",
+      "family": "word_boundary_spelling",
+      "context": "phrase_boundary",
+      "mappings": {
+        "i dag": [
+          "idag"
+        ],
+        "i går": [
+          "igår"
+        ],
+        "i morgen": [
+          "imorgen"
+        ],
+        "i gang": [
+          "igang"
+        ],
+        "til slutt": [
+          "tilslutt"
+        ],
+        "til stede": [
+          "tilstede"
+        ],
+        "til sammen": [
+          "tilsammen"
+        ]
+      },
+      "language": "nb",
+      "operator": "contextual_mapping",
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    }
+  ]
+}

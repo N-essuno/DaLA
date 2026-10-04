@@ -6,11 +6,17 @@ import hashlib
 from .pair_pipeline import load_adapter
 
 
+def recognized_source_span(recognized, text):
+    """Dictionary evidence is word-level; grammar edits may span several words."""
+    words=text.lower().split()
+    return bool(words) and all(recognized(word) for word in words)
+
+
 class MorphologyCheck:
     quality_status = 'candidate_rule_and_dictionary_screened'
 
-    def __init__(self, profile):
-        self.adapter = load_adapter(profile)
+    def __init__(self, profile, adapter=None):
+        self.adapter = adapter if adapter is not None else load_adapter(profile)
         # Only explicitly reproduced, documented sentence failures may be quarantined.
         self.source_failure_exclusions = profile['checker'].get('source_failure_exclusions', {})
         if any(len(k) != 64 or not v for k, v in self.source_failure_exclusions.items()):
@@ -19,6 +25,9 @@ class MorphologyCheck:
                          'language':profile['language'], 'independent_grammar_checker':False}
         if profile.get('lexical_backend', {}).get('backend') == 'voikko':
             self.software.update(name='Voikko', version='resource-pinned', language=profile['language'])
+        if profile.get('lexical_backend',{}).get('backend')=='hunspell_native':
+            self.software.update(name='Hunspell native library',version=profile['lexical_backend'].get('version','resource-pinned'),
+                                 library_sha256=profile['lexical_backend']['sha256'])
         self.stack = ExitStack()
         self.source_checker = None
         if profile['checker'].get('source_languagetool'):
@@ -28,7 +37,9 @@ class MorphologyCheck:
                 raise ValueError('Positive integer checker instances required')
             if instances == 1:
                 servers = local_server(directory=profile['checker'].get('tools_dir','la_output/tools'),
-                                       instance='six-'+profile['language'])
+                                       instance='six-'+profile['language'],
+                                       threads=profile['checker'].get('workers', 1),
+                                       heap=profile['checker'].get('heap', '4g'))
             else:
                 servers = local_servers(directory=profile['checker'].get('tools_dir','la_output/tools'),
                                         instances=instances, threads=profile['checker'].get('workers', 8))
@@ -55,10 +66,12 @@ class MorphologyCheck:
             if matches: return None, 'independent_source_checker_error'
         evidence = []
         for edit in edits:
-            clean = self.adapter.recognized(edit['original'].lower())
+            clean = recognized_source_span(self.adapter.recognized, edit['original'])
             bad = self.adapter.recognized(edit['replacement'].lower())
             if not clean: return None, 'dictionary_unrecognized_original'
             if edit['corruption_type'] == 'spelling' and bad: return None, 'dictionary_recognizes_replacement'
+            if edit['corruption_type']=='spelling' and getattr(self.adapter,'spelling_replacement_recognized',self.adapter.recognized)(edit['replacement'].lower()):
+                return None,'native_lexicon_recognizes_replacement'
             evidence.append(dict(rule_id=edit['rule_id'],original_recognized=clean,replacement_recognized=bad,
                                  corrupted_start=edit['corrupted_start'],corrupted_end=edit['corrupted_end']))
         return dict(language=self.adapter.language, lexical_checks=evidence,

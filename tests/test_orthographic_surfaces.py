@@ -38,7 +38,7 @@ class OrthographyTests(unittest.TestCase):
             self.assertEqual(entries[0]['attestations'],{'mass':1,'maß':2})
 
     def test_actual_generator_and_validator_agree_for_unicode(self):
-        pack=MorphologyPack.__new__(MorphologyPack)
+        pack=MorphologyPack.__new__(MorphologyPack);pack.lexically_attested_forms=set()
         pack.profile={};pack.by_word=defaultdict(list)
         for word in ['Straße','κόσμος']:
             pack.recognized=lambda w:w==word.lower()

@@ -5,7 +5,11 @@ import re
 def source_text_rejection(text, curation):
     if not 35 <= len(text) <= curation['max_sentence_chars']:
         return 'length'
-    if not text[0].isupper() or text[-1] != '.':
+    # Caseless scripts opt in explicitly; retain the historical default.
+    initial_ok = text[0].isupper()
+    if curation.get('initial_letter_pattern'):
+        initial_ok = text[0].isalpha() and bool(re.fullmatch(curation['initial_letter_pattern'], text[0]))
+    if not initial_ok or text[-1] != '.':
         return 'fragment_or_format'
     if re.search(r'\b[^\W\d_]\.$', text) and text[-2].isupper():
         return 'truncated_initial_reference'

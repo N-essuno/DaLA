@@ -1,0 +1,1152 @@
+{
+  "status": "candidate_support_not_linguistic_validation",
+  "source": "/work/mimir/DaLA/la_output/v2/case-pilots-v24",
+  "reports": [
+    {
+      "language": "et",
+      "status": "unaudited_candidates",
+      "candidate_rows": 8825,
+      "generation_sha256": "35af648650087810c299921120ac2c755df3d4ae0ec1b7b41d6f0ef1dc6bf341",
+      "families": [
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 10,
+          "distinct_documents": 9,
+          "distinct_edits": 14,
+          "rules": [
+            "et_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 9,
+          "distinct_documents": 8,
+          "distinct_edits": 8,
+          "rules": [
+            "et_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 9,
+          "rules": [
+            "et_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3,
+          "rules": [
+            "et_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_governed_case",
+          "distinct_sentences": 7,
+          "distinct_documents": 7,
+          "distinct_edits": 8,
+          "rules": [
+            "et_verb_governed_case_v2_lexical_government"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "et_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 66,
+          "distinct_documents": 61,
+          "distinct_edits": 180,
+          "rules": [
+            "et_spelling_delete_internal"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "et_v2_curated_spelling_d97ce1f9fb11"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 40,
+          "distinct_documents": 37,
+          "distinct_edits": 36,
+          "rules": [
+            "et_spelling_substitute_character",
+            "et_v2_curated_spelling_8306c1df7206"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 66,
+          "distinct_documents": 61,
+          "distinct_edits": 151,
+          "rules": [
+            "et_v2_orthographic_confusions"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 66,
+          "distinct_documents": 61,
+          "distinct_edits": 180,
+          "rules": [
+            "et_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 57,
+          "distinct_documents": 57,
+          "distinct_edits": 96,
+          "rules": [
+            "et_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 41,
+          "distinct_documents": 41,
+          "distinct_edits": 34,
+          "rules": [
+            "et_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 52,
+          "distinct_documents": 52,
+          "distinct_edits": 95,
+          "rules": [
+            "et_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 24,
+          "distinct_documents": 24,
+          "distinct_edits": 20,
+          "rules": [
+            "et_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.preposition_case",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 4,
+          "rules": [
+            "et_preposition_case_v2_genitive"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_governed_case",
+          "distinct_sentences": 59,
+          "distinct_documents": 59,
+          "distinct_edits": 41,
+          "rules": [
+            "et_verb_governed_case_v2_lexical_government"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 16,
+          "distinct_documents": 15,
+          "distinct_edits": 16,
+          "rules": [
+            "et_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 34,
+          "distinct_documents": 33,
+          "distinct_edits": 31,
+          "rules": [
+            "et_verb_person_agreement_ud",
+            "et_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 599,
+          "distinct_documents": 564,
+          "distinct_edits": 1484,
+          "rules": [
+            "et_spelling_delete_internal",
+            "et_v2_curated_spelling_00cf06d1f2dc",
+            "et_v2_curated_spelling_2aec32aed3ee",
+            "et_v2_curated_spelling_812df85e0f8d",
+            "et_v2_curated_spelling_8e0d473f210d",
+            "et_v2_curated_spelling_e52ccbdd3dc9"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "et_v2_curated_spelling_824771ab3dc8",
+            "et_v2_curated_spelling_c61de853545d"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 7,
+          "distinct_documents": 7,
+          "distinct_edits": 7,
+          "rules": [
+            "et_v2_curated_spelling_5bb681fceca1",
+            "et_v2_curated_spelling_7b20f48b94e2",
+            "et_v2_curated_spelling_b8d3c0837b67",
+            "et_v2_curated_spelling_c77019e5d4e3",
+            "et_v2_curated_spelling_cb8d67362ee9",
+            "et_v2_curated_spelling_d4c80d6539df",
+            "et_v2_curated_spelling_ef10ff642fc1"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 13,
+          "distinct_documents": 13,
+          "distinct_edits": 5,
+          "rules": [
+            "et_v2_curated_spelling_362fdde844e4",
+            "et_v2_curated_spelling_b862fbf3e5e3",
+            "et_v2_curated_spelling_d97ce1f9fb11",
+            "et_v2_curated_spelling_eb8f059ca28e",
+            "et_v2_curated_spelling_f02bdd554d28"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 450,
+          "distinct_documents": 422,
+          "distinct_edits": 423,
+          "rules": [
+            "et_spelling_substitute_character",
+            "et_v2_curated_spelling_27d21f4cc954",
+            "et_v2_curated_spelling_3d8ac8a065a0",
+            "et_v2_curated_spelling_661466f58b70",
+            "et_v2_curated_spelling_8306c1df7206",
+            "et_v2_curated_spelling_83ae3adb954e",
+            "et_v2_curated_spelling_a196dbe6d055"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 599,
+          "distinct_documents": 564,
+          "distinct_edits": 1285,
+          "rules": [
+            "et_v2_orthographic_confusions"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 600,
+          "distinct_documents": 565,
+          "distinct_edits": 1465,
+          "rules": [
+            "et_spelling_transpose_internal"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 9,
+          "distinct_documents": 9,
+          "distinct_edits": 22,
+          "rules": [
+            "et_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 4,
+          "rules": [
+            "et_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 9,
+          "distinct_documents": 8,
+          "distinct_edits": 17,
+          "rules": [
+            "et_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 8,
+          "distinct_documents": 8,
+          "distinct_edits": 10,
+          "rules": [
+            "et_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_governed_case",
+          "distinct_sentences": 8,
+          "distinct_documents": 7,
+          "distinct_edits": 8,
+          "rules": [
+            "et_verb_governed_case_v2_lexical_government"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "et_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 5,
+          "distinct_documents": 5,
+          "distinct_edits": 5,
+          "rules": [
+            "et_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 78,
+          "distinct_documents": 66,
+          "distinct_edits": 217,
+          "rules": [
+            "et_spelling_delete_internal"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "et_v2_curated_spelling_507d8d7b308d"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3,
+          "rules": [
+            "et_v2_curated_spelling_0421e5612d2a",
+            "et_v2_curated_spelling_9cd5e4e03f6c",
+            "et_v2_curated_spelling_9eee3a761cc9"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 1,
+          "rules": [
+            "et_v2_curated_spelling_b862fbf3e5e3"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 57,
+          "distinct_documents": 49,
+          "distinct_edits": 77,
+          "rules": [
+            "et_spelling_substitute_character",
+            "et_v2_curated_spelling_511a974bb3a5"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_grapheme",
+          "distinct_sentences": 78,
+          "distinct_documents": 66,
+          "distinct_edits": 207,
+          "rules": [
+            "et_v2_orthographic_confusions"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 78,
+          "distinct_documents": 66,
+          "distinct_edits": 217,
+          "rules": [
+            "et_spelling_transpose_internal"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "pl",
+      "status": "unaudited_candidates",
+      "candidate_rows": 17685,
+      "generation_sha256": "fd910121a97ef9f3bad684c00a54e73029cd1fa98c86989120fb770b0b719e26",
+      "families": [
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 72,
+          "distinct_documents": 64,
+          "distinct_edits": 125,
+          "rules": [
+            "pl_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 53,
+          "distinct_documents": 45,
+          "distinct_edits": 62,
+          "rules": [
+            "pl_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 53,
+          "distinct_documents": 49,
+          "distinct_edits": 81,
+          "rules": [
+            "pl_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 28,
+          "distinct_documents": 28,
+          "distinct_edits": 36,
+          "rules": [
+            "pl_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 16,
+          "distinct_documents": 16,
+          "distinct_edits": 11,
+          "rules": [
+            "pl_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 16,
+          "distinct_documents": 15,
+          "distinct_edits": 22,
+          "rules": [
+            "pl_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 17,
+          "distinct_documents": 16,
+          "distinct_edits": 24,
+          "rules": [
+            "pl_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.preposition_case",
+          "distinct_sentences": 21,
+          "distinct_documents": 21,
+          "distinct_edits": 42,
+          "rules": [
+            "pl_preposition_case_gen"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_governed_case",
+          "distinct_sentences": 28,
+          "distinct_documents": 28,
+          "distinct_edits": 27,
+          "rules": [
+            "pl_verb_governed_case_v2_dative_recipient"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "pl_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 19,
+          "distinct_documents": 19,
+          "distinct_edits": 17,
+          "rules": [
+            "pl_verb_person_agreement_ud",
+            "pl_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 14,
+          "distinct_documents": 13,
+          "distinct_edits": 13,
+          "rules": [
+            "pl_spelling_delete_doubled_consonant"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 101,
+          "distinct_documents": 90,
+          "distinct_edits": 307,
+          "rules": [
+            "pl_spelling_delete_internal",
+            "pl_v2_curated_spelling_5bdb53ea109b"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 101,
+          "distinct_documents": 90,
+          "distinct_edits": 293,
+          "rules": [
+            "pl_spelling_duplicate_consonant"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 1,
+          "distinct_documents": 1,
+          "distinct_edits": 1,
+          "rules": [
+            "pl_v2_curated_spelling_313362adf01b"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 3,
+          "distinct_documents": 3,
+          "distinct_edits": 3,
+          "rules": [
+            "pl_v2_curated_spelling_673415851415",
+            "pl_v2_curated_spelling_805c14e54a7e",
+            "pl_v2_curated_spelling_ee25ba94700f"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 93,
+          "distinct_documents": 84,
+          "distinct_edits": 145,
+          "rules": [
+            "pl_spelling_substitute_character",
+            "pl_v2_curated_spelling_1283f8c697c2",
+            "pl_v2_curated_spelling_58796cee9640",
+            "pl_v2_curated_spelling_7daa5ee5220f",
+            "pl_v2_curated_spelling_bf9feb24aa55",
+            "pl_v2_curated_spelling_dd8a2aa6bcab",
+            "pl_v2_curated_spelling_df84fefc1bcb",
+            "pl_v2_curated_spelling_e00ea495823a",
+            "pl_v2_curated_spelling_f5615e6846f4",
+            "pl_v2_curated_spelling_ff5a29b766c3"
+          ]
+        },
+        {
+          "split": "test",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 101,
+          "distinct_documents": 90,
+          "distinct_edits": 297,
+          "rules": [
+            "pl_spelling_transpose_internal",
+            "pl_v2_curated_spelling_33c4e3473656",
+            "pl_v2_curated_spelling_706e7ad91df4"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 425,
+          "distinct_documents": 396,
+          "distinct_edits": 732,
+          "rules": [
+            "pl_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 301,
+          "distinct_documents": 283,
+          "distinct_edits": 339,
+          "rules": [
+            "pl_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 351,
+          "distinct_documents": 330,
+          "distinct_edits": 451,
+          "rules": [
+            "pl_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 136,
+          "distinct_documents": 134,
+          "distinct_edits": 108,
+          "rules": [
+            "pl_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 83,
+          "distinct_documents": 81,
+          "distinct_edits": 41,
+          "rules": [
+            "pl_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 104,
+          "distinct_documents": 103,
+          "distinct_edits": 61,
+          "rules": [
+            "pl_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 93,
+          "distinct_documents": 89,
+          "distinct_edits": 72,
+          "rules": [
+            "pl_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.preposition_case",
+          "distinct_sentences": 95,
+          "distinct_documents": 93,
+          "distinct_edits": 156,
+          "rules": [
+            "pl_preposition_case_dat",
+            "pl_preposition_case_gen"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_governed_case",
+          "distinct_sentences": 131,
+          "distinct_documents": 131,
+          "distinct_edits": 86,
+          "rules": [
+            "pl_verb_governed_case_v2_dative_recipient"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 8,
+          "rules": [
+            "pl_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 107,
+          "distinct_documents": 103,
+          "distinct_edits": 75,
+          "rules": [
+            "pl_verb_person_agreement_ud",
+            "pl_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 114,
+          "distinct_documents": 112,
+          "distinct_edits": 50,
+          "rules": [
+            "pl_spelling_delete_doubled_consonant"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 599,
+          "distinct_documents": 558,
+          "distinct_edits": 1632,
+          "rules": [
+            "pl_spelling_delete_internal",
+            "pl_v2_curated_spelling_1ab0616b7adf",
+            "pl_v2_curated_spelling_5bdb53ea109b",
+            "pl_v2_curated_spelling_d682776fb629",
+            "pl_v2_curated_spelling_dd0b37f3d236"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 600,
+          "distinct_documents": 559,
+          "distinct_edits": 1622,
+          "rules": [
+            "pl_spelling_duplicate_consonant"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.insert_character",
+          "distinct_sentences": 2,
+          "distinct_documents": 2,
+          "distinct_edits": 2,
+          "rules": [
+            "pl_v2_curated_spelling_058604b8f152",
+            "pl_v2_curated_spelling_313362adf01b"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.lexical_other",
+          "distinct_sentences": 10,
+          "distinct_documents": 10,
+          "distinct_edits": 5,
+          "rules": [
+            "pl_v2_curated_spelling_26f014d0ac90",
+            "pl_v2_curated_spelling_673415851415",
+            "pl_v2_curated_spelling_805c14e54a7e",
+            "pl_v2_curated_spelling_b44f6cb202b9",
+            "pl_v2_curated_spelling_ff8d320c3ca8"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 563,
+          "distinct_documents": 526,
+          "distinct_edits": 762,
+          "rules": [
+            "pl_spelling_substitute_character",
+            "pl_v2_curated_spelling_08386ce25cfc",
+            "pl_v2_curated_spelling_0db0b17a1303",
+            "pl_v2_curated_spelling_0e5a6d5ef1ce",
+            "pl_v2_curated_spelling_1283f8c697c2",
+            "pl_v2_curated_spelling_12d46d3ea633",
+            "pl_v2_curated_spelling_1dcf4e36276e",
+            "pl_v2_curated_spelling_265713be82ea",
+            "pl_v2_curated_spelling_296723d3a781",
+            "pl_v2_curated_spelling_2e8f749672d3",
+            "pl_v2_curated_spelling_3cf4acef52f6",
+            "pl_v2_curated_spelling_40210db52830",
+            "pl_v2_curated_spelling_58796cee9640",
+            "pl_v2_curated_spelling_5e6164f11be0",
+            "pl_v2_curated_spelling_637007d26f8b",
+            "pl_v2_curated_spelling_70f482775702",
+            "pl_v2_curated_spelling_79fffb1499f7",
+            "pl_v2_curated_spelling_7daa5ee5220f",
+            "pl_v2_curated_spelling_7df6b6e3a8f0",
+            "pl_v2_curated_spelling_7e7f09b2eab4",
+            "pl_v2_curated_spelling_7f2794a773ad",
+            "pl_v2_curated_spelling_83acf4d7e2e8",
+            "pl_v2_curated_spelling_8544f751c747",
+            "pl_v2_curated_spelling_94add1cb7e56",
+            "pl_v2_curated_spelling_a41ac6b93399",
+            "pl_v2_curated_spelling_a71b2e796c2d",
+            "pl_v2_curated_spelling_b30dd00e7af2",
+            "pl_v2_curated_spelling_b4247edc33ea",
+            "pl_v2_curated_spelling_bf9feb24aa55",
+            "pl_v2_curated_spelling_ccd2aeb374e8",
+            "pl_v2_curated_spelling_d0cf4a852a12",
+            "pl_v2_curated_spelling_dd8a2aa6bcab",
+            "pl_v2_curated_spelling_dec680845049",
+            "pl_v2_curated_spelling_df4521e968d8",
+            "pl_v2_curated_spelling_df84fefc1bcb",
+            "pl_v2_curated_spelling_e00ea495823a",
+            "pl_v2_curated_spelling_e4c67ff12e74",
+            "pl_v2_curated_spelling_ea51bc6fa2b6",
+            "pl_v2_curated_spelling_f5615e6846f4",
+            "pl_v2_curated_spelling_fc5250ca2c79",
+            "pl_v2_curated_spelling_fdf78eb4a3e7",
+            "pl_v2_curated_spelling_ff254f8941e2",
+            "pl_v2_curated_spelling_ff5a29b766c3"
+          ]
+        },
+        {
+          "split": "train",
+          "view": "representative",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 599,
+          "distinct_documents": 558,
+          "distinct_edits": 1634,
+          "rules": [
+            "pl_spelling_transpose_internal",
+            "pl_v2_curated_spelling_21a311efa97e",
+            "pl_v2_curated_spelling_33c4e3473656",
+            "pl_v2_curated_spelling_706e7ad91df4"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_case",
+          "distinct_sentences": 74,
+          "distinct_documents": 69,
+          "distinct_edits": 140,
+          "rules": [
+            "pl_adjective_case_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_gender",
+          "distinct_sentences": 55,
+          "distinct_documents": 51,
+          "distinct_edits": 68,
+          "rules": [
+            "pl_adjective_gender_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.adjective_number",
+          "distinct_sentences": 65,
+          "distinct_documents": 62,
+          "distinct_edits": 92,
+          "rules": [
+            "pl_adjective_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_case",
+          "distinct_sentences": 30,
+          "distinct_documents": 30,
+          "distinct_edits": 35,
+          "rules": [
+            "pl_determiner_case_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_gender",
+          "distinct_sentences": 21,
+          "distinct_documents": 21,
+          "distinct_edits": 13,
+          "rules": [
+            "pl_determiner_gender_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.determiner_number",
+          "distinct_sentences": 25,
+          "distinct_documents": 25,
+          "distinct_edits": 22,
+          "rules": [
+            "pl_determiner_number_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.governed_infinitive",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 8,
+          "rules": [
+            "pl_governed_infinitive_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.preposition_case",
+          "distinct_sentences": 18,
+          "distinct_documents": 18,
+          "distinct_edits": 34,
+          "rules": [
+            "pl_preposition_case_gen"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_governed_case",
+          "distinct_sentences": 20,
+          "distinct_documents": 19,
+          "distinct_edits": 19,
+          "rules": [
+            "pl_verb_governed_case_v2_dative_recipient"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_number_agreement",
+          "distinct_sentences": 4,
+          "distinct_documents": 4,
+          "distinct_edits": 3,
+          "rules": [
+            "pl_verb_number_agreement_ud"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "grammar.verb_person_agreement",
+          "distinct_sentences": 14,
+          "distinct_documents": 14,
+          "distinct_edits": 16,
+          "rules": [
+            "pl_verb_person_agreement_ud",
+            "pl_verb_person_agreement_v2_nominal_subject_person"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "distinct_sentences": 10,
+          "distinct_documents": 9,
+          "distinct_edits": 10,
+          "rules": [
+            "pl_spelling_delete_doubled_consonant"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.delete_internal",
+          "distinct_sentences": 100,
+          "distinct_documents": 92,
+          "distinct_edits": 320,
+          "rules": [
+            "pl_spelling_delete_internal",
+            "pl_v2_curated_spelling_1ab0616b7adf"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.duplicate_consonant",
+          "distinct_sentences": 100,
+          "distinct_documents": 92,
+          "distinct_edits": 308,
+          "rules": [
+            "pl_spelling_duplicate_consonant"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.substitute_character",
+          "distinct_sentences": 94,
+          "distinct_documents": 86,
+          "distinct_edits": 179,
+          "rules": [
+            "pl_spelling_substitute_character",
+            "pl_v2_curated_spelling_1283f8c697c2",
+            "pl_v2_curated_spelling_296723d3a781",
+            "pl_v2_curated_spelling_70f482775702",
+            "pl_v2_curated_spelling_793e0a9c3ece",
+            "pl_v2_curated_spelling_79fffb1499f7",
+            "pl_v2_curated_spelling_7daa5ee5220f",
+            "pl_v2_curated_spelling_7df6b6e3a8f0",
+            "pl_v2_curated_spelling_83acf4d7e2e8",
+            "pl_v2_curated_spelling_94add1cb7e56",
+            "pl_v2_curated_spelling_a71b2e796c2d",
+            "pl_v2_curated_spelling_b4247edc33ea",
+            "pl_v2_curated_spelling_bf9feb24aa55",
+            "pl_v2_curated_spelling_dd8a2aa6bcab",
+            "pl_v2_curated_spelling_df4521e968d8",
+            "pl_v2_curated_spelling_e00ea495823a",
+            "pl_v2_curated_spelling_f5615e6846f4",
+            "pl_v2_curated_spelling_ff5a29b766c3"
+          ]
+        },
+        {
+          "split": "validation",
+          "view": "challenge",
+          "family": "spelling.transpose_internal",
+          "distinct_sentences": 100,
+          "distinct_documents": 92,
+          "distinct_edits": 303,
+          "rules": [
+            "pl_spelling_transpose_internal",
+            "pl_v2_curated_spelling_706e7ad91df4"
+          ]
+        }
+      ]
+    }
+  ]
+}

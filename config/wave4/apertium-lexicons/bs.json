@@ -1,0 +1,179 @@
+{
+  "language": "bs",
+  "variant": "hbs_BS/ijek",
+  "variant_source": "https://github.com/apertium/apertium-hbs/blob/5cdea19d229f3a4f6bc9e2a7596e93d71c008c29/Makefile.am",
+  "source_sha256": "5981b8606921a0fd77a0e0102688d12689a59c43fe25aef83e213496afbed1f7",
+  "dictionary_prefix": "/work/mimir/DaLA/la_output/resources/wave4/dictionaries/bs/index",
+  "pos": {
+    "n": "NOUN",
+    "adj": "ADJ",
+    "vblex": "VERB",
+    "vbmod": "AUX",
+    "vbser": "AUX",
+    "vbhaver": "VERB",
+    "prn": "PRON",
+    "adv": "ADV",
+    "pr": "ADP",
+    "cnjcoo": "CCONJ",
+    "cnjsub": "SCONJ",
+    "part": "PART"
+  },
+  "pos_overrides": [
+    {
+      "tags": [
+        "prn",
+        "dem"
+      ],
+      "pos": "DET"
+    }
+  ],
+  "tags": {
+    "f": {
+      "Gender": "Fem"
+    },
+    "nt": {
+      "Gender": "Neut"
+    },
+    "m": {
+      "Gender": "Masc"
+    },
+    "ma": {
+      "Gender": "Masc",
+      "Animacy": "Anim"
+    },
+    "mi": {
+      "Gender": "Masc",
+      "Animacy": "Inan"
+    },
+    "mfn": {
+      "Gender": "Masc,Fem,Neut"
+    },
+    "sg": {
+      "Number": "Sing"
+    },
+    "pl": {
+      "Number": "Plur"
+    },
+    "du": {
+      "Number": "Dual"
+    },
+    "sp": {
+      "Number": "Sing,Plur"
+    },
+    "nom": {
+      "Case": "Nom"
+    },
+    "gen": {
+      "Case": "Gen"
+    },
+    "dat": {
+      "Case": "Dat"
+    },
+    "acc": {
+      "Case": "Acc"
+    },
+    "voc": {
+      "Case": "Voc"
+    },
+    "loc": {
+      "Case": "Loc"
+    },
+    "ins": {
+      "Case": "Ins"
+    },
+    "pst": {
+      "Degree": "Pos"
+    },
+    "comp": {
+      "Degree": "Cmp"
+    },
+    "sup": {
+      "Degree": "Sup"
+    },
+    "p1": {
+      "Person": "1"
+    },
+    "p2": {
+      "Person": "2"
+    },
+    "p3": {
+      "Person": "3"
+    },
+    "def": {
+      "Definite": "Def"
+    },
+    "ind": {
+      "Definite": "Ind"
+    },
+    "perf": {
+      "Aspect": "Perf"
+    },
+    "imperf": {
+      "Aspect": "Imp"
+    },
+    "pres": {
+      "VerbForm": "Fin",
+      "Mood": "Ind",
+      "Tense": "Pres"
+    },
+    "inf": {
+      "VerbForm": "Inf"
+    },
+    "imp": {
+      "VerbForm": "Fin",
+      "Mood": "Imp"
+    },
+    "aor": {
+      "VerbForm": "Fin",
+      "Mood": "Ind",
+      "Tense": "Past"
+    },
+    "pii": {
+      "VerbForm": "Fin",
+      "Mood": "Ind",
+      "Tense": "Past"
+    },
+    "lp": {
+      "VerbForm": "Part",
+      "Tense": "Past"
+    },
+    "pp": {
+      "VerbForm": "Part",
+      "Voice": "Pass"
+    },
+    "pprs": {
+      "VerbForm": "Conv"
+    },
+    "pers": {
+      "PronType": "Prs"
+    },
+    "dem": {
+      "PronType": "Dem"
+    },
+    "rel": {
+      "PronType": "Rel"
+    },
+    "itg": {
+      "PronType": "Int"
+    },
+    "neg": {
+      "PronType": "Neg"
+    },
+    "tot": {
+      "PronType": "Tot"
+    },
+    "pos": {
+      "Poss": "Yes",
+      "PronType": "Prs"
+    },
+    "tv": {},
+    "iv": {},
+    "ref": {
+      "Reflex": "Yes"
+    },
+    "clt": {
+      "Clitic": "Yes"
+    },
+    "adv": {}
+  }
+}

@@ -1,0 +1,148 @@
+[
+  {
+    "text": "Aceasta este cartea pe care o citesc în fiecare seară.",
+    "source_rejection": null,
+    "edits": [
+      {
+        "edit": {
+          "rule_id": "ro_v2_relative_object_marker",
+          "corruption_type": "relative_object_marker",
+          "start": 20,
+          "end": 27,
+          "original": "pe care",
+          "replacement": "care",
+          "protected_tokens": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            9
+          ]
+        },
+        "reason": null,
+        "evidence": {
+          "status": "pass",
+          "pair_sha256": "21d204654d6fede54dae0011c63b9a14d418d2011e44f4227c79cfdae8becbaa",
+          "isolated_checks": [
+            {
+              "language": "ro",
+              "lexical_checks": [
+                {
+                  "rule_id": "ro_v2_relative_object_marker",
+                  "original_recognized": true,
+                  "replacement_recognized": true,
+                  "corrupted_start": 20,
+                  "corrupted_end": 24
+                }
+              ],
+              "grammatical_validity": "generator_constraint_only_requires_audit"
+            }
+          ],
+          "combined": {
+            "language": "ro",
+            "lexical_checks": [
+              {
+                "rule_id": "ro_v2_relative_object_marker",
+                "original_recognized": true,
+                "replacement_recognized": true,
+                "corrupted_start": 20,
+                "corrupted_end": 24
+              }
+            ],
+            "grammatical_validity": "generator_constraint_only_requires_audit"
+          },
+          "software": {
+            "name": "Hunspell dictionary via spylls",
+            "version": "0.1.7",
+            "language": "ro",
+            "independent_grammar_checker": false,
+            "original_sentence_checker": {
+              "name": "LanguageTool",
+              "version": "6.6",
+              "buildDate": "2025-03-27 20:50:25 +0100",
+              "apiVersion": 1,
+              "premium": false,
+              "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+              "status": ""
+            },
+            "corrupted_grammar_independently_verified": false
+          }
+        }
+      }
+    ]
+  },
+  {
+    "text": "Am primit mesajul pe care îl așteptam de multă vreme.",
+    "source_rejection": "no_main_subject",
+    "edits": [
+      {
+        "edit": {
+          "rule_id": "ro_v2_relative_object_marker",
+          "corruption_type": "relative_object_marker",
+          "start": 18,
+          "end": 25,
+          "original": "pe care",
+          "replacement": "care",
+          "protected_tokens": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            9
+          ]
+        },
+        "reason": null,
+        "evidence": {
+          "status": "pass",
+          "pair_sha256": "ec473b625bec79bcc3031d6179ac933e79f37e8722d53575374709034735bffb",
+          "isolated_checks": [
+            {
+              "language": "ro",
+              "lexical_checks": [
+                {
+                  "rule_id": "ro_v2_relative_object_marker",
+                  "original_recognized": true,
+                  "replacement_recognized": true,
+                  "corrupted_start": 18,
+                  "corrupted_end": 22
+                }
+              ],
+              "grammatical_validity": "generator_constraint_only_requires_audit"
+            }
+          ],
+          "combined": {
+            "language": "ro",
+            "lexical_checks": [
+              {
+                "rule_id": "ro_v2_relative_object_marker",
+                "original_recognized": true,
+                "replacement_recognized": true,
+                "corrupted_start": 18,
+                "corrupted_end": 22
+              }
+            ],
+            "grammatical_validity": "generator_constraint_only_requires_audit"
+          },
+          "software": {
+            "name": "Hunspell dictionary via spylls",
+            "version": "0.1.7",
+            "language": "ro",
+            "independent_grammar_checker": false,
+            "original_sentence_checker": {
+              "name": "LanguageTool",
+              "version": "6.6",
+              "buildDate": "2025-03-27 20:50:25 +0100",
+              "apiVersion": 1,
+              "premium": false,
+              "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+              "status": ""
+            },
+            "corrupted_grammar_independently_verified": false
+          }
+        }
+      }
+    ]
+  }
+]

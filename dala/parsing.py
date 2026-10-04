@@ -11,6 +11,9 @@ def load_parser(profile, model=None):
         return AnnotatedParser(profile)
     if profile.get('parser_backend') == 'stanza':
         return StanzaParser(profile)
+    if profile.get('parser_backend') == 'bounded_native':
+        from .bounded_clause_parser import BoundedClauseParser
+        return BoundedClauseParser(profile)
     import spacy
     nlp = spacy.load(model)
     required = profile.get('parser_requirements', {'components': ['parser', 'tagger', 'lemmatizer', 'ner'], 'vectors': True})
@@ -26,6 +29,9 @@ def parser_metadata(profile, model=None):
     if profile.get('parser_backend') == 'stanza':
         return dict(package='stanza', version=version('stanza'), language=profile['language'],
                     model=profile['parser_settings'], spacy=version('spacy'))
+    if profile.get('parser_backend') == 'bounded_native':
+        return dict(package='bounded-native-grammar',version='diagnostic-v1',language=profile['language'],
+                    model=profile['parser_settings'],spacy=version('spacy'),scope='Explicit bounded dependencies; not a general dependency parser')
     return dict(package=model, version=version(model), spacy=version('spacy'))
 
 

@@ -1,0 +1,62 @@
+{
+  "da": {
+    "source_chars": 1841361,
+    "selected_chars": 124184,
+    "paragraphs": 219,
+    "offsets_verified": true
+  },
+  "nl": {
+    "source_chars": 11838527,
+    "selected_chars": 7820585,
+    "paragraphs": 11260,
+    "offsets_verified": true
+  },
+  "sv": {
+    "source_chars": 9452861,
+    "selected_chars": 413521,
+    "paragraphs": 974,
+    "offsets_verified": true
+  },
+  "de": {
+    "source_chars": 4072402,
+    "selected_chars": 149439,
+    "paragraphs": 210,
+    "offsets_verified": true
+  },
+  "fr": {
+    "source_chars": 5458284,
+    "selected_chars": 285846,
+    "paragraphs": 489,
+    "offsets_verified": true
+  },
+  "it": {
+    "source_chars": 3342976,
+    "selected_chars": 196053,
+    "paragraphs": 257,
+    "offsets_verified": true
+  },
+  "cs": {
+    "source_chars": 1269409,
+    "selected_chars": 105550,
+    "paragraphs": 218,
+    "offsets_verified": true
+  },
+  "el": {
+    "source_chars": 2524288,
+    "selected_chars": 157599,
+    "paragraphs": 242,
+    "offsets_verified": true
+  },
+  "uk": {
+    "source_chars": 3357759,
+    "selected_chars": 410631,
+    "paragraphs": 755,
+    "offsets_verified": true
+  },
+  "lt": {
+    "source_chars": 517313,
+    "selected_chars": 185285,
+    "paragraphs": 438,
+    "offsets_verified": true
+  }
+}

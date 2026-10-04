@@ -1,0 +1,464 @@
+{
+  "language": "sk",
+  "file": "ma-2015-02-05.txt.xz",
+  "patterns": [
+    {
+      "pattern": "S[SAFU](?P<gender>[mifn])(?P<number>[sp])(?P<case>[1-7])",
+      "pos": [
+        "NOUN"
+      ],
+      "groups": {
+        "gender": {
+          "m": {
+            "Gender": "Masc",
+            "Animacy": "Anim"
+          },
+          "i": {
+            "Gender": "Masc",
+            "Animacy": "Inan"
+          },
+          "f": {
+            "Gender": "Fem"
+          },
+          "n": {
+            "Gender": "Neut"
+          }
+        },
+        "number": {
+          "s": {
+            "Number": "Sing"
+          },
+          "p": {
+            "Number": "Plur"
+          }
+        },
+        "case": {
+          "1": {
+            "Case": "Nom"
+          },
+          "2": {
+            "Case": "Gen"
+          },
+          "3": {
+            "Case": "Dat"
+          },
+          "4": {
+            "Case": "Acc"
+          },
+          "5": {
+            "Case": "Voc"
+          },
+          "6": {
+            "Case": "Loc"
+          },
+          "7": {
+            "Case": "Ins"
+          }
+        }
+      }
+    },
+    {
+      "pattern": "A[AU](?P<gender>[mifn])(?P<number>[sp])(?P<case>[1-7])(?P<degree>[xyz])",
+      "pos": [
+        "ADJ"
+      ],
+      "groups": {
+        "gender": {
+          "m": {
+            "Gender": "Masc",
+            "Animacy": "Anim"
+          },
+          "i": {
+            "Gender": "Masc",
+            "Animacy": "Inan"
+          },
+          "f": {
+            "Gender": "Fem"
+          },
+          "n": {
+            "Gender": "Neut"
+          }
+        },
+        "number": {
+          "s": {
+            "Number": "Sing"
+          },
+          "p": {
+            "Number": "Plur"
+          }
+        },
+        "case": {
+          "1": {
+            "Case": "Nom"
+          },
+          "2": {
+            "Case": "Gen"
+          },
+          "3": {
+            "Case": "Dat"
+          },
+          "4": {
+            "Case": "Acc"
+          },
+          "5": {
+            "Case": "Voc"
+          },
+          "6": {
+            "Case": "Loc"
+          },
+          "7": {
+            "Case": "Ins"
+          }
+        },
+        "degree": {
+          "x": {
+            "Degree": "Pos"
+          },
+          "y": {
+            "Degree": "Cmp"
+          },
+          "z": {
+            "Degree": "Sup"
+          }
+        }
+      }
+    },
+    {
+      "pattern": "VK(?P<aspect>[dej])(?P<number>[sp])(?P<person>[abc])(?P<polarity>[+-])",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "features": {
+        "VerbForm": "Fin",
+        "Mood": "Ind",
+        "Tense": "Pres"
+      },
+      "groups": {
+        "aspect": {
+          "d": {
+            "Aspect": "Perf"
+          },
+          "e": {
+            "Aspect": "Imp"
+          },
+          "j": {
+            "Aspect": "Imp,Perf"
+          }
+        },
+        "number": {
+          "s": {
+            "Number": "Sing"
+          },
+          "p": {
+            "Number": "Plur"
+          }
+        },
+        "person": {
+          "a": {
+            "Person": "1"
+          },
+          "b": {
+            "Person": "2"
+          },
+          "c": {
+            "Person": "3"
+          }
+        },
+        "polarity": {
+          "+": {
+            "Polarity": "Pos"
+          },
+          "-": {
+            "Polarity": "Neg"
+          }
+        }
+      }
+    },
+    {
+      "pattern": "VB(?P<aspect>[dej])(?P<number>[sp])(?P<person>[abc])(?P<polarity>[+-])",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "features": {
+        "VerbForm": "Fin",
+        "Mood": "Ind",
+        "Tense": "Fut"
+      },
+      "groups": {
+        "aspect": {
+          "d": {
+            "Aspect": "Perf"
+          },
+          "e": {
+            "Aspect": "Imp"
+          },
+          "j": {
+            "Aspect": "Imp,Perf"
+          }
+        },
+        "number": {
+          "s": {
+            "Number": "Sing"
+          },
+          "p": {
+            "Number": "Plur"
+          }
+        },
+        "person": {
+          "a": {
+            "Person": "1"
+          },
+          "b": {
+            "Person": "2"
+          },
+          "c": {
+            "Person": "3"
+          }
+        },
+        "polarity": {
+          "+": {
+            "Polarity": "Pos"
+          },
+          "-": {
+            "Polarity": "Neg"
+          }
+        }
+      }
+    },
+    {
+      "pattern": "VM(?P<aspect>[dej])(?P<number>[sp])(?P<person>[abc])(?P<polarity>[+-])",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "features": {
+        "VerbForm": "Fin",
+        "Mood": "Imp"
+      },
+      "groups": {
+        "aspect": {
+          "d": {
+            "Aspect": "Perf"
+          },
+          "e": {
+            "Aspect": "Imp"
+          },
+          "j": {
+            "Aspect": "Imp,Perf"
+          }
+        },
+        "number": {
+          "s": {
+            "Number": "Sing"
+          },
+          "p": {
+            "Number": "Plur"
+          }
+        },
+        "person": {
+          "a": {
+            "Person": "1"
+          },
+          "b": {
+            "Person": "2"
+          },
+          "c": {
+            "Person": "3"
+          }
+        },
+        "polarity": {
+          "+": {
+            "Polarity": "Pos"
+          },
+          "-": {
+            "Polarity": "Neg"
+          }
+        }
+      }
+    },
+    {
+      "pattern": "VI(?P<aspect>[dej])(?P<polarity>[+-])",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "features": {
+        "VerbForm": "Inf"
+      },
+      "groups": {
+        "aspect": {
+          "d": {
+            "Aspect": "Perf"
+          },
+          "e": {
+            "Aspect": "Imp"
+          },
+          "j": {
+            "Aspect": "Imp,Perf"
+          }
+        },
+        "polarity": {
+          "+": {
+            "Polarity": "Pos"
+          },
+          "-": {
+            "Polarity": "Neg"
+          }
+        }
+      }
+    },
+    {
+      "pattern": "VL(?P<aspect>[dej])(?P<number>[sp])[abc](?P<gender>[mifn])(?P<polarity>[+-])",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "features": {
+        "VerbForm": "Part",
+        "Tense": "Past"
+      },
+      "groups": {
+        "aspect": {
+          "d": {
+            "Aspect": "Perf"
+          },
+          "e": {
+            "Aspect": "Imp"
+          },
+          "j": {
+            "Aspect": "Imp,Perf"
+          }
+        },
+        "number": {
+          "s": {
+            "Number": "Sing"
+          },
+          "p": {
+            "Number": "Plur"
+          }
+        },
+        "gender": {
+          "m": {
+            "Gender": "Masc",
+            "Animacy": "Anim"
+          },
+          "i": {
+            "Gender": "Masc",
+            "Animacy": "Inan"
+          },
+          "f": {
+            "Gender": "Fem"
+          },
+          "n": {
+            "Gender": "Neut"
+          }
+        },
+        "polarity": {
+          "+": {
+            "Polarity": "Pos"
+          },
+          "-": {
+            "Polarity": "Neg"
+          }
+        }
+      }
+    },
+    {
+      "pattern": "P[ASF](?P<gender>[mifn])(?P<number>[sp])(?P<case>[1-7])",
+      "pos": [
+        "DET",
+        "PRON"
+      ],
+      "groups": {
+        "gender": {
+          "m": {
+            "Gender": "Masc",
+            "Animacy": "Anim"
+          },
+          "i": {
+            "Gender": "Masc",
+            "Animacy": "Inan"
+          },
+          "f": {
+            "Gender": "Fem"
+          },
+          "n": {
+            "Gender": "Neut"
+          }
+        },
+        "number": {
+          "s": {
+            "Number": "Sing"
+          },
+          "p": {
+            "Number": "Plur"
+          }
+        },
+        "case": {
+          "1": {
+            "Case": "Nom"
+          },
+          "2": {
+            "Case": "Gen"
+          },
+          "3": {
+            "Case": "Dat"
+          },
+          "4": {
+            "Case": "Acc"
+          },
+          "5": {
+            "Case": "Voc"
+          },
+          "6": {
+            "Case": "Loc"
+          },
+          "7": {
+            "Case": "Ins"
+          }
+        }
+      }
+    }
+  ],
+  "lemma_features": {
+    "DET": [
+      "PronType",
+      "Poss",
+      "Person"
+    ],
+    "PRON": [
+      "PronType",
+      "Poss",
+      "Person"
+    ]
+  },
+  "unknown_pos_by_prefix": {
+    "S": [
+      "NOUN"
+    ],
+    "A": [
+      "ADJ"
+    ],
+    "V": [
+      "VERB",
+      "AUX"
+    ],
+    "P": [
+      "DET",
+      "PRON"
+    ],
+    "G": [
+      "ADJ",
+      "VERB"
+    ]
+  },
+  "references": [
+    "https://korpus.sk/adjektivum/",
+    "https://korpus.sk/substantivum/",
+    "https://korpus.sk/verbum/",
+    "https://korpus.sk/pronominum/"
+  ],
+  "scope": "Native training lemmas only. Unknown tag categories remain veto-only; no promotion to normative dictionary."
+}

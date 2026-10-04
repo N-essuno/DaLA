@@ -1,0 +1,359 @@
+{
+  "language": "lv",
+  "name": "Latvian",
+  "treebank": "Latvian-LVTB",
+  "prefix": "lv_lvtb",
+  "dictionary": "lv",
+  "grammar": [
+    {
+      "family": "adjective_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "adjective_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "adjective_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "context": "finite_agreement",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "subjects": [
+        "es",
+        "tu",
+        "mēs",
+        "jūs"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "Person": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "family": "verb_person_agreement",
+      "context": "finite_agreement",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "subjects": [
+        "es",
+        "tu",
+        "mēs",
+        "jūs"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "Person": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "gen_sing",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "controllers": [
+        "aiz",
+        "bez",
+        "no",
+        "pēc",
+        "pie",
+        "zem",
+        "virs"
+      ],
+      "marker_order": "before",
+      "required_features": {
+        "Number": [
+          "Sing"
+        ],
+        "Case": [
+          "Gen"
+        ]
+      },
+      "from_values": [
+        "Gen"
+      ],
+      "to_values": [
+        "Nom",
+        "Loc"
+      ]
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "acc_sing",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "controllers": [
+        "ap",
+        "gar",
+        "par",
+        "pār",
+        "pret",
+        "ar"
+      ],
+      "marker_order": "before",
+      "required_features": {
+        "Number": [
+          "Sing"
+        ],
+        "Case": [
+          "Acc"
+        ]
+      },
+      "from_values": [
+        "Acc"
+      ],
+      "to_values": [
+        "Nom",
+        "Loc"
+      ]
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "dat_sing",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "controllers": [
+        "līdz"
+      ],
+      "marker_order": "before",
+      "required_features": {
+        "Number": [
+          "Sing"
+        ],
+        "Case": [
+          "Dat"
+        ]
+      },
+      "from_values": [
+        "Dat"
+      ],
+      "to_values": [
+        "Nom",
+        "Loc"
+      ]
+    }
+  ],
+  "spelling": [
+    {
+      "operation": "transpose_internal",
+      "min_length": 5,
+      "max_length": 24,
+      "unicode_letters": true
+    },
+    {
+      "operation": "delete_internal",
+      "min_length": 5,
+      "max_length": 24,
+      "unicode_letters": true
+    },
+    {
+      "operation": "substitute_character",
+      "min_length": 4,
+      "max_length": 24,
+      "unicode_letters": true,
+      "substitutions": {
+        "ā": [
+          "a"
+        ],
+        "č": [
+          "c"
+        ],
+        "ē": [
+          "e"
+        ],
+        "ģ": [
+          "g"
+        ],
+        "ī": [
+          "i"
+        ],
+        "ķ": [
+          "k"
+        ],
+        "ļ": [
+          "l"
+        ],
+        "ņ": [
+          "n"
+        ],
+        "š": [
+          "s"
+        ],
+        "ū": [
+          "u"
+        ],
+        "ž": [
+          "z"
+        ]
+      }
+    }
+  ],
+  "compiler_options": {
+    "ignore_gender_animacy_features": [],
+    "preserve_all_features": true
+  },
+  "prompts": {
+    "acceptability": "Is this sentence grammatically correct and correctly spelled in Latvian? Reply only yes or no.",
+    "correction": "Correct grammatical and spelling errors in this Latvian sentence. Return correct input unchanged. Preserve Latvian, meaning and style. Return only the sentence."
+  },
+  "release_policy": {
+    "status": "candidate_only",
+    "pilot_target_pairs": 1000,
+    "production_target_pairs": 478930,
+    "require_audit_per_family": true
+  },
+  "limitations": [
+    "UD observed forms are not an exhaustive normative paradigm",
+    "Grammar constraints and spelling generators are synthetic; not observed-error frequencies",
+    "Third-person verbs are number-syncretic: agreement limited to overt first/second-person pronouns.",
+    "Preposition case is singular-only; variable uz and plural government intentionally excluded.",
+    "Observed learner spelling inventory pending verified LaVA bulk access; the extension mines 38 independently screened nonword mappings from explicit LVTB training annotations, not learner-frequency estimates."
+  ],
+  "dictionary_files": [
+    "index.aff",
+    "index.dic",
+    "license",
+    "readme.md"
+  ],
+  "source_risk_patterns": [
+    "\\.\\.\\.|…"
+  ],
+  "morphology_options": {
+    "source_nominal_pos": [
+      "ADJ",
+      "DET"
+    ],
+    "source_nominal_relations": [
+      "amod",
+      "det"
+    ]
+  },
+  "production_parser": {
+    "language": "lv",
+    "processors": {
+      "tokenize": "lvtb",
+      "lemma": "lvtb_nocharlm",
+      "pos": "lvtb_nocharlm",
+      "depparse": "lvtb_nocharlm"
+    }
+  },
+  "evidence": {
+    "syntax": "https://universaldependencies.org/lv/index.html",
+    "grammar": "https://dspace.lu.lv/dspace/bitstream/handle/7/54312/A_Kalnaca_I_Lokmane_Latvian_Grammar_2021.pdf",
+    "observed_spelling": "https://github.com/UniversalDependencies/UD_Latvian-LVTB",
+    "future_learner_evidence": "https://repository.clarin.lv/repository/xmlui/handle/20.500.12574/42",
+    "future_paradigms": "https://github.com/LUMII-AILab/Morphology"
+  }
+}

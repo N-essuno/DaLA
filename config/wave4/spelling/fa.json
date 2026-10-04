@@ -1,0 +1,249 @@
+{
+  "language": "fa",
+  "candidates_sha256": "3f3196c9a91202799a3e83173a6b88f28ca34264661a6a9387b0094baeed3bcf",
+  "accepted": [
+    {
+      "correct": "ازدحام",
+      "incorrect": "ازدهام"
+    },
+    {
+      "correct": "استنباط",
+      "incorrect": "استنبات"
+    },
+    {
+      "correct": "استنباط",
+      "incorrect": "اسطنبات"
+    },
+    {
+      "correct": "استنباط",
+      "incorrect": "اسطنباط"
+    },
+    {
+      "correct": "اسلوب",
+      "incorrect": "اصلوب"
+    },
+    {
+      "correct": "اضافه",
+      "incorrect": "اظافه"
+    },
+    {
+      "correct": "اضافی",
+      "incorrect": "اظافی"
+    },
+    {
+      "correct": "اضطراب",
+      "incorrect": "اظطراب"
+    },
+    {
+      "correct": "اطلاق",
+      "incorrect": "اتلاق"
+    },
+    {
+      "correct": "اظهار",
+      "incorrect": "اضهار"
+    },
+    {
+      "correct": "اعتلا",
+      "incorrect": "اعطلا"
+    },
+    {
+      "correct": "امتحان",
+      "incorrect": "امتهان"
+    },
+    {
+      "correct": "انبساط",
+      "incorrect": "انبسات"
+    },
+    {
+      "correct": "انتخاب",
+      "incorrect": "انتخواب"
+    },
+    {
+      "correct": "انزجار",
+      "incorrect": "انضجار"
+    },
+    {
+      "correct": "انضباط",
+      "incorrect": "انظباط"
+    },
+    {
+      "correct": "انضمام",
+      "incorrect": "انظمام"
+    },
+    {
+      "correct": "باتلاق",
+      "incorrect": "باطلاق"
+    },
+    {
+      "correct": "بالاخره",
+      "incorrect": "بلاخره"
+    },
+    {
+      "correct": "بحبوحه",
+      "incorrect": "بهبوحه"
+    },
+    {
+      "correct": "بحبوحه",
+      "incorrect": "بهبوهه"
+    },
+    {
+      "correct": "برخاست",
+      "incorrect": "برخواست"
+    },
+    {
+      "correct": "برخاستن",
+      "incorrect": "برخواستن"
+    },
+    {
+      "correct": "برهه",
+      "incorrect": "برحه"
+    },
+    {
+      "correct": "برگزار",
+      "incorrect": "برگذار"
+    },
+    {
+      "correct": "بنیانگذار",
+      "incorrect": "بنیانگزار"
+    },
+    {
+      "correct": "ترجیح",
+      "incorrect": "ترجیه"
+    },
+    {
+      "correct": "تصاحب",
+      "incorrect": "تساحب"
+    },
+    {
+      "correct": "تظاهر",
+      "incorrect": "تضاهر"
+    },
+    {
+      "correct": "تغذیه",
+      "incorrect": "تغزیه"
+    },
+    {
+      "correct": "تلویزیون",
+      "incorrect": "تلوزیون"
+    },
+    {
+      "correct": "تلویزیونی",
+      "incorrect": "تلوزیونی"
+    },
+    {
+      "correct": "تنفیذ",
+      "incorrect": "تنفیض"
+    },
+    {
+      "correct": "توجیه",
+      "incorrect": "توجیح"
+    },
+    {
+      "correct": "توزیع",
+      "incorrect": "توضیع"
+    },
+    {
+      "correct": "توسعه",
+      "incorrect": "توصعه"
+    },
+    {
+      "correct": "توطئه",
+      "incorrect": "توطعه"
+    },
+    {
+      "correct": "حاشیه",
+      "incorrect": "هاشیه"
+    },
+    {
+      "correct": "حاضر",
+      "incorrect": "حاظر"
+    },
+    {
+      "correct": "حاوی",
+      "incorrect": "هاوی"
+    },
+    {
+      "correct": "حضرات",
+      "incorrect": "حظرات"
+    },
+    {
+      "correct": "حضرت",
+      "incorrect": "حظرت"
+    },
+    {
+      "correct": "حضور",
+      "incorrect": "حظور"
+    },
+    {
+      "correct": "خانواده",
+      "incorrect": "خوانواده"
+    },
+    {
+      "correct": "خانوادگی",
+      "incorrect": "خوانوادگی"
+    },
+    {
+      "correct": "خبرگزاری",
+      "incorrect": "خبرگذاری"
+    },
+    {
+      "correct": "خلسه",
+      "incorrect": "خلصه"
+    },
+    {
+      "correct": "ذوزنقه",
+      "incorrect": "زوذنقه"
+    },
+    {
+      "correct": "ذوزنقه",
+      "incorrect": "زوزنقه"
+    },
+    {
+      "correct": "راحتی",
+      "incorrect": "راهتی"
+    },
+    {
+      "correct": "رغبت",
+      "incorrect": "رقبت"
+    },
+    {
+      "correct": "زرشک",
+      "incorrect": "زرشگ"
+    },
+    {
+      "correct": "زمینه",
+      "incorrect": "ضمینه"
+    },
+    {
+      "correct": "سپاسگزار",
+      "incorrect": "سپاسگذار"
+    },
+    {
+      "correct": "سیاستگذار",
+      "incorrect": "سیاستگزار"
+    },
+    {
+      "correct": "شائبه",
+      "incorrect": "شاعبه"
+    },
+    {
+      "correct": "صفحه",
+      "incorrect": "صحفه"
+    },
+    {
+      "correct": "ضخامت",
+      "incorrect": "ذخامت"
+    },
+    {
+      "correct": "ضخیم",
+      "incorrect": "ذخیم"
+    },
+    {
+      "correct": "غریزه",
+      "incorrect": "غریضه"
+    }
+  ],
+  "review": "Agent inspected exact nonword substitutions after dictionary screening; no native human validation. Excludes names, style, standard variants, spacing and register changes.",
+  "evidence_kind": "expert_curated_spelling_examples",
+  "license": "LGPL-2.1-or-later"
+}

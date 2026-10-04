@@ -1,0 +1,953 @@
+{
+  "at": 1791025048.368407,
+  "window_hours": 0.9938109359476301,
+  "languages": {
+    "da": {
+      "volume_cell_eta_h": 4.5094889290109235,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 12713,
+      "volume_eta_h": 2.9581639964182207,
+      "coverage_missing": 568,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 3.01917246363837,
+      "coverage_aggregate_eta_h": 1.4218755960157532,
+      "reviewed_cells": [
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.finite_verb_placement",
+          "before": 21,
+          "after": 70,
+          "state": "recovered"
+        }
+      ]
+    },
+    "en": {
+      "volume_cell_eta_h": 3.0540145054120993,
+      "volume_zero_cells": 0,
+      "stage": "fallback",
+      "complete": false,
+      "volume_missing": 103672,
+      "volume_eta_h": 0.4031221700813547,
+      "coverage_missing": 121,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 5.962865615685781,
+      "coverage_aggregate_eta_h": 1.60334830999551,
+      "reviewed_cells": []
+    },
+    "nl": {
+      "volume_cell_eta_h": 9.879139905579732,
+      "volume_zero_cells": 0,
+      "stage": "starting",
+      "complete": false,
+      "volume_missing": 460721,
+      "volume_eta_h": 4.947534369449761,
+      "coverage_missing": 3998,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 135.86815224312602,
+      "coverage_aggregate_eta_h": 4.827771715575486,
+      "reviewed_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.possessive_agreement",
+          "before": 311,
+          "after": 311,
+          "state": "waived"
+        },
+        {
+          "scope": "train/representative",
+          "family": "grammar.relative_pronoun_agreement",
+          "before": 1,
+          "after": 1,
+          "state": "waived"
+        },
+        {
+          "scope": "train/representative",
+          "family": "grammar.subject_verb_agreement",
+          "before": 140,
+          "after": 140,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.adjective_inflection",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.possessive_agreement",
+          "before": 13,
+          "after": 13,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.preposition_case",
+          "before": 0,
+          "after": 3,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.relative_pronoun_agreement",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.subject_verb_agreement",
+          "before": 11,
+          "after": 11,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.verb_dt",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.adjective_inflection",
+          "before": 9,
+          "after": 26,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.demonstrative_agreement",
+          "before": 2,
+          "after": 2,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.possessive_agreement",
+          "before": 9,
+          "after": 13,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.preposition_case",
+          "before": 0,
+          "after": 5,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.relative_pronoun_agreement",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.subject_verb_agreement",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.verb_dt",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.adjective_inflection",
+          "before": 42,
+          "after": 46,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.possessive_agreement",
+          "before": 27,
+          "after": 27,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.preposition_case",
+          "before": 0,
+          "after": 14,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.relative_pronoun_agreement",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.subject_verb_agreement",
+          "before": 0,
+          "after": 5,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.verb_dt",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.adjective_inflection",
+          "before": 37,
+          "after": 66,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.demonstrative_agreement",
+          "before": 2,
+          "after": 21,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.possessive_agreement",
+          "before": 0,
+          "after": 9,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.preposition_case",
+          "before": 5,
+          "after": 5,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.pronoun_case",
+          "before": 87,
+          "after": 91,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.relative_pronoun_agreement",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.subject_verb_agreement",
+          "before": 11,
+          "after": 11,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.verb_dt",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        }
+      ]
+    },
+    "nb": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 0,
+      "volume_eta_h": null,
+      "coverage_missing": 1377,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 19.521286241828452,
+      "coverage_aggregate_eta_h": 6.8767721547733,
+      "reviewed_cells": []
+    },
+    "nn": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 0,
+      "volume_eta_h": null,
+      "coverage_missing": 2339,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 25.780624867817934,
+      "coverage_aggregate_eta_h": 13.83645106655659,
+      "reviewed_cells": []
+    },
+    "sv": {
+      "volume_cell_eta_h": 1.0559241194443572,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 16171,
+      "volume_eta_h": 0.2549927274130762,
+      "coverage_missing": 1220,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 49.690546797381515,
+      "coverage_aggregate_eta_h": 2.0073664600266703,
+      "reviewed_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.preposition_case",
+          "before": 709,
+          "after": 759,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.finite_verb_placement",
+          "before": 33,
+          "after": 69,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.preposition_case",
+          "before": 29,
+          "after": 53,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "spelling.lexical_other",
+          "before": 15,
+          "after": 104,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.preposition_case",
+          "before": 48,
+          "after": 97,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.lexical_other",
+          "before": 17,
+          "after": 61,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.finite_verb_placement",
+          "before": 9,
+          "after": 58,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.preposition_case",
+          "before": 70,
+          "after": 76,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.finite_verb_placement",
+          "before": 12,
+          "after": 19,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.preposition_case",
+          "before": 49,
+          "after": 50,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.lexical_other",
+          "before": 58,
+          "after": 71,
+          "state": "recovered"
+        }
+      ]
+    },
+    "is": {
+      "volume_cell_eta_h": 2.986352663961443,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 11066,
+      "volume_eta_h": 2.090781714295908,
+      "coverage_missing": 0,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 0,
+      "coverage_aggregate_eta_h": null,
+      "reviewed_cells": [
+        {
+          "scope": "train/representative",
+          "family": "grammar.verb_governed_case",
+          "before": 5,
+          "after": 5,
+          "state": "waived"
+        },
+        {
+          "scope": "train/representative",
+          "family": "spelling.lexical_other",
+          "before": 30,
+          "after": 66,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "grammar.verb_governed_case",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "spelling.insert_character",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "spelling.lexical_other",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.verb_governed_case",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.insert_character",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.lexical_other",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.verb_governed_case",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.insert_character",
+          "before": 9,
+          "after": 9,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.lexical_other",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.verb_governed_case",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.insert_character",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.lexical_other",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        }
+      ]
+    },
+    "fo": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 28,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_missing": 160662,
+      "volume_eta_h": null,
+      "coverage_missing": 27,
+      "coverage_zero_cells": 1,
+      "coverage_eta_h": 0,
+      "coverage_aggregate_eta_h": null,
+      "reviewed_cells": []
+    },
+    "pl": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 0,
+      "volume_eta_h": null,
+      "coverage_missing": 2078,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 30.132347577932148,
+      "coverage_aggregate_eta_h": 17.957731520862396,
+      "reviewed_cells": []
+    },
+    "de": {
+      "volume_cell_eta_h": 1.415554232295154,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 3894,
+      "volume_eta_h": 0.7907437238618863,
+      "coverage_missing": 1901,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 55.653412413067294,
+      "coverage_aggregate_eta_h": 2.6989065560520644,
+      "reviewed_cells": [
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.finite_verb_placement",
+          "before": 0,
+          "after": 3,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.finite_verb_placement",
+          "before": 0,
+          "after": 26,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.finite_verb_placement",
+          "before": 0,
+          "after": 26,
+          "state": "recovered"
+        }
+      ]
+    },
+    "fr": {
+      "volume_cell_eta_h": 1.1853013358009539,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 84244,
+      "volume_eta_h": 0.5545314811197064,
+      "coverage_missing": 1071,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 7.917724489692658,
+      "coverage_aggregate_eta_h": 4.2745843871482405,
+      "reviewed_cells": [
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.subordinate_mood",
+          "before": 11,
+          "after": 27,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.insert_character",
+          "before": 22,
+          "after": 107,
+          "state": "recovered"
+        }
+      ]
+    },
+    "es": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 0,
+      "volume_eta_h": null,
+      "coverage_missing": 5,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 0.10647974313724609,
+      "coverage_aggregate_eta_h": 0.07887388380536747,
+      "reviewed_cells": []
+    },
+    "it": {
+      "volume_cell_eta_h": 0.4353642720717771,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 5495,
+      "volume_eta_h": 0.06308179615377414,
+      "coverage_missing": 1859,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 109.9403347892066,
+      "coverage_aggregate_eta_h": 5.103576049521117,
+      "reviewed_cells": [
+        {
+          "scope": "validation/representative",
+          "family": "spelling.duplicate_consonant",
+          "before": 63,
+          "after": 63,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "spelling.insert_character",
+          "before": 54,
+          "after": 64,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "spelling.lexical_other",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.subordinate_mood",
+          "before": 4,
+          "after": 20,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.duplicate_consonant",
+          "before": 51,
+          "after": 52,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.subordinate_mood",
+          "before": 8,
+          "after": 11,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.lexical_other",
+          "before": 29,
+          "after": 29,
+          "state": "waived"
+        }
+      ]
+    },
+    "cs": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 0,
+      "volume_eta_h": 0.0,
+      "coverage_missing": 59,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 2.117249385279734,
+      "coverage_aggregate_eta_h": 1.085830467053892,
+      "reviewed_cells": [
+        {
+          "scope": "train/representative",
+          "family": "spelling.duplicate_consonant",
+          "before": 21,
+          "after": 21,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "spelling.duplicate_consonant",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "before": 82,
+          "after": 82,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.duplicate_consonant",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.duplicate_consonant",
+          "before": 9,
+          "after": 9,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.duplicate_consonant",
+          "before": 3,
+          "after": 3,
+          "state": "waived"
+        }
+      ]
+    },
+    "pt-PT": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_missing": 0,
+      "volume_eta_h": null,
+      "coverage_missing": 0,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 0,
+      "coverage_aggregate_eta_h": null,
+      "reviewed_cells": []
+    },
+    "fi": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_missing": 0,
+      "volume_eta_h": null,
+      "coverage_missing": 0,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 0,
+      "coverage_aggregate_eta_h": null,
+      "reviewed_cells": []
+    },
+    "et": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_missing": 0,
+      "volume_eta_h": 0.0,
+      "coverage_missing": 0,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 0,
+      "coverage_aggregate_eta_h": null,
+      "reviewed_cells": []
+    },
+    "ca": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 0,
+      "volume_eta_h": null,
+      "coverage_missing": 791,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 23.625596340936845,
+      "coverage_aggregate_eta_h": 12.09391462053193,
+      "reviewed_cells": []
+    },
+    "el": {
+      "volume_cell_eta_h": 0.7817557362390594,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 1252,
+      "volume_eta_h": 0.13020628838493437,
+      "coverage_missing": 2396,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 24.423656637985697,
+      "coverage_aggregate_eta_h": 6.013058087198288,
+      "reviewed_cells": [
+        {
+          "scope": "validation/representative",
+          "family": "spelling.delete_doubled_consonant",
+          "before": 90,
+          "after": 90,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.insert_character",
+          "before": 17,
+          "after": 17,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.delete_doubled_consonant",
+          "before": 12,
+          "after": 17,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.duplicate_consonant",
+          "before": 0,
+          "after": 18,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.delete_doubled_consonant",
+          "before": 37,
+          "after": 37,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.duplicate_consonant",
+          "before": 4,
+          "after": 4,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.insert_character",
+          "before": 2,
+          "after": 2,
+          "state": "waived"
+        }
+      ]
+    },
+    "ro": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "ready_for_gpu_audit",
+      "complete": true,
+      "volume_missing": 0,
+      "volume_eta_h": 0.0,
+      "coverage_missing": 0,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 0,
+      "coverage_aggregate_eta_h": null,
+      "reviewed_cells": []
+    },
+    "uk": {
+      "volume_cell_eta_h": 0.619877390459359,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 14898,
+      "volume_eta_h": 0.09209989750897495,
+      "coverage_missing": 774,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 28.157976518516186,
+      "coverage_aggregate_eta_h": 2.747177372940949,
+      "reviewed_cells": [
+        {
+          "scope": "test/representative",
+          "family": "spelling.delete_doubled_consonant",
+          "before": 73,
+          "after": 106,
+          "state": "recovered"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.verb_governed_case",
+          "before": 62,
+          "after": 62,
+          "state": "waived"
+        }
+      ]
+    },
+    "lv": {
+      "volume_cell_eta_h": 0,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 0,
+      "volume_eta_h": null,
+      "coverage_missing": 102,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 3.9752437437905206,
+      "coverage_aggregate_eta_h": 2.599197832478417,
+      "reviewed_cells": []
+    },
+    "lt": {
+      "volume_cell_eta_h": 0.19688707221603993,
+      "volume_zero_cells": 0,
+      "stage": "fresh",
+      "complete": false,
+      "volume_missing": 21,
+      "volume_eta_h": 0.0016600405388880236,
+      "coverage_missing": 1006,
+      "coverage_zero_cells": 0,
+      "coverage_eta_h": 100.81659828002071,
+      "coverage_aggregate_eta_h": 76.905677043332,
+      "reviewed_cells": [
+        {
+          "scope": "validation/representative",
+          "family": "grammar.verb_governed_case",
+          "before": 21,
+          "after": 21,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/representative",
+          "family": "spelling.insert_character",
+          "before": 9,
+          "after": 9,
+          "state": "waived"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "grammar.verb_governed_case",
+          "before": 3,
+          "after": 7,
+          "state": "recovered"
+        },
+        {
+          "scope": "validation/challenge",
+          "family": "spelling.insert_character",
+          "before": 3,
+          "after": 3,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "grammar.verb_governed_case",
+          "before": 4,
+          "after": 4,
+          "state": "waived"
+        },
+        {
+          "scope": "test/representative",
+          "family": "spelling.insert_character",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "grammar.verb_governed_case",
+          "before": 11,
+          "after": 11,
+          "state": "waived"
+        },
+        {
+          "scope": "test/challenge",
+          "family": "spelling.insert_character",
+          "before": 0,
+          "after": 0,
+          "state": "waived"
+        }
+      ]
+    }
+  }
+}

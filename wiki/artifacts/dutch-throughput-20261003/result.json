@@ -1,0 +1,19 @@
+{
+  "rate": 23.98306532063999,
+  "seconds": 167.24300861358643,
+  "latest": {
+    "paused": false,
+    "running": true,
+    "workers": 34,
+    "stage": "fresh",
+    "retained_candidates": 25215,
+    "unique_clean_candidates": 2144,
+    "pairs_per_second": 45.66535150817838,
+    "cpu_cores": 29.959502860991687,
+    "nominal_pool_target": 957860,
+    "volume_only_eta_seconds": 20423.471389089584,
+    "status_age_seconds": 0.41971254348754883,
+    "output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/nl"
+  },
+  "interpretation": "CPU and scheduling overheads fixed; remaining checker work is expensive. Sequential source-changing measurements are not a controlled speedup estimate."
+}

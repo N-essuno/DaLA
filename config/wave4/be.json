@@ -1,0 +1,479 @@
+{
+  "language": "be",
+  "name": "Belarusian",
+  "treebank": "Belarusian-HSE",
+  "dictionary": "be",
+  "grammar": [
+    {
+      "family": "adjective_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      },
+      "feature_applicability": {
+        "Gender": {
+          "Number": [
+            "Plur"
+          ]
+        }
+      }
+    },
+    {
+      "family": "adjective_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      },
+      "feature_applicability": {
+        "Animacy": {
+          "Gender": [
+            "Fem",
+            "Neut"
+          ]
+        }
+      }
+    },
+    {
+      "family": "adjective_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      },
+      "feature_applicability": {
+        "Gender": {
+          "Number": [
+            "Plur"
+          ]
+        }
+      }
+    },
+    {
+      "family": "determiner_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      },
+      "feature_applicability": {
+        "Animacy": {
+          "Gender": [
+            "Fem",
+            "Neut"
+          ]
+        }
+      }
+    },
+    {
+      "family": "determiner_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "context": "finite_agreement",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "я",
+        "ты",
+        "ён",
+        "яна",
+        "яно",
+        "мы",
+        "вы",
+        "яны"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "context": "finite_agreement",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "я",
+        "ты",
+        "ён",
+        "яна",
+        "яно",
+        "мы",
+        "вы",
+        "яны"
+      ]
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "gen",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Gen"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controllers": [
+        "без",
+        "для",
+        "ад",
+        "да"
+      ],
+      "marker_order": "before"
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "ins",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Ins"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controllers": [
+        "над",
+        "перад"
+      ],
+      "marker_order": "before"
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "native_nominal_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      },
+      "constraint_evidence": {
+        "language": "be",
+        "url": "https://universaldependencies.org/be/dep/nsubj.html",
+        "scope": "Explicit uncoordinated common noun establishes third person; preserve all other verb features. No implicit subject inference."
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "suffix": "native_nominal_number",
+      "context": "nominal_subject_number",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sing",
+        "Plur"
+      ],
+      "to_values": [
+        "Sing",
+        "Plur"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Person": [
+          "3"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      },
+      "constraint_evidence": {
+        "language": "be",
+        "url": "https://universaldependencies.org/be/dep/nsubj.html",
+        "scope": "Explicit uncoordinated common noun establishes third person; preserve all other verb features. No implicit subject inference."
+      }
+    }
+  ],
+  "spelling": [
+    {
+      "operation": "delete_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "бвгджзйклмнпрстўфхцчш"
+    },
+    {
+      "operation": "transpose_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "бвгджзйклмнпрстўфхцчш"
+    },
+    {
+      "operation": "substitute_character",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "бвгджзйклмнпрстўфхцчш",
+      "substitutions": {
+        "у": [
+          "ў"
+        ],
+        "ў": [
+          "у"
+        ],
+        "і": [
+          "ы"
+        ],
+        "ы": [
+          "і"
+        ],
+        "е": [
+          "э"
+        ],
+        "э": [
+          "е"
+        ],
+        "о": [
+          "а"
+        ],
+        "а": [
+          "о"
+        ]
+      }
+    },
+    {
+      "operation": "duplicate_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "бвгджзйклмнпрстўфхцчш"
+    },
+    {
+      "operation": "delete_doubled_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "бвгджзйклмнпрстўфхцчш"
+    }
+  ],
+  "compiler_options": {
+    "preserve_all_features": true,
+    "ignore_gender_animacy_features": []
+  },
+  "prompts": {
+    "acceptability": "Is this sentence grammatically correct and correctly spelled in Belarusian? Reply only yes or no.",
+    "correction": "Correct grammatical and spelling errors in this Belarusian sentence. Return correct input unchanged. Preserve language, meaning and style. Return only the sentence."
+  },
+  "release_policy": {
+    "status": "blocked_until_coverage_gate",
+    "production_target_pairs": 478930,
+    "require_audit_per_family": true
+  },
+  "source_risk_patterns": [
+    "\\.\\.\\.|…"
+  ],
+  "morphology_options": {
+    "source_nominal_pos": [
+      "ADJ",
+      "DET"
+    ],
+    "source_nominal_relations": [
+      "amod",
+      "det"
+    ]
+  },
+  "production_parser": {
+    "language": "be",
+    "processors": {
+      "tokenize": "hse",
+      "pos": "hse_nocharlm",
+      "lemma": "hse_nocharlm",
+      "depparse": "hse_nocharlm"
+    }
+  },
+  "evidence": {
+    "grammar": "https://universaldependencies.org/be/",
+    "spelling": "Synthetic language-alphabet constrained operations; not claimed as observed errors. Language-specific evidence and corpus validation remain admission requirements."
+  },
+  "wave": 4,
+  "prior_release_policy": "none_first_release_v2",
+  "admission_status": "unvalidated",
+  "limitations": [
+    "No linguistic validation yet. Rule definitions and inventory counts cannot establish coverage.",
+    "No test/development treebank data may be mined.",
+    "No cross-language parser/dictionary/rule fallback."
+  ],
+  "standard_policy": "Modern standard; exclude mixed Russian and unlicensed orthographic alternatives.",
+  "dictionary_source": {
+    "language": "be",
+    "repository": "375gnu/hunspell-be",
+    "revision": "4afab79c7ebabd02b7157bea7ccdc46ea4771dc3",
+    "files": {
+      "index.aff": "https://raw.githubusercontent.com/375gnu/hunspell-be/4afab79c7ebabd02b7157bea7ccdc46ea4771dc3/be_BY.aff",
+      "index.dic": "https://raw.githubusercontent.com/375gnu/hunspell-be/4afab79c7ebabd02b7157bea7ccdc46ea4771dc3/be_BY.dic",
+      "copyright": "https://raw.githubusercontent.com/375gnu/hunspell-be/4afab79c7ebabd02b7157bea7ccdc46ea4771dc3/debian/copyright"
+    }
+  }
+}

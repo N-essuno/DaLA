@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "pilot_max_sentences": 3000,
+      "name": "UD_Bulgarian-BTB",
+      "language": "bg",
+      "path": "/work/mimir/DaLA/la_output/resources/european/bg/bg_btb-ud-train.conllu",
+      "revision": "228d5460c8fc1ca703404d8ceebc82b94cee448e",
+      "sha256": "1bd80f1fbfec48b4f5bf9ec75cd0446451e9c1ee3672df514fe53aaeb63d67d8",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Bulgarian-BTB/228d5460c8fc1ca703404d8ceebc82b94cee448e/bg_btb-ud-train.conllu",
+      "license": "CC BY-NC-SA 3.0"
+    }
+  ]
+}

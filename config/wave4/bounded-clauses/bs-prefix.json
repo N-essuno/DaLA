@@ -1,0 +1,54 @@
+{
+  "language": "bs",
+  "source": "https://github.com/apertium/apertium-hbs",
+  "source_revision": "5cdea19d229f3a4f6bc9e2a7596e93d71c008c29",
+  "native_variant": "hbs_BS/ijek",
+  "scope": "Diagnostic lexical POS evidence and bounded initial subject/finite-verb recognition; no native statistical tagger or full dependency parse claim.",
+  "closed_forms": {},
+  "max_subject_tokens": 4,
+  "max_attributive_adjectives": 2,
+  "copula_lemmas": [
+    "biti"
+  ],
+  "adposition_cases": {
+    "bez": "Gen",
+    "iz": "Gen",
+    "od": "Gen",
+    "do": "Gen",
+    "kod": "Gen",
+    "zbog": "Gen",
+    "prema": "Dat",
+    "uprkos": "Dat"
+  },
+  "adverbs": [],
+  "clause_scope": "native_pos_prefix",
+  "native_pos_tags": {
+    "": [
+      "NOUN",
+      "ADJ",
+      "VERB",
+      "AUX",
+      "PRON",
+      "DET",
+      "ADV",
+      "ADP",
+      "SCONJ",
+      "CCONJ",
+      "PART",
+      "NUM"
+    ]
+  },
+  "excluded_subject_forms": [
+    "kada",
+    "kad",
+    "što",
+    "šta",
+    "dok",
+    "ako",
+    "jer",
+    "kako",
+    "gdje",
+    "i",
+    "da"
+  ]
+}

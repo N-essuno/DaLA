@@ -1,0 +1,261 @@
+{
+  "lv_observed_20261003": {
+    "counts": {
+      "documents": 1165,
+      "paragraphs": 2570,
+      "sentences": 2570
+    },
+    "verification": {
+      "pairs": 1231,
+      "unique_documents": 684,
+      "exact_edit_reconstruction": true,
+      "correction_roundtrip": true,
+      "document_split_isolation": true,
+      "exported_text_unique": true,
+      "at_most_one_grammar_edit": true
+    },
+    "eligible_sentences_by_type": {
+      "spelling": 1231,
+      "adjective_number": 86,
+      "adjective_case": 229,
+      "determiner_case": 308,
+      "determiner_number": 138,
+      "preposition_case": 109,
+      "adjective_gender": 50,
+      "verb_number_agreement": 24,
+      "verb_person_agreement": 19
+    },
+    "selected_edits_by_type": {
+      "spelling": 656,
+      "adjective_case": 151,
+      "adjective_number": 40,
+      "determiner_case": 193,
+      "preposition_case": 82,
+      "determiner_number": 69,
+      "adjective_gender": 21,
+      "verb_person_agreement": 9,
+      "verb_number_agreement": 10
+    },
+    "splits": {
+      "train": {
+        "pairs": 983,
+        "acceptability_rows": 1966,
+        "correction_rows": 1966,
+        "edits_by_type": {
+          "adjective_case": 128,
+          "adjective_gender": 18,
+          "adjective_number": 33,
+          "determiner_case": 147,
+          "determiner_number": 49,
+          "preposition_case": 64,
+          "spelling": 526,
+          "verb_number_agreement": 10,
+          "verb_person_agreement": 8
+        },
+        "pairs_by_error_count": {
+          "1": 983
+        },
+        "pairs_by_source": {
+          "UD_Latvian-LVTB": 983
+        }
+      },
+      "validation": {
+        "pairs": 121,
+        "acceptability_rows": 242,
+        "correction_rows": 242,
+        "edits_by_type": {
+          "adjective_case": 10,
+          "adjective_gender": 1,
+          "adjective_number": 2,
+          "determiner_case": 25,
+          "determiner_number": 10,
+          "preposition_case": 7,
+          "spelling": 66
+        },
+        "pairs_by_error_count": {
+          "1": 121
+        },
+        "pairs_by_source": {
+          "UD_Latvian-LVTB": 121
+        }
+      },
+      "test": {
+        "pairs": 127,
+        "acceptability_rows": 254,
+        "correction_rows": 254,
+        "edits_by_type": {
+          "adjective_case": 13,
+          "adjective_gender": 2,
+          "adjective_number": 5,
+          "determiner_case": 21,
+          "determiner_number": 10,
+          "preposition_case": 11,
+          "spelling": 64,
+          "verb_person_agreement": 1
+        },
+        "pairs_by_error_count": {
+          "1": 127
+        },
+        "pairs_by_source": {
+          "UD_Latvian-LVTB": 127
+        }
+      }
+    },
+    "rejections": {
+      "fragment_or_format": 250,
+      "length": 243,
+      "no_finite_main_verb": 117,
+      "no_main_subject": 334,
+      "nonprose_or_quotation": 167,
+      "punctuation_spacing": 1,
+      "source_dictionary_unknown": 109,
+      "source_extraction_risk": 16,
+      "source_nominal_agreement_conflict": 88,
+      "standalone_subordinate": 14
+    },
+    "selected_rule_ids": {
+      "lv_spelling_substitute_character": 154,
+      "lv_spelling_transpose_internal": 275,
+      "lv_spelling_delete_internal": 226,
+      "lv_determiner_case_ud": 193,
+      "lv_determiner_number_ud": 69,
+      "lv_preposition_case_gen_sing": 53,
+      "lv_adjective_number_ud": 40,
+      "lv_adjective_case_ud": 151,
+      "lv_adjective_gender_ud": 21,
+      "lv_preposition_case_acc_sing": 24,
+      "lv_verb_person_agreement_ud": 9,
+      "lv_verb_number_agreement_ud": 10,
+      "lv_preposition_case_dat_sing": 5,
+      "lv_observed_a9b952f9d6da": 1
+    },
+    "manifest_sha256": "c6d4a405d2bbbffd867552f054f6b40202dd4babcd8342bb474c7511d6ce644f"
+  },
+  "lv_wikipedia_20261003": {
+    "counts": {
+      "documents": 100,
+      "paragraphs": 961,
+      "sentences": 2115
+    },
+    "verification": {
+      "pairs": 515,
+      "unique_documents": 90,
+      "exact_edit_reconstruction": true,
+      "correction_roundtrip": true,
+      "document_split_isolation": true,
+      "exported_text_unique": true,
+      "at_most_one_grammar_edit": true
+    },
+    "eligible_sentences_by_type": {
+      "spelling": 522,
+      "determiner_number": 29,
+      "determiner_case": 72,
+      "preposition_case": 65,
+      "adjective_case": 91,
+      "adjective_number": 21,
+      "adjective_gender": 14,
+      "determiner_gender": 3
+    },
+    "selected_edits_by_type": {
+      "determiner_number": 14,
+      "spelling": 320,
+      "preposition_case": 47,
+      "adjective_case": 73,
+      "determiner_case": 42,
+      "adjective_number": 10,
+      "adjective_gender": 8,
+      "determiner_gender": 1
+    },
+    "splits": {
+      "train": {
+        "pairs": 420,
+        "acceptability_rows": 840,
+        "correction_rows": 840,
+        "edits_by_type": {
+          "adjective_case": 62,
+          "adjective_gender": 4,
+          "adjective_number": 10,
+          "determiner_case": 36,
+          "determiner_gender": 1,
+          "determiner_number": 13,
+          "preposition_case": 37,
+          "spelling": 257
+        },
+        "pairs_by_error_count": {
+          "1": 420
+        },
+        "pairs_by_source": {
+          "Wikipedia_lv": 420
+        }
+      },
+      "validation": {
+        "pairs": 33,
+        "acceptability_rows": 66,
+        "correction_rows": 66,
+        "edits_by_type": {
+          "adjective_case": 4,
+          "adjective_gender": 3,
+          "determiner_case": 1,
+          "preposition_case": 7,
+          "spelling": 18
+        },
+        "pairs_by_error_count": {
+          "1": 33
+        },
+        "pairs_by_source": {
+          "Wikipedia_lv": 33
+        }
+      },
+      "test": {
+        "pairs": 62,
+        "acceptability_rows": 124,
+        "correction_rows": 124,
+        "edits_by_type": {
+          "adjective_case": 7,
+          "adjective_gender": 1,
+          "determiner_case": 5,
+          "determiner_number": 1,
+          "preposition_case": 3,
+          "spelling": 45
+        },
+        "pairs_by_error_count": {
+          "1": 62
+        },
+        "pairs_by_source": {
+          "Wikipedia_lv": 62
+        }
+      }
+    },
+    "rejections": {
+      "fragment_or_format": 337,
+      "length": 446,
+      "near_duplicate": 3,
+      "no_finite_main_verb": 41,
+      "no_main_subject": 126,
+      "nonprose_or_quotation": 234,
+      "parser_overlength_sentence": 3,
+      "punctuation_spacing": 22,
+      "source_dictionary_unknown": 123,
+      "source_extraction_risk": 16,
+      "source_morphology_conflict": 171,
+      "source_nominal_agreement_conflict": 76,
+      "standalone_subordinate": 1,
+      "text_collision": 4
+    },
+    "selected_rule_ids": {
+      "lv_spelling_transpose_internal": 129,
+      "lv_adjective_case_ud": 73,
+      "lv_spelling_delete_internal": 131,
+      "lv_preposition_case_gen_sing": 32,
+      "lv_determiner_case_ud": 42,
+      "lv_determiner_number_ud": 14,
+      "lv_spelling_substitute_character": 60,
+      "lv_adjective_gender_ud": 8,
+      "lv_preposition_case_acc_sing": 6,
+      "lv_adjective_number_ud": 10,
+      "lv_determiner_gender_ud": 1,
+      "lv_preposition_case_dat_sing": 9
+    },
+    "manifest_sha256": "971e6ef9bdc841cb050f01b204c8801d8bd164c7891c91d9165dcc400872ea77"
+  }
+}

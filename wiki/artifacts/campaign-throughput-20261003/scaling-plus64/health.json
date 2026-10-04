@@ -1,0 +1,48 @@
+{
+  "at": 1791017054.4426103,
+  "languages": {
+    "fo": {
+      "pid": 1872635,
+      "workers": 22,
+      "identity_unchanged": true,
+      "tracebacks": 0,
+      "java_max_threads": 0
+    },
+    "fr": {
+      "pid": 1872730,
+      "workers": 18,
+      "identity_unchanged": true,
+      "tracebacks": 0,
+      "java_max_threads": 21
+    },
+    "uk": {
+      "pid": 1872832,
+      "workers": 18,
+      "identity_unchanged": true,
+      "tracebacks": 0,
+      "java_max_threads": 21
+    },
+    "nl": {
+      "pid": 1872988,
+      "workers": 46,
+      "identity_unchanged": true,
+      "tracebacks": 0,
+      "java_max_threads": 21
+    },
+    "cs": {
+      "pid": 1873473,
+      "workers": 12,
+      "identity_unchanged": true,
+      "tracebacks": 0,
+      "java_max_threads": 0
+    },
+    "ro": {
+      "pid": 1874040,
+      "workers": 40,
+      "identity_unchanged": true,
+      "tracebacks": 0,
+      "java_max_threads": 21
+    }
+  },
+  "available_memory_gib": 964.5715980529785
+}

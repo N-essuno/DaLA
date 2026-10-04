@@ -1,0 +1,107 @@
+{
+  "language": "da",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [],
+  "sources": {
+    "word_order_evidence": {
+      "language": "da",
+      "url": "https://sproget.dk/typiske-problemer/ledsaetninger/",
+      "scope": "Pronoun-initial independent declarative: finite verb before negation; no subordinate clause, inversion, ellipsis or quotation"
+    },
+    "boundary_evidence": {
+      "language": "da",
+      "url": "https://sproget.dk/typiske-problemer/et-eller-flere-ord/",
+      "scope": "Closed standard multiword expressions only. No optional merged forms, arbitrary compound splitting or adjective+noun reinterpretation."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "da_v2_finite_negation_order",
+      "language": "da",
+      "family": "finite_verb_placement",
+      "operator": "contextual_mapping",
+      "context": "finite_negation_swap",
+      "subjects": [
+        "jeg",
+        "du",
+        "han",
+        "hun",
+        "vi",
+        "de"
+      ],
+      "negators": [
+        "ikke"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "da_v2_word_boundaries",
+      "family": "word_boundary_spelling",
+      "context": "phrase_boundary",
+      "mappings": {
+        "i dag": [
+          "idag"
+        ],
+        "i går": [
+          "igår"
+        ],
+        "i morgen": [
+          "imorgen"
+        ],
+        "i gang": [
+          "igang"
+        ],
+        "til stede": [
+          "tilstede"
+        ],
+        "til sidst": [
+          "tilsidst"
+        ],
+        "for eksempel": [
+          "foreksempel"
+        ]
+      },
+      "language": "da",
+      "operator": "contextual_mapping",
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    }
+  ],
+  "disabled_legacy_rules": {
+    "flip_han_hun_to_det": "Antecedent reference change can preserve grammaticality; retained historically, excluded from v2 candidates.",
+    "corrupt_basic": "Unconstrained deletion/swap is not a licensed linguistic corruption."
+  },
+  "legacy_rule_overrides": {
+    "flip_pronouns": {
+      "reject_dependents": [
+        "conj",
+        "cc",
+        "appos"
+      ],
+      "reject_dependencies": [
+        "conj"
+      ]
+    },
+    "flip_ligge_laegge": {
+      "required_object_relations": [
+        "obj"
+      ],
+      "allowed_source_forms": [
+        "lægger",
+        "lagde",
+        "lægge"
+      ],
+      "reject_dependents": [
+        "conj",
+        "cc"
+      ]
+    }
+  }
+}

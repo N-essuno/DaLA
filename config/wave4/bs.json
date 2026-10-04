@@ -1,0 +1,429 @@
+{
+  "language": "bs",
+  "name": "Bosnian",
+  "treebank": null,
+  "dictionary": "bs",
+  "grammar": [
+    {
+      "family": "adjective_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "adjective_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "adjective_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "context": "finite_agreement",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "ja",
+        "ti",
+        "on",
+        "ona",
+        "ono",
+        "mi",
+        "vi",
+        "oni",
+        "one",
+        "ona"
+      ]
+    },
+    {
+      "family": "verb_person_agreement",
+      "context": "finite_agreement",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "required_features": {
+        "Mood": [
+          "Ind"
+        ],
+        "VerbForm": [
+          "Fin"
+        ]
+      },
+      "excluded_features": {
+        "Polite": [
+          "Form"
+        ]
+      },
+      "subjects": [
+        "ja",
+        "ti",
+        "on",
+        "ona",
+        "ono",
+        "mi",
+        "vi",
+        "oni",
+        "one",
+        "ona"
+      ]
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "gen",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Gen"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controllers": [
+        "bez",
+        "od",
+        "do",
+        "iz"
+      ],
+      "marker_order": "before"
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "dat",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Dat"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controllers": [
+        "prema"
+      ],
+      "marker_order": "before"
+    },
+    {
+      "family": "verb_governed_case",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "Acc"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "relations": [
+        "obj"
+      ],
+      "controller_lemmas": [
+        "imati",
+        "pozivati",
+        "moliti",
+        "iščetkati",
+        "čuti",
+        "vidjeti",
+        "gledati",
+        "jesti",
+        "čitati",
+        "nuditi",
+        "oblačiti",
+        "pozdravljati",
+        "brisati",
+        "voziti"
+      ],
+      "controller_pos": [
+        "VERB"
+      ],
+      "marker_forbidden": true,
+      "additional_sources": [
+        "bs_native_objects"
+      ],
+      "object_relations": [
+        "obj"
+      ],
+      "require_postverbal_object": true,
+      "required_subject_case": "Nom"
+    }
+  ],
+  "spelling": [
+    {
+      "operation": "delete_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcčćdđfghjklmnprsštvzž"
+    },
+    {
+      "operation": "transpose_internal",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcčćdđfghjklmnprsštvzž"
+    },
+    {
+      "operation": "substitute_character",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcčćdđfghjklmnprsštvzž",
+      "substitutions": {
+        "c": [
+          "ć",
+          "č"
+        ],
+        "č": [
+          "c",
+          "ć"
+        ],
+        "ć": [
+          "c",
+          "č"
+        ],
+        "d": [
+          "đ"
+        ],
+        "đ": [
+          "d"
+        ],
+        "s": [
+          "š"
+        ],
+        "š": [
+          "s"
+        ],
+        "z": [
+          "ž"
+        ],
+        "ž": [
+          "z"
+        ]
+      }
+    },
+    {
+      "operation": "duplicate_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcčćdđfghjklmnprsštvzž"
+    },
+    {
+      "operation": "delete_doubled_consonant",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "consonants": "bcčćdđfghjklmnprsštvzž"
+    }
+  ],
+  "compiler_options": {
+    "preserve_all_features": true,
+    "ignore_gender_animacy_features": []
+  },
+  "prompts": {
+    "acceptability": "Is this sentence grammatically correct and correctly spelled in Bosnian? Reply only yes or no.",
+    "correction": "Correct grammatical and spelling errors in this Bosnian sentence. Return correct input unchanged. Preserve language, meaning and style. Return only the sentence."
+  },
+  "release_policy": {
+    "status": "blocked_until_coverage_gate",
+    "production_target_pairs": 478930,
+    "require_audit_per_family": true
+  },
+  "source_risk_patterns": [
+    "\\.\\.\\.|…"
+  ],
+  "morphology_options": {
+    "source_nominal_pos": [
+      "ADJ",
+      "DET"
+    ],
+    "source_nominal_relations": [
+      "amod",
+      "det"
+    ]
+  },
+  "production_parser": null,
+  "evidence": {
+    "grammar": "https://universaldependencies.org/bs/",
+    "spelling": "Synthetic language-alphabet constrained operations; not claimed as observed errors. Language-specific evidence and corpus validation remain admission requirements."
+  },
+  "wave": 4,
+  "prior_release_policy": "none_first_release_v2",
+  "admission_status": "unvalidated",
+  "limitations": [
+    "No linguistic validation yet. Rule definitions and inventory counts cannot establish coverage.",
+    "No test/development treebank data may be mined.",
+    "No cross-language parser/dictionary/rule fallback."
+  ],
+  "dictionary_source": {
+    "language": "bs",
+    "repository": "ebukva/bs_BA",
+    "revision": "8dd02cf17a6ab840ab77ca364000f639c7f6c454",
+    "files": {
+      "index.aff": "https://raw.githubusercontent.com/ebukva/bs_BA/8dd02cf17a6ab840ab77ca364000f639c7f6c454/bs_BA.aff",
+      "index.dic": "https://raw.githubusercontent.com/ebukva/bs_BA/8dd02cf17a6ab840ab77ca364000f639c7f6c454/bs_BA.dic",
+      "license": "https://raw.githubusercontent.com/ebukva/bs_BA/8dd02cf17a6ab840ab77ca364000f639c7f6c454/license.txt",
+      "readme.md": "https://raw.githubusercontent.com/ebukva/bs_BA/8dd02cf17a6ab840ab77ca364000f639c7f6c454/README.md"
+    }
+  },
+  "resource_version": "native-v1",
+  "lexical_backend": {
+    "backend": "hunspell_native",
+    "library": "/work/mimir/DaLA/la_output/resources/wave4/hunspell-native/root/usr/lib/x86_64-linux-gnu/libhunspell-1.7.so.0.0.1",
+    "sha256": "584ee3630f81b2c103df2a6a47c4f7ea220ac09a7c1e1c8b7c3195d2e72340fb",
+    "version": "1.7.2+really1.7.2-10build3",
+    "receipt": "/work/mimir/DaLA/la_output/resources/wave4/hunspell-native/receipt.json"
+  },
+  "grammar_sources": {
+    "bs_native_objects": {
+      "language": "bs",
+      "url": "https://ba.izzi.digital/DOS/75256/datastore/29/publication/75256/files/2021/08/25/1629891007_PRIRU__NIK_7_FINAL.pdf?v=1724076012",
+      "authors": "Azra Verlašević and Vesna Alić",
+      "pages": "165–168,301–302",
+      "scope": "Native Bosnian direct-object case examples; partitive genitive is valid and is never used as the incorrect replacement."
+    },
+    "bs_native_ijekavian": {
+      "language": "bs",
+      "url": "https://bih.fi/pub/pdf/Pravopis_bosanskog_jezika.pdf",
+      "title": "Senahid Halilović: Pravopis bosanskoga jezika za osnovne i srednje škole,2004",
+      "pages": "57–60;sections213–221",
+      "scope": "Native ije/je orthographic alternation. Generalize only to independently screened nonwords; valid lexical/morphological alternatives are vetoed. No e/je standard-variant corruption."
+    }
+  },
+  "spelling_generators": [
+    {
+      "language": "bs",
+      "suffix": "native_ije_je",
+      "operation": "substitute_grapheme",
+      "min_length": 5,
+      "max_length": 20,
+      "unicode_letters": true,
+      "substitutions": {
+        "ije": [
+          "je"
+        ],
+        "je": [
+          "ije"
+        ]
+      },
+      "protected_graphemes": [
+        "dž",
+        "lj",
+        "nj"
+      ],
+      "sources": [
+        "bs_native_ijekavian"
+      ]
+    }
+  ]
+}

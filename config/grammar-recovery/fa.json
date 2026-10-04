@@ -1,0 +1,173 @@
+{
+  "language": "fa",
+  "sources": {
+    "perfect": {
+      "language": "fa",
+      "url": "https://sites.la.utexas.edu/persian_online_resources/verbs/past-perfect/",
+      "scope": "Past participle followed by a past copula; active past-stem substitution is ungrammatical. Agent-selected forms, checked against pinned morphology."
+    },
+    "object": {
+      "language": "fa",
+      "url": "https://sites.la.utexas.edu/persian_online_resources/language-specific-grammar/direct-object-marker-2/",
+      "scope": "Demonstrative-specific direct objects with overt ra; no indefinite object generalization."
+    },
+    "modal": {
+      "language": "fa",
+      "url": "https://sites.la.utexas.edu/persian_online_resources/prepositions/prepositional-phrases/",
+      "scope": "Explicit bayad requires present subjunctive. Never generalize to past forms, where indicative is licensed."
+    },
+    "present_perfect": {
+      "language": "fa",
+      "url": "https://sites.la.utexas.edu/persian_online_resources/verbs/present-perfect/",
+      "scope": "Standalone ast after an attested past participle. Do not edit contracted copulas or joiner spans."
+    },
+    "future": {
+      "language": "fa",
+      "url": "https://sites.la.utexas.edu/persian_online_resources/phonology/stress/",
+      "scope": "Formal future auxiliary followed by the past stem. Corrupt the required stem to its attested participle; preserve the auxiliary."
+    }
+  },
+  "participle_stems": {
+    "گفته": "گفت",
+    "رفته": "رفت",
+    "آمده": "آمد",
+    "دیده": "دید",
+    "شنیده": "شنید",
+    "خورده": "خورد",
+    "نوشته": "نوشت",
+    "خوانده": "خواند",
+    "گرفته": "گرفت",
+    "داده": "داد",
+    "کرده": "کرد",
+    "شده": "شد",
+    "بوده": "بود",
+    "نشسته": "نشست",
+    "مانده": "ماند",
+    "رسیده": "رسید",
+    "برده": "برد",
+    "آورده": "آورد",
+    "ساخته": "ساخت",
+    "یافته": "یافت",
+    "شناخته": "شناخت",
+    "خواسته": "خواست",
+    "دانسته": "دانست",
+    "داشته": "داشت",
+    "پرداخته": "پرداخت",
+    "پذیرفته": "پذیرفت",
+    "گذاشته": "گذاشت",
+    "فرستاده": "فرستاد",
+    "پرسیده": "پرسید",
+    "خریده": "خرید"
+  },
+  "past_copulas": [
+    "بودم",
+    "بودی",
+    "بود",
+    "بودیم",
+    "بودید",
+    "بودند"
+  ],
+  "demonstratives": [
+    "این",
+    "آن"
+  ],
+  "numerals": [
+    "دو",
+    "سه",
+    "چهار",
+    "پنج",
+    "شش",
+    "هفت",
+    "هشت",
+    "نه",
+    "ده",
+    "یازده",
+    "دوازده",
+    "سیزده",
+    "چهارده",
+    "پانزده",
+    "شانزده",
+    "هفده",
+    "هجده",
+    "نوزده",
+    "بیست",
+    "سی",
+    "چهل",
+    "پنجاه",
+    "شصت",
+    "هفتاد",
+    "هشتاد",
+    "نود",
+    "صد",
+    "هزار"
+  ],
+  "nominal_number_allow_nmod": true,
+  "status": "requires_live_measurement_and_gpu_audit",
+  "modal_controllers": [
+    "باید"
+  ],
+  "annotation_feature_defaults": [
+    {
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "absent": [
+        "VerbForm"
+      ],
+      "required": {
+        "Mood": [
+          "Sub"
+        ],
+        "Person": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Tense": [
+          "Pres"
+        ]
+      },
+      "defaults": {
+        "VerbForm": "Fin"
+      },
+      "evidence": "https://universaldependencies.org/fa/feat/Mood.html"
+    }
+  ],
+  "mood_surface_prefixes": {
+    "indicative": "می‌",
+    "subjunctive": [
+      "ب",
+      ""
+    ]
+  },
+  "source_quarantines": [
+    {
+      "sentence_sha256": "02d4d7cf0be6d7846ca9fd1e1910536e5d6919062986697290af934449246481",
+      "original": "همه قهرمانان باید در نبرد قهرمانان از کمربند خود در دفاع کنند.",
+      "reason": "Stray repeated preposition in the original: از کمربند خود در دفاع کنند.",
+      "evidence": "Agent inspection of same-source recovery probe; not native human validation"
+    },
+    {
+      "sentence_sha256": "8820829e88a4d66d4441aef61fe9ff0453e5feddc7ab61eb55bb207232e26236",
+      "original": "اگر در کشور خود تعمید یافتید، کلیسا می‌تواند شما را حتی اگر به عنوان یک ملحد ثبت نام کرده‌اید، از شما مالیات گیرد.",
+      "reason": "Malformed translated original: شما را ... از شما مالیات گیرد; do not use as a clean control.",
+      "evidence": "Agent inspection of same-source recovery probe; not native human validation"
+    }
+  ],
+  "present_copulas": [
+    "است"
+  ],
+  "future_auxiliaries": [
+    "خواهم",
+    "خواهی",
+    "خواهد",
+    "خواهیم",
+    "خواهید",
+    "خواهند"
+  ]
+}

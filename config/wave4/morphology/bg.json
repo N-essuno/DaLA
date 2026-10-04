@@ -1,0 +1,120 @@
+{
+  "language": "bg",
+  "resource": "bul",
+  "files": [
+    "bul"
+  ],
+  "tags": {
+    "N": {
+      "pos": "NOUN"
+    },
+    "ADJ": {
+      "pos": "ADJ"
+    },
+    "V": {
+      "pos": "VERB"
+    },
+    "V.PTCP": {
+      "pos": "VERB",
+      "VerbForm": "Part"
+    },
+    "V.CVB": {
+      "pos": "VERB",
+      "VerbForm": "Conv"
+    },
+    "V.MSDR": {
+      "pos": "VERB",
+      "VerbForm": "Vnoun"
+    },
+    "SG": {
+      "Number": "Sing"
+    },
+    "PL": {
+      "Number": "Plur"
+    },
+    "MASC": {
+      "Gender": "Masc"
+    },
+    "FEM": {
+      "Gender": "Fem"
+    },
+    "NEUT": {
+      "Gender": "Neut"
+    },
+    "1": {
+      "Person": "1"
+    },
+    "2": {
+      "Person": "2"
+    },
+    "3": {
+      "Person": "3"
+    },
+    "IND": {
+      "Mood": "Ind"
+    },
+    "IMP": {
+      "Mood": "Imp"
+    },
+    "PRS": {
+      "Tense": "Pres"
+    },
+    "PST": {
+      "Tense": "Past"
+    },
+    "DEF": {
+      "Definite": "Def"
+    },
+    "INDF": {
+      "Definite": "Ind"
+    },
+    "CMPR": {
+      "Degree": "Cmp"
+    },
+    "SPRL": {
+      "Degree": "Sup"
+    },
+    "NOM": {
+      "Case": "Nom"
+    },
+    "ACC": {
+      "Case": "Acc"
+    },
+    "VOC": {
+      "Case": "Voc"
+    },
+    "ACT": {
+      "Voice": "Act"
+    },
+    "PASS": {
+      "Voice": "Pass"
+    }
+  },
+  "conditions": [
+    {
+      "all": [
+        "V"
+      ],
+      "none": [
+        "NFIN",
+        "V.PTCP",
+        "V.CVB",
+        "V.MSDR"
+      ],
+      "set": {
+        "VerbForm": "Fin"
+      }
+    }
+  ],
+  "defaults": {
+    "ADJ": {
+      "Degree": "Pos"
+    }
+  },
+  "scope": "Native UD training lemmas only; unknown tags remain ambiguity vetoes; normative dictionary screening mandatory",
+  "references": [
+    "https://github.com/unimorph/bul",
+    "https://universaldependencies.org/bg/index.html",
+    "https://unimorph.github.io/doc/unimorph-schema.pdf"
+  ]
+}

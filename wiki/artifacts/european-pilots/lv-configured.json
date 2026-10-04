@@ -1,0 +1,93 @@
+{
+  "language": "lv",
+  "source_counts": {
+    "total": 15058,
+    "eligible": 14352
+  },
+  "rules": [
+    {
+      "id": "lv_adjective_gender_ud",
+      "family": "adjective_gender",
+      "active": true,
+      "mappings": 225
+    },
+    {
+      "id": "lv_adjective_number_ud",
+      "family": "adjective_number",
+      "active": true,
+      "mappings": 198
+    },
+    {
+      "id": "lv_adjective_case_ud",
+      "family": "adjective_case",
+      "active": true,
+      "mappings": 799
+    },
+    {
+      "id": "lv_determiner_gender_ud",
+      "family": "determiner_gender",
+      "active": true,
+      "mappings": 17
+    },
+    {
+      "id": "lv_determiner_number_ud",
+      "family": "determiner_number",
+      "active": true,
+      "mappings": 112
+    },
+    {
+      "id": "lv_determiner_case_ud",
+      "family": "determiner_case",
+      "active": true,
+      "mappings": 697
+    },
+    {
+      "id": "lv_verb_number_agreement_ud",
+      "family": "verb_number_agreement",
+      "active": true,
+      "mappings": 77
+    },
+    {
+      "id": "lv_verb_person_agreement_ud",
+      "family": "verb_person_agreement",
+      "active": true,
+      "mappings": 46
+    },
+    {
+      "id": "lv_preposition_case_gen_sing",
+      "family": "preposition_case",
+      "active": true,
+      "mappings": 806
+    },
+    {
+      "id": "lv_preposition_case_acc_sing",
+      "family": "preposition_case",
+      "active": true,
+      "mappings": 733
+    },
+    {
+      "id": "lv_preposition_case_dat_sing",
+      "family": "preposition_case",
+      "active": true,
+      "mappings": 248
+    },
+    {
+      "id": "lv_spelling_transpose_internal",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "lv_spelling_delete_internal",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    },
+    {
+      "id": "lv_spelling_substitute_character",
+      "family": "spelling",
+      "active": true,
+      "mappings": 0
+    }
+  ]
+}

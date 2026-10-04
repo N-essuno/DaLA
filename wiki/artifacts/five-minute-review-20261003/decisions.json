@@ -1,0 +1,566 @@
+{
+  "da": [
+    {
+      "scope": "validation/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 65,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.finite_verb_placement",
+      "observed": 70,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 82,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.finite_verb_placement",
+      "observed": 95,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    }
+  ],
+  "en": [
+    {
+      "scope": "validation/representative",
+      "family": "grammar.article_onset",
+      "observed": 54,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    }
+  ],
+  "nl": [
+    {
+      "scope": "train/representative",
+      "family": "grammar.adjective_inflection",
+      "observed": 835,
+      "nominal_floor": 1000,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.demonstrative_agreement",
+      "observed": 25,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.preposition_case",
+      "observed": 34,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.adjective_inflection",
+      "observed": 45,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.article_number",
+      "observed": 58,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.pronoun_case",
+      "observed": 58,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.adjective_inflection",
+      "observed": 79,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.article_number",
+      "observed": 91,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.demonstrative_agreement",
+      "observed": 42,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.preposition_case",
+      "observed": 21,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.adjective_inflection",
+      "observed": 98,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.article_number",
+      "observed": 96,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    }
+  ],
+  "nb": [
+    {
+      "scope": "validation/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 40,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.preposition_case",
+      "observed": 46,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.finite_verb_placement",
+      "observed": 43,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 97,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    }
+  ],
+  "nn": [],
+  "sv": [
+    {
+      "scope": "train/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 382,
+      "nominal_floor": 1000,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "train/representative",
+      "family": "grammar.preposition_case",
+      "observed": 759,
+      "nominal_floor": 1000,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 69,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.preposition_case",
+      "observed": 53,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/representative",
+      "family": "spelling.word_boundary",
+      "observed": 96,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.finite_verb_placement",
+      "observed": 89,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.preposition_case",
+      "observed": 97,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "spelling.lexical_other",
+      "observed": 61,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 58,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.preposition_case",
+      "observed": 76,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/challenge",
+      "family": "spelling.lexical_other",
+      "observed": 71,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    }
+  ],
+  "is": [],
+  "fo": [],
+  "pl": [],
+  "de": [
+    {
+      "scope": "validation/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 47,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.verb_governed_case",
+      "observed": 49,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/representative",
+      "family": "spelling.duplicate_consonant",
+      "observed": 53,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.perfect_verb_form",
+      "observed": 96,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.verb_governed_case",
+      "observed": 49,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.finite_verb_placement",
+      "observed": 26,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.perfect_verb_form",
+      "observed": 78,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "grammar.verb_governed_case",
+      "observed": 68,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.finite_verb_placement",
+      "observed": 26,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.perfect_verb_form",
+      "observed": 73,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.verb_governed_case",
+      "observed": 26,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/challenge",
+      "family": "spelling.duplicate_consonant",
+      "observed": 54,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    }
+  ],
+  "fr": [
+    {
+      "scope": "validation/representative",
+      "family": "grammar.subordinate_mood",
+      "observed": 71,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.subordinate_mood",
+      "observed": 27,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "spelling.duplicate_consonant",
+      "observed": 65,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.subordinate_mood",
+      "observed": 40,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    }
+  ],
+  "es": [],
+  "it": [
+    {
+      "scope": "train/representative",
+      "family": "spelling.lexical_other",
+      "observed": 441,
+      "nominal_floor": 1000,
+      "recent_gain": 1,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": 46.57999606562986
+    },
+    {
+      "scope": "validation/representative",
+      "family": "grammar.subordinate_mood",
+      "observed": 46,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "spelling.duplicate_consonant",
+      "observed": 84,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "spelling.lexical_other",
+      "observed": 32,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    }
+  ],
+  "cs": [],
+  "pt-PT": [],
+  "fi": [],
+  "et": [],
+  "ca": [
+    {
+      "scope": "validation/challenge",
+      "family": "grammar.subordinate_mood",
+      "observed": 50,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/challenge",
+      "family": "grammar.subordinate_mood",
+      "observed": 37,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    }
+  ],
+  "el": [
+    {
+      "scope": "train/representative",
+      "family": "spelling.delete_doubled_consonant",
+      "observed": 712,
+      "nominal_floor": 1000,
+      "recent_gain": 2,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": 11.999140310287476
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "spelling.delete_doubled_consonant",
+      "observed": 64,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "validation/challenge",
+      "family": "spelling.duplicate_consonant",
+      "observed": 51,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "spelling.duplicate_consonant",
+      "observed": 18,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    },
+    {
+      "scope": "test/representative",
+      "family": "spelling.insert_character",
+      "observed": 21,
+      "nominal_floor": 100,
+      "recent_gain": 0,
+      "window_seconds": 299.9785077571869,
+      "eta_hours": null
+    }
+  ],
+  "ro": [],
+  "uk": [],
+  "lv": [],
+  "lt": []
+}

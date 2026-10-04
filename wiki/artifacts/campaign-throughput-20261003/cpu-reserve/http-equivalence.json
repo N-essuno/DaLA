@@ -1,0 +1,114 @@
+[
+  {
+    "language": "en-US",
+    "text": "The children were playing in the garden when their mother called them.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.01577508682385087,
+    "close_seconds": 0.012771697714924812
+  },
+  {
+    "language": "en-US",
+    "text": "She go to school every day.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.060610311571508646,
+    "close_seconds": 0.01835712231695652
+  },
+  {
+    "language": "en-US",
+    "text": "He bought an book yesterday.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.08367804205045104,
+    "close_seconds": 0.01631787419319153
+  },
+  {
+    "language": "en-US",
+    "text": "Their house is larger than ours.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.05765453306958079,
+    "close_seconds": 0.01559557719156146
+  },
+  {
+    "language": "en-US",
+    "text": "They have went to the park.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.05631671100854874,
+    "close_seconds": 0.013205450028181076
+  },
+  {
+    "language": "en-US",
+    "text": "The colour of the theatre was unusual.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.058770403265953064,
+    "close_seconds": 0.011629008688032627
+  },
+  {
+    "language": "en-US",
+    "text": "This sentence contains a speling error.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.057400600984692574,
+    "close_seconds": 0.015318991150707006
+  },
+  {
+    "language": "en-US",
+    "text": "The dog wagged its tail.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.05656169913709164,
+    "close_seconds": 0.011055476032197475
+  },
+  {
+    "language": "en-GB",
+    "text": "The children were playing in the garden when their mother called them.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.057965701911598444,
+    "close_seconds": 0.015899204183369875
+  },
+  {
+    "language": "en-GB",
+    "text": "She go to school every day.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.059175482019782066,
+    "close_seconds": 0.016242159996181726
+  },
+  {
+    "language": "en-GB",
+    "text": "He bought an book yesterday.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.05972956493496895,
+    "close_seconds": 0.015139791183173656
+  },
+  {
+    "language": "en-GB",
+    "text": "Their house is larger than ours.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.05981071759015322,
+    "close_seconds": 0.015291448682546616
+  },
+  {
+    "language": "en-GB",
+    "text": "They have went to the park.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.06378404702991247,
+    "close_seconds": 0.02096649818122387
+  },
+  {
+    "language": "en-GB",
+    "text": "The colour of the theatre was unusual.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.06081214500591159,
+    "close_seconds": 0.021037055179476738
+  },
+  {
+    "language": "en-GB",
+    "text": "This sentence contains a speling error.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.06200822489336133,
+    "close_seconds": 0.015458301175385714
+  },
+  {
+    "language": "en-GB",
+    "text": "The dog wagged its tail.",
+    "identical_full_response": true,
+    "keepalive_seconds": 0.057496966794133186,
+    "close_seconds": 0.013371629640460014
+  }
+]

@@ -1,0 +1,452 @@
+{
+  "status": {
+    "language": "fa",
+    "stage": "ready_for_gpu_audit",
+    "complete": true,
+    "elapsed_seconds": 2934.2063343524933,
+    "workers": 190,
+    "counts": {
+      "sentences": 8993246,
+      "source_length": 2915546,
+      "completed_fresh": 909833,
+      "deferred_old_original": 243233,
+      "source_source_dictionary_unknown": 1304933,
+      "source_no_main_subject": 920009,
+      "source_fragment_or_format": 1045380,
+      "source_standalone_subordinate": 298287,
+      "source_no_finite_main_verb": 357738,
+      "source_source_extraction_risk": 93451,
+      "source_nonprose_or_quotation": 275704,
+      "parser_no_aligned_sentence": 12735,
+      "source_punctuation_spacing": 47853,
+      "source_source_morphology_conflict": 26360,
+      "source_truncated_initial_reference": 3106,
+      "source_agent_exclusion": 5,
+      "prior_text_split_conflict": 5574,
+      "quarantined_document_chunks": 3904,
+      "coverage_no_required_edit": 1372743,
+      "available_family:grammar.verb_number_agreement": 18265,
+      "generated": 86681,
+      "generated_family:grammar.verb_number_agreement": 17830,
+      "screened_family:grammar.verb_number_agreement": 16814,
+      "local_pass": 83578,
+      "available_family:grammar.noun_number": 36798,
+      "generated_family:grammar.noun_number": 23391,
+      "screened_family:grammar.noun_number": 21799,
+      "retained_pairs": 59873,
+      "unique_clean_candidates": 48949,
+      "available_family:grammar.object_marking": 6604,
+      "generated_family:grammar.object_marking": 6672,
+      "screened_family:grammar.object_marking": 6310,
+      "source_audited_source_exclusion": 2,
+      "available_family:grammar.perfect_participle": 33878,
+      "generated_family:grammar.perfect_participle": 34089,
+      "screened_family:grammar.perfect_participle": 34089,
+      "available_family:grammar.subordinate_mood": 3243,
+      "generated_family:grammar.subordinate_mood": 3258,
+      "screened_family:grammar.subordinate_mood": 3119,
+      "duplicate_new_pair": 22002,
+      "cross_scope_text": 644,
+      "available_family:grammar.governed_infinitive": 2017,
+      "generated_family:grammar.governed_infinitive": 2023,
+      "screened_family:grammar.governed_infinitive": 2023,
+      "pool_quota_surplus": 2,
+      "coverage_skip_obsolete_candidate": 2,
+      "completed_fallback": 194911,
+      "excluded_v1_pair": 3103
+    },
+    "pair_targets": {
+      "train/representative": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "validation/representative": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "validation/challenge": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "test/representative": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "test/challenge": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      }
+    },
+    "retained_by_error_count": {
+      "train/representative": {
+        "1": 47385,
+        "2": 784,
+        "3": 10,
+        "4": 2,
+        "5": 0,
+        "6": 0
+      },
+      "validation/representative": {
+        "1": 2815,
+        "2": 41,
+        "3": 2,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "validation/challenge": {
+        "1": 2826,
+        "2": 32,
+        "3": 2,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "test/representative": {
+        "1": 2967,
+        "2": 44,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "test/challenge": {
+        "1": 2923,
+        "2": 40,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      }
+    },
+    "families": {
+      "train/representative": {
+        "grammar.governed_infinitive": 1600,
+        "grammar.noun_number": 14387,
+        "grammar.object_marking": 4401,
+        "grammar.perfect_participle": 15035,
+        "grammar.subordinate_mood": 2173,
+        "grammar.verb_number_agreement": 10891
+      },
+      "validation/representative": {
+        "grammar.governed_infinitive": 100,
+        "grammar.noun_number": 819,
+        "grammar.object_marking": 270,
+        "grammar.perfect_participle": 885,
+        "grammar.subordinate_mood": 143,
+        "grammar.verb_number_agreement": 655
+      },
+      "validation/challenge": {
+        "grammar.governed_infinitive": 100,
+        "grammar.noun_number": 855,
+        "grammar.object_marking": 279,
+        "grammar.perfect_participle": 857,
+        "grammar.subordinate_mood": 137,
+        "grammar.verb_number_agreement": 641
+      },
+      "test/representative": {
+        "grammar.governed_infinitive": 100,
+        "grammar.noun_number": 907,
+        "grammar.object_marking": 288,
+        "grammar.perfect_participle": 916,
+        "grammar.subordinate_mood": 151,
+        "grammar.verb_number_agreement": 664
+      },
+      "test/challenge": {
+        "grammar.governed_infinitive": 100,
+        "grammar.noun_number": 849,
+        "grammar.object_marking": 292,
+        "grammar.perfect_participle": 956,
+        "grammar.subordinate_mood": 135,
+        "grammar.verb_number_agreement": 648
+      }
+    },
+    "coverage_waivers": [],
+    "coverage_requirements_met": false,
+    "family_recovery_targets": {
+      "train/representative": {
+        "grammar.noun_number": 32000,
+        "grammar.verb_number_agreement": 32000,
+        "grammar.object_marking": 24000,
+        "grammar.perfect_participle": 48000,
+        "grammar.subordinate_mood": 8000,
+        "grammar.governed_infinitive": 1600
+      },
+      "validation/representative": {
+        "grammar.noun_number": 2000,
+        "grammar.verb_number_agreement": 2000,
+        "grammar.object_marking": 1500,
+        "grammar.perfect_participle": 3000,
+        "grammar.subordinate_mood": 500,
+        "grammar.governed_infinitive": 100
+      },
+      "validation/challenge": {
+        "grammar.noun_number": 2000,
+        "grammar.verb_number_agreement": 2000,
+        "grammar.object_marking": 1500,
+        "grammar.perfect_participle": 3000,
+        "grammar.subordinate_mood": 500,
+        "grammar.governed_infinitive": 100
+      },
+      "test/representative": {
+        "grammar.noun_number": 2000,
+        "grammar.verb_number_agreement": 2000,
+        "grammar.object_marking": 1500,
+        "grammar.perfect_participle": 3000,
+        "grammar.subordinate_mood": 500,
+        "grammar.governed_infinitive": 100
+      },
+      "test/challenge": {
+        "grammar.noun_number": 2000,
+        "grammar.verb_number_agreement": 2000,
+        "grammar.object_marking": 1500,
+        "grammar.perfect_participle": 3000,
+        "grammar.subordinate_mood": 500,
+        "grammar.governed_infinitive": 100
+      }
+    },
+    "observed_family_floors_met": true,
+    "gpu_audit": "not_started",
+    "quality": "local_screening_only_not_accepted",
+    "prior_index_sha256": "6d4b857aae512a3f8a4d5f92134ddc63479b0b382748c3d4946ec9f2d067c00b"
+  },
+  "breadth": {
+    "language": "fa",
+    "counts": {
+      "pairs": 58971,
+      "pairs:test/challenge": 2891,
+      "with_grammar": 58971,
+      "pairs:train/representative": 47568,
+      "pairs:validation/representative": 2786,
+      "pairs:test/representative": 2903,
+      "pairs:validation/challenge": 2823,
+      "controls": 48258,
+      "controls:train/representative": 38968,
+      "controls:validation/challenge": 2276,
+      "controls:test/representative": 2375,
+      "controls:validation/representative": 2289,
+      "controls:test/challenge": 2350
+    },
+    "duplicate_clean_controls": 0,
+    "pending_checker_rows": 0,
+    "unique_originals": 56802,
+    "source_documents": 39232,
+    "families": {
+      "all": {
+        "grammar.governed_infinitive": {
+          "pairs": 1954,
+          "unique_originals": 1937,
+          "unique_original_forms": 25
+        },
+        "grammar.noun_number": {
+          "pairs": 17593,
+          "unique_originals": 16792,
+          "unique_original_forms": 195
+        },
+        "grammar.object_marking": {
+          "pairs": 5477,
+          "unique_originals": 5416,
+          "unique_original_forms": 704
+        },
+        "grammar.perfect_participle": {
+          "pairs": 18217,
+          "unique_originals": 17916,
+          "unique_original_forms": 29
+        },
+        "grammar.subordinate_mood": {
+          "pairs": 2721,
+          "unique_originals": 2707,
+          "unique_original_forms": 77
+        },
+        "grammar.verb_number_agreement": {
+          "pairs": 13360,
+          "unique_originals": 13242,
+          "unique_original_forms": 77
+        }
+      },
+      "test/challenge": {
+        "grammar.governed_infinitive": {
+          "pairs": 96,
+          "unique_originals": 96,
+          "unique_original_forms": 17
+        },
+        "grammar.noun_number": {
+          "pairs": 829,
+          "unique_originals": 800,
+          "unique_original_forms": 92
+        },
+        "grammar.object_marking": {
+          "pairs": 287,
+          "unique_originals": 284,
+          "unique_original_forms": 125
+        },
+        "grammar.perfect_participle": {
+          "pairs": 919,
+          "unique_originals": 901,
+          "unique_original_forms": 27
+        },
+        "grammar.subordinate_mood": {
+          "pairs": 135,
+          "unique_originals": 134,
+          "unique_original_forms": 19
+        },
+        "grammar.verb_number_agreement": {
+          "pairs": 642,
+          "unique_originals": 636,
+          "unique_original_forms": 40
+        }
+      },
+      "test/representative": {
+        "grammar.governed_infinitive": {
+          "pairs": 90,
+          "unique_originals": 89,
+          "unique_original_forms": 12
+        },
+        "grammar.noun_number": {
+          "pairs": 872,
+          "unique_originals": 842,
+          "unique_original_forms": 96
+        },
+        "grammar.object_marking": {
+          "pairs": 286,
+          "unique_originals": 284,
+          "unique_original_forms": 134
+        },
+        "grammar.perfect_participle": {
+          "pairs": 871,
+          "unique_originals": 858,
+          "unique_original_forms": 26
+        },
+        "grammar.subordinate_mood": {
+          "pairs": 150,
+          "unique_originals": 150,
+          "unique_original_forms": 21
+        },
+        "grammar.verb_number_agreement": {
+          "pairs": 646,
+          "unique_originals": 640,
+          "unique_original_forms": 43
+        }
+      },
+      "train/representative": {
+        "grammar.governed_infinitive": {
+          "pairs": 1581,
+          "unique_originals": 1566,
+          "unique_original_forms": 24
+        },
+        "grammar.noun_number": {
+          "pairs": 14229,
+          "unique_originals": 13545,
+          "unique_original_forms": 188
+        },
+        "grammar.object_marking": {
+          "pairs": 4360,
+          "unique_originals": 4310,
+          "unique_original_forms": 627
+        },
+        "grammar.perfect_participle": {
+          "pairs": 14744,
+          "unique_originals": 14495,
+          "unique_original_forms": 29
+        },
+        "grammar.subordinate_mood": {
+          "pairs": 2160,
+          "unique_originals": 2148,
+          "unique_original_forms": 74
+        },
+        "grammar.verb_number_agreement": {
+          "pairs": 10793,
+          "unique_originals": 10697,
+          "unique_original_forms": 76
+        }
+      },
+      "validation/challenge": {
+        "grammar.governed_infinitive": {
+          "pairs": 97,
+          "unique_originals": 97,
+          "unique_original_forms": 17
+        },
+        "grammar.noun_number": {
+          "pairs": 846,
+          "unique_originals": 818,
+          "unique_original_forms": 89
+        },
+        "grammar.object_marking": {
+          "pairs": 276,
+          "unique_originals": 273,
+          "unique_original_forms": 123
+        },
+        "grammar.perfect_participle": {
+          "pairs": 840,
+          "unique_originals": 832,
+          "unique_original_forms": 28
+        },
+        "grammar.subordinate_mood": {
+          "pairs": 135,
+          "unique_originals": 134,
+          "unique_original_forms": 23
+        },
+        "grammar.verb_number_agreement": {
+          "pairs": 638,
+          "unique_originals": 634,
+          "unique_original_forms": 39
+        }
+      },
+      "validation/representative": {
+        "grammar.governed_infinitive": {
+          "pairs": 90,
+          "unique_originals": 89,
+          "unique_original_forms": 14
+        },
+        "grammar.noun_number": {
+          "pairs": 817,
+          "unique_originals": 787,
+          "unique_original_forms": 89
+        },
+        "grammar.object_marking": {
+          "pairs": 268,
+          "unique_originals": 265,
+          "unique_original_forms": 113
+        },
+        "grammar.perfect_participle": {
+          "pairs": 843,
+          "unique_originals": 830,
+          "unique_original_forms": 28
+        },
+        "grammar.subordinate_mood": {
+          "pairs": 141,
+          "unique_originals": 141,
+          "unique_original_forms": 22
+        },
+        "grammar.verb_number_agreement": {
+          "pairs": 641,
+          "unique_originals": 635,
+          "unique_original_forms": 35
+        }
+      }
+    },
+    "validation": "Full gzip/JSON traversal, language and original/document-scope checks. Counts measure exported CPU candidates, not GPU acceptance or native human validation."
+  },
+  "coverage_satisfied": false,
+  "note": "CPU supplemental pool only; original parent preserved. Unmet targets remain explicit. GPU audit and balanced selection pending."
+}

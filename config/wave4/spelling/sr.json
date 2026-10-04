@@ -1,0 +1,241 @@
+{
+  "language": "sr",
+  "candidates_sha256": "32d55e972d1ffb45ac25d35ef698d3a646bc4026ec813b1c8ecfe4b30ab56324",
+  "accepted": [
+    {
+      "correct": "amfiteatar",
+      "incorrect": "anfiteatar"
+    },
+    {
+      "correct": "astma",
+      "incorrect": "asma"
+    },
+    {
+      "correct": "asfalt",
+      "incorrect": "asvalt"
+    },
+    {
+      "correct": "ataše",
+      "incorrect": "ateše"
+    },
+    {
+      "correct": "atmosfera",
+      "incorrect": "atmosvera"
+    },
+    {
+      "correct": "apsorpcija",
+      "incorrect": "absorpcija"
+    },
+    {
+      "correct": "apsces",
+      "incorrect": "absces"
+    },
+    {
+      "correct": "avijacija",
+      "incorrect": "avijacia"
+    },
+    {
+      "correct": "avion",
+      "incorrect": "avijon"
+    },
+    {
+      "correct": "batinanje",
+      "incorrect": "batinjanje"
+    },
+    {
+      "correct": "beživotan",
+      "incorrect": "bezživotan"
+    },
+    {
+      "correct": "bekstvo",
+      "incorrect": "begstvo"
+    },
+    {
+      "correct": "besadržajan",
+      "incorrect": "bezsadržajan"
+    },
+    {
+      "correct": "brojilac",
+      "incorrect": "brojioc"
+    },
+    {
+      "correct": "bespredmetan",
+      "incorrect": "bezpredmetan"
+    },
+    {
+      "correct": "bacil",
+      "incorrect": "bakcil"
+    },
+    {
+      "correct": "varilac",
+      "incorrect": "varioc"
+    },
+    {
+      "correct": "vegetarijanac",
+      "incorrect": "vegeterijanac"
+    },
+    {
+      "correct": "virtuoz",
+      "incorrect": "virtouz"
+    },
+    {
+      "correct": "vođstvo",
+      "incorrect": "voćstvo"
+    },
+    {
+      "correct": "vanbračni",
+      "incorrect": "vambračni"
+    },
+    {
+      "correct": "varijacija",
+      "incorrect": "varijacia"
+    },
+    {
+      "correct": "galerijski",
+      "incorrect": "galeriski"
+    },
+    {
+      "correct": "garancija",
+      "incorrect": "garancia"
+    },
+    {
+      "correct": "guljenje",
+      "incorrect": "gulenje"
+    },
+    {
+      "correct": "genije",
+      "incorrect": "genie"
+    },
+    {
+      "correct": "glatka",
+      "incorrect": "gladka"
+    },
+    {
+      "correct": "gledalac",
+      "incorrect": "gledaoc"
+    },
+    {
+      "correct": "gonilac",
+      "incorrect": "gonioc"
+    },
+    {
+      "correct": "dvanaest",
+      "incorrect": "dvanajeset"
+    },
+    {
+      "correct": "delilac",
+      "incorrect": "delioc"
+    },
+    {
+      "correct": "determinanta",
+      "incorrect": "determinata"
+    },
+    {
+      "correct": "detinjstvo",
+      "incorrect": "detinstvo"
+    },
+    {
+      "correct": "dojilja",
+      "incorrect": "doilja"
+    },
+    {
+      "correct": "dopuštati",
+      "incorrect": "dopustati"
+    },
+    {
+      "correct": "egzodus",
+      "incorrect": "eksodus"
+    },
+    {
+      "correct": "ekstrakt",
+      "incorrect": "ekstrat"
+    },
+    {
+      "correct": "espreso",
+      "incorrect": "ekspreso"
+    },
+    {
+      "correct": "evaluacija",
+      "incorrect": "evaulacija"
+    },
+    {
+      "correct": "eventualno",
+      "incorrect": "eventuelno"
+    },
+    {
+      "correct": "egzaktnost",
+      "incorrect": "egzaknost"
+    },
+    {
+      "correct": "ekstazija",
+      "incorrect": "ekstazia"
+    },
+    {
+      "correct": "ekshumacija",
+      "incorrect": "eshumacija"
+    },
+    {
+      "correct": "eksces",
+      "incorrect": "ekces"
+    },
+    {
+      "correct": "ekcem",
+      "incorrect": "ekscem"
+    },
+    {
+      "correct": "embrion",
+      "incorrect": "enbrion"
+    },
+    {
+      "correct": "završeci",
+      "incorrect": "završetci"
+    },
+    {
+      "correct": "zadnjonepčani",
+      "incorrect": "zadnjenepčani"
+    },
+    {
+      "correct": "zumbul",
+      "incorrect": "zunbul"
+    }
+  ],
+  "evidence_kind": "published_curated_spelling_examples",
+  "source_receipts": [
+    {
+      "url": "https://www.pismenica.rs/najcesce-pravopisne-greske-na-slovo-a/?lang=lat",
+      "html_sha256": "30f142a00545d854a2082cf9fd45a76f845792ba8bae6952c0f7afb47ae9df44",
+      "rows_sha256": "94700533d5e5fcdfdda02535963d065800d151c618901715f1e9008ea6a7b1fc"
+    },
+    {
+      "url": "https://www.pismenica.rs/najcesce-pravopisne-greske-na-slovo-b/?lang=lat",
+      "html_sha256": "a5be7b2f6707c57c8f760c291a7a58ca3069cff6ad392ddb1375d1b792b4cd33",
+      "rows_sha256": "67a7b024f87e8d4e8c03a8ad9cdc04811e43f21ad23edc9407bc0f9c0b070b38"
+    },
+    {
+      "url": "https://www.pismenica.rs/najcesce-pravopisne-greske-na-slovo-v/?lang=lat",
+      "html_sha256": "b5479a60b6b1dc993ec11e5a1d34c73c231b1d7a9b721e19567c0c34f36669f6",
+      "rows_sha256": "203036967c81429321025a8c84210b29c7c38219b080bc349f168736f22b4d8e"
+    },
+    {
+      "url": "https://www.pismenica.rs/najcesce-pravopisne-greske-na-slovo-g/?lang=lat",
+      "html_sha256": "44a5e06219ecd656390364f7c7c8c1097304401103818df22cc96fbc20cb8d7a",
+      "rows_sha256": "341047ba90625e911e3215c6de1fc10c0cf91bb9f204aed99f6a7eb3ea68f52c"
+    },
+    {
+      "url": "https://www.pismenica.rs/najcesce-pravopisne-greske-na-slovo-d/?lang=lat",
+      "html_sha256": "40e9a7f0042a05addfe9528af41ef2f4e12805b1e786b7038d810ec78f869d0d",
+      "rows_sha256": "21ceba36859d7d9de79ad6f8f0b83a025e920a5e52d70e3ec81c9da81da110e8"
+    },
+    {
+      "url": "https://www.pismenica.rs/najcesce-pravopisne-greske-na-slovo-e/?lang=lat",
+      "html_sha256": "05a6aaf172332877b9aa6e20a37703efdddaa9294fc088505bf762428451b061",
+      "rows_sha256": "c963a3a4092efbfaf39baf8d64a0882b9e17c59e2b0eca18cd8a1dcff73927ff"
+    },
+    {
+      "url": "https://www.pismenica.rs/najcesce-pravopisne-greske/?lang=lat",
+      "html_sha256": "02ca346ee1e97b734667681ee28e0ff39bba3e51fd95706d8eade5651e4182ce",
+      "rows_sha256": "df79b3c7ceafa7cc57f0f024d67bc49abf8907d55b4076d65de70a3b1dbca9d6"
+    }
+  ],
+  "review": "Agent-selected single-word nonword spelling facts from native Serbian editorial guidance. Excludes real-word morphological alternatives, ekavian/ijekavian switches, cross-standard vocabulary substitutions, names, style and spacing. Dictionary checked; no natural frequencies or native human validation claimed."
+}

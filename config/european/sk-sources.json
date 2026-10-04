@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "pilot_max_sentences": 3000,
+      "name": "UD_Slovak-SNK",
+      "language": "sk",
+      "path": "/work/mimir/DaLA/la_output/resources/european/sk/sk_snk-ud-train.conllu",
+      "revision": "c3dd2f1db5f9736ccfab85c7c68357111259060e",
+      "sha256": "086b3ec1b48bc5942ac42ae274d9a26a75633152b1d444c649369aa4faa5d825",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Slovak-SNK/c3dd2f1db5f9736ccfab85c7c68357111259060e/sk_snk-ud-train.conllu",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

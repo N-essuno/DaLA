@@ -1,0 +1,117 @@
+{
+  "language": "es",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "subordinate_mood",
+      "suffix": "v2_required_subjunctive",
+      "context": "subordinate_mood",
+      "feature": "Mood",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sub",
+        "Subj"
+      ],
+      "to_values": [
+        "Ind"
+      ],
+      "marker_phrases": [
+        [
+          "para",
+          "que"
+        ]
+      ],
+      "clause_relations": [
+        "advcl",
+        "ccomp",
+        "xcomp"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Tense": [
+          "Pres"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Person": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "grammar_evidence": {
+      "language": "es",
+      "url": "https://www.fundeu.es/recomendacion/porque-porque-por-que-y-por-que-935/",
+      "scope": "Required subjunctive under explicit listed marker; indicative alternative, same lemma/person/number/tense. No mood-changing causal or factual alternatives."
+    },
+    "nominal_subject_agreement": {
+      "language": "es",
+      "url": "https://universaldependencies.org/es/feat/Person.html",
+      "additional_urls": [
+        "https://universaldependencies.org/es/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    }
+  }
+}

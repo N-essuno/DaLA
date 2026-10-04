@@ -1,0 +1,185 @@
+{
+  "at": "2026-10-04T03:25:34.163848+00:00",
+  "status": "cpu_exports_complete_gpu_audit_pending",
+  "languages": {
+    "da": {
+      "candidate_pairs": 959046,
+      "clean_controls": 738335,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/da"
+    },
+    "en": {
+      "candidate_pairs": 959449,
+      "clean_controls": 117922,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/en"
+    },
+    "nl": {
+      "candidate_pairs": 1002884,
+      "clean_controls": 265568,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/nl",
+      "supplement_evidence": "wiki/artifacts/nl-grammar-recovery-completion-20261004.json",
+      "recovery_targets_met": false
+    },
+    "nb": {
+      "candidate_pairs": 809100,
+      "clean_controls": 173358,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/nb"
+    },
+    "nn": {
+      "candidate_pairs": 866859,
+      "clean_controls": 152214,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/nn"
+    },
+    "sv": {
+      "candidate_pairs": 941432,
+      "clean_controls": 72965,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sv"
+    },
+    "is": {
+      "candidate_pairs": 939946,
+      "clean_controls": 191768,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/is"
+    },
+    "fo": {
+      "candidate_pairs": 797048,
+      "clean_controls": 20282,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fo"
+    },
+    "pl": {
+      "candidate_pairs": 958512,
+      "clean_controls": 74103,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/pl"
+    },
+    "de": {
+      "candidate_pairs": 935402,
+      "clean_controls": 286340,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/de"
+    },
+    "fr": {
+      "candidate_pairs": 923562,
+      "clean_controls": 122844,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fr"
+    },
+    "es": {
+      "candidate_pairs": 918734,
+      "clean_controls": 149618,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/es"
+    },
+    "it": {
+      "candidate_pairs": 948401,
+      "clean_controls": 141052,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/it"
+    },
+    "cs": {
+      "candidate_pairs": 947766,
+      "clean_controls": 121239,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/cs"
+    },
+    "pt-PT": {
+      "candidate_pairs": 762855,
+      "clean_controls": 21582,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/pt-PT"
+    },
+    "fi": {
+      "candidate_pairs": 937768,
+      "clean_controls": 219398,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fi"
+    },
+    "et": {
+      "candidate_pairs": 944547,
+      "clean_controls": 222613,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/et"
+    },
+    "ca": {
+      "candidate_pairs": 940694,
+      "clean_controls": 119492,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/ca"
+    },
+    "el": {
+      "candidate_pairs": 944768,
+      "clean_controls": 114161,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/el"
+    },
+    "ro": {
+      "candidate_pairs": 953873,
+      "clean_controls": 85696,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/ro"
+    },
+    "uk": {
+      "candidate_pairs": 936631,
+      "clean_controls": 155232,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/uk"
+    },
+    "lv": {
+      "candidate_pairs": 958937,
+      "clean_controls": 145116,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-baltic-v2/lv"
+    },
+    "lt": {
+      "candidate_pairs": 958063,
+      "clean_controls": 88146,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-baltic-v2/lt"
+    },
+    "hr": {
+      "candidate_pairs": 958561,
+      "clean_controls": 184869,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/hr"
+    },
+    "sl": {
+      "candidate_pairs": 958764,
+      "clean_controls": 179531,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sl"
+    },
+    "hu": {
+      "candidate_pairs": 957860,
+      "clean_controls": 176392,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/hu"
+    },
+    "sk": {
+      "candidate_pairs": 957860,
+      "clean_controls": 111307,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sk"
+    },
+    "bg": {
+      "candidate_pairs": 958071,
+      "clean_controls": 174322,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/bg"
+    },
+    "be": {
+      "candidate_pairs": 958000,
+      "clean_controls": 179669,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/be"
+    },
+    "sr": {
+      "candidate_pairs": 959680,
+      "clean_controls": 391171,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sr"
+    },
+    "bs": {
+      "candidate_pairs": 70619,
+      "clean_controls": 11299,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/bs"
+    },
+    "fa": {
+      "candidate_pairs": 1018656,
+      "clean_controls": 236127,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/fa",
+      "supplement_evidence": "wiki/artifacts/fa-grammar-recovery-completion-20261004.json",
+      "recovery_targets_met": false
+    },
+    "lb": {
+      "candidate_pairs": 46266,
+      "clean_controls": 6315,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/lb"
+    },
+    "sq": {
+      "candidate_pairs": 931356,
+      "clean_controls": 98772,
+      "original_output": "/work/mimir/DaLA/la_output/v2/additional-cpu-v1/sq"
+    }
+  },
+  "totals": {
+    "candidate_pairs": 30021970,
+    "clean_controls": 5548818
+  },
+  "meaning": "Exported candidate pools, including Dutch/Persian supplements. Not audit acceptance or balanced release certification."
+}

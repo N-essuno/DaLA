@@ -1,0 +1,2226 @@
+{
+  "before": {
+    "seconds": [
+      0.34477845998480916,
+      0.3200998450629413,
+      0.28798693092539907,
+      0.281045014038682,
+      0.2719706897623837,
+      0.5198928331956267,
+      0.25194667326286435,
+      0.2670524250715971,
+      0.2590746800415218,
+      0.3339816858060658,
+      0.35801082476973534,
+      0.381980094127357,
+      0.31298719020560384
+    ],
+    "mean": 0.3223697958657375,
+    "outputs": [
+      {
+        "matches": [],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase maakt onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase maakt onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "‘Het’ is hier waarschijnlijk niet het juiste lidwoord omdat businesscase een de-woord is.",
+            "shortMessage": "",
+            "replacements": [
+              {
+                "value": "De businesscase"
+              }
+            ],
+            "offset": 0,
+            "length": 16,
+            "context": {
+              "text": "Het businesscase maakt onderscheid in baten voor de eind...",
+              "offset": 0,
+              "length": 16
+            },
+            "sentence": "Het businesscase maakt onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "HET_FIETS",
+              "subId": "1",
+              "sourceFile": "grammar.xml",
+              "description": "Ik zet het (de) fiets op slot",
+              "issueType": "uncategorized",
+              "category": {
+                "id": "MOM__GRAMMAR__CONSTITUENT_AGREEMENT__NOUN_PHRASE",
+                "name": "noun phrase agreement"
+              }
+            },
+            "ignoreForIncompleteSentence": true,
+            "contextForSureMatch": -1
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 16,
+            "length": 5,
+            "context": {
+              "text": "De businesscase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 16,
+              "length": 5
+            },
+            "sentence": "De businesscase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 13,
+            "context": {
+              "text": "De bussinesscase maakt onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 13
+            },
+            "sentence": "De bussinesscase maakt onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase maakt onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase maakt onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "organisatie"
+              }
+            ],
+            "offset": 77,
+            "length": 11,
+            "context": {
+              "text": "...aten voor de eindgebruikers/burgers, de organistaie en de maatschappij.",
+              "offset": 43,
+              "length": 11
+            },
+            "sentence": "De businescase maakt onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschhappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 95,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de organisatie en de maatschhappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maattschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maattschappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 95,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de organisatie en de maattschappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maattschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "organisatie"
+              }
+            ],
+            "offset": 77,
+            "length": 11,
+            "context": {
+              "text": "...aten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 95,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "organisatie"
+              }
+            ],
+            "offset": 77,
+            "length": 11,
+            "context": {
+              "text": "...aten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+              "offset": 43,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 95,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de ogranisatie en de maatschhappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat ondderscheid in baten voor de ein...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat ondderscheid in baten voor de eindgebru...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "onderscheid"
+              }
+            ],
+            "offset": 21,
+            "length": 12,
+            "context": {
+              "text": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers...",
+              "offset": 21,
+              "length": 12
+            },
+            "sentence": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "organisatie"
+              }
+            ],
+            "offset": 78,
+            "length": 11,
+            "context": {
+              "text": "...aten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 11
+            },
+            "sentence": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 96,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onnderscheid in baten voor de ein...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onnderscheid in baten voor de eindgebru...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "onderscheid"
+              }
+            ],
+            "offset": 21,
+            "length": 12,
+            "context": {
+              "text": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers...",
+              "offset": 21,
+              "length": 12
+            },
+            "sentence": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "organisatie"
+              }
+            ],
+            "offset": 78,
+            "length": 11,
+            "context": {
+              "text": "...aten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 11
+            },
+            "sentence": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 96,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      }
+    ]
+  },
+  "fixed": {
+    "seconds": [
+      0.33711140183731914,
+      0.5409111338667572,
+      0.35202080896124244,
+      0.4290474019944668,
+      0.3209784650243819,
+      0.8230115752667189,
+      0.35003623459488153,
+      0.34689621394500136,
+      0.4020390040241182,
+      0.3250666419044137,
+      0.38586597703397274,
+      0.38303574128076434,
+      0.4610600140877068
+    ],
+    "mean": 0.4197754318324419,
+    "outputs": [
+      {
+        "matches": [],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase maakt onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase maakt onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "‘Het’ is hier waarschijnlijk niet het juiste lidwoord omdat businesscase een de-woord is.",
+            "shortMessage": "",
+            "replacements": [
+              {
+                "value": "De businesscase"
+              }
+            ],
+            "offset": 0,
+            "length": 16,
+            "context": {
+              "text": "Het businesscase maakt onderscheid in baten voor de eind...",
+              "offset": 0,
+              "length": 16
+            },
+            "sentence": "Het businesscase maakt onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "HET_FIETS",
+              "subId": "1",
+              "sourceFile": "grammar.xml",
+              "description": "Ik zet het (de) fiets op slot",
+              "issueType": "uncategorized",
+              "category": {
+                "id": "MOM__GRAMMAR__CONSTITUENT_AGREEMENT__NOUN_PHRASE",
+                "name": "noun phrase agreement"
+              }
+            },
+            "ignoreForIncompleteSentence": true,
+            "contextForSureMatch": -1
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 16,
+            "length": 5,
+            "context": {
+              "text": "De businesscase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 16,
+              "length": 5
+            },
+            "sentence": "De businesscase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 13,
+            "context": {
+              "text": "De bussinesscase maakt onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 13
+            },
+            "sentence": "De bussinesscase maakt onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase maakt onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase maakt onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "organisatie"
+              }
+            ],
+            "offset": 77,
+            "length": 11,
+            "context": {
+              "text": "...aten voor de eindgebruikers/burgers, de organistaie en de maatschappij.",
+              "offset": 43,
+              "length": 11
+            },
+            "sentence": "De businescase maakt onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschhappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 95,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de organisatie en de maatschhappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maattschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maattschappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 95,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de organisatie en de maattschappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maattschappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "organisatie"
+              }
+            ],
+            "offset": 77,
+            "length": 11,
+            "context": {
+              "text": "...aten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 95,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eind...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onderscheid in baten voor de eindgebrui...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "organisatie"
+              }
+            ],
+            "offset": 77,
+            "length": 11,
+            "context": {
+              "text": "...aten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+              "offset": 43,
+              "length": 11
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 95,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de ogranisatie en de maatschhappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat ondderscheid in baten voor de ein...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat ondderscheid in baten voor de eindgebru...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "onderscheid"
+              }
+            ],
+            "offset": 21,
+            "length": 12,
+            "context": {
+              "text": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers...",
+              "offset": 21,
+              "length": 12
+            },
+            "sentence": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "organisatie"
+              }
+            ],
+            "offset": 78,
+            "length": 11,
+            "context": {
+              "text": "...aten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 11
+            },
+            "sentence": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 96,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      },
+      {
+        "matches": [
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "businesscase"
+              }
+            ],
+            "offset": 3,
+            "length": 11,
+            "context": {
+              "text": "De businescase makat onnderscheid in baten voor de ein...",
+              "offset": 3,
+              "length": 11
+            },
+            "sentence": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "‘makat’ zou fout kunnen zijn. Misschien bedoelt u: “maakt”",
+            "shortMessage": "Vergissing?",
+            "replacements": [
+              {
+                "value": "maakt"
+              }
+            ],
+            "offset": 15,
+            "length": 5,
+            "context": {
+              "text": "De businescase makat onnderscheid in baten voor de eindgebru...",
+              "offset": 15,
+              "length": 5
+            },
+            "sentence": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "Other"
+            },
+            "rule": {
+              "id": "NL_SIMPLE_REPLACE_MAKAT",
+              "description": "Snelle correctie van veel voorkomende vergissingen (makat)",
+              "issueType": "misspelling",
+              "category": {
+                "id": "VERGISSINGEN",
+                "name": "Vergissingen"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "onderscheid"
+              }
+            ],
+            "offset": 21,
+            "length": 12,
+            "context": {
+              "text": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers...",
+              "offset": 21,
+              "length": 12
+            },
+            "sentence": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "organisatie"
+              }
+            ],
+            "offset": 78,
+            "length": 11,
+            "context": {
+              "text": "...aten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 11
+            },
+            "sentence": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          },
+          {
+            "message": "Er is een mogelijke spelfout gevonden.",
+            "shortMessage": "Spelfout",
+            "replacements": [
+              {
+                "value": "maatschappij"
+              }
+            ],
+            "offset": 96,
+            "length": 13,
+            "context": {
+              "text": "...ebruikers/burgers, de organistaie en de maatschhappij.",
+              "offset": 43,
+              "length": 13
+            },
+            "sentence": "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+            "type": {
+              "typeName": "UnknownWord"
+            },
+            "rule": {
+              "id": "MORFOLOGIK_RULE_NL_NL",
+              "description": "Waarschijnlijk een spelfout",
+              "issueType": "misspelling",
+              "category": {
+                "id": "TYPOS",
+                "name": "Mogelijke typefouten"
+              }
+            },
+            "ignoreForIncompleteSentence": false,
+            "contextForSureMatch": 0
+          }
+        ],
+        "warnings": {
+          "incompleteResults": false
+        }
+      }
+    ]
+  },
+  "same_results": true,
+  "texts": [
+    "De businesscase maakt onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+    "De businescase maakt onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+    "Het businesscase maakt onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+    "De businesscase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+    "De bussinesscase maakt onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+    "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschappij.",
+    "De businescase maakt onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschappij.",
+    "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maatschhappij.",
+    "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organisatie en de maattschappij.",
+    "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+    "De businescase makat onderscheid in baten voor de eindgebruikers/burgers, de ogranisatie en de maatschhappij.",
+    "De businescase makat ondderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij.",
+    "De businescase makat onnderscheid in baten voor de eindgebruikers/burgers, de organistaie en de maatschhappij."
+  ]
+}

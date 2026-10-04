@@ -1,0 +1,210 @@
+[
+  {
+    "correct": "absolvents",
+    "incorrect": "apsolvents",
+    "url": "https://skrivanek.lv/absolvents-pret-apsolvents/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "acetons",
+    "incorrect": "acitons",
+    "url": "https://skrivanek.lv/acetons-vai-acitons/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "akordeons",
+    "incorrect": "akardions",
+    "url": "https://skrivanek.lv/akardions-akardeons-vai-akordeons/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "akordeons",
+    "incorrect": "akardeons",
+    "url": "https://skrivanek.lv/akardions-akardeons-vai-akordeons/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "aklimatizēties",
+    "incorrect": "atklimatizēties",
+    "url": "https://skrivanek.lv/aklimatizeties-pret-atklimatizeties/",
+    "allowed_pos": [
+      "VERB"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "alkohols",
+    "incorrect": "alkahols",
+    "url": "https://skrivanek.lv/alkahols-pret-alkohols/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "antibakteriāls",
+    "incorrect": "antibaktriāls",
+    "url": "https://skrivanek.lv/antibakterials-vai-antibaktrials-vai-antibaktreals/",
+    "allowed_pos": [
+      "ADJ"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "antibakteriāls",
+    "incorrect": "antibaktreāls",
+    "url": "https://skrivanek.lv/antibakterials-vai-antibaktrials-vai-antibaktreals/",
+    "allowed_pos": [
+      "ADJ"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "aperitīvs",
+    "incorrect": "aperatīvs",
+    "url": "https://skrivanek.lv/aperativs-pret-aperetivs-pret-aperitivs/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "aperitīvs",
+    "incorrect": "aperetīvs",
+    "url": "https://skrivanek.lv/aperativs-pret-aperetivs-pret-aperitivs/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "aplaudēt",
+    "incorrect": "applaudēt",
+    "url": "https://skrivanek.lv/aplaudet-pret-applaudet/",
+    "allowed_pos": [
+      "VERB"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "apprecēties",
+    "incorrect": "aprecēties",
+    "url": "https://skrivanek.lv/appreceties-vai-apreceties/",
+    "allowed_pos": [
+      "VERB"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "asistents",
+    "incorrect": "asistants",
+    "url": "https://skrivanek.lv/asistants-pret-asistents/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "atainojums",
+    "incorrect": "attainojums",
+    "url": "https://skrivanek.lv/atainojums-pret-attainojums/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "atvilktne",
+    "incorrect": "atvilkne",
+    "url": "https://skrivanek.lv/atvilkne-pret-atvilktne/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "baterija",
+    "incorrect": "batereja",
+    "url": "https://skrivanek.lv/batereja-pret-baterija/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "baterija",
+    "incorrect": "batareja",
+    "url": "https://skrivanek.lv/batereja-pret-baterija/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "benzīns",
+    "incorrect": "bendzīns",
+    "url": "https://skrivanek.lv/bendzins-pret-benzins/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "želatīns",
+    "incorrect": "želantīns",
+    "url": "https://skrivanek.lv/zelatins-pret-zelantins/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "oriģināls",
+    "incorrect": "orģināls",
+    "url": "https://skrivanek.lv/originals-pret-orginals/",
+    "allowed_pos": [
+      "ADJ",
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "dilemma",
+    "incorrect": "dilema",
+    "url": "https://skrivanek.lv/dilema-pret-dilemma/",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "abonements",
+    "incorrect": "abonaments",
+    "url": "https://www.valodaskonsultacijas.lv/en/questions/976",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  },
+  {
+    "correct": "abonements",
+    "incorrect": "abonoments",
+    "url": "https://www.valodaskonsultacijas.lv/en/questions/976",
+    "allowed_pos": [
+      "NOUN"
+    ],
+    "evidence_kind": "authored_language_advice_spelling_not_frequency"
+  }
+]

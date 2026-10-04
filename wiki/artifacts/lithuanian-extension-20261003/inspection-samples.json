@@ -1,0 +1,660 @@
+{
+  "status": "agent inspection; no human linguistic validation",
+  "sampling": "first two selected pairs per realized rule; not random precision estimate",
+  "samples": {
+    "lt_adjective_gender_ud": [
+      {
+        "pair_id": "cf2195ee12cb9f93a31d1e19",
+        "original": "Per porą metų valdančiojo režimo autoritetas arba tai, kas iš jo buvo belikę, tarp paprastų žmonių, kurie sudarė sovietinės visuomenės daugumą ir kuriems kukli asmeninė gerovė buvo svarbiau nei komunizmo statyba ar Lietuvos išvadavimas, žlugo.",
+        "corrupted": "Per porą metų valdančiojo režimo autoritetas arba tai, kas iš jo buvo belikę, tarp paprastų žmonių, kurie sudarė sovietinio visuomenės daugumą ir kuriems kukli asmeninė gerovė buvo svarbiau nei komunizmo statyba ar Lietuvos išvadavimas, žlugo.",
+        "edits": [
+          {
+            "corrupted_end": 123,
+            "corrupted_start": 113,
+            "corruption_type": "adjective_gender",
+            "end": 123,
+            "original": "sovietinės",
+            "protected_tokens": [
+              21,
+              22
+            ],
+            "replacement": "sovietinio",
+            "rule_id": "lt_adjective_gender_ud",
+            "start": 113
+          }
+        ]
+      },
+      {
+        "pair_id": "76f250dffb4f269bc1d31e4b",
+        "original": "Lietuvoje nuo 1918 m. iki dabar išskirtinai dominavo konservatyvių bei liberalių pažiūrų ideologijos (išskyrus primestą sovietinės okupacijos laikotarpį), kurios skatino individualią ar šeimos atsakomybę už savo gerovę.",
+        "corrupted": "Lietuvoje nuo 1918 m. iki dabar išskirtinai dominavo konservatyvių bei liberalių pažiūrų ideologijos (išskyrus primestą sovietinio okupacijos laikotarpį), kurios skatino individualią ar šeimos atsakomybę už savo gerovę.",
+        "edits": [
+          {
+            "corrupted_end": 130,
+            "corrupted_start": 120,
+            "corruption_type": "adjective_gender",
+            "end": 130,
+            "original": "sovietinės",
+            "protected_tokens": [
+              17,
+              18
+            ],
+            "replacement": "sovietinio",
+            "rule_id": "lt_adjective_gender_ud",
+            "start": 120
+          }
+        ]
+      }
+    ],
+    "lt_determiner_case_ud": [
+      {
+        "pair_id": "a4ce6f579c72e59966af3b62",
+        "original": "Šiuo atveju posėdžio pirmininkas neturi teisės susilaikyti.",
+        "corrupted": "Šio atveju posėdžio pirmininkas neturi teisės susilaikyti.",
+        "edits": [
+          {
+            "corrupted_end": 3,
+            "corrupted_start": 0,
+            "corruption_type": "determiner_case",
+            "end": 4,
+            "original": "Šiuo",
+            "protected_tokens": [
+              0,
+              1
+            ],
+            "replacement": "Šio",
+            "rule_id": "lt_determiner_case_ud",
+            "start": 0
+          }
+        ]
+      },
+      {
+        "pair_id": "14573157a30467c1db89f8ce",
+        "original": "Atitinkamai kultūros politika turėtų būti siejama ne tik su dabartine Lietuvos teritorija, bet ir aprėpti visą emigracijos tinklą, kuriant ir palaikant juos jungiančią Lietuvos kultūros erdvę.",
+        "corrupted": "Atitinkamai kultūros politika turėtų būti siejama ne tik su dabartine Lietuvos teritorija, bet ir aprėpti viso emigracijos tinklą, kuriant ir palaikant juos jungiančią Lietuvos kultūros erdvę.",
+        "edits": [
+          {
+            "corrupted_end": 110,
+            "corrupted_start": 106,
+            "corruption_type": "determiner_case",
+            "end": 110,
+            "original": "visą",
+            "protected_tokens": [
+              16,
+              18
+            ],
+            "replacement": "viso",
+            "rule_id": "lt_determiner_case_ud",
+            "start": 106
+          }
+        ]
+      }
+    ],
+    "lt_spelling_substitute_character": [
+      {
+        "pair_id": "e42ea67f6e444c6fed3fd552",
+        "original": "Balsams pasiskirsčius po lygiai, lemia posėdžio pirmininko balsas.",
+        "corrupted": "Balsams pasiskirsčius po lygiai, lemia posėdžio pirmininko balsąs.",
+        "edits": [
+          {
+            "corrupted_end": 65,
+            "corrupted_start": 59,
+            "corruption_type": "spelling",
+            "end": 65,
+            "original": "balsas",
+            "protected_tokens": [
+              5,
+              7,
+              8
+            ],
+            "replacement": "balsąs",
+            "requires_lexical_screen": true,
+            "rule_id": "lt_spelling_substitute_character",
+            "start": 59
+          }
+        ]
+      },
+      {
+        "pair_id": "dd643668eb18e222920d49b1",
+        "original": "Specialistai tvirtina, kad tikrai gražių, itin dailiomis formomis ir bruožais apdovanotų žmonių yra labai mažai.",
+        "corrupted": "Specialistai tvirtina, kad tikrai gražių, itin dailiomis formomis ir bruozais apdovanotų žmonių yra labai mažai.",
+        "edits": [
+          {
+            "corrupted_end": 77,
+            "corrupted_start": 69,
+            "corruption_type": "spelling",
+            "end": 77,
+            "original": "bruožais",
+            "protected_tokens": [
+              9,
+              10,
+              11
+            ],
+            "replacement": "bruozais",
+            "requires_lexical_screen": true,
+            "rule_id": "lt_spelling_substitute_character",
+            "start": 69
+          }
+        ]
+      }
+    ],
+    "lt_spelling_delete_internal": [
+      {
+        "pair_id": "3b008f6d8d7a64eadf86df90",
+        "original": "Tačiau mylėti savo kūną ir grožėtis juo galima ir dera tikrai ne tik išrinktiesiems.",
+        "corrupted": "Tačiau mylti savo kūną ir grožėtis juo galima ir dera tikrai ne tik išrinktiesiems.",
+        "edits": [
+          {
+            "corrupted_end": 12,
+            "corrupted_start": 7,
+            "corruption_type": "spelling",
+            "end": 13,
+            "original": "mylėti",
+            "protected_tokens": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "replacement": "mylti",
+            "requires_lexical_screen": true,
+            "rule_id": "lt_spelling_delete_internal",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "pair_id": "0c2462a6f3ad707c0b8e7406",
+        "original": "Karibų sala yra pati vargingiausia visame Amerikos žemyne.",
+        "corrupted": "Karibų sala yra pati vargingiausia visame Amerikos žemne.",
+        "edits": [
+          {
+            "corrupted_end": 56,
+            "corrupted_start": 51,
+            "corruption_type": "spelling",
+            "end": 57,
+            "original": "žemyne",
+            "protected_tokens": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "replacement": "žemne",
+            "requires_lexical_screen": true,
+            "rule_id": "lt_spelling_delete_internal",
+            "start": 51
+          }
+        ]
+      }
+    ],
+    "lt_determiner_gender_ud": [
+      {
+        "pair_id": "0f33d49a8d9f271926e93c45",
+        "original": "Šio istorijos tomo bruožai greičiausiai buvo nulemti ne tiek jos autorių pozicijos, kiek šaltinių pobūdžio.",
+        "corrupted": "Šios istorijos tomo bruožai greičiausiai buvo nulemti ne tiek jos autorių pozicijos, kiek šaltinių pobūdžio.",
+        "edits": [
+          {
+            "corrupted_end": 4,
+            "corrupted_start": 0,
+            "corruption_type": "determiner_gender",
+            "end": 3,
+            "original": "Šio",
+            "protected_tokens": [
+              0,
+              2
+            ],
+            "replacement": "Šios",
+            "rule_id": "lt_determiner_gender_ud",
+            "start": 0
+          }
+        ]
+      },
+      {
+        "pair_id": "9871bb3bbbf0e9c3ca03b785",
+        "original": "Balsuojant kiekvienas Komiteto narys turi po vieną balsą.",
+        "corrupted": "Balsuojant kiekviena Komiteto narys turi po vieną balsą.",
+        "edits": [
+          {
+            "corrupted_end": 20,
+            "corrupted_start": 11,
+            "corruption_type": "determiner_gender",
+            "end": 21,
+            "original": "kiekvienas",
+            "protected_tokens": [
+              1,
+              3
+            ],
+            "replacement": "kiekviena",
+            "rule_id": "lt_determiner_gender_ud",
+            "start": 11
+          }
+        ]
+      }
+    ],
+    "lt_spelling_transpose_internal": [
+      {
+        "pair_id": "c593ead478aa1cdb1dc1ac31",
+        "original": "Česlovas Laurinavičius ir Vladas Sirutavičius pratęsė Lietuvos istorijos instituto projektą - parašyti naują daugiatomę Lietuvos istorijos sintezę - sukurti savotišką paminklą Lietuvos vardo paminėjimo tūkstantmečiui.",
+        "corrupted": "Česlovas Laurinavičius ir Vladas Sirutavičius pratęsė Lietuvos istorijos instituto projektą - parašyti naują daugiatomę Lietuvos istorijos sintezę - sukurti savotišką paminklą Lietuvos vardo paminėjmio tūkstantmečiui.",
+        "edits": [
+          {
+            "corrupted_end": 201,
+            "corrupted_start": 191,
+            "corruption_type": "spelling",
+            "end": 201,
+            "original": "paminėjimo",
+            "protected_tokens": [
+              22,
+              23,
+              24
+            ],
+            "replacement": "paminėjmio",
+            "requires_lexical_screen": true,
+            "rule_id": "lt_spelling_transpose_internal",
+            "start": 191
+          }
+        ]
+      },
+      {
+        "pair_id": "34129d84ed71a04904993de3",
+        "original": "Dėl svarbių priežasčių negalintis posėdyje dalyvauti Komiteto narys gali raštu pateikti savo nuomonę svarstomais klausimais, kuri turi būti paskelbta Komiteto posėdyje ir įrašoma į jo protokolą.",
+        "corrupted": "Dėl svarbių priežasčių negalintis posėdyje dalyvauti Komiteto narys gali raštu pateikti savo nuomonę svarstomais klausimais, kuri turi būti paskelbta Komiteto posėdyje ir įrašoma į jo protokloą.",
+        "edits": [
+          {
+            "corrupted_end": 193,
+            "corrupted_start": 184,
+            "corruption_type": "spelling",
+            "end": 193,
+            "original": "protokolą",
+            "protected_tokens": [
+              23,
+              24,
+              25,
+              26
+            ],
+            "replacement": "protokloą",
+            "requires_lexical_screen": true,
+            "rule_id": "lt_spelling_transpose_internal",
+            "start": 184
+          }
+        ]
+      }
+    ],
+    "lt_determiner_number_ud": [
+      {
+        "pair_id": "576065d7509885f66a138241",
+        "original": "Suprantama, taikant šią trinarę konstrukciją istorijos įvykių eiga supaprastėja, vienų ar kitų permainų iniciatoriai lengviau identifikuojami, nekyla sunkumų charakterizuojant skirtingus laikotarpius.",
+        "corrupted": "Suprantama, taikant šias trinarę konstrukciją istorijos įvykių eiga supaprastėja, vienų ar kitų permainų iniciatoriai lengviau identifikuojami, nekyla sunkumų charakterizuojant skirtingus laikotarpius.",
+        "edits": [
+          {
+            "corrupted_end": 24,
+            "corrupted_start": 20,
+            "corruption_type": "determiner_number",
+            "end": 23,
+            "original": "šią",
+            "protected_tokens": [
+              3,
+              5
+            ],
+            "replacement": "šias",
+            "rule_id": "lt_determiner_number_ud",
+            "start": 20
+          }
+        ]
+      },
+      {
+        "pair_id": "7fd2063801b82e15928b5217",
+        "original": "Tokie dalykai gali rūpėti tik ateiviams, renkantiems medžiagą apie mus, žemės gyventojus.",
+        "corrupted": "Toks dalykai gali rūpėti tik ateiviams, renkantiems medžiagą apie mus, žemės gyventojus.",
+        "edits": [
+          {
+            "corrupted_end": 4,
+            "corrupted_start": 0,
+            "corruption_type": "determiner_number",
+            "end": 5,
+            "original": "Tokie",
+            "protected_tokens": [
+              0,
+              1
+            ],
+            "replacement": "Toks",
+            "rule_id": "lt_determiner_number_ud",
+            "start": 0
+          }
+        ]
+      }
+    ],
+    "lt_adjective_case_ud": [
+      {
+        "pair_id": "801f4f37ebbadf494235726d",
+        "original": "Kultūra ir menas formuoja kūrybiškumui palankią aplinką, skatina pilietiškumą, toleranciją, gerus socialinius santykius, intelektine nuosavybe pagrįstos kūrybos ir žinių ekonomikos plėtrą.",
+        "corrupted": "Kultūra ir menas formuoja kūrybiškumui palankią aplinką, skatina pilietiškumą, toleranciją, gerus socialinių santykius, intelektine nuosavybe pagrįstos kūrybos ir žinių ekonomikos plėtrą.",
+        "edits": [
+          {
+            "corrupted_end": 108,
+            "corrupted_start": 98,
+            "corruption_type": "adjective_case",
+            "end": 109,
+            "original": "socialinius",
+            "protected_tokens": [
+              14,
+              15
+            ],
+            "replacement": "socialinių",
+            "rule_id": "lt_adjective_case_ud",
+            "start": 98
+          }
+        ]
+      },
+      {
+        "pair_id": "fa80dda6f8448f5c8887746f",
+        "original": "Kaip nurodyta paantraštėje, Šeimos žemėlapio metodas yra mokomoji knyga socialinių mokslų studentams.",
+        "corrupted": "Kaip nurodyta paantraštėje, Šeimos žemėlapio metodas yra mokomoji knyga socialinius mokslų studentams.",
+        "edits": [
+          {
+            "corrupted_end": 83,
+            "corrupted_start": 72,
+            "corruption_type": "adjective_case",
+            "end": 82,
+            "original": "socialinių",
+            "protected_tokens": [
+              10,
+              11
+            ],
+            "replacement": "socialinius",
+            "rule_id": "lt_adjective_case_ud",
+            "start": 72
+          }
+        ]
+      }
+    ],
+    "lt_adjective_number_ud": [
+      {
+        "pair_id": "493f3ea66969dff115d24c92",
+        "original": "Vienas svarbiausių išorinių veiksnių yra aktyvus bendravimas su duomenų valdytojais.",
+        "corrupted": "Vienas svarbiausio išorinių veiksnių yra aktyvus bendravimas su duomenų valdytojais.",
+        "edits": [
+          {
+            "corrupted_end": 18,
+            "corrupted_start": 7,
+            "corruption_type": "adjective_number",
+            "end": 18,
+            "original": "svarbiausių",
+            "protected_tokens": [
+              1,
+              3
+            ],
+            "replacement": "svarbiausio",
+            "rule_id": "lt_adjective_number_ud",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "pair_id": "1cfad0c6e0b8724a7c939098",
+        "original": "Ataskaita apie tyrimą privačiame sveikatos draudimo sektoriuje Europos Sąjungos mastu bus pateikta 2007 m. apibendrinus visų Europos Sąjungos valstybių narių nacionalinių duomenų apsaugos priežiūros institucijų pateiktas ataskaitas.",
+        "corrupted": "Ataskaita apie tyrimą privačiame sveikatos draudimo sektoriuje Europos Sąjungos mastu bus pateikta 2007 m. apibendrinus visų Europos Sąjungos valstybių narių nacionalinės duomenų apsaugos priežiūros institucijų pateiktas ataskaitas.",
+        "edits": [
+          {
+            "corrupted_end": 170,
+            "corrupted_start": 158,
+            "corruption_type": "adjective_number",
+            "end": 170,
+            "original": "nacionalinių",
+            "protected_tokens": [
+              21,
+              25
+            ],
+            "replacement": "nacionalinės",
+            "rule_id": "lt_adjective_number_ud",
+            "start": 158
+          }
+        ]
+      }
+    ],
+    "lt_preposition_case_accusative": [
+      {
+        "pair_id": "2c848b6253addc51287b59c8",
+        "original": "Bet ir aštrėjančios socialinės problemos, ypač pastaraisiais krizės metais, verčia mokslininkus, politikus ir biurokratus (valdininkus) vis labiau atkreipti dėmesį į socialines problemas ir ieškoti jų sprendimo būdų.",
+        "corrupted": "Bet ir aštrėjančios socialinės problemos, ypač pastaraisiais krizės metais, verčia mokslininkus, politikus ir biurokratus (valdininkus) vis labiau atkreipti dėmesį į socialines problemos ir ieškoti jų sprendimo būdų.",
+        "edits": [
+          {
+            "corrupted_end": 186,
+            "corrupted_start": 177,
+            "corruption_type": "preposition_case",
+            "end": 186,
+            "original": "problemas",
+            "protected_tokens": [
+              23,
+              24,
+              25,
+              26
+            ],
+            "replacement": "problemos",
+            "rule_id": "lt_preposition_case_accusative",
+            "start": 177
+          }
+        ]
+      },
+      {
+        "pair_id": "498067f8666f0dcd09b21da9",
+        "original": "Viešosios bibliotekos sudaro sąlygas žmogui plėtoti prasmingo ir laimingesnio gyvenimo perspektyvas – atnaujinti žinias, mėgautis literatūra, domėtis istorija ir naujovėmis, siekti geresnės karjeros, integruotis į bendruomenę, priimti savarankiškus sprendimus ir dalyvauti visuomenės gyvenime.",
+        "corrupted": "Viešosios bibliotekos sudaro sąlygas žmogui plėtoti prasmingo ir laimingesnio gyvenimo perspektyvas – atnaujinti žinias, mėgautis literatūra, domėtis istorija ir naujovėmis, siekti geresnės karjeros, integruotis į bendruomenė, priimti savarankiškus sprendimus ir dalyvauti visuomenės gyvenime.",
+        "edits": [
+          {
+            "corrupted_end": 225,
+            "corrupted_start": 214,
+            "corruption_type": "preposition_case",
+            "end": 225,
+            "original": "bendruomenę",
+            "protected_tokens": [
+              27,
+              28,
+              29
+            ],
+            "replacement": "bendruomenė",
+            "rule_id": "lt_preposition_case_accusative",
+            "start": 214
+          }
+        ]
+      }
+    ],
+    "lt_preposition_case_genitive": [
+      {
+        "pair_id": "9cb2d8bd02a7da7be1739522",
+        "original": "O aš nieko, sėdžiu prie lango ir bandau išpūsti dramblio formos tabako debesį.",
+        "corrupted": "O aš nieko, sėdžiu prie langas ir bandau išpūsti dramblio formos tabako debesį.",
+        "edits": [
+          {
+            "corrupted_end": 30,
+            "corrupted_start": 24,
+            "corruption_type": "preposition_case",
+            "end": 29,
+            "original": "lango",
+            "protected_tokens": [
+              4,
+              5,
+              6
+            ],
+            "replacement": "langas",
+            "rule_id": "lt_preposition_case_genitive",
+            "start": 24
+          }
+        ]
+      },
+      {
+        "pair_id": "42061775e310f898cadf4da4",
+        "original": "Patikslintos metinės ar ketvirčio ataskaitos pateikimas neatleidžia nuo atsakomybės teisės aktų nustatyta tvarka už neteisingos informacijos pateikimą.",
+        "corrupted": "Patikslintos metinės ar ketvirčio ataskaitos pateikimas neatleidžia nuo atsakomybė teisės aktų nustatyta tvarka už neteisingos informacijos pateikimą.",
+        "edits": [
+          {
+            "corrupted_end": 82,
+            "corrupted_start": 72,
+            "corruption_type": "preposition_case",
+            "end": 83,
+            "original": "atsakomybės",
+            "protected_tokens": [
+              6,
+              7,
+              8,
+              16
+            ],
+            "replacement": "atsakomybė",
+            "rule_id": "lt_preposition_case_genitive",
+            "start": 72
+          }
+        ]
+      }
+    ],
+    "lt_verb_person_agreement_ud": [
+      {
+        "pair_id": "72b3b180943e4d83e92904f2",
+        "original": "Natūralu, kad išlaidas reikia mažinti, tam mes pritariame, bet yra dalykų, dėl kurių turime kiek kitokią poziciją.",
+        "corrupted": "Natūralu, kad išlaidas reikia mažinti, tam mes pritariate, bet yra dalykų, dėl kurių turime kiek kitokią poziciją.",
+        "edits": [
+          {
+            "corrupted_end": 57,
+            "corrupted_start": 47,
+            "corruption_type": "verb_person_agreement",
+            "end": 57,
+            "original": "pritariame",
+            "protected_tokens": [
+              0,
+              7,
+              8,
+              9
+            ],
+            "replacement": "pritariate",
+            "rule_id": "lt_verb_person_agreement_ud",
+            "start": 47
+          }
+        ]
+      },
+      {
+        "pair_id": "8868e36e12958a149cc6da10",
+        "original": "Kol jie girdės tik save, mes galime mažinti biudžetą kiekvieną mėnesį, kol jame liks nulis.",
+        "corrupted": "Kol jie girdės tik save, mes gali mažinti biudžetą kiekvieną mėnesį, kol jame liks nulis.",
+        "edits": [
+          {
+            "corrupted_end": 33,
+            "corrupted_start": 29,
+            "corruption_type": "verb_person_agreement",
+            "end": 35,
+            "original": "galime",
+            "protected_tokens": [
+              6,
+              7,
+              8,
+              17
+            ],
+            "replacement": "gali",
+            "rule_id": "lt_verb_person_agreement_ud",
+            "start": 29
+          }
+        ]
+      }
+    ],
+    "lt_verb_number_agreement_ud": [
+      {
+        "pair_id": "b6e052c41e7769a805069dc6",
+        "original": "O mes, gidai, esame aktyvūs žmonės, tad tikimės, kad žmonėms turi įtakos tai, ką mes kalbame.",
+        "corrupted": "O mes, gidai, esame aktyvūs žmonės, tad tikimės, kad žmonėms turi įtakos tai, ką mes kalbu.",
+        "edits": [
+          {
+            "corrupted_end": 90,
+            "corrupted_start": 85,
+            "corruption_type": "verb_number_agreement",
+            "end": 92,
+            "original": "kalbame",
+            "protected_tokens": [
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "replacement": "kalbu",
+            "rule_id": "lt_verb_number_agreement_ud",
+            "start": 85
+          }
+        ]
+      },
+      {
+        "pair_id": "13040cccdc5670edb9e8dbc5",
+        "original": "Kvapai mažiausiai savarankiški, atrodo, jog savaime jie neegzistuoja, juos kuria skalbiniai, vanilė, popierius, kaip aš dabar kuriu Tave.",
+        "corrupted": "Kvapai mažiausiai savarankiški, atrodo, jog savaime jie neegzistuoja, juos kuria skalbiniai, vanilė, popierius, kaip aš dabar kuriame Tave.",
+        "edits": [
+          {
+            "corrupted_end": 133,
+            "corrupted_start": 126,
+            "corruption_type": "verb_number_agreement",
+            "end": 131,
+            "original": "kuriu",
+            "protected_tokens": [
+              12,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "replacement": "kuriame",
+            "rule_id": "lt_verb_number_agreement_ud",
+            "start": 126
+          }
+        ]
+      }
+    ],
+    "lt_preposition_case_instrumental": [
+      {
+        "pair_id": "51ecc2d30132f66ae7a2e0dc",
+        "original": "Egzotiniai vaisiai su itin ilgu galiojimo laiku gali būti su netinkamais priedais, žalojančiais sveikatą.",
+        "corrupted": "Egzotiniai vaisiai su itin ilgu galiojimo laikas gali būti su netinkamais priedais, žalojančiais sveikatą.",
+        "edits": [
+          {
+            "corrupted_end": 48,
+            "corrupted_start": 42,
+            "corruption_type": "preposition_case",
+            "end": 47,
+            "original": "laiku",
+            "protected_tokens": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ],
+            "replacement": "laikas",
+            "rule_id": "lt_preposition_case_instrumental",
+            "start": 42
+          }
+        ]
+      },
+      {
+        "pair_id": "cc7051ac0b573ce9348216af",
+        "original": "Tik pripažinę, jog pyktis yra neatsiejama mūsų gyvenimo dalis, tai, kas mus verčia gintis, instinktyviai siekiant laisvės ir savisaugos, tėvai gali apie tai kalbėti ir su vaikais.",
+        "corrupted": "Tik pripažinę, jog pyktis yra neatsiejama mūsų gyvenimo dalis, tai, kas mus verčia gintis, instinktyviai siekiant laisvės ir savisaugos, tėvai gali apie tai kalbėti ir su vaikai.",
+        "edits": [
+          {
+            "corrupted_end": 177,
+            "corrupted_start": 171,
+            "corruption_type": "preposition_case",
+            "end": 178,
+            "original": "vaikais",
+            "protected_tokens": [
+              28,
+              29,
+              30,
+              31
+            ],
+            "replacement": "vaikai",
+            "rule_id": "lt_preposition_case_instrumental",
+            "start": 171
+          }
+        ]
+      }
+    ]
+  }
+}

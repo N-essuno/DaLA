@@ -1,0 +1,365 @@
+{
+  "language": "lt",
+  "name": "Lithuanian",
+  "treebank": "Lithuanian-ALKSNIS",
+  "prefix": "lt_alksnis",
+  "dictionary": "lt",
+  "grammar": [
+    {
+      "family": "adjective_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "adjective_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "adjective_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_number",
+      "context": "nominal_agreement",
+      "feature": "Number",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "determiner_case",
+      "context": "nominal_agreement",
+      "feature": "Case",
+      "pos": [
+        "DET"
+      ],
+      "relations": [
+        "det"
+      ],
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "verb_number_agreement",
+      "context": "finite_agreement",
+      "feature": "Number",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "subjects": [
+        "aš",
+        "tu",
+        "mes",
+        "jūs"
+      ],
+      "required_features": {
+        "Person": [
+          "1",
+          "2"
+        ],
+        "Mood": [
+          "Ind"
+        ]
+      }
+    },
+    {
+      "family": "verb_person_agreement",
+      "context": "finite_agreement",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "subjects": [
+        "aš",
+        "tu",
+        "mes",
+        "jūs"
+      ],
+      "required_features": {
+        "Person": [
+          "1",
+          "2"
+        ],
+        "Mood": [
+          "Ind"
+        ]
+      }
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "genitive",
+      "context": "preposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "controllers": [
+        "be",
+        "iš",
+        "nuo",
+        "iki",
+        "dėl",
+        "prie"
+      ],
+      "from_values": [
+        "Gen"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "required_features": {
+        "Case": [
+          "Gen"
+        ]
+      }
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "instrumental",
+      "context": "preposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "controllers": [
+        "su"
+      ],
+      "from_values": [
+        "Ins"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "required_features": {
+        "Case": [
+          "Ins"
+        ]
+      }
+    },
+    {
+      "family": "preposition_case",
+      "suffix": "accusative",
+      "context": "preposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "controllers": [
+        "į",
+        "per",
+        "apie",
+        "prieš"
+      ],
+      "from_values": [
+        "Acc"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "required_features": {
+        "Case": [
+          "Acc"
+        ]
+      }
+    }
+  ],
+  "spelling": [
+    {
+      "operation": "transpose_internal",
+      "min_length": 5,
+      "max_length": 24,
+      "unicode_letters": true
+    },
+    {
+      "operation": "delete_internal",
+      "min_length": 5,
+      "max_length": 24,
+      "unicode_letters": true
+    },
+    {
+      "operation": "substitute_character",
+      "min_length": 4,
+      "max_length": 24,
+      "unicode_letters": true,
+      "substitutions": {
+        "a": [
+          "ą"
+        ],
+        "ą": [
+          "a"
+        ],
+        "e": [
+          "ę",
+          "ė"
+        ],
+        "ę": [
+          "e",
+          "ė"
+        ],
+        "ė": [
+          "e",
+          "ę"
+        ],
+        "i": [
+          "į",
+          "y"
+        ],
+        "į": [
+          "i",
+          "y"
+        ],
+        "y": [
+          "i",
+          "į"
+        ],
+        "u": [
+          "ų",
+          "ū"
+        ],
+        "ų": [
+          "u",
+          "ū"
+        ],
+        "ū": [
+          "u",
+          "ų"
+        ],
+        "c": [
+          "č"
+        ],
+        "č": [
+          "c"
+        ],
+        "s": [
+          "š"
+        ],
+        "š": [
+          "s"
+        ],
+        "z": [
+          "ž"
+        ],
+        "ž": [
+          "z"
+        ]
+      }
+    }
+  ],
+  "compiler_options": {
+    "preserve_all_features": true,
+    "ignore_gender_animacy_features": []
+  },
+  "prompts": {
+    "acceptability": "Is this sentence grammatically correct and correctly spelled in Lithuanian? Reply only yes or no.",
+    "correction": "Correct grammatical and spelling errors in this Lithuanian sentence. Return correct input unchanged. Preserve Lithuanian, meaning and style. Return only the sentence."
+  },
+  "release_policy": {
+    "status": "candidate_only",
+    "pilot_target_pairs": 1000,
+    "production_target_pairs": 478930,
+    "require_audit_per_family": true
+  },
+  "limitations": [
+    "UD training attestations are incomplete, not normative paradigms.",
+    "Synthetic error mechanisms, not observed Lithuanian correction-pair frequencies.",
+    "Third-person number syncretism excluded; finite agreement restricted to explicit first/second-person subjects.",
+    "No GPU audit or human linguistic validation."
+  ],
+  "source_risk_patterns": [
+    "\\.\\.\\.|…"
+  ],
+  "morphology_options": {
+    "source_nominal_pos": [
+      "ADJ",
+      "DET"
+    ],
+    "source_nominal_relations": [
+      "amod",
+      "det"
+    ]
+  },
+  "production_parser": {
+    "language": "lt",
+    "processors": {
+      "tokenize": "alksnis",
+      "pos": "alksnis_nocharlm",
+      "lemma": "alksnis_nocharlm",
+      "depparse": "alksnis_nocharlm"
+    }
+  },
+  "dictionary_files": [
+    "index.aff",
+    "index.dic",
+    "readme.md",
+    "license"
+  ],
+  "evidence": {
+    "grammar": "https://universaldependencies.org/lt/",
+    "orthographic_confusions": "https://github.com/LukasStankevicius/Towards-Lithuanian-Grammatical-Error-Correction/blob/main/mistake_generator.py",
+    "note": "Only language-specific character confusion inventory is used as methodological evidence. English-derived typos.py probabilities are deliberately not imported."
+  }
+}

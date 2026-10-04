@@ -1,0 +1,221 @@
+{
+  "at": 1791022785.4295626,
+  "summary": {
+    "recovered": 15,
+    "waived": 5,
+    "still_stalled": 0
+  },
+  "gaps": [
+    {
+      "language": "nb",
+      "scope": "train/representative",
+      "family": "grammar.finite_verb_placement",
+      "status": "recovered",
+      "before": 133,
+      "after": 137,
+      "nominal_floor": 1000
+    },
+    {
+      "language": "nb",
+      "scope": "train/representative",
+      "family": "grammar.preposition_case",
+      "status": "recovered",
+      "before": 584,
+      "after": 595,
+      "nominal_floor": 1000
+    },
+    {
+      "language": "nb",
+      "scope": "validation/representative",
+      "family": "grammar.finite_verb_placement",
+      "status": "recovered",
+      "before": 0,
+      "after": 9,
+      "nominal_floor": 100
+    },
+    {
+      "language": "nb",
+      "scope": "validation/representative",
+      "family": "grammar.preposition_case",
+      "status": "recovered",
+      "before": 10,
+      "after": 29,
+      "nominal_floor": 100
+    },
+    {
+      "language": "nb",
+      "scope": "validation/challenge",
+      "family": "grammar.finite_verb_placement",
+      "status": "recovered",
+      "before": 13,
+      "after": 19,
+      "nominal_floor": 100
+    },
+    {
+      "language": "nb",
+      "scope": "validation/challenge",
+      "family": "grammar.preposition_case",
+      "status": "recovered",
+      "before": 98,
+      "after": 100,
+      "nominal_floor": 100
+    },
+    {
+      "language": "nn",
+      "scope": "validation/challenge",
+      "family": "grammar.finite_verb_placement",
+      "status": "recovered",
+      "before": 1,
+      "after": 13,
+      "nominal_floor": 100
+    },
+    {
+      "language": "nn",
+      "scope": "validation/challenge",
+      "family": "grammar.preposition_case",
+      "status": "recovered",
+      "before": 36,
+      "after": 42,
+      "nominal_floor": 100
+    },
+    {
+      "language": "nn",
+      "scope": "test/representative",
+      "family": "grammar.finite_verb_placement",
+      "status": "recovered",
+      "before": 6,
+      "after": 24,
+      "nominal_floor": 100
+    },
+    {
+      "language": "pl",
+      "scope": "validation/challenge",
+      "family": "grammar.verb_governed_case",
+      "status": "recovered",
+      "before": 16,
+      "after": 22,
+      "nominal_floor": 100
+    },
+    {
+      "language": "pl",
+      "scope": "test/representative",
+      "family": "grammar.verb_governed_case",
+      "status": "recovered",
+      "before": 14,
+      "after": 20,
+      "nominal_floor": 100
+    },
+    {
+      "language": "pl",
+      "scope": "test/challenge",
+      "family": "grammar.pronoun_case",
+      "status": "recovered",
+      "before": 18,
+      "after": 29,
+      "nominal_floor": 100
+    },
+    {
+      "language": "pl",
+      "scope": "test/challenge",
+      "family": "grammar.verb_governed_case",
+      "status": "recovered",
+      "before": 5,
+      "after": 10,
+      "nominal_floor": 100
+    },
+    {
+      "language": "ca",
+      "scope": "train/representative",
+      "family": "spelling.duplicate_consonant",
+      "status": "waived",
+      "before": 36,
+      "after": 36,
+      "nominal_floor": 1000
+    },
+    {
+      "language": "ca",
+      "scope": "validation/representative",
+      "family": "spelling.duplicate_consonant",
+      "status": "waived",
+      "before": 0,
+      "after": 0,
+      "nominal_floor": 100
+    },
+    {
+      "language": "ca",
+      "scope": "validation/challenge",
+      "family": "grammar.subordinate_mood",
+      "status": "recovered",
+      "before": 39,
+      "after": 50,
+      "nominal_floor": 100
+    },
+    {
+      "language": "ca",
+      "scope": "validation/challenge",
+      "family": "spelling.duplicate_consonant",
+      "status": "waived",
+      "before": 0,
+      "after": 0,
+      "nominal_floor": 100
+    },
+    {
+      "language": "ca",
+      "scope": "test/representative",
+      "family": "grammar.subordinate_mood",
+      "status": "recovered",
+      "before": 18,
+      "after": 31,
+      "nominal_floor": 100
+    },
+    {
+      "language": "ca",
+      "scope": "test/representative",
+      "family": "spelling.duplicate_consonant",
+      "status": "waived",
+      "before": 5,
+      "after": 5,
+      "nominal_floor": 100
+    },
+    {
+      "language": "ca",
+      "scope": "test/challenge",
+      "family": "spelling.duplicate_consonant",
+      "status": "waived",
+      "before": 0,
+      "after": 0,
+      "nominal_floor": 100
+    }
+  ],
+  "health": {
+    "nb": {
+      "identity_matches": true,
+      "workers": 6,
+      "affinity_cpus": 320,
+      "tracebacks": 0,
+      "waivers": 0
+    },
+    "nn": {
+      "identity_matches": true,
+      "workers": 6,
+      "affinity_cpus": 320,
+      "tracebacks": 0,
+      "waivers": 0
+    },
+    "pl": {
+      "identity_matches": true,
+      "workers": 6,
+      "affinity_cpus": 320,
+      "tracebacks": 0,
+      "waivers": 0
+    },
+    "ca": {
+      "identity_matches": true,
+      "workers": 6,
+      "affinity_cpus": 320,
+      "tracebacks": 0,
+      "waivers": 5
+    }
+  },
+  "quality": "CPU-screened candidate progress, not GPU or human validation"
+}

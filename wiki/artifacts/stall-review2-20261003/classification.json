@@ -1,0 +1,1840 @@
+{
+  "da": {
+    "cells": [
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.finite_verb_placement",
+        "observed": 21
+      }
+    ],
+    "families": {
+      "grammar.finite_verb_placement": {
+        "rules": 1,
+        "forms": 0,
+        "sample_forms": [],
+        "operators": [
+          "contextual_mapping"
+        ],
+        "contexts": [
+          {
+            "id": "da_v2_finite_negation_order",
+            "operator": "contextual_mapping",
+            "context": "finite_negation_swap",
+            "subjects": [
+              "jeg",
+              "du",
+              "han",
+              "hun",
+              "vi",
+              "de"
+            ],
+            "negators": [
+              "ikke"
+            ]
+          }
+        ],
+        "generated": 510,
+        "checker_missed": 0,
+        "screened": 510
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/da/rules.json"
+  },
+  "nl": {
+    "cells": [
+      {
+        "scope": "train/representative",
+        "family": "grammar.possessive_agreement",
+        "observed": 311
+      },
+      {
+        "scope": "train/representative",
+        "family": "grammar.relative_pronoun_agreement",
+        "observed": 1
+      },
+      {
+        "scope": "train/representative",
+        "family": "grammar.subject_verb_agreement",
+        "observed": 140
+      },
+      {
+        "scope": "validation/representative",
+        "family": "grammar.adjective_inflection",
+        "observed": 0
+      },
+      {
+        "scope": "validation/representative",
+        "family": "grammar.possessive_agreement",
+        "observed": 13
+      },
+      {
+        "scope": "validation/representative",
+        "family": "grammar.preposition_case",
+        "observed": 0
+      },
+      {
+        "scope": "validation/representative",
+        "family": "grammar.relative_pronoun_agreement",
+        "observed": 0
+      },
+      {
+        "scope": "validation/representative",
+        "family": "grammar.subject_verb_agreement",
+        "observed": 11
+      },
+      {
+        "scope": "validation/representative",
+        "family": "grammar.verb_dt",
+        "observed": 0
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.adjective_inflection",
+        "observed": 9
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.demonstrative_agreement",
+        "observed": 2
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.possessive_agreement",
+        "observed": 9
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.preposition_case",
+        "observed": 0
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.relative_pronoun_agreement",
+        "observed": 0
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.subject_verb_agreement",
+        "observed": 0
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.verb_dt",
+        "observed": 0
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.adjective_inflection",
+        "observed": 42
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.possessive_agreement",
+        "observed": 27
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.preposition_case",
+        "observed": 0
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.relative_pronoun_agreement",
+        "observed": 0
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.subject_verb_agreement",
+        "observed": 0
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.verb_dt",
+        "observed": 0
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.adjective_inflection",
+        "observed": 37
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.demonstrative_agreement",
+        "observed": 2
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.possessive_agreement",
+        "observed": 0
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.preposition_case",
+        "observed": 5
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.pronoun_case",
+        "observed": 87
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.relative_pronoun_agreement",
+        "observed": 0
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.subject_verb_agreement",
+        "observed": 11
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.verb_dt",
+        "observed": 0
+      }
+    ],
+    "families": {
+      "grammar.pronoun_case": {
+        "rules": 1,
+        "forms": 3,
+        "sample_forms": [
+          "hij",
+          "ik",
+          "wij"
+        ],
+        "operators": [
+          "contextual_mapping"
+        ],
+        "contexts": [
+          {
+            "id": "nl_v2_subject_pronoun",
+            "operator": "contextual_mapping",
+            "context": "subject_case"
+          }
+        ],
+        "generated": 2538,
+        "checker_missed": 1381,
+        "screened": 1145
+      },
+      "grammar.verb_dt": {
+        "rules": 5,
+        "forms": 22,
+        "sample_forms": [
+          "antwoordt",
+          "begeleidt",
+          "bereidt",
+          "besteedt",
+          "betreedt",
+          "biedt",
+          "houdt",
+          "leidt",
+          "lijdt",
+          "meldt",
+          "ontleedt",
+          "redt"
+        ],
+        "operators": [
+          "None",
+          "contextual_mapping"
+        ],
+        "contexts": [
+          {
+            "id": "verb_dt:ik:word>wordt",
+            "correct": "word",
+            "incorrect": "wordt",
+            "context": "ik"
+          },
+          {
+            "id": "verb_dt:ik:vind>vindt",
+            "correct": "vind",
+            "incorrect": "vindt",
+            "context": "ik"
+          },
+          {
+            "id": "verb_dt:hij:wordt>word",
+            "correct": "wordt",
+            "incorrect": "word",
+            "context": "hij"
+          },
+          {
+            "id": "verb_dt:hij:vindt>vind",
+            "correct": "vindt",
+            "incorrect": "vind",
+            "context": "hij"
+          },
+          {
+            "id": "nl_v2_productive_dt",
+            "context": "explicit_subject_mapping",
+            "subjects": [
+              "hij",
+              "zij",
+              "het",
+              "ze"
+            ],
+            "operator": "contextual_mapping"
+          }
+        ],
+        "generated": 3345,
+        "checker_missed": 3329,
+        "screened": 15
+      },
+      "grammar.subject_verb_agreement": {
+        "rules": 3,
+        "forms": 24057,
+        "sample_forms": [
+          "aai",
+          "aaien",
+          "aait",
+          "aanbak",
+          "aanbakken",
+          "aanbakt",
+          "aanbehoort",
+          "aanbehoren",
+          "aanbel",
+          "aanbeland",
+          "aanbelanden",
+          "aanbelandt"
+        ],
+        "operators": [
+          "dictionary_mapping"
+        ],
+        "contexts": [
+          {
+            "id": "subject_verb_agreement:dictionary:first_person",
+            "operator": "dictionary_mapping",
+            "context": "first_person"
+          },
+          {
+            "id": "subject_verb_agreement:dictionary:singular",
+            "operator": "dictionary_mapping",
+            "context": "singular"
+          },
+          {
+            "id": "subject_verb_agreement:dictionary:plural",
+            "operator": "dictionary_mapping",
+            "context": "plural"
+          }
+        ],
+        "generated": 4050,
+        "checker_missed": 3961,
+        "screened": 89
+      },
+      "grammar.adjective_inflection": {
+        "rules": 1,
+        "forms": 12112,
+        "sample_forms": [
+          "aaibaar",
+          "aalglad",
+          "aalvlug",
+          "aalvormig",
+          "aamborstig",
+          "aanbevelenswaardig",
+          "aanbiddelijk",
+          "aanbodgericht",
+          "aanbodgestuurd",
+          "aandachtig",
+          "aandachtsgeil",
+          "aandeelhoudend"
+        ],
+        "operators": [
+          "dictionary_mapping"
+        ],
+        "contexts": [
+          {
+            "id": "adjective_inflection:indefinite_neuter",
+            "operator": "dictionary_mapping"
+          }
+        ],
+        "generated": 3774,
+        "checker_missed": 3168,
+        "screened": 595
+      },
+      "grammar.relative_pronoun_agreement": {
+        "rules": 1,
+        "forms": 1,
+        "sample_forms": [
+          "dat"
+        ],
+        "operators": [
+          "None"
+        ],
+        "contexts": [
+          {
+            "id": "relative_pronoun_agreement:inanimate_het",
+            "correct": "dat",
+            "incorrect": "die"
+          }
+        ],
+        "generated": 550,
+        "checker_missed": 548,
+        "screened": 0
+      },
+      "grammar.demonstrative_agreement": {
+        "rules": 4,
+        "forms": 3,
+        "sample_forms": [
+          "dat",
+          "deze",
+          "dit"
+        ],
+        "operators": [
+          "None"
+        ],
+        "contexts": [
+          {
+            "id": "demonstrative_agreement:de:deze>dit",
+            "correct": "deze",
+            "incorrect": "dit",
+            "context": "de"
+          },
+          {
+            "id": "demonstrative_agreement:plural:deze>dit",
+            "correct": "deze",
+            "incorrect": "dit",
+            "context": "plural"
+          },
+          {
+            "id": "demonstrative_agreement:het:dit>deze",
+            "correct": "dit",
+            "incorrect": "deze",
+            "context": "het"
+          },
+          {
+            "id": "demonstrative_agreement:het:dat>die",
+            "correct": "dat",
+            "incorrect": "die",
+            "context": "het"
+          }
+        ],
+        "generated": 136580,
+        "checker_missed": 135798,
+        "screened": 356
+      },
+      "grammar.preposition_case": {
+        "rules": 1,
+        "forms": 4,
+        "sample_forms": [
+          "haar",
+          "hem",
+          "mij",
+          "ons"
+        ],
+        "operators": [
+          "contextual_mapping"
+        ],
+        "contexts": [
+          {
+            "id": "nl_v2_prepositional_pronoun",
+            "operator": "contextual_mapping",
+            "context": "adposition_pronoun",
+            "controllers": [
+              "met",
+              "zonder",
+              "voor",
+              "van"
+            ]
+          }
+        ],
+        "generated": 218,
+        "checker_missed": 153,
+        "screened": 65
+      },
+      "grammar.possessive_agreement": {
+        "rules": 2,
+        "forms": 2,
+        "sample_forms": [
+          "ons",
+          "onze"
+        ],
+        "operators": [
+          "None"
+        ],
+        "contexts": [
+          {
+            "id": "possessive_agreement:ons>onze",
+            "correct": "ons",
+            "incorrect": "onze",
+            "context": "het"
+          },
+          {
+            "id": "possessive_agreement:onze>ons",
+            "correct": "onze",
+            "incorrect": "ons",
+            "context": "de"
+          }
+        ],
+        "generated": 991,
+        "checker_missed": 749,
+        "screened": 242
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/nl/rules.json"
+  },
+  "sv": {
+    "cells": [
+      {
+        "scope": "train/representative",
+        "family": "grammar.preposition_case",
+        "observed": 709
+      },
+      {
+        "scope": "validation/representative",
+        "family": "grammar.finite_verb_placement",
+        "observed": 33
+      },
+      {
+        "scope": "validation/representative",
+        "family": "grammar.preposition_case",
+        "observed": 29
+      },
+      {
+        "scope": "validation/representative",
+        "family": "spelling.lexical_other",
+        "observed": 15
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.preposition_case",
+        "observed": 48
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "spelling.lexical_other",
+        "observed": 17
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.finite_verb_placement",
+        "observed": 9
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.preposition_case",
+        "observed": 70
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.finite_verb_placement",
+        "observed": 12
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.preposition_case",
+        "observed": 49
+      },
+      {
+        "scope": "test/challenge",
+        "family": "spelling.lexical_other",
+        "observed": 58
+      }
+    ],
+    "families": {
+      "grammar.finite_verb_placement": {
+        "rules": 1,
+        "forms": 0,
+        "sample_forms": [],
+        "operators": [
+          "contextual_mapping"
+        ],
+        "contexts": [
+          {
+            "id": "sv_v2_finite_negation_order",
+            "operator": "contextual_mapping",
+            "context": "finite_negation_swap",
+            "subjects": [
+              "jag",
+              "du",
+              "han",
+              "hon",
+              "vi",
+              "de"
+            ],
+            "negators": [
+              "inte"
+            ]
+          }
+        ],
+        "generated": 300,
+        "checker_missed": 0,
+        "screened": 300
+      },
+      "spelling.lexical_other": {
+        "rules": 9,
+        "forms": 9,
+        "sample_forms": [
+          "adress",
+          "annullera",
+          "bröllop",
+          "distribuera",
+          "legitimation",
+          "prenumerera",
+          "protokoll",
+          "referens",
+          "repetition"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "sv_v2_curated_spelling_f757cda2efe5",
+            "operator": "observed_nonword",
+            "correct": "adress",
+            "incorrect": "addres"
+          },
+          {
+            "id": "sv_v2_curated_spelling_49b07127286b",
+            "operator": "observed_nonword",
+            "correct": "annullera",
+            "incorrect": "anulera"
+          },
+          {
+            "id": "sv_v2_curated_spelling_6fe4c757fa45",
+            "operator": "observed_nonword",
+            "correct": "bröllop",
+            "incorrect": "brölopp"
+          },
+          {
+            "id": "sv_v2_curated_spelling_a0fa41054ee4",
+            "operator": "observed_nonword",
+            "correct": "distribuera",
+            "incorrect": "distrubera"
+          },
+          {
+            "id": "sv_v2_curated_spelling_da5c99afe397",
+            "operator": "observed_nonword",
+            "correct": "legitimation",
+            "incorrect": "legimitation"
+          },
+          {
+            "id": "sv_v2_curated_spelling_61b9eb32dc8f",
+            "operator": "observed_nonword",
+            "correct": "prenumerera",
+            "incorrect": "prenumera"
+          },
+          {
+            "id": "sv_v2_curated_spelling_8ff7a8eac801",
+            "operator": "observed_nonword",
+            "correct": "protokoll",
+            "incorrect": "prottokol"
+          },
+          {
+            "id": "sv_v2_curated_spelling_762fc50118e1",
+            "operator": "observed_nonword",
+            "correct": "referens",
+            "incorrect": "reference"
+          }
+        ],
+        "generated": 1577,
+        "checker_missed": 0,
+        "screened": 1577
+      },
+      "grammar.preposition_case": {
+        "rules": 1,
+        "forms": 5,
+        "sample_forms": [
+          "dig",
+          "henne",
+          "honom",
+          "mig",
+          "oss"
+        ],
+        "operators": [
+          "contextual_mapping"
+        ],
+        "contexts": [
+          {
+            "id": "sv_v2_prepositional_pronoun",
+            "operator": "contextual_mapping",
+            "context": "adposition_pronoun",
+            "controllers": [
+              "med",
+              "utan",
+              "för",
+              "från"
+            ]
+          }
+        ],
+        "generated": 110,
+        "checker_missed": 0,
+        "screened": 110
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/sv/rules.json.gz"
+  },
+  "is": {
+    "cells": [
+      {
+        "scope": "train/representative",
+        "family": "grammar.verb_governed_case",
+        "observed": 5
+      },
+      {
+        "scope": "train/representative",
+        "family": "spelling.lexical_other",
+        "observed": 30
+      },
+      {
+        "scope": "validation/representative",
+        "family": "grammar.verb_governed_case",
+        "observed": 0
+      },
+      {
+        "scope": "validation/representative",
+        "family": "spelling.insert_character",
+        "observed": 0
+      },
+      {
+        "scope": "validation/representative",
+        "family": "spelling.lexical_other",
+        "observed": 0
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.verb_governed_case",
+        "observed": 0
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "spelling.insert_character",
+        "observed": 0
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "spelling.lexical_other",
+        "observed": 0
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.verb_governed_case",
+        "observed": 0
+      },
+      {
+        "scope": "test/representative",
+        "family": "spelling.insert_character",
+        "observed": 9
+      },
+      {
+        "scope": "test/representative",
+        "family": "spelling.lexical_other",
+        "observed": 0
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.verb_governed_case",
+        "observed": 0
+      },
+      {
+        "scope": "test/challenge",
+        "family": "spelling.insert_character",
+        "observed": 0
+      },
+      {
+        "scope": "test/challenge",
+        "family": "spelling.lexical_other",
+        "observed": 0
+      }
+    ],
+    "families": {
+      "spelling.lexical_other": {
+        "rules": 5,
+        "forms": 5,
+        "sample_forms": [
+          "einhver",
+          "einhverja",
+          "einhverjum",
+          "sannanir",
+          "ímynda"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "is_v2_curated_spelling_2f2f97401baf",
+            "operator": "observed_nonword",
+            "correct": "einhver",
+            "incorrect": "eitthver"
+          },
+          {
+            "id": "is_v2_curated_spelling_23c3dd531511",
+            "operator": "observed_nonword",
+            "correct": "einhverja",
+            "incorrect": "eitthverja"
+          },
+          {
+            "id": "is_v2_curated_spelling_c61e7776e09c",
+            "operator": "observed_nonword",
+            "correct": "einhverjum",
+            "incorrect": "eitthverjum"
+          },
+          {
+            "id": "is_v2_curated_spelling_71e6c1bddbb3",
+            "operator": "observed_nonword",
+            "correct": "sannanir",
+            "incorrect": "sönnunir"
+          },
+          {
+            "id": "is_v2_curated_spelling_e72ff3e8a229",
+            "operator": "observed_nonword",
+            "correct": "ímynda",
+            "incorrect": "ýminda"
+          }
+        ],
+        "generated": 32,
+        "checker_missed": 0,
+        "screened": 32
+      },
+      "grammar.verb_governed_case": {
+        "rules": 1,
+        "forms": 31381,
+        "sample_forms": [
+          "abbadísinni",
+          "abbadísum",
+          "abbadísunum",
+          "afa",
+          "afanum",
+          "afarmenninu",
+          "afarmennunum",
+          "afbragði",
+          "afbragðinu",
+          "afbragðsmanni",
+          "afbragðsmanninum",
+          "afbragðsmönnum"
+        ],
+        "operators": [
+          "dictionary_inflection"
+        ],
+        "contexts": [
+          {
+            "context": "verb_governed_case",
+            "controller_lemmas": [
+              "hjálpa"
+            ],
+            "id": "is_verb_governed_case_v2_lexical_government",
+            "operator": "dictionary_inflection"
+          }
+        ],
+        "generated": 5,
+        "checker_missed": 0,
+        "screened": 5
+      },
+      "spelling.insert_character": {
+        "rules": 4,
+        "forms": 4,
+        "sample_forms": [
+          "dróst",
+          "eftirlitsins",
+          "mánaðamóta",
+          "þróaðra"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "is_v2_curated_spelling_34b8d5dd4e76",
+            "operator": "observed_nonword",
+            "correct": "dróst",
+            "incorrect": "drógst"
+          },
+          {
+            "id": "is_v2_curated_spelling_69bc290c10f9",
+            "operator": "observed_nonword",
+            "correct": "eftirlitsins",
+            "incorrect": "eftirlitisins"
+          },
+          {
+            "id": "is_v2_curated_spelling_6b0b934a87e5",
+            "operator": "observed_nonword",
+            "correct": "mánaðamóta",
+            "incorrect": "mánaðarmóta"
+          },
+          {
+            "id": "is_v2_curated_spelling_46fcc797f61e",
+            "operator": "observed_nonword",
+            "correct": "þróaðra",
+            "incorrect": "þróaðara"
+          }
+        ],
+        "generated": 94,
+        "checker_missed": 0,
+        "screened": 94
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/is/rules.json.gz"
+  },
+  "de": {
+    "cells": [
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.finite_verb_placement",
+        "observed": 0
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.finite_verb_placement",
+        "observed": 0
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.finite_verb_placement",
+        "observed": 0
+      }
+    ],
+    "families": {
+      "grammar.finite_verb_placement": {
+        "rules": 1,
+        "forms": 0,
+        "sample_forms": [],
+        "operators": [
+          "contextual_mapping"
+        ],
+        "contexts": [
+          {
+            "id": "de_v2_finite_negation_order",
+            "operator": "contextual_mapping",
+            "context": "finite_negation_swap",
+            "subjects": [
+              "ich",
+              "du",
+              "er",
+              "sie",
+              "wir"
+            ],
+            "negators": [
+              "nicht"
+            ]
+          }
+        ],
+        "generated": 70,
+        "checker_missed": 0,
+        "screened": 70
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v28/de/rules.json.gz"
+  },
+  "fr": {
+    "cells": [
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.subordinate_mood",
+        "observed": 11
+      },
+      {
+        "scope": "test/representative",
+        "family": "spelling.insert_character",
+        "observed": 22
+      }
+    ],
+    "families": {
+      "grammar.subordinate_mood": {
+        "rules": 1,
+        "forms": 1376,
+        "sample_forms": [
+          "abaissiez",
+          "abaissions",
+          "abordiez",
+          "abordions",
+          "aboutisse",
+          "aboutisses",
+          "aboutissiez",
+          "aboutissions",
+          "accabliez",
+          "accablions",
+          "accentuiez",
+          "accentuions"
+        ],
+        "operators": [
+          "dictionary_inflection"
+        ],
+        "contexts": [
+          {
+            "context": "subordinate_mood",
+            "marker_phrases": [
+              [
+                "pour",
+                "que"
+              ],
+              [
+                "afin",
+                "que"
+              ],
+              [
+                "avant",
+                "que"
+              ],
+              [
+                "sans",
+                "que"
+              ],
+              [
+                "à",
+                "moins",
+                "que"
+              ]
+            ],
+            "id": "fr_subordinate_mood_v2_required_subjunctive",
+            "operator": "dictionary_inflection"
+          }
+        ],
+        "generated": 318,
+        "checker_missed": 0,
+        "screened": 318
+      },
+      "spelling.insert_character": {
+        "rules": 7,
+        "forms": 7,
+        "sample_forms": [
+          "autorisation",
+          "conclue",
+          "exigence",
+          "fuir",
+          "langage",
+          "langages",
+          "rouvrir"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "fr_v2_curated_spelling_bcd36fdc5457",
+            "operator": "observed_nonword",
+            "correct": "autorisation",
+            "incorrect": "authorisation"
+          },
+          {
+            "id": "fr_v2_curated_spelling_fa3c88e66ab6",
+            "operator": "observed_nonword",
+            "correct": "conclue",
+            "incorrect": "concluse"
+          },
+          {
+            "id": "fr_v2_curated_spelling_0f2f8fa49e25",
+            "operator": "observed_nonword",
+            "correct": "exigence",
+            "incorrect": "exigeance"
+          },
+          {
+            "id": "fr_v2_curated_spelling_bb4e29938b34",
+            "operator": "observed_nonword",
+            "correct": "fuir",
+            "incorrect": "fuire"
+          },
+          {
+            "id": "fr_v2_curated_spelling_48b47793627f",
+            "operator": "observed_nonword",
+            "correct": "langage",
+            "incorrect": "language"
+          },
+          {
+            "id": "fr_v2_curated_spelling_615569bc0cad",
+            "operator": "observed_nonword",
+            "correct": "langages",
+            "incorrect": "languages"
+          },
+          {
+            "id": "fr_v2_curated_spelling_d33afd57b3f1",
+            "operator": "observed_nonword",
+            "correct": "rouvrir",
+            "incorrect": "réouvrir"
+          }
+        ],
+        "generated": 3399,
+        "checker_missed": 0,
+        "screened": 3399
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/fr/rules.json.gz"
+  },
+  "it": {
+    "cells": [
+      {
+        "scope": "validation/representative",
+        "family": "spelling.duplicate_consonant",
+        "observed": 63
+      },
+      {
+        "scope": "validation/representative",
+        "family": "spelling.insert_character",
+        "observed": 54
+      },
+      {
+        "scope": "validation/representative",
+        "family": "spelling.lexical_other",
+        "observed": 0
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.subordinate_mood",
+        "observed": 4
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "spelling.duplicate_consonant",
+        "observed": 51
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.subordinate_mood",
+        "observed": 8
+      },
+      {
+        "scope": "test/challenge",
+        "family": "spelling.lexical_other",
+        "observed": 29
+      }
+    ],
+    "families": {
+      "spelling.lexical_other": {
+        "rules": 3,
+        "forms": 3,
+        "sample_forms": [
+          "meteorologia",
+          "meteorologica",
+          "meteorologico"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "it_v2_curated_spelling_bd3bbec9bcd0",
+            "operator": "observed_nonword",
+            "correct": "meteorologia",
+            "incorrect": "metereologia"
+          },
+          {
+            "id": "it_v2_curated_spelling_c2eca64e49ed",
+            "operator": "observed_nonword",
+            "correct": "meteorologica",
+            "incorrect": "metereologica"
+          },
+          {
+            "id": "it_v2_curated_spelling_e6cdc0fc48d7",
+            "operator": "observed_nonword",
+            "correct": "meteorologico",
+            "incorrect": "metereologico"
+          }
+        ],
+        "generated": 514,
+        "checker_missed": 0,
+        "screened": 514
+      },
+      "grammar.subordinate_mood": {
+        "rules": 1,
+        "forms": 2815,
+        "sample_forms": [
+          "abbassi",
+          "abbassiate",
+          "abbassino",
+          "abbatta",
+          "abbattano",
+          "abbattiate",
+          "abbini",
+          "abbiniate",
+          "abbinino",
+          "abbracci",
+          "abbraccino",
+          "abbrevi"
+        ],
+        "operators": [
+          "dictionary_inflection"
+        ],
+        "contexts": [
+          {
+            "context": "subordinate_mood",
+            "marker_phrases": [
+              [
+                "affinché"
+              ],
+              [
+                "senza",
+                "che"
+              ],
+              [
+                "prima",
+                "che"
+              ],
+              [
+                "purché"
+              ]
+            ],
+            "id": "it_subordinate_mood_v2_required_subjunctive",
+            "operator": "dictionary_inflection"
+          }
+        ],
+        "generated": 84,
+        "checker_missed": 0,
+        "screened": 84
+      },
+      "spelling.insert_character": {
+        "rules": 2,
+        "forms": 2,
+        "sample_forms": [
+          "conoscenza",
+          "conoscenze"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "it_v2_curated_spelling_1c3cdaf793db",
+            "operator": "observed_nonword",
+            "correct": "conoscenza",
+            "incorrect": "conoscienza"
+          },
+          {
+            "id": "it_v2_curated_spelling_b2159f0f4d57",
+            "operator": "observed_nonword",
+            "correct": "conoscenze",
+            "incorrect": "conoscienze"
+          }
+        ],
+        "generated": 1369,
+        "checker_missed": 0,
+        "screened": 1369
+      },
+      "spelling.duplicate_consonant": {
+        "rules": 4,
+        "forms": 4,
+        "sample_forms": [
+          "eccezionale",
+          "eccezionali",
+          "eccezione",
+          "eccezioni"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "it_v2_curated_spelling_8350659ce077",
+            "operator": "observed_nonword",
+            "correct": "eccezionale",
+            "incorrect": "eccezzionale"
+          },
+          {
+            "id": "it_v2_curated_spelling_ec79154032a1",
+            "operator": "observed_nonword",
+            "correct": "eccezionali",
+            "incorrect": "eccezzionali"
+          },
+          {
+            "id": "it_v2_curated_spelling_ce2aa6f4a95d",
+            "operator": "observed_nonword",
+            "correct": "eccezione",
+            "incorrect": "eccezzione"
+          },
+          {
+            "id": "it_v2_curated_spelling_85c29dba246c",
+            "operator": "observed_nonword",
+            "correct": "eccezioni",
+            "incorrect": "eccezzioni"
+          }
+        ],
+        "generated": 1303,
+        "checker_missed": 0,
+        "screened": 1303
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v23/it/rules.json.gz"
+  },
+  "cs": {
+    "cells": [
+      {
+        "scope": "train/representative",
+        "family": "spelling.duplicate_consonant",
+        "observed": 21
+      },
+      {
+        "scope": "validation/representative",
+        "family": "spelling.duplicate_consonant",
+        "observed": 0
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "spelling.delete_doubled_consonant",
+        "observed": 82
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "spelling.duplicate_consonant",
+        "observed": 0
+      },
+      {
+        "scope": "test/representative",
+        "family": "spelling.duplicate_consonant",
+        "observed": 9
+      },
+      {
+        "scope": "test/challenge",
+        "family": "spelling.duplicate_consonant",
+        "observed": 3
+      }
+    ],
+    "families": {
+      "spelling.delete_doubled_consonant": {
+        "rules": 10,
+        "forms": 10,
+        "sample_forms": [
+          "cenný",
+          "kamenný",
+          "nezákonný",
+          "oddací",
+          "oddaný",
+          "oddíl",
+          "oddělení",
+          "ramenní",
+          "slunný",
+          "zákonný"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "cs_v2_curated_spelling_9ccca5f43ece",
+            "operator": "observed_nonword",
+            "correct": "cenný",
+            "incorrect": "cený"
+          },
+          {
+            "id": "cs_v2_curated_spelling_4a18166dbebf",
+            "operator": "observed_nonword",
+            "correct": "kamenný",
+            "incorrect": "kamený"
+          },
+          {
+            "id": "cs_v2_curated_spelling_714d4d5b7730",
+            "operator": "observed_nonword",
+            "correct": "nezákonný",
+            "incorrect": "nezákoný"
+          },
+          {
+            "id": "cs_v2_curated_spelling_38a037e6a37b",
+            "operator": "observed_nonword",
+            "correct": "oddací",
+            "incorrect": "odací"
+          },
+          {
+            "id": "cs_v2_curated_spelling_9d5107143a2f",
+            "operator": "observed_nonword",
+            "correct": "oddaný",
+            "incorrect": "odaný"
+          },
+          {
+            "id": "cs_v2_curated_spelling_99924fc51208",
+            "operator": "observed_nonword",
+            "correct": "oddělení",
+            "incorrect": "odělení"
+          },
+          {
+            "id": "cs_v2_curated_spelling_b362bae89e69",
+            "operator": "observed_nonword",
+            "correct": "oddíl",
+            "incorrect": "odíl"
+          },
+          {
+            "id": "cs_v2_curated_spelling_614f6f064255",
+            "operator": "observed_nonword",
+            "correct": "ramenní",
+            "incorrect": "ramení"
+          }
+        ],
+        "generated": 1254,
+        "checker_missed": 0,
+        "screened": 1254
+      },
+      "spelling.duplicate_consonant": {
+        "rules": 2,
+        "forms": 2,
+        "sample_forms": [
+          "cenina",
+          "viník"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "cs_v2_curated_spelling_77c23fa0b423",
+            "operator": "observed_nonword",
+            "correct": "cenina",
+            "incorrect": "cennina"
+          },
+          {
+            "id": "cs_v2_curated_spelling_2456f3709fc5",
+            "operator": "observed_nonword",
+            "correct": "viník",
+            "incorrect": "vinník"
+          }
+        ],
+        "generated": 33,
+        "checker_missed": 0,
+        "screened": 33
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/cs/rules.json.gz"
+  },
+  "el": {
+    "cells": [
+      {
+        "scope": "validation/representative",
+        "family": "spelling.delete_doubled_consonant",
+        "observed": 90
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "spelling.insert_character",
+        "observed": 17
+      },
+      {
+        "scope": "test/representative",
+        "family": "spelling.delete_doubled_consonant",
+        "observed": 12
+      },
+      {
+        "scope": "test/representative",
+        "family": "spelling.duplicate_consonant",
+        "observed": 0
+      },
+      {
+        "scope": "test/challenge",
+        "family": "spelling.delete_doubled_consonant",
+        "observed": 37
+      },
+      {
+        "scope": "test/challenge",
+        "family": "spelling.duplicate_consonant",
+        "observed": 4
+      },
+      {
+        "scope": "test/challenge",
+        "family": "spelling.insert_character",
+        "observed": 2
+      }
+    ],
+    "families": {
+      "spelling.delete_doubled_consonant": {
+        "rules": 9,
+        "forms": 9,
+        "sample_forms": [
+          "άρρηκτα",
+          "αλλεργία",
+          "βλέμματα",
+          "διλήμματα",
+          "εκμετάλλευση",
+          "επιβάλλεται",
+          "παλιννόστηση",
+          "προβάλλονται",
+          "προκατειλημμένοι"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "el_v2_curated_spelling_017e5edb689b",
+            "operator": "observed_nonword",
+            "correct": "αλλεργία",
+            "incorrect": "αλεργία"
+          },
+          {
+            "id": "el_v2_curated_spelling_66168a6fbfb5",
+            "operator": "observed_nonword",
+            "correct": "παλιννόστηση",
+            "incorrect": "παλινόστηση"
+          },
+          {
+            "id": "el_v2_curated_spelling_2556fc8665d7",
+            "operator": "observed_nonword",
+            "correct": "διλήμματα",
+            "incorrect": "διλήματα"
+          },
+          {
+            "id": "el_v2_curated_spelling_d1b5feafa6bc",
+            "operator": "observed_nonword",
+            "correct": "εκμετάλλευση",
+            "incorrect": "εκμετάλευση"
+          },
+          {
+            "id": "el_v2_curated_spelling_f99835c9c3b8",
+            "operator": "observed_nonword",
+            "correct": "προκατειλημμένοι",
+            "incorrect": "προκατειλημένοι"
+          },
+          {
+            "id": "el_v2_curated_spelling_ee92d4820322",
+            "operator": "observed_nonword",
+            "correct": "άρρηκτα",
+            "incorrect": "άρηκτα"
+          },
+          {
+            "id": "el_v2_curated_spelling_274192cc044c",
+            "operator": "observed_nonword",
+            "correct": "επιβάλλεται",
+            "incorrect": "επιβάλεται"
+          },
+          {
+            "id": "el_v2_curated_spelling_559c64f77e9d",
+            "operator": "observed_nonword",
+            "correct": "προβάλλονται",
+            "incorrect": "προβάλονται"
+          }
+        ],
+        "generated": 681,
+        "checker_missed": 0,
+        "screened": 681
+      },
+      "spelling.insert_character": {
+        "rules": 2,
+        "forms": 2,
+        "sample_forms": [
+          "αμνηστία",
+          "πωλούνται"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "el_v2_curated_spelling_f2e90f878f44",
+            "operator": "observed_nonword",
+            "correct": "αμνηστία",
+            "incorrect": "αμνηστεία"
+          },
+          {
+            "id": "el_v2_curated_spelling_861985555089",
+            "operator": "observed_nonword",
+            "correct": "πωλούνται",
+            "incorrect": "πωλιούνται"
+          }
+        ],
+        "generated": 179,
+        "checker_missed": 0,
+        "screened": 179
+      },
+      "spelling.duplicate_consonant": {
+        "rules": 6,
+        "forms": 6,
+        "sample_forms": [
+          "ανέλιξης",
+          "γενέθλια",
+          "καμένος",
+          "κατάλυμα",
+          "κατανοούμε",
+          "συγκεκριμένος"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "el_v2_curated_spelling_a2b11ae31e46",
+            "operator": "observed_nonword",
+            "correct": "γενέθλια",
+            "incorrect": "γεννέθλια"
+          },
+          {
+            "id": "el_v2_curated_spelling_aa815300850a",
+            "operator": "observed_nonword",
+            "correct": "συγκεκριμένος",
+            "incorrect": "συγκεκριμμένος"
+          },
+          {
+            "id": "el_v2_curated_spelling_fd03eb6f03c9",
+            "operator": "observed_nonword",
+            "correct": "καμένος",
+            "incorrect": "καμμένος"
+          },
+          {
+            "id": "el_v2_curated_spelling_a67885c4cf4e",
+            "operator": "observed_nonword",
+            "correct": "κατάλυμα",
+            "incorrect": "κατάλυμμα"
+          },
+          {
+            "id": "el_v2_curated_spelling_fc8c5e04be89",
+            "operator": "observed_nonword",
+            "correct": "ανέλιξης",
+            "incorrect": "αννέλιξης"
+          },
+          {
+            "id": "el_v2_curated_spelling_2b333797f0ea",
+            "operator": "observed_nonword",
+            "correct": "κατανοούμε",
+            "incorrect": "καταννοούμε"
+          }
+        ],
+        "generated": 195,
+        "checker_missed": 0,
+        "screened": 195
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v24/el/rules.json.gz"
+  },
+  "uk": {
+    "cells": [
+      {
+        "scope": "test/representative",
+        "family": "spelling.delete_doubled_consonant",
+        "observed": 73
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.verb_governed_case",
+        "observed": 62
+      }
+    ],
+    "families": {
+      "grammar.verb_governed_case": {
+        "rules": 1,
+        "forms": 1304,
+        "sample_forms": [
+          "абракадабрам",
+          "абракадабрі",
+          "абрикосам",
+          "абрикосу",
+          "абсурдам",
+          "абсурду",
+          "абхазцеві",
+          "абхазцям",
+          "аванпостам",
+          "аванпосту",
+          "аварії",
+          "авдиторії"
+        ],
+        "operators": [
+          "dictionary_inflection"
+        ],
+        "contexts": [
+          {
+            "context": "verb_governed_case",
+            "controller_lemmas": [
+              "дякувати",
+              "подякувати",
+              "допомагати",
+              "допомогти",
+              "заважати",
+              "телефонувати",
+              "зателефонувати",
+              "сприяти",
+              "загрожувати"
+            ],
+            "id": "uk_verb_governed_case_v2_dative_recipient",
+            "operator": "dictionary_inflection"
+          }
+        ],
+        "generated": 415,
+        "checker_missed": 0,
+        "screened": 415
+      },
+      "spelling.delete_doubled_consonant": {
+        "rules": 22,
+        "forms": 22,
+        "sample_forms": [
+          "боллівудських",
+          "брюссельська",
+          "ввійшов",
+          "ввічливо",
+          "взаємозамінно",
+          "віддзеркалені",
+          "голландського",
+          "голландському",
+          "голлівудські",
+          "досягання",
+          "еталонному",
+          "запитання"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "uk_v2_curated_spelling_48cbc783688d",
+            "operator": "observed_nonword",
+            "correct": "інновацій",
+            "incorrect": "іновацій"
+          },
+          {
+            "id": "uk_v2_curated_spelling_8302001504e8",
+            "operator": "observed_nonword",
+            "correct": "боллівудських",
+            "incorrect": "болівудських"
+          },
+          {
+            "id": "uk_v2_curated_spelling_551644daab32",
+            "operator": "observed_nonword",
+            "correct": "брюссельська",
+            "incorrect": "брюсельська"
+          },
+          {
+            "id": "uk_v2_curated_spelling_ddcac5bfd1de",
+            "operator": "observed_nonword",
+            "correct": "взаємозамінно",
+            "incorrect": "взаємозаміно"
+          },
+          {
+            "id": "uk_v2_curated_spelling_da09bebc716b",
+            "operator": "observed_nonword",
+            "correct": "віддзеркалені",
+            "incorrect": "відзеркалені"
+          },
+          {
+            "id": "uk_v2_curated_spelling_b0a5ef76c725",
+            "operator": "observed_nonword",
+            "correct": "ввійшов",
+            "incorrect": "війшов"
+          },
+          {
+            "id": "uk_v2_curated_spelling_9b807aa8c3fd",
+            "operator": "observed_nonword",
+            "correct": "ввічливо",
+            "incorrect": "вічливо"
+          },
+          {
+            "id": "uk_v2_curated_spelling_6435d1cec759",
+            "operator": "observed_nonword",
+            "correct": "голландського",
+            "incorrect": "голандського"
+          }
+        ],
+        "generated": 2403,
+        "checker_missed": 0,
+        "screened": 2403
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/v2/linguistic-expansion-v21/uk/rules.json.gz"
+  },
+  "lt": {
+    "cells": [
+      {
+        "scope": "validation/representative",
+        "family": "grammar.verb_governed_case",
+        "observed": 21
+      },
+      {
+        "scope": "validation/representative",
+        "family": "spelling.insert_character",
+        "observed": 9
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "grammar.verb_governed_case",
+        "observed": 3
+      },
+      {
+        "scope": "validation/challenge",
+        "family": "spelling.insert_character",
+        "observed": 3
+      },
+      {
+        "scope": "test/representative",
+        "family": "grammar.verb_governed_case",
+        "observed": 4
+      },
+      {
+        "scope": "test/representative",
+        "family": "spelling.insert_character",
+        "observed": 0
+      },
+      {
+        "scope": "test/challenge",
+        "family": "grammar.verb_governed_case",
+        "observed": 11
+      },
+      {
+        "scope": "test/challenge",
+        "family": "spelling.insert_character",
+        "observed": 0
+      }
+    ],
+    "families": {
+      "grammar.verb_governed_case": {
+        "rules": 3,
+        "forms": 3187,
+        "sample_forms": [
+          "abchãzams",
+          "abchãzei",
+          "abchãzo",
+          "abchãzui",
+          "abchãzėms",
+          "abchãzės",
+          "abchãzų",
+          "abejingùmams",
+          "abejingùmo",
+          "abejingùmui",
+          "abejingùmų",
+          "abiogenezei"
+        ],
+        "operators": [
+          "dictionary_inflection"
+        ],
+        "contexts": [
+          {
+            "context": "verb_governed_case",
+            "controller_lemmas": [
+              "ieškoti",
+              "norėti",
+              "laukti",
+              "mokytis"
+            ],
+            "id": "lt_verb_governed_case_v4_genitive",
+            "operator": "dictionary_inflection"
+          },
+          {
+            "context": "verb_governed_case",
+            "controller_lemmas": [
+              "pasakyti",
+              "paskirti",
+              "nupirkti"
+            ],
+            "id": "lt_verb_governed_case_v4_dative_theme",
+            "operator": "dictionary_inflection"
+          },
+          {
+            "context": "verb_governed_case",
+            "controller_lemmas": [
+              "padėti",
+              "priklausyti",
+              "vadovauti"
+            ],
+            "id": "lt_verb_governed_case_v6_dative",
+            "operator": "dictionary_inflection"
+          }
+        ],
+        "generated": 40,
+        "checker_missed": 0,
+        "screened": 40
+      },
+      "spelling.insert_character": {
+        "rules": 2,
+        "forms": 2,
+        "sample_forms": [
+          "melodijas",
+          "supainioja"
+        ],
+        "operators": [
+          "observed_nonword"
+        ],
+        "contexts": [
+          {
+            "id": "lt_observed_spelling_v4_006",
+            "operator": "observed_nonword"
+          },
+          {
+            "id": "lt_observed_spelling_v4_019",
+            "operator": "observed_nonword"
+          }
+        ],
+        "generated": 22,
+        "checker_missed": 0,
+        "screened": 22
+      }
+    },
+    "rulebook": "/work/mimir/DaLA/la_output/resources/lithuanian-extension-v7/lt/rules.json.gz"
+  }
+}

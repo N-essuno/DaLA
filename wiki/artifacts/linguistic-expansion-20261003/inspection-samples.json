@@ -1,0 +1,2838 @@
+[
+  {
+    "language": "de",
+    "split": "train",
+    "original": "Er gehörte den Ausschüssen für Transportsysteme des Apollo-Nachfolgeprogramms und für die Trägerrakete EUROPA-III an.",
+    "edit": {
+      "rule_id": "de_verb_governed_case_v2_dative_recipient",
+      "corruption_type": "verb_governed_case",
+      "start": 15,
+      "end": 26,
+      "original": "Ausschüssen",
+      "replacement": "Ausschüsse",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        15,
+        16
+      ],
+      "corrupted_start": 15,
+      "corrupted_end": 25,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Ausschuss"
+      ]
+    }
+  },
+  {
+    "language": "de",
+    "split": "train",
+    "original": "Der fehlende Rückschwingspiegel gab dem Fotografen bereits beim ersten Auslösen das Gefühl, ein antiquiertes Gerät in den Händen zu halten.",
+    "edit": {
+      "rule_id": "de_verb_governed_case_v2_dative_recipient",
+      "corruption_type": "verb_governed_case",
+      "start": 40,
+      "end": 50,
+      "original": "Fotografen",
+      "replacement": "Fotograf",
+      "protected_tokens": [
+        2,
+        3,
+        4,
+        5,
+        10,
+        12,
+        22
+      ],
+      "corrupted_start": 40,
+      "corrupted_end": 48,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Fotograf"
+      ]
+    }
+  },
+  {
+    "language": "de",
+    "split": "train",
+    "original": "Ihm folgten die beiden Ferrari von Michael Schumacher und Barrichello.",
+    "edit": {
+      "rule_id": "de_verb_governed_case_v2_dative_recipient",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 3,
+      "original": "Ihm",
+      "replacement": "Er",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        10
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 2,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "er"
+      ]
+    }
+  },
+  {
+    "language": "de",
+    "split": "train",
+    "original": "Beiden Burschenschaften gehört er heute als Alter Herr an.",
+    "edit": {
+      "rule_id": "de_verb_governed_case_v3_governed_determiner",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 6,
+      "original": "Beiden",
+      "replacement": "Beide",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "beide"
+      ]
+    }
+  },
+  {
+    "language": "de",
+    "split": "validation",
+    "original": "Dem Abgeordnetenhaus gehörte er bis zur Auflösung 2001 an.",
+    "edit": {
+      "rule_id": "de_verb_governed_case_v3_governed_determiner",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 3,
+      "original": "Dem",
+      "replacement": "Das",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        9,
+        10
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 3,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "der"
+      ]
+    }
+  },
+  {
+    "language": "de",
+    "split": "train",
+    "original": "Diesen Gremien gehören unter anderem auch Mitarbeitende der jeweiligen Behörde, Fachleute und andere Personen als stimmberechtigte und nichtstimmberechtigte Mitglieder an.",
+    "edit": {
+      "rule_id": "de_verb_governed_case_v3_governed_determiner",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 6,
+      "original": "Diesen",
+      "replacement": "Diese",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        19,
+        20,
+        21
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "dieser"
+      ]
+    }
+  },
+  {
+    "language": "fi",
+    "split": "train",
+    "original": "Häntä auttoi teologi Alimcan Idris, joka toimi Berliinissä muslimisotilaiden opettajana ja hengellisenä johtajana.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 5,
+      "original": "Häntä",
+      "replacement": "Hän",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        26
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 3,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "hän"
+      ]
+    }
+  },
+  {
+    "language": "fi",
+    "split": "train",
+    "original": "Kehitystä jatkoi Daniel M. Lawrence (1958–2010), joka julkaisi oman versionsa ilmaisohjelmana kieltäen kaupallisen käytön.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 9,
+      "original": "Kehitystä",
+      "replacement": "Kehitys",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        30
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 7,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "kehitys"
+      ]
+    }
+  },
+  {
+    "language": "fi",
+    "split": "train",
+    "original": "Sitä arvosti erityisesti Napolin kuningatar Maria Carolina.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 4,
+      "original": "Sitä",
+      "replacement": "Se",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        10,
+        13
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 2,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "se"
+      ]
+    }
+  },
+  {
+    "language": "fi",
+    "split": "train",
+    "original": "Tästä johtuvat sekä juutalaisuuden että kristinuskon yhtäläisyydet islamin kanssa.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v4_ela_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 5,
+      "original": "Tästä",
+      "replacement": "Tämä",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        12,
+        17
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 4,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "tämä"
+      ]
+    }
+  },
+  {
+    "language": "fi",
+    "split": "train",
+    "original": "Noin 50 miljoonaa vuotta sitten maapallolle saapui Cthulhun rotu, joka koostui maapallolle vieraasta aineesta.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v4_ela_government",
+      "corruption_type": "verb_governed_case",
+      "start": 101,
+      "end": 109,
+      "original": "aineesta",
+      "replacement": "aine",
+      "protected_tokens": [
+        17,
+        19,
+        21,
+        22,
+        23,
+        25,
+        27
+      ],
+      "corrupted_start": 101,
+      "corrupted_end": 105,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "aine"
+      ]
+    }
+  },
+  {
+    "language": "fi",
+    "split": "train",
+    "original": "Yleisin syy taajuuksien ajautumisesta erilleen on vastaanottimen keskikaistan taajuuden ajautuminen sivuun, joka johtuu elektronisten komponenttien arvojen lämpö- tai mekaanisesta ajautumisesta.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v4_ela_government",
+      "corruption_type": "verb_governed_case",
+      "start": 180,
+      "end": 193,
+      "original": "ajautumisesta",
+      "replacement": "ajautuminen",
+      "protected_tokens": [
+        21,
+        23,
+        25,
+        26,
+        33,
+        39
+      ],
+      "corrupted_start": 180,
+      "corrupted_end": 191,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "ajautuminen"
+      ]
+    }
+  },
+  {
+    "language": "fi",
+    "split": "validation",
+    "original": "Hankkeeseen osallistui Suomesta Uusinta Ensemblen lisäksi Lapin kamariorkesteri.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v4_ill_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 11,
+      "original": "Hankkeeseen",
+      "replacement": "Hanke",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        14,
+        15
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "hanke"
+      ]
+    }
+  },
+  {
+    "language": "fi",
+    "split": "train",
+    "original": "Palvelukseen oton jälkeen alus osallistui 1854 Krimin sotaan Mustallamerellä ja seuraavana vuonna Itämerellä.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v4_ill_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 12,
+      "original": "Palvelukseen",
+      "replacement": "Palvelus",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        6,
+        8,
+        9,
+        10,
+        14,
+        16,
+        25
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 8,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "palvelus"
+      ]
+    }
+  },
+  {
+    "language": "fi",
+    "split": "validation",
+    "original": "Sarjaan osallistui myös Lokomotiv Jaroslavl, joka ei osallistunut KHL-liigaan edustusjoukkueen lento-onnettomuuden vuoksi.",
+    "edit": {
+      "rule_id": "fi_verb_governed_case_v4_ill_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 7,
+      "original": "Sarjaan",
+      "replacement": "Sarja",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        24
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "sarja"
+      ]
+    }
+  },
+  {
+    "language": "et",
+    "split": "train",
+    "original": "Sellest tuleneb liidu kirjutamata üldpõhimõte, mille kohaselt ei tohi inimesi vanuse alusel diskrimineerida.",
+    "edit": {
+      "rule_id": "et_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 7,
+      "original": "Sellest",
+      "replacement": "See",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        14
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 3,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "see"
+      ]
+    }
+  },
+  {
+    "language": "et",
+    "split": "train",
+    "original": "Sellest tuleneb ka esimene suurem jagunemine programmeeritavateks ja mitteprogrammeeritavateks integraallülitusteks.",
+    "edit": {
+      "rule_id": "et_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 7,
+      "original": "Sellest",
+      "replacement": "Seegi",
+      "protected_tokens": [
+        0,
+        1,
+        5,
+        9,
+        10
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "see"
+      ]
+    }
+  },
+  {
+    "language": "et",
+    "split": "train",
+    "original": "Siiski sõltub see suuresti aastast: kui kevad on varane, saabuvad käodki varem.",
+    "edit": {
+      "rule_id": "et_verb_governed_case_v2_lexical_government",
+      "corruption_type": "verb_governed_case",
+      "start": 27,
+      "end": 34,
+      "original": "aastast",
+      "replacement": "aasta",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        11,
+        14
+      ],
+      "corrupted_start": 27,
+      "corrupted_end": 32,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "aasta"
+      ]
+    }
+  },
+  {
+    "language": "et",
+    "split": "train",
+    "original": "Inimestele meeldivad enamasti need, kellele nemad meeldivad.",
+    "edit": {
+      "rule_id": "et_verb_governed_case_v4_all_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 10,
+      "original": "Inimestele",
+      "replacement": "Inimesed",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 8,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "inimene"
+      ]
+    }
+  },
+  {
+    "language": "et",
+    "split": "train",
+    "original": "Kloostrile kuulusid strateegiliselt tähtsad maavaldused, mis paiknesid Daugava suudmealal jõe mõlemal kaldal, põhiliselt praeguse Riia linna territooriumil.",
+    "edit": {
+      "rule_id": "et_verb_governed_case_v4_all_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 10,
+      "original": "Kloostrile",
+      "replacement": "Klooster",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        19
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 8,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "klooster"
+      ]
+    }
+  },
+  {
+    "language": "et",
+    "split": "train",
+    "original": "Mulle meeldib küll väga usurituaalide visuaalne külg, kuigi see võib olla täiesti tühi ja sisutu.",
+    "edit": {
+      "rule_id": "et_verb_governed_case_v4_all_government",
+      "corruption_type": "verb_governed_case",
+      "start": 0,
+      "end": 5,
+      "original": "Mulle",
+      "replacement": "Ma",
+      "protected_tokens": [
+        0,
+        1,
+        2,
+        6,
+        13,
+        16
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 2,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.verb_governed_case",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "mina"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "test",
+    "original": "Næsti parturin, sum er tann sunnari bygningurin, varð bygdur í 1956.",
+    "edit": {
+      "rule_id": "fo_adjective_definite_ud",
+      "corruption_type": "adjective_definite",
+      "start": 0,
+      "end": 5,
+      "original": "Næsti",
+      "replacement": "Næst",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 4,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_definite",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Næsti"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "test",
+    "original": "Næsti parturin, sum er tann sunnari bygningurin, varð bygdur í 1956.",
+    "edit": {
+      "rule_id": "fo_adjective_definite_ud",
+      "corruption_type": "adjective_definite",
+      "start": 0,
+      "end": 5,
+      "original": "Næsti",
+      "replacement": "Næstur",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_definite",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Næsti"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "test",
+    "original": "Nýggi barnagarðurin varð tikin í nýtslu í juni í 2010.",
+    "edit": {
+      "rule_id": "fo_adjective_definite_ud",
+      "corruption_type": "adjective_definite",
+      "start": 0,
+      "end": 5,
+      "original": "Nýggi",
+      "replacement": "Nýggj",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_definite",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Nýggi"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "validation",
+    "original": "Samstarvið er farið fram á tann hátt, at formaður ráðsins hevur skrivað meginpartin av tekstinum, og dagligi leiðarin hevur skrivað ávísar partar.",
+    "edit": {
+      "rule_id": "fo_adjective_definite_v3_lexically_disambiguated",
+      "corruption_type": "adjective_definite",
+      "start": 101,
+      "end": 108,
+      "original": "dagligi",
+      "replacement": "dagligur",
+      "protected_tokens": [
+        34,
+        35,
+        36
+      ],
+      "corrupted_start": 102,
+      "corrupted_end": 110,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_definite",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "dagligi"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "train",
+    "original": "Vinstrumegin kommað stendur tann heili parturin av talinum.",
+    "edit": {
+      "rule_id": "fo_adjective_definite_v3_lexically_disambiguated",
+      "corruption_type": "adjective_definite",
+      "start": 33,
+      "end": 38,
+      "original": "heili",
+      "replacement": "heilur",
+      "protected_tokens": [
+        8,
+        9,
+        10
+      ],
+      "corrupted_start": 32,
+      "corrupted_end": 38,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_definite",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "heili"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "train",
+    "original": "Við øllum gevur nýggi sáttmálin tó 9,35 prosent í lønarbata.",
+    "edit": {
+      "rule_id": "fo_adjective_definite_v3_lexically_disambiguated",
+      "corruption_type": "adjective_definite",
+      "start": 16,
+      "end": 21,
+      "original": "nýggi",
+      "replacement": "nýggjur",
+      "protected_tokens": [
+        6,
+        7,
+        8
+      ],
+      "corrupted_start": 16,
+      "corrupted_end": 23,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_definite",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "nýggi"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "validation",
+    "original": "Stórur dentur er lagdur á, at børnini gera tað sama.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_ud",
+      "corruption_type": "adjective_gender",
+      "start": 0,
+      "end": 6,
+      "original": "Stórur",
+      "replacement": "Stórt",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Stórur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "test",
+    "original": "Kári Hentze, sum er dagligur leiðari fyri matstovunum í SMS, sigur, at peningurin var í trimum mappum.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_ud",
+      "corruption_type": "adjective_gender",
+      "start": 20,
+      "end": 28,
+      "original": "dagligur",
+      "replacement": "dagligt",
+      "protected_tokens": [
+        9,
+        10,
+        11
+      ],
+      "corrupted_start": 20,
+      "corrupted_end": 27,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "dagligur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "validation",
+    "original": "Hanne Jacobsen hevur verið danskur ráðgevi hjá teimum báðum.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_ud",
+      "corruption_type": "adjective_gender",
+      "start": 27,
+      "end": 34,
+      "original": "danskur",
+      "replacement": "danskt",
+      "protected_tokens": [
+        8,
+        9,
+        10
+      ],
+      "corrupted_start": 27,
+      "corrupted_end": 33,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "danskur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "train",
+    "original": "Slakur triðingur av regnskóginum í Brasil er ruddaður at útvega ovurstóru neytagørðunum beiti.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_v3_lexically_disambiguated",
+      "corruption_type": "adjective_gender",
+      "start": 0,
+      "end": 6,
+      "original": "Slakur",
+      "replacement": "Slakt",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Slakur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "validation",
+    "original": "Villur knubbsvanur eigur sjáldan norðarlaga í Evropa, men tamur livir hann víða hvar á tjørnum og vøtnum, reiðrast og fær ungar og rýmir ikki burtur um veturin.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_v3_lexically_disambiguated",
+      "corruption_type": "adjective_gender",
+      "start": 0,
+      "end": 6,
+      "original": "Villur",
+      "replacement": "Vill",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 4,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Villur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "train",
+    "original": "Ein bretskur talsmaður segði, at Japan hevur latið forsætisráðharran vita, at tað fer at koma við einari almennari umbering í næstum.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_v3_lexically_disambiguated",
+      "corruption_type": "adjective_gender",
+      "start": 4,
+      "end": 12,
+      "original": "bretskur",
+      "replacement": "bretskt",
+      "protected_tokens": [
+        2,
+        3,
+        4
+      ],
+      "corrupted_start": 4,
+      "corrupted_end": 11,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "bretskur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "train",
+    "original": "Úrskurðurin hjá aganevndini hjá Hondbóltssambandinum í Brauer málinum er endaligur.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_v4_predicative",
+      "corruption_type": "adjective_gender",
+      "start": 73,
+      "end": 82,
+      "original": "endaligur",
+      "replacement": "endaligt",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        12,
+        16,
+        18,
+        19
+      ],
+      "corrupted_start": 73,
+      "corrupted_end": 81,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "endaligur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "test",
+    "original": "Hesin maður var á døgum Sauls gamal og boygdur av elli.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_v4_predicative",
+      "corruption_type": "adjective_gender",
+      "start": 30,
+      "end": 35,
+      "original": "gamal",
+      "replacement": "gomul",
+      "protected_tokens": [
+        0,
+        2,
+        3,
+        4,
+        8,
+        12,
+        13,
+        16
+      ],
+      "corrupted_start": 30,
+      "corrupted_end": 35,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "gamal"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "train",
+    "original": "Streymurin av ferðafólki er støðugur alt árið – serliga frá apríl og til august.",
+    "edit": {
+      "rule_id": "fo_adjective_gender_v4_predicative",
+      "corruption_type": "adjective_gender",
+      "start": 28,
+      "end": 36,
+      "original": "støðugur",
+      "replacement": "støðugt",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        6,
+        8,
+        9,
+        12,
+        16
+      ],
+      "corrupted_start": 28,
+      "corrupted_end": 35,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_gender",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "støðugur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "test",
+    "original": "Sterk arbeiðarafeløg førdu sjálvstýrispolitikk, umframt at tey stríddist fyri at bøta um kor arbeiðaranna.",
+    "edit": {
+      "rule_id": "fo_adjective_number_ud",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 5,
+      "original": "Sterk",
+      "replacement": "Sterkan",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 7,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Sterk"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "test",
+    "original": "Sterk arbeiðarafeløg førdu sjálvstýrispolitikk, umframt at tey stríddist fyri at bøta um kor arbeiðaranna.",
+    "edit": {
+      "rule_id": "fo_adjective_number_ud",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 5,
+      "original": "Sterk",
+      "replacement": "Sterkt",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Sterk"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "test",
+    "original": "Stórur áhugi er fyri hesari kapping og yvir 60 bátar fara at luttaka.",
+    "edit": {
+      "rule_id": "fo_adjective_number_ud",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 6,
+      "original": "Stórur",
+      "replacement": "Stórir",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Stórur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "train",
+    "original": "Slakur triðingur av regnskóginum í Brasil er ruddaður at útvega ovurstóru neytagørðunum beiti.",
+    "edit": {
+      "rule_id": "fo_adjective_number_v3_lexically_disambiguated",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 6,
+      "original": "Slakur",
+      "replacement": "Slakir",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Slakur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "validation",
+    "original": "Stórur dentur er lagdur á, at børnini gera tað sama.",
+    "edit": {
+      "rule_id": "fo_adjective_number_v3_lexically_disambiguated",
+      "corruption_type": "adjective_number",
+      "start": 0,
+      "end": 6,
+      "original": "Stórur",
+      "replacement": "Stórir",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "Stórur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "train",
+    "original": "Ein bretskur talsmaður segði, at Japan hevur latið forsætisráðharran vita, at tað fer at koma við einari almennari umbering í næstum.",
+    "edit": {
+      "rule_id": "fo_adjective_number_v3_lexically_disambiguated",
+      "corruption_type": "adjective_number",
+      "start": 4,
+      "end": 12,
+      "original": "bretskur",
+      "replacement": "bretskir",
+      "protected_tokens": [
+        2,
+        3,
+        4
+      ],
+      "corrupted_start": 4,
+      "corrupted_end": 12,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "bretskur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "test",
+    "original": "Stórir partar av meginlandinum eru berligir og oydnir.",
+    "edit": {
+      "rule_id": "fo_adjective_number_v4_predicative",
+      "corruption_type": "adjective_number",
+      "start": 35,
+      "end": 43,
+      "original": "berligir",
+      "replacement": "berligur",
+      "protected_tokens": [
+        0,
+        2,
+        3,
+        6,
+        8,
+        10,
+        11,
+        14
+      ],
+      "corrupted_start": 35,
+      "corrupted_end": 43,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "berligir"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "train",
+    "original": "Úrskurðurin hjá aganevndini hjá Hondbóltssambandinum í Brauer málinum er endaligur.",
+    "edit": {
+      "rule_id": "fo_adjective_number_v4_predicative",
+      "corruption_type": "adjective_number",
+      "start": 73,
+      "end": 82,
+      "original": "endaligur",
+      "replacement": "endaligir",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        12,
+        16,
+        18,
+        19
+      ],
+      "corrupted_start": 73,
+      "corrupted_end": 82,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "endaligur"
+      ]
+    }
+  },
+  {
+    "language": "fo",
+    "split": "test",
+    "original": "Hesin maður var á døgum Sauls gamal og boygdur av elli.",
+    "edit": {
+      "rule_id": "fo_adjective_number_v4_predicative",
+      "corruption_type": "adjective_number",
+      "start": 30,
+      "end": 35,
+      "original": "gamal",
+      "replacement": "gamlir",
+      "protected_tokens": [
+        0,
+        2,
+        3,
+        4,
+        8,
+        12,
+        13,
+        16
+      ],
+      "corrupted_start": 30,
+      "corrupted_end": 36,
+      "taxonomy": {
+        "category": "grammar",
+        "family": "grammar.adjective_number",
+        "evidence": "contextual_rule"
+      },
+      "original_lemmas": [
+        "gamal"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Areal per brukar har likevel vorte noko redusert i perioden 2005–15, jf. Kunnskapsdepartementets tilstandsrapport 2015 for høgre utdanning.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_02cc08217671",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 5,
+      "original": "Areal",
+      "replacement": "Arial",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        10
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "areal"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Kommunen har 4 038 innbyggjarar (2011) og eit areal på 36,7 km².",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_02cc08217671",
+      "corruption_type": "spelling",
+      "start": 46,
+      "end": 51,
+      "original": "areal",
+      "replacement": "arial",
+      "protected_tokens": [
+        8,
+        14,
+        16,
+        18,
+        19,
+        24
+      ],
+      "corrupted_start": 46,
+      "corrupted_end": 51,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "areal"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Kven som har skrive resten er ukjend.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_038ce7cf2be0",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 4,
+      "original": "Kven",
+      "replacement": "Kvem",
+      "protected_tokens": [
+        0,
+        1,
+        6
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 4,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "kven"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Det er stor variasjon i kven det er som innvandrar, årsakene til innvandringa og kor lenge dei har vore i landet.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_038ce7cf2be0",
+      "corruption_type": "spelling",
+      "start": 24,
+      "end": 28,
+      "original": "kven",
+      "replacement": "kvem",
+      "protected_tokens": [
+        2,
+        10,
+        11,
+        12,
+        18
+      ],
+      "corrupted_start": 24,
+      "corrupted_end": 28,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "kven"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Bandet flytte ut av The Angel kort tid etter albumet kom ut, delvis fordi ein lastebil hadde kome ut av kontroll og kræsja inn i soverommet til Dave Swarbrick.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_095b9ebdf077",
+      "corruption_type": "spelling",
+      "start": 129,
+      "end": 139,
+      "original": "soverommet",
+      "replacement": "såverommet",
+      "protected_tokens": [
+        45,
+        47,
+        49,
+        51,
+        52,
+        55
+      ],
+      "corrupted_start": 129,
+      "corrupted_end": 139,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "soverom"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Dysleksi i Norge er kritiske til at forslaget ikkje legg opp til krav om samtykke frå foreldra.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_191b35953202",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 8,
+      "original": "Dysleksi",
+      "replacement": "Disleksi",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        8
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 8,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "dysleksi"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Det same gjeld truleg for fenomenet lese- og skrivevanskar, også kalla dysleksi.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_191b35953202",
+      "corruption_type": "spelling",
+      "start": 71,
+      "end": 79,
+      "original": "dysleksi",
+      "replacement": "disleksi",
+      "protected_tokens": [
+        21,
+        23
+      ],
+      "corrupted_start": 71,
+      "corrupted_end": 79,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "dysleksi"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "validation",
+    "original": "I Yoruba-religionane, som til dømes voodoo, spelar trua på at hekser styrer over zombiar ei stor rolle.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_2ef39560ae21",
+      "corruption_type": "spelling",
+      "start": 81,
+      "end": 88,
+      "original": "zombiar",
+      "replacement": "zombier",
+      "protected_tokens": [
+        24,
+        26,
+        28,
+        29
+      ],
+      "corrupted_start": 81,
+      "corrupted_end": 88,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "zombie"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Desse plastformene av glitter heng ikkje like godt som glitter laga av tyngre metall, men finst i mange fargar og fasongar og er mykje billigare.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_30b048a9056f",
+      "corruption_type": "spelling",
+      "start": 55,
+      "end": 62,
+      "original": "glitter",
+      "replacement": "gliter",
+      "protected_tokens": [
+        8,
+        16,
+        18,
+        19,
+        20
+      ],
+      "corrupted_start": 55,
+      "corrupted_end": 61,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_doubled_consonant",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "glitter"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Bergersen var mykje interessert i fredssaka og i interparlamentarisk arbeid.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_30f461132faf",
+      "corruption_type": "spelling",
+      "start": 20,
+      "end": 31,
+      "original": "interessert",
+      "replacement": "interresert",
+      "protected_tokens": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        10,
+        19
+      ],
+      "corrupted_start": 20,
+      "corrupted_end": 31,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "interessere"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Miljøpolitikken er karakterisert av overgripande problemstillingar der heilskapleg tankegang og avveging av ulike samfunnsinteresser er grunnleggjande for å få gjennomslag for tiltak.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_3255e7f38209",
+      "corruption_type": "spelling",
+      "start": 83,
+      "end": 92,
+      "original": "tankegang",
+      "replacement": "tankegong",
+      "protected_tokens": [
+        14,
+        16,
+        17,
+        20,
+        30
+      ],
+      "corrupted_start": 83,
+      "corrupted_end": 92,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "tankegang"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Snøen ligg ofte to veker lenger på fjellet enn i resten av byen.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_33b256db2c2c",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 5,
+      "original": "Snøen",
+      "replacement": "Snogen",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "snø"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Videoen vart filma heime i hagen til Taylor, ute i snøen.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_33b256db2c2c",
+      "corruption_type": "spelling",
+      "start": 51,
+      "end": 56,
+      "original": "snøen",
+      "replacement": "snogen",
+      "protected_tokens": [
+        4,
+        15,
+        17,
+        19,
+        21
+      ],
+      "corrupted_start": 51,
+      "corrupted_end": 57,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "snø"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Etter at Krengle døyr, dukkar berre Voldemort opp som eit slags spøkelse.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_355b13ee16c0",
+      "corruption_type": "spelling",
+      "start": 64,
+      "end": 72,
+      "original": "spøkelse",
+      "replacement": "spøkalse",
+      "protected_tokens": [
+        9,
+        17,
+        21,
+        23
+      ],
+      "corrupted_start": 64,
+      "corrupted_end": 72,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "spøkelse"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Skyene kjem inn frå vest og vert av Agung tømt for vassdamp, slik at vestsida av fjellet er frodig og grøn og austsida turr og gold.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_3a3bec9ad0d0",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 6,
+      "original": "Skyene",
+      "replacement": "Skyane",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "sky"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Desse skyene er som regel like høge som dei er breie.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_3a3bec9ad0d0",
+      "corruption_type": "spelling",
+      "start": 6,
+      "end": 12,
+      "original": "skyene",
+      "replacement": "skyane",
+      "protected_tokens": [
+        0,
+        2,
+        3,
+        12
+      ],
+      "corrupted_start": 6,
+      "corrupted_end": 12,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "sky"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Sprint-Jeløy har over 600 medlemer og spelar heimekampane på Bellevue stadion i kvite trøyer og elles mørkeblått.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_3ccb33dc4b46",
+      "corruption_type": "spelling",
+      "start": 38,
+      "end": 44,
+      "original": "spelar",
+      "replacement": "spillar",
+      "protected_tokens": [
+        2,
+        10,
+        12,
+        13,
+        14,
+        26
+      ],
+      "corrupted_start": 38,
+      "corrupted_end": 45,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "spele"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "I 2007 vil 12 byar som har vore pilotprosjekt oppsummere sine erfaringar og resultat.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_3e87321894ea",
+      "corruption_type": "spelling",
+      "start": 46,
+      "end": 56,
+      "original": "oppsummere",
+      "replacement": "oppsumere",
+      "protected_tokens": [
+        2,
+        4,
+        8,
+        18,
+        19,
+        22,
+        27
+      ],
+      "corrupted_start": 46,
+      "corrupted_end": 55,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_doubled_consonant",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "oppsummere"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Edwards mista livet i ei ulukke då ein rundballe av høy rulla ned ei åsside og traff bilen han køyrde.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_491b47cd3db9",
+      "corruption_type": "spelling",
+      "start": 95,
+      "end": 101,
+      "original": "køyrde",
+      "replacement": "kjøyrde",
+      "protected_tokens": [
+        34,
+        36,
+        38
+      ],
+      "corrupted_start": 95,
+      "corrupted_end": 102,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.insert_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "køyre"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Begge versjonar vart derimot gjeve ut i enkelte land, som Noreg der begge to gjekk heilt til topps.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_697a85a1439e",
+      "corruption_type": "spelling",
+      "start": 77,
+      "end": 82,
+      "original": "gjekk",
+      "replacement": "gjikk",
+      "protected_tokens": [
+        21,
+        23,
+        27,
+        29,
+        30,
+        35
+      ],
+      "corrupted_start": 77,
+      "corrupted_end": 82,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "gå"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Hotella registrerte meir ein 11 millionar overnattingar i 2005, 8 prosent meir enn året før.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_7330864b0bd2",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 7,
+      "original": "Hotella",
+      "replacement": "Hotellane",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 9,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "hotell"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Dette var eit av dei første internasjonale hotella i Bangkok.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_7330864b0bd2",
+      "corruption_type": "spelling",
+      "start": 43,
+      "end": 50,
+      "original": "hotella",
+      "replacement": "hotellane",
+      "protected_tokens": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        15,
+        18
+      ],
+      "corrupted_start": 43,
+      "corrupted_end": 52,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "hotell"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Korleis årene er lagt opp er viktige karakterar for å bestemma dyra til slekt.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_772f9e87f0de",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 7,
+      "original": "Korleis",
+      "replacement": "Kvissleis",
+      "protected_tokens": [
+        0,
+        1,
+        6
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 9,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "korleis"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Det er behov for meir kunnskap om korleis ein bør snakke med barn om vald og seksuelle overgrep, særleg blant vaksne som har dagleg kontakt med barn og unge gjennom jobb eller fritidsaktivitetar.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_772f9e87f0de",
+      "corruption_type": "spelling",
+      "start": 34,
+      "end": 41,
+      "original": "korleis",
+      "replacement": "kvissleis",
+      "protected_tokens": [
+        14,
+        15,
+        20
+      ],
+      "corrupted_start": 34,
+      "corrupted_end": 43,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "korleis"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Detaljar i morfologien til domen vart undersøkt ved hjelp av ekkoloddmålingar frå lufta mellom 1967 og 1979.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_7cb2f51ec82c",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 8,
+      "original": "Detaljar",
+      "replacement": "Detajar",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        12
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 7,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_internal",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "detalj"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Det sørlegaste punktet som ein nådde var Wright Inlet ved 74 °S, men ein kan sjå detaljar så langt sør som Bowman Peninsula på flyfotografia som vart teken under flyturen.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_7cb2f51ec82c",
+      "corruption_type": "spelling",
+      "start": 81,
+      "end": 89,
+      "original": "detaljar",
+      "replacement": "detajar",
+      "protected_tokens": [
+        31,
+        33,
+        34
+      ],
+      "corrupted_start": 81,
+      "corrupted_end": 88,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_internal",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "detalj"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Situasjonen vart òg prega av at generaldebatten i plenum kom midt i sesjonen.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_8347846bc140",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 11,
+      "original": "Situasjonen",
+      "replacement": "Sitasjonen",
+      "protected_tokens": [
+        0,
+        1,
+        6
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 10,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_internal",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "situasjon"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Sendelaget, som vart oppretta i 1992, hadde åtte internasjonale medarbeidarar i byrjinga av 2001, men talet vart auka i fleire omgangar utover våren og sommaren for å gjere det mogleg å overvake situasjonen i dei spente områda.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_8347846bc140",
+      "corruption_type": "spelling",
+      "start": 195,
+      "end": 206,
+      "original": "situasjonen",
+      "replacement": "sitasjonen",
+      "protected_tokens": [
+        65,
+        67,
+        68
+      ],
+      "corrupted_start": 195,
+      "corrupted_end": 205,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_internal",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "situasjon"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Innsida til fruktveggen hjå nokre av plantane er kledd med hår, og kan brukast til tekstilproduksjon.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_898e7c251d2f",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 7,
+      "original": "Innsida",
+      "replacement": "Insida",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        16
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 6,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_doubled_consonant",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "innside"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Skroget er bygd opp som ein smørbrød-konstruksjon av stålplater på innsida og utsida med lettbetong mellom.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_898e7c251d2f",
+      "corruption_type": "spelling",
+      "start": 67,
+      "end": 74,
+      "original": "innsida",
+      "replacement": "insida",
+      "protected_tokens": [
+        16,
+        18,
+        20,
+        21
+      ],
+      "corrupted_start": 67,
+      "corrupted_end": 73,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_doubled_consonant",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "innside"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Albumet kom ut som digital nedlasting, på grammofonplate (som to plater) og CD.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_8990a1b0260a",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 7,
+      "original": "Albumet",
+      "replacement": "Albummet",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 8,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.duplicate_consonant",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "album"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Songane på albumet var vald ut av Young sjølv og han skreiv handskrivne notat om kvart spor.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_8990a1b0260a",
+      "corruption_type": "spelling",
+      "start": 11,
+      "end": 18,
+      "original": "albumet",
+      "replacement": "albummet",
+      "protected_tokens": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "corrupted_start": 11,
+      "corrupted_end": 19,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.duplicate_consonant",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "album"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Ut frå dette kan ein rekne ut dei middelverdiane over den tida ein ønskjer.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_8ee4f8d7e825",
+      "corruption_type": "spelling",
+      "start": 21,
+      "end": 26,
+      "original": "rekne",
+      "replacement": "reikne",
+      "protected_tokens": [
+        4,
+        6,
+        8,
+        10,
+        11,
+        12,
+        16,
+        27
+      ],
+      "corrupted_start": 21,
+      "corrupted_end": 27,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.insert_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "rekne"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Ein del nektar til dømes å bruka hebraisk som daglegspråk, ettersom dei reknar det som for heilage.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_9470a5d3714d",
+      "corruption_type": "spelling",
+      "start": 72,
+      "end": 78,
+      "original": "reknar",
+      "replacement": "reiknar",
+      "protected_tokens": [
+        4,
+        19,
+        21,
+        23,
+        25,
+        26,
+        27,
+        33
+      ],
+      "corrupted_start": 72,
+      "corrupted_end": 79,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.insert_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "rekne"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Etter å ha vunne dei to siste renna, hoppa han seg forbi Nikolaj Sjamov, Nikolaj Kamenskij, begge frå Sovjet, og landsmannen Werner Lesser, som alle var mindre enn åtte poeng bak han på totallista.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_a679f6c2d6cf",
+      "corruption_type": "spelling",
+      "start": 37,
+      "end": 42,
+      "original": "hoppa",
+      "replacement": "hoppte",
+      "protected_tokens": [
+        6,
+        17,
+        18,
+        19,
+        21,
+        25,
+        72
+      ],
+      "corrupted_start": 37,
+      "corrupted_end": 43,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "hoppe"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "validation",
+    "original": "Eit karakteristisk trekk er vanen dei har med å gynge opp og ned med kroppen.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_a8f0f15366e3",
+      "corruption_type": "spelling",
+      "start": 48,
+      "end": 53,
+      "original": "gynge",
+      "replacement": "gjynge",
+      "protected_tokens": [
+        12,
+        14,
+        16,
+        18,
+        19,
+        20,
+        28
+      ],
+      "corrupted_start": 48,
+      "corrupted_end": 54,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.insert_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "gynge"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Dei kunne blant anna løyse andregradslikningar ved å lage fullstendige kvadrat.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_afcb38471069",
+      "corruption_type": "spelling",
+      "start": 71,
+      "end": 78,
+      "original": "kvadrat",
+      "replacement": "kvadratar",
+      "protected_tokens": [
+        16,
+        18,
+        20
+      ],
+      "corrupted_start": 71,
+      "corrupted_end": 80,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "kvadrat"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Vatn viser ganske merkeleg åtferd, som å kunna finnast som glasaktig is, ei ikkje-krystallinsk fast form av vatn.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_b09bcb6c5c0d",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 4,
+      "original": "Vatn",
+      "replacement": "Vaten",
+      "protected_tokens": [
+        0,
+        1,
+        2
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 5,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.insert_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "vatn"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Fjellmannen Jim Bridgar kom i 1857 tilbake frå ein ekspedisjon i området til parken og rapporterte om kokande kjelder, sprutande vatn, eit fjell av glas og gul stein.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_b09bcb6c5c0d",
+      "corruption_type": "spelling",
+      "start": 129,
+      "end": 133,
+      "original": "vatn",
+      "replacement": "vaten",
+      "protected_tokens": [
+        36,
+        37,
+        39,
+        41
+      ],
+      "corrupted_start": 129,
+      "corrupted_end": 134,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.insert_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "vatn"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Men utsjånaden hans var skral og han hadde på store mengder sminke for å gøyme flekkar i andletet og eit ekstra lag med klede for å skjule vekttapet sitt.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_b0a5cb48b026",
+      "corruption_type": "spelling",
+      "start": 73,
+      "end": 78,
+      "original": "gøyme",
+      "replacement": "gjøyme",
+      "protected_tokens": [
+        14,
+        24,
+        26,
+        28,
+        29,
+        30,
+        34,
+        42,
+        52
+      ],
+      "corrupted_start": 73,
+      "corrupted_end": 79,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.insert_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "gøyme"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Dei tilsette er den viktigaste ressursen i barnehagen, og god kvalitet er avhengig av deira kompetanse.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_b471e5505afb",
+      "corruption_type": "spelling",
+      "start": 31,
+      "end": 40,
+      "original": "ressursen",
+      "replacement": "ressuren",
+      "protected_tokens": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        11,
+        14,
+        25,
+        32
+      ],
+      "corrupted_start": 31,
+      "corrupted_end": 39,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_internal",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "ressurs"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Dei fleste, men ikkje alle artane, luktar søtt.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_bb61e9965171",
+      "corruption_type": "spelling",
+      "start": 35,
+      "end": 41,
+      "original": "luktar",
+      "replacement": "loktar",
+      "protected_tokens": [
+        2,
+        14,
+        15,
+        16,
+        17
+      ],
+      "corrupted_start": 35,
+      "corrupted_end": 41,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "lukte"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Alle klimaframskrivingane tilseier at det blir varmare i alle landsdelar og for alle årstider i løpet av inneverande hundreår.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_c26c51c977e8",
+      "corruption_type": "spelling",
+      "start": 85,
+      "end": 93,
+      "original": "årstider",
+      "replacement": "årstidar",
+      "protected_tokens": [
+        18,
+        20,
+        22,
+        24,
+        26,
+        27,
+        30
+      ],
+      "corrupted_start": 85,
+      "corrupted_end": 93,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.substitute_character",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "årstid"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Straumen er kraftigast omkring 50-100 m ned, og er der over 1 m/s.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_facab344e44d",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 8,
+      "original": "Straumen",
+      "replacement": "Strøymen",
+      "protected_tokens": [
+        0,
+        1,
+        4
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 8,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "straum"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Dei indonesiske randhava fungerer som eit basseng og straumen held fram sørover og går ut gjennom Lomboksundet, Ombaisundet og Timorhavet.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_facab344e44d",
+      "corruption_type": "spelling",
+      "start": 53,
+      "end": 61,
+      "original": "straumen",
+      "replacement": "strøymen",
+      "protected_tokens": [
+        12,
+        14,
+        16,
+        17
+      ],
+      "corrupted_start": 53,
+      "corrupted_end": 61,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.lexical_other",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "straum"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "I 1836, etter frigjeringa av Mellom-Amerika frå spansk herredøme, gjorde britane krav på retten til å administrera Belize.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_fb0ac661a63c",
+      "corruption_type": "spelling",
+      "start": 102,
+      "end": 114,
+      "original": "administrera",
+      "replacement": "administera",
+      "protected_tokens": [
+        28,
+        30,
+        32,
+        34,
+        35,
+        36
+      ],
+      "corrupted_start": 102,
+      "corrupted_end": 113,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_internal",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "administrere"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Utfordringane til gutar og menn er tema innanfor fleire av desse områda.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_fb6891beeba6",
+      "corruption_type": "spelling",
+      "start": 0,
+      "end": 13,
+      "original": "Utfordringane",
+      "replacement": "Utfordringne",
+      "protected_tokens": [
+        0,
+        1,
+        4,
+        12
+      ],
+      "corrupted_start": 0,
+      "corrupted_end": 12,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_internal",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "utfordring"
+      ]
+    }
+  },
+  {
+    "language": "nn",
+    "split": "train",
+    "original": "Med aukande migrasjon og utvidinga av EU meinte helsekomiteen at det var nødvendig å gå gjennom utfordringane ved migrasjon av helsepersonell og konsekvensane for helsetenestene i medlemslanda.",
+    "edit": {
+      "rule_id": "nn_v2_curated_spelling_fb6891beeba6",
+      "corruption_type": "spelling",
+      "start": 96,
+      "end": 109,
+      "original": "utfordringane",
+      "replacement": "utfordringne",
+      "protected_tokens": [
+        28,
+        30,
+        32,
+        33,
+        36
+      ],
+      "corrupted_start": 96,
+      "corrupted_end": 108,
+      "taxonomy": {
+        "category": "spelling",
+        "family": "spelling.delete_internal",
+        "evidence": "lexical"
+      },
+      "requires_lexical_screen": true,
+      "original_lemmas": [
+        "utfordring"
+      ]
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "language": "en",
+  "retained_original_records": 30,
+  "existing_pair_candidates": 30,
+  "retention_status": {
+    "candidate_requires_v2_audit": 30
+  },
+  "total_candidates": 328,
+  "exact_text_verified": true,
+  "old_approval_not_inherited": true,
+  "human_validation": false
+}

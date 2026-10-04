@@ -1,0 +1,299 @@
+{
+  "language": "et",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "preposition_case",
+      "suffix": "v2_genitive",
+      "context": "strict_adposition_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN"
+      ],
+      "from_values": [
+        "Gen"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controllers": [
+        "jaoks",
+        "tõttu"
+      ],
+      "marker_order": "after",
+      "required_features": {
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "excluded_features": {
+        "Poss": [
+          "Yes"
+        ]
+      }
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    },
+    {
+      "family": "verb_governed_case",
+      "suffix": "v2_lexical_government",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "Ela"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "sõltuma",
+        "huvituma",
+        "loobuma",
+        "koosnema",
+        "tulenema",
+        "keelduma",
+        "hoiduma",
+        "hoolima"
+      ]
+    },
+    {
+      "family": "verb_governed_case",
+      "suffix": "v4_all_government",
+      "context": "verb_governed_case",
+      "feature": "Case",
+      "pos": [
+        "NOUN",
+        "PRON"
+      ],
+      "from_values": [
+        "All"
+      ],
+      "to_values": [
+        "Nom"
+      ],
+      "controller_lemmas": [
+        "vastama",
+        "kuuluma",
+        "meeldima",
+        "reageerima"
+      ]
+    }
+  ],
+  "sources": {
+    "grammar_evidence": {
+      "language": "et",
+      "url": "https://sonaveeb.ee/search/unif/dlall/dsall/jaoks/1/est",
+      "additional_urls": [
+        "https://sonaveeb.ee/search/unif/dlall/dsall/tõttu/1/est"
+      ],
+      "scope": "Genitive postpositions; no extrapolation from Finnish"
+    },
+    "spelling_principle": {
+      "language": "et",
+      "url": "https://teatmik.eki.ee/teatmik/haalikute-pikkuse-markimine/",
+      "scope": "Language-specific orthographic confusion, independently rejected nonwords only; synthetic generator, no attested mistake-frequency claim"
+    },
+    "nominal_subject_agreement": {
+      "language": "et",
+      "url": "https://universaldependencies.org/et/index.html",
+      "additional_urls": [
+        "https://universaldependencies.org/et/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    },
+    "lexical_government": {
+      "language": "et",
+      "url": "https://sonaveeb.ee/search/unif/est/eki/huvituma/1/est",
+      "scope": "Explicit verb-specific case government; no adposition, separate subject mandatory, reject coordination and quantity phrases. Not generalized from another language.",
+      "additional_urls": [
+        "https://sonaveeb.ee/search/unif/dlall/eki/sõltuma/1/est?uilang=en"
+      ]
+    },
+    "v3_government": {
+      "language": "et",
+      "url": "https://sonaveeb.ee/search/unif/est/eki%2Cesterm/loobuma/1/est?uilang=en",
+      "scope": "Explicit lexical government; preserve separate overt subject. Finnish: singular object to nominative only with overt nominative subject and active indicative controller; no resultative complement."
+    },
+    "v4_government": {
+      "language": "et",
+      "url": "https://sonaveeb.ee/search/unif/est/eki/koosnema/1/est",
+      "scope": "Explicit lexical case government with independent overt subject; no preposition, coordination or quantified complement.",
+      "additional_url": "https://sonaveeb.ee/search/unif/est/eki/tulenema/1/est"
+    },
+    "expanded_government": {
+      "language": "et",
+      "url": "https://sonaveeb.ee/search/lite/est/keelduma/1/est",
+      "scope": "Additional individually documented governors; existing finiteness, separate subject, case, ambiguity and complement restrictions retained.",
+      "additional_urls": [
+        "https://sonaveeb.ee/search/lite/est/hoiduma/1/est",
+        "https://sonaveeb.ee/search/lite/est/hoolima/1/est"
+      ]
+    },
+    "additional_case_patterns": {
+      "language": "et",
+      "url": "https://sonaveeb.ee/search/lite/est/vastama/1/est",
+      "additional_urls": [
+        "https://sonaveeb.ee/search/lite/est/kuuluma/1/est",
+        "https://sonaveeb.ee/search/lite/est/meeldima/1/est",
+        "https://sonaveeb.ee/search/unif/est/dsall/reageerima/1/est"
+      ],
+      "scope": "Language-owned lexical governors for additional case contrasts, preserving separate overt subject, finite clause and no adposition/coordination constraints. Alternative governed cases are not swapped with one another."
+    }
+  },
+  "spelling_generators": [
+    {
+      "operation": "substitute_grapheme",
+      "suffix": "v2_orthographic_confusions",
+      "min_length": 5,
+      "max_length": 24,
+      "unicode_letters": true,
+      "substitutions": {
+        "a": [
+          "aa"
+        ],
+        "aa": [
+          "a"
+        ],
+        "e": [
+          "ee"
+        ],
+        "ee": [
+          "e"
+        ],
+        "i": [
+          "ii"
+        ],
+        "ii": [
+          "i"
+        ],
+        "o": [
+          "oo"
+        ],
+        "oo": [
+          "o"
+        ],
+        "u": [
+          "uu"
+        ],
+        "uu": [
+          "u"
+        ],
+        "õ": [
+          "õõ"
+        ],
+        "õõ": [
+          "õ"
+        ],
+        "ä": [
+          "ää"
+        ],
+        "ää": [
+          "ä"
+        ],
+        "ö": [
+          "öö"
+        ],
+        "öö": [
+          "ö"
+        ],
+        "ü": [
+          "üü"
+        ],
+        "üü": [
+          "ü"
+        ],
+        "b": [
+          "p",
+          "pp"
+        ],
+        "p": [
+          "b",
+          "pp"
+        ],
+        "pp": [
+          "b",
+          "p"
+        ],
+        "d": [
+          "t",
+          "tt"
+        ],
+        "t": [
+          "d",
+          "tt"
+        ],
+        "tt": [
+          "d",
+          "t"
+        ],
+        "g": [
+          "k",
+          "kk"
+        ],
+        "k": [
+          "g",
+          "kk"
+        ],
+        "kk": [
+          "g",
+          "k"
+        ]
+      },
+      "protected_graphemes": []
+    }
+  ]
+}

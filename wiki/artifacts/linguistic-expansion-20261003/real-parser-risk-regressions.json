@@ -1,0 +1,38 @@
+[
+  {
+    "language": "ro",
+    "text": "Ajunge în cele din urmă ministru, dovedindu-se incapabil să-și îndeplinească atribuțiile.",
+    "rejection": "source_case_marked_subject",
+    "edits": []
+  },
+  {
+    "language": "ro",
+    "text": "Copilul merge în fiecare dimineață la școală.",
+    "rejection": null,
+    "edits": []
+  },
+  {
+    "language": "fo",
+    "text": "Møguligt álit í dag Fundurin hjá Rættarnevndini í gjár gjørdist drúgvur.",
+    "rejection": "source_adjectival_subject_parse",
+    "edits": []
+  },
+  {
+    "language": "fo",
+    "text": "Hundurin er stórur.",
+    "rejection": "length",
+    "edits": []
+  },
+  {
+    "language": "fo",
+    "text": "Børnini eru glað.",
+    "rejection": "length",
+    "edits": []
+  },
+  {
+    "language": "fo",
+    "text": "Bilurin er grønur.",
+    "rejection": "length",
+    "edits": []
+  }
+]

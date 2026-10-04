@@ -1,0 +1,12 @@
+{
+  "LICENSE": {
+    "url": "https://raw.githubusercontent.com/TartuNLP/estgec/336473caaebcf592fad9ca924960d024e5dd70f2/LICENSE",
+    "path": "la_output/resources/linguistic-expansion/et-tartu-LICENSE",
+    "sha256": "aa72c1c8580b3caf3369ee766010533b6465568e731dab3fa38e2fecc7ee4ccb"
+  },
+  "Tartu_L2_corpus/README.md": {
+    "url": "https://raw.githubusercontent.com/TartuNLP/estgec/336473caaebcf592fad9ca924960d024e5dd70f2/Tartu_L2_corpus/README.md",
+    "path": "la_output/resources/linguistic-expansion/et-tartu-Tartu_L2_corpus-README.md",
+    "sha256": "c92f81cb1847b885529bafc3e873b8beddb4501dfbaca1818b1ea6aa2fdee747"
+  }
+}

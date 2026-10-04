@@ -1,0 +1,169 @@
+{
+  "language": "nl",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [],
+  "sources": {
+    "pronoun_case_evidence": {
+      "language": "nl",
+      "url": "https://www.vlaanderen.be/team-taaladvies/taaladviezen/ik-mij",
+      "scope": "Uncoordinated object pronouns under explicit prepositions; exclude comparative conjunctions, dislocation and ellipsis"
+    },
+    "verb_dt_evidence": {
+      "language": "nl",
+      "url": "https://woordenlijst.org/zoeken/leidraad/11/1.html",
+      "scope": "Closed Dutch d-stem third-person singular present forms, explicit preceding hij/zij/het/ze subject; no inversion or nominal subject ambiguity."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "nl_v2_prepositional_pronoun",
+      "language": "nl",
+      "family": "preposition_case",
+      "operator": "contextual_mapping",
+      "context": "adposition_pronoun",
+      "pos": [
+        "PRON"
+      ],
+      "mappings": {
+        "mij": [
+          "ik"
+        ],
+        "hem": [
+          "hij"
+        ],
+        "ons": [
+          "wij"
+        ],
+        "haar": [
+          "zij"
+        ]
+      },
+      "controllers": [
+        "met",
+        "zonder",
+        "voor",
+        "van"
+      ],
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "nl_v2_subject_pronoun",
+      "language": "nl",
+      "family": "pronoun_case",
+      "operator": "contextual_mapping",
+      "context": "subject_case",
+      "pos": [
+        "PRON"
+      ],
+      "mappings": {
+        "ik": [
+          "mij"
+        ],
+        "hij": [
+          "hem"
+        ],
+        "wij": [
+          "ons"
+        ]
+      },
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending",
+      "intrinsically_capitalized_sources": []
+    },
+    {
+      "id": "nl_v2_productive_dt",
+      "family": "verb_dt",
+      "context": "explicit_subject_mapping",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "subjects": [
+        "hij",
+        "zij",
+        "het",
+        "ze"
+      ],
+      "mappings": {
+        "wordt": [
+          "word"
+        ],
+        "vindt": [
+          "vind"
+        ],
+        "houdt": [
+          "houd"
+        ],
+        "biedt": [
+          "bied"
+        ],
+        "rijdt": [
+          "rijd"
+        ],
+        "leidt": [
+          "leid"
+        ],
+        "lijdt": [
+          "lijd"
+        ],
+        "antwoordt": [
+          "antwoord"
+        ],
+        "meldt": [
+          "meld"
+        ],
+        "redt": [
+          "red"
+        ],
+        "vermoedt": [
+          "vermoed"
+        ],
+        "verbindt": [
+          "verbind"
+        ],
+        "besteedt": [
+          "besteed"
+        ],
+        "betreedt": [
+          "betreed"
+        ],
+        "verbreedt": [
+          "verbreed"
+        ],
+        "verspreidt": [
+          "verspreid"
+        ],
+        "bereidt": [
+          "bereid"
+        ],
+        "begeleidt": [
+          "begeleid"
+        ],
+        "ontleedt": [
+          "ontleed"
+        ],
+        "verwoordt": [
+          "verwoord"
+        ]
+      },
+      "language": "nl",
+      "operator": "contextual_mapping",
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending",
+      "nominal_subject_pos": [
+        "NOUN"
+      ],
+      "nominal_subject_number": "Sing"
+    }
+  ]
+}

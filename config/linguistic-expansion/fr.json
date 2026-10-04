@@ -1,0 +1,264 @@
+{
+  "language": "fr",
+  "status": "candidate_language_constraints_not_native_validated",
+  "grammar": [
+    {
+      "family": "subordinate_mood",
+      "suffix": "v2_required_subjunctive",
+      "context": "subordinate_mood",
+      "feature": "Mood",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "Sub",
+        "Subj"
+      ],
+      "to_values": [
+        "Ind"
+      ],
+      "marker_phrases": [
+        [
+          "pour",
+          "que"
+        ],
+        [
+          "afin",
+          "que"
+        ],
+        [
+          "avant",
+          "que"
+        ],
+        [
+          "sans",
+          "que"
+        ],
+        [
+          "à",
+          "moins",
+          "que"
+        ]
+      ],
+      "clause_relations": [
+        "advcl",
+        "ccomp",
+        "xcomp"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Tense": [
+          "Pres",
+          "Imp"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ],
+        "Person": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "family": "verb_person_agreement",
+      "suffix": "v2_nominal_subject_person",
+      "context": "nominal_subject_person",
+      "feature": "Person",
+      "pos": [
+        "VERB",
+        "AUX"
+      ],
+      "from_values": [
+        "3"
+      ],
+      "to_values": [
+        "1",
+        "2"
+      ],
+      "required_features": {
+        "VerbForm": [
+          "Fin"
+        ],
+        "Mood": [
+          "Ind"
+        ],
+        "Number": [
+          "Sing",
+          "Plur"
+        ]
+      },
+      "subject_policy": {
+        "pos": [
+          "NOUN"
+        ],
+        "reject_dependents": [
+          "nummod",
+          "conj",
+          "cc",
+          "appos",
+          "acl",
+          "nmod"
+        ],
+        "reject_clause_dependents": [
+          "expl",
+          "csubj",
+          "conj",
+          "cc"
+        ],
+        "allow_nominal_case": [
+          "Nom"
+        ]
+      }
+    },
+    {
+      "family": "adjective_gender",
+      "suffix": "v3_determiner_gender",
+      "context": "nominal_agreement",
+      "feature": "Gender",
+      "pos": [
+        "ADJ"
+      ],
+      "relations": [
+        "amod"
+      ],
+      "required_features": {
+        "Number": [
+          "Sing"
+        ]
+      },
+      "head_feature_controllers": {
+        "le": "Masc",
+        "un": "Masc",
+        "ce": "Masc",
+        "cet": "Masc",
+        "la": "Fem",
+        "une": "Fem",
+        "cette": "Fem"
+      }
+    }
+  ],
+  "sources": {
+    "grammar_evidence": {
+      "language": "fr",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/analyse-stendhal-27032021-70098.pdf",
+      "scope": "Required subjunctive under explicit listed marker; indicative alternative, same lemma/person/number/tense. No mood-changing causal or factual alternatives."
+    },
+    "nominal_subject_agreement": {
+      "language": "fr",
+      "url": "https://universaldependencies.org/fr/feat/Person.html",
+      "additional_urls": [
+        "https://universaldependencies.org/fr/dep/nsubj.html"
+      ],
+      "scope": "Third-person finite indicative verb with separate uncoordinated common-noun subject; replacement is first/second person from this language’s own lexical paradigm, same number/tense/mood/lemma. No pro-drop inference or translated forms."
+    },
+    "homophone_evidence": {
+      "language": "fr",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22599/la-grammaire/les-homophones-grammaticaux/les-homophones-a-et-a",
+      "scope": "a versus à: only finite avoir auxiliary governing a participle with explicit subject."
+    },
+    "elision_evidence": {
+      "language": "fr",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/21737/lorthographe/elision-et-apostrophe/elision-obligatoire",
+      "scope": "Mandatory le/la elision immediately before closed vowel-initial common noun lemmas; no h, y, numeral names, proper names, optional elision or contractions."
+    },
+    "v3_mood": {
+      "language": "fr",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24238/la-grammaire/le-verbe/modes/subjonctif/subjonctif-ou-indicatif-apres-les-subordonnants-composes",
+      "scope": "Mandatory-subjunctive markers only; no context-dependent causal/concessive conjunctions."
+    }
+  },
+  "contextual_rules": [
+    {
+      "id": "fr_v2_auxiliary_homophone",
+      "family": "real_word_confusion",
+      "context": "finite_auxiliary_homophone",
+      "pos": [
+        "AUX"
+      ],
+      "mappings": {
+        "a": [
+          "à"
+        ]
+      },
+      "language": "fr",
+      "operator": "contextual_mapping",
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "fr_v2_elision_masc",
+      "language": "fr",
+      "family": "word_boundary_spelling",
+      "operator": "contextual_mapping",
+      "context": "article_elision",
+      "mappings": {
+        "l'": [
+          "le "
+        ],
+        "l’": [
+          "le "
+        ]
+      },
+      "head_lemmas": [
+        "ami",
+        "arbre",
+        "animal",
+        "enfant",
+        "exemple",
+        "été",
+        "automne",
+        "oiseau",
+        "avion",
+        "ordinateur"
+      ],
+      "gender": "Masc",
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    },
+    {
+      "id": "fr_v2_elision_fem",
+      "language": "fr",
+      "family": "word_boundary_spelling",
+      "operator": "contextual_mapping",
+      "context": "article_elision",
+      "mappings": {
+        "l'": [
+          "la "
+        ],
+        "l’": [
+          "la "
+        ]
+      },
+      "head_lemmas": [
+        "amie",
+        "école",
+        "idée",
+        "image",
+        "industrie",
+        "opinion",
+        "erreur",
+        "eau",
+        "époque",
+        "affaire"
+      ],
+      "gender": "Fem",
+      "sources": [
+        "v2_grammar_evidence"
+      ],
+      "active": true,
+      "audit_status": "pending"
+    }
+  ]
+}
