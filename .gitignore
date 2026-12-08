@@ -29,3 +29,8 @@ data_proportion_2.ipynb
 /requirements_2.txt
 it_version/data/
 _ignore
+dala/upload_to_hf.py
+requirements_2.txt
+
+__pycache__
+.DS_Store
