@@ -1,0 +1,44 @@
+# DaLA from Danish Wikipedia articles created recently (contamination-free source).
+# 1. Collect sentences:  python dala/fetch_recent_wikipedia.py
+# 2. Run from dala/:     python create_dala.py --config ../configs/dala_gen_wikipedia.yaml
+
+# Dataset name. Split names are appended automatically:
+#   Files:  <output_dir>/<name>/<name>_<split>.csv  (train, val, test[, full_train])
+#           <output_dir>/<name>/<name>_summary.md   (settings, split sizes, error distribution)
+#   HF Hub: <hf_namespace>/<name>
+name: dala_gen_v4
+
+input:
+  type: wikipedia
+  # *_sentences.parquet written by fetch_recent_wikipedia.py (relative to the project root)
+  path: output/wikipedia/dawiki_new_20261020_20261124_sentences.parquet
+  # Optional (defaults shown):
+  # only_candidates: true        # only complete sentences passing the cheap DaLA filters
+  # exclude_translations: false  # drop articles declared as translations
+  # exclude_ai_declared: false   # drop articles declared as AI-generated
+
+# Omit `splits` to use the ScaLA split sizes (train 1024, val 256, test 2048 samples, plus a full_train split). Here the whole corpus is split instead:
+
+# DaLA medium
+# splits:
+#   train: 0.6
+#   test: 0.35
+
+# DaLA large
+# splits:
+#   train: 0.8
+#   test: 0.15
+
+generative: true
+# Samples kept per split after filtering out the basic errors (same sizes as dala_v2).
+# Omit to keep the whole splits.
+generative_sizes:
+  train: 1024
+  val: 256
+  test: 2048
+
+# Optional (defaults shown)
+push_to_hub: true        # false = only write the CSVs (HF_TOKEN not needed)
+private: true            # visibility of the HF dataset repo (false = public)
+hf_namespace: giannor
+output_dir: la_output    # relative to the project root
