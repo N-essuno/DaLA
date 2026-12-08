@@ -11,3 +11,5 @@ scipy~=1.15.3
 nltk~=3.9.2
 notebook
 openpyxl
+beautifulsoup4~=4.14.3
+python-dotenv
