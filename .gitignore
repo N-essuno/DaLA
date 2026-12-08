@@ -1,5 +1,7 @@
 # venv
 .venv/
+__pycache__/
+.DS_Store
 
 # JetBrains
 .idea/
@@ -23,6 +25,10 @@ evaluation/test_write_assistant_api.ipynb
 evaluation/ignore
 data_proportion_2.ipynb
 
+/dala/upload_to_hf.py
+/requirements_2.txt
+it_version/data/
+_ignore
 dala/upload_to_hf.py
 requirements_2.txt
 

@@ -1,5 +1,6 @@
 import random
-from typing import List, Tuple, Union
+from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
+from typing import List, Tuple, Union, Any, Literal, Iterable, Iterator
 
 import pandas as pd
 
@@ -9,6 +10,13 @@ from tqdm import tqdm
 
 from dala_utils import flip_preserving_caps, is_negative, is_question, is_genitive, has_antecedent_before, join_tokens
 from dala_enums import GenitiveTypeEnum
+
+DEFAULT_CORRUPTION_NUM_WORKERS = 1
+DEFAULT_CORRUPTION_CHUNK_SIZE = 500
+DEFAULT_CORRUPTION_RANDOM_SEED = 4242
+SPACY_MODEL_NAME = "da_core_news_md"
+
+_WORKER_DK_MODEL = None
 
 
 def get_corruption_functions():
@@ -36,52 +44,190 @@ class SpacyModelSingleton:
                     raise ValueError(f"Failed to download the spaCy model '{model_name}': {e}")
             try:
                 cls._instance = spacy.load(model_name)
+                cls._name = model_name
             except Exception as e:
                 raise ValueError(f"Failed to load the spaCy model '{model_name}': {e}")
         return cls._instance
 
 
-def corrupt_dala(df: pd.DataFrame) -> List[Tuple[str, str]]:
+def corrupt_dala(
+    df: pd.DataFrame,
+    generative_version=False,
+    num_workers: int = DEFAULT_CORRUPTION_NUM_WORKERS,
+    chunk_size: int = DEFAULT_CORRUPTION_CHUNK_SIZE,
+    random_seed: int = DEFAULT_CORRUPTION_RANDOM_SEED,
+) -> List[Tuple[str, str, str]]:
     """
     Corrupt the sentence dataframe passed as input with various types of errors.
     For now the dataframe format expected is Universal Dependencies (UD) Danish sentences.
+    The affected tokens returned have to be interpreted based on the corruption type. e.g.:
+
+    - for delete, one token will be the deleted token and the other will be "<deleted>".
+    - for flip_neighbours, each token will be one of the swapped tokens.
+    - for all other corruption types, the first token will be the original token and the second the corrupted one.
 
     :param df: A DataFrame in Danish Universal Dependencies format.
-    :return: The list of (corrupted_string, corruption_type)
+    :return: A Tuple containing the list of (corrupted_string, corruption_type, original_sentence, affected_token_1, affected_token_2).
     """
-    # Corruption function callables sorted by the proportion of sentences corruptible in UD Danish (by each function).
-    # This is done to ensure that the lower-proportion corruptions are applied first in order for them to be represented.
-    # Otherwise, it can happen that higher-proportion corruptions corrupt all sentences that are corruptible
-    # by the lower-proportion corruptions, leading to a lack of diversity in the corrupted dataset.
-    df = df.copy()
+    num_workers = max(1, int(num_workers))
+    chunk_size = max(1, int(chunk_size))
 
-    # Load the Danish spaCy model
-    dk_model = SpacyModelSingleton("da_core_news_md")
+    # Pre-download module if necessary so parallel workers don't clash downloading at the same time.
+    _ = SpacyModelSingleton(SPACY_MODEL_NAME)
 
-    # Apply the corruptions to the DataFrame and remove the sentences from the original DataFrame if they are corrupted
-    # so to avoid corruption of the same sentence multiple times
+    if num_workers == 1:
+        return corrupt_dala_serial(df, random_seed=random_seed)
+
+    return corrupt_dala_parallel(
+        df,
+        num_workers=num_workers,
+        chunk_size=chunk_size,
+        random_seed=random_seed,
+    )
+
+
+def corrupt_dala_serial(
+    df: pd.DataFrame,
+    random_seed: int = DEFAULT_CORRUPTION_RANDOM_SEED,
+) -> List[Tuple[str, str, str]]:
+    dk_model = SpacyModelSingleton(SPACY_MODEL_NAME)
     corrupted_sentences = []
-    corruption_functions = get_corruption_functions()
-    for i, row in tqdm(df.iterrows(), total=df.shape[0], desc="Corrupting sentences"):
-        if row["doc"] is not None:
-            for func in corruption_functions:
-                if func.__name__ == "corrupt_basic":
-                    tokens = row["tokens"]
-                    pos_tags = row["pos_tags"]
-                    tuple_result = func(tokens=tokens, pos_tags=pos_tags, num_corruptions=1)[0]
-                    corrupted_sentences.append(tuple_result)
-                    df.at[i, "doc"] = None
-                    corruption_done = True
-                else:
-                    corruption_done, result = func(dk_model, row["doc"])
-                    if corruption_done:
-                        corrupted_sentences.append((result, func.__name__))
-                        df.at[i, "doc"] = None
-                # Corruption expected to be done, break the loop to avoid multiple corruptions and switch to the next sentence
-                if corruption_done:
-                    break
+    row_payloads = iter_corruption_payloads(df, random_seed=random_seed)
+
+    for payload in tqdm(row_payloads, total=df.shape[0], desc="Corrupting sentences"):
+        _, corruption = corrupt_row_payload(payload, dk_model)
+        if corruption is not None:
+            corrupted_sentences.append(corruption)
 
     return corrupted_sentences
+
+
+def corrupt_dala_parallel(
+    df: pd.DataFrame,
+    num_workers: int,
+    chunk_size: int,
+    random_seed: int,
+) -> List[Tuple[str, str, str]]:
+    rows = iter_corruption_payloads(df, random_seed=random_seed)
+    chunks = chunked(rows, chunk_size)
+    max_pending = max(num_workers * 2, 1)
+    result_pairs = []
+
+    with ProcessPoolExecutor(
+        max_workers=num_workers,
+        initializer=init_corruption_worker,
+        initargs=(SPACY_MODEL_NAME,),
+    ) as executor:
+        pending = set()
+
+        with tqdm(total=df.shape[0], desc=f"Corrupting sentences ({num_workers} workers)") as progress:
+            for _ in range(max_pending):
+                if not submit_next_chunk(executor, pending, chunks):
+                    break
+
+            while pending:
+                done, pending = wait(pending, return_when=FIRST_COMPLETED)
+                for future in done:
+                    chunk_len, chunk_results = future.result()
+                    progress.update(chunk_len)
+                    result_pairs.extend(chunk_results)
+                    submit_next_chunk(executor, pending, chunks)
+
+    return [
+        corruption
+        for _, corruption in sorted(result_pairs, key=lambda pair: pair[0])
+        if corruption is not None
+    ]
+
+
+def init_corruption_worker(model_name: str) -> None:
+    global _WORKER_DK_MODEL
+    _WORKER_DK_MODEL = SpacyModelSingleton(model_name)
+
+
+def submit_next_chunk(executor, pending: set, chunks: Iterator[list[tuple]]) -> bool:
+    try:
+        chunk = next(chunks)
+    except StopIteration:
+        return False
+
+    pending.add(executor.submit(corrupt_chunk, chunk))
+    return True
+
+
+def iter_corruption_payloads(
+    df: pd.DataFrame,
+    random_seed: int,
+) -> Iterator[tuple[int, str, list[str], list[str], int]]:
+    for position, (doc, tokens, pos_tags) in enumerate(
+        df[["doc", "tokens", "pos_tags"]].itertuples(index=False, name=None)
+    ):
+        yield (
+            position,
+            doc,
+            as_python_list(tokens),
+            as_python_list(pos_tags),
+            random_seed + position,
+        )
+
+
+def chunked(rows: Iterable[tuple], chunk_size: int) -> Iterator[list[tuple]]:
+    chunk = []
+    for row in rows:
+        chunk.append(row)
+        if len(chunk) >= chunk_size:
+            yield chunk
+            chunk = []
+    if chunk:
+        yield chunk
+
+
+def as_python_list(value):
+    if isinstance(value, list):
+        return value
+    if hasattr(value, "tolist"):
+        return value.tolist()
+    return list(value)
+
+
+def corrupt_chunk(chunk: list[tuple]) -> tuple[int, list[tuple[int, tuple | None]]]:
+    dk_model = _WORKER_DK_MODEL or SpacyModelSingleton(SPACY_MODEL_NAME)
+    return len(chunk), [corrupt_row_payload(payload, dk_model) for payload in chunk]
+
+
+def corrupt_row_payload(payload: tuple, dk_model: Language) -> tuple[int, tuple | None]:
+    position, doc, tokens, pos_tags, row_seed = payload
+    if doc is None:
+        return position, None
+
+    random.seed(row_seed)
+
+    # Corruption function callables sorted by the proportion of sentences
+    # corruptible in UD Danish, so lower-proportion corruptions get priority.
+    for func in get_corruption_functions():
+        if func.__name__ == "corrupt_basic":
+            tuple_results = func(
+                tokens=tokens,
+                pos_tags=pos_tags,
+                num_corruptions=1,
+                token_comparison=True,
+            )
+            if not tuple_results:
+                continue
+            tuple_result = tuple_results[0]
+            token_1 = tuple_result[2]
+            token_2 = tuple_result[3]
+            return position, (tuple_result[0], tuple_result[1], doc, token_1, token_2)
+
+        corruption_done, result, original_token, corrupted_token, token_index = func(
+            dk_model,
+            doc,
+            token_comparison=True,
+        )
+        if corruption_done:
+            return position, (result, func.__name__, doc, original_token, corrupted_token)
+
+    return position, None
 
 
 def flip_indefinite_article(dk_model: Language, sentence: str, flip_prob: float = 1.0, token_comparison: bool = False) -> (bool, str):
@@ -100,6 +246,7 @@ def flip_indefinite_article(dk_model: Language, sentence: str, flip_prob: float 
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for token in doc:
         # Skip if we already did a single corruption
@@ -120,9 +267,10 @@ def flip_indefinite_article(dk_model: Language, sentence: str, flip_prob: float 
                         # Replace in tokens_out
                         tokens_out[child.i] = flipped
                         single_corruption_done = True
+                        token_index = child.i
 
-                        original_token = token.text
-                        corrupted_token = tokens_out[child.i]
+                        original_token = child.text
+                        corrupted_token = flipped
 
     # Rebuild the sentence
     corrupted_tokens = []
@@ -134,7 +282,7 @@ def flip_indefinite_article(dk_model: Language, sentence: str, flip_prob: float 
 
     final_sentence = join_tokens(corrupted_tokens)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -159,6 +307,7 @@ def flip_en_et_suffix(dk_model: Language, sentence: str, flip_prob: float = 1.0,
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         # Stop after the first successful corruption
@@ -181,8 +330,10 @@ def flip_en_et_suffix(dk_model: Language, sentence: str, flip_prob: float = 1.0,
 
                     tokens_out[i] = flipped
                     single_corruption_done = True
+                    token_index = i
                     original_token = token.text
                     corrupted_token = tokens_out[i]
+
 
     # Rebuild the sentence
     corrupted_words = [
@@ -191,7 +342,7 @@ def flip_en_et_suffix(dk_model: Language, sentence: str, flip_prob: float = 1.0,
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -214,6 +365,7 @@ def flip_nogle_nogen(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     # Check negation/question
     found_negation = is_negative(doc)
@@ -247,6 +399,7 @@ def flip_nogle_nogen(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
                         single_corruption_done = True
                         original_token = token.text
                         corrupted_token = tokens_out[i]
+                        token_index = i
 
                 # Rule: 'nogen' -> 'nogle' if next noun is singular
                 if lower_t == "nogen" and "Sing" in noun_number:
@@ -254,6 +407,7 @@ def flip_nogle_nogen(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
                     single_corruption_done = True
                     original_token = token.text
                     corrupted_token = tokens_out[i]
+                    token_index = i
 
     # Rebuild the sentence
     corrupted_words = [
@@ -262,7 +416,7 @@ def flip_nogle_nogen(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -283,6 +437,7 @@ def corrupt_ende_ene(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         # Skip if we already did a single corruption
@@ -303,6 +458,7 @@ def corrupt_ende_ene(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
                 single_corruption_done = True
                 original_token = token.text
                 corrupted_token = tokens_out[i]
+                token_index = i
 
             # ADJ/VERB that ends with -ende --> flip to -ene
             elif token.pos_ in ("ADJ", "VERB") and lower_word.endswith("ende") and len(word) >= 4:
@@ -314,6 +470,7 @@ def corrupt_ende_ene(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
                 single_corruption_done = True
                 original_token = token.text
                 corrupted_token = tokens_out[i]
+                token_index = i
 
     # Rebuild the sentence
     corrupted_words = [
@@ -322,7 +479,7 @@ def corrupt_ende_ene(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -357,6 +514,7 @@ def flip_pronouns(dk_model: Language, sentence: str, flip_prob: float = 1.0, tok
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         if single_corruption_done:
@@ -373,6 +531,7 @@ def flip_pronouns(dk_model: Language, sentence: str, flip_prob: float = 1.0, tok
                 single_corruption_done = True
                 original_token = token.text
                 corrupted_token = tokens_out[i]
+                token_index = i
         # Flip object pronoun to subject pronoun
         elif tok_lower in OBJECT_TO_SUBJECT and dep in ("obj", "iobj", "obl"):
             if random.random() < flip_prob:
@@ -381,6 +540,7 @@ def flip_pronouns(dk_model: Language, sentence: str, flip_prob: float = 1.0, tok
                 single_corruption_done = True
                 original_token = token.text
                 corrupted_token = tokens_out[i]
+                token_index = i
 
     # Rebuild the sentence
     corrupted_words = [
@@ -389,7 +549,7 @@ def flip_pronouns(dk_model: Language, sentence: str, flip_prob: float = 1.0, tok
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -413,6 +573,7 @@ def flip_som_der(dk_model: Language, sentence: str, flip_prob: float = 1.0, toke
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         if single_corruption_done:
@@ -425,6 +586,7 @@ def flip_som_der(dk_model: Language, sentence: str, flip_prob: float = 1.0, toke
                 single_corruption_done = True
                 original_token = token.text
                 corrupted_token = tokens_out[i]
+                token_index = i
 
     # Rebuild the sentence
     corrupted_words = [
@@ -433,7 +595,7 @@ def flip_som_der(dk_model: Language, sentence: str, flip_prob: float = 1.0, toke
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -449,6 +611,7 @@ def flip_han_hun_to_det(dk_model: Language, sentence: str, flip_prob: float = 1.
     """
     doc = dk_model(sentence)
     tokens_out = list(doc)
+    token_index = None
 
     has_antecedent, res_dict = has_antecedent_before(doc)
     pronoun_index = res_dict.get("pronoun_position", None)
@@ -461,6 +624,7 @@ def flip_han_hun_to_det(dk_model: Language, sentence: str, flip_prob: float = 1.
 
         original_token = pronoun_token.text
         corrupted_token = tokens_out[pronoun_index]
+        token_index = pronoun_index
 
         # Rebuild the sentence
         corrupted_words = [
@@ -469,12 +633,12 @@ def flip_han_hun_to_det(dk_model: Language, sentence: str, flip_prob: float = 1.
 
         final_sentence = join_tokens(corrupted_words)
         if token_comparison:
-            return True, final_sentence, original_token, corrupted_token
+            return True, final_sentence, original_token, corrupted_token, token_index
         else:
             return True, final_sentence
     else:
         if token_comparison:
-            return False, "", None, None
+            return False, "", None, None, None
         else:
             return False, ""
 
@@ -515,6 +679,7 @@ def corrupt_spelling(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         if single_corruption_done:
@@ -531,6 +696,8 @@ def corrupt_spelling(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
             single_corruption_done = True
             original_token = token.text
             corrupted_token = tokens_out[i]
+            token_index = i
+
 
     # Rebuild the sentence
     corrupted_words = [
@@ -539,7 +706,7 @@ def corrupt_spelling(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -574,6 +741,7 @@ def flip_ligge_laegge(dk_model: Language, sentence: str, flip_prob: float = 1.0,
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         if single_corruption_done:
@@ -585,6 +753,7 @@ def flip_ligge_laegge(dk_model: Language, sentence: str, flip_prob: float = 1.0,
             single_corruption_done = True
             original_token = token.text
             corrupted_token = tokens_out[i]
+            token_index = i
 
     # Rebuild the sentence
     corrupted_words = [
@@ -593,7 +762,7 @@ def flip_ligge_laegge(dk_model: Language, sentence: str, flip_prob: float = 1.0,
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -621,6 +790,7 @@ def corrupt_verb_r(dk_model: Language, sentence: str, flip_prob: float = 1.0, to
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         if single_corruption_done:
@@ -641,6 +811,7 @@ def corrupt_verb_r(dk_model: Language, sentence: str, flip_prob: float = 1.0, to
                 single_corruption_done = True
                 original_token = token.text
                 corrupted_token = tokens_out[i]
+                token_index = i
 
             # Infinitive verb ending with '-re' -> flip to '-rer'
             elif "VerbForm=Inf" in morph and lower_word.endswith("re") and len(word) >= 3:
@@ -652,6 +823,7 @@ def corrupt_verb_r(dk_model: Language, sentence: str, flip_prob: float = 1.0, to
                 single_corruption_done = True
                 original_token = token.text
                 corrupted_token = tokens_out[i]
+                token_index = i
 
     # Rebuild the sentence
     corrupted_words = [
@@ -660,7 +832,7 @@ def corrupt_verb_r(dk_model: Language, sentence: str, flip_prob: float = 1.0, to
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -685,6 +857,7 @@ def corrupt_noun_r(dk_model: Language, sentence: str, flip_prob: float = 1.0, to
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         if single_corruption_done:
@@ -729,6 +902,7 @@ def corrupt_noun_r(dk_model: Language, sentence: str, flip_prob: float = 1.0, to
 
                 original_token = token.text
                 corrupted_token = tokens_out[i]
+                token_index = i
 
     # Rebuild the sentence
     corrupted_words = [
@@ -738,7 +912,7 @@ def corrupt_noun_r(dk_model: Language, sentence: str, flip_prob: float = 1.0, to
     final_sentence = join_tokens(corrupted_words)
 
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -760,6 +934,7 @@ def corrupt_adjective_r(dk_model: Language, sentence: str, flip_prob: float = 1.
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         if single_corruption_done:
@@ -793,6 +968,7 @@ def corrupt_adjective_r(dk_model: Language, sentence: str, flip_prob: float = 1.
             if single_corruption_done:
                 original_token = token.text
                 corrupted_token = tokens_out[i]
+                token_index = i
 
     # Rebuild the sentence
     corrupted_words = [
@@ -801,7 +977,7 @@ def corrupt_adjective_r(dk_model: Language, sentence: str, flip_prob: float = 1.
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -825,6 +1001,7 @@ def corrupt_genitive(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         if single_corruption_done:
@@ -854,6 +1031,7 @@ def corrupt_genitive(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
             single_corruption_done = True
             original_token = token.text
             corrupted_token = tokens_out[i]
+            token_index = i
 
 
     # Rebuild the sentence
@@ -863,7 +1041,7 @@ def corrupt_genitive(dk_model: Language, sentence: str, flip_prob: float = 1.0, 
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -885,6 +1063,7 @@ def flip_far_for(dk_model: Language, sentence: str, flip_prob: float = 1.0, toke
     single_corruption_done = False
     original_token = None
     corrupted_token = None
+    token_index = None
 
     for i, token in enumerate(doc):
         if single_corruption_done:  # only one corruption per call
@@ -904,6 +1083,7 @@ def flip_far_for(dk_model: Language, sentence: str, flip_prob: float = 1.0, toke
                 single_corruption_done = True
 
         if single_corruption_done:
+            token_index = i
             original_token = token.text
             corrupted_token = tokens_out[i]
 
@@ -914,7 +1094,7 @@ def flip_far_for(dk_model: Language, sentence: str, flip_prob: float = 1.0, toke
 
     final_sentence = join_tokens(corrupted_words)
     if token_comparison:
-        return single_corruption_done, final_sentence, original_token, corrupted_token
+        return single_corruption_done, final_sentence, original_token, corrupted_token, token_index
     else:
         return single_corruption_done, final_sentence
 
@@ -922,7 +1102,8 @@ def flip_far_for(dk_model: Language, sentence: str, flip_prob: float = 1.0, toke
 
 # Basic corruptions from original ScaLA
 
-def delete(tokens: List[str], pos_tags: List[str]) -> Union[str, None]:
+def delete(tokens: List[str], pos_tags: List[str], token_comparison = False) -> None | tuple[
+    str, str | list[str], str, Any] | str:
     """Delete a random token from a list of tokens.
 
     The POS tags are used to prevent deletion of a token which does not make the
@@ -940,6 +1121,7 @@ def delete(tokens: List[str], pos_tags: List[str]) -> Union[str, None]:
     """
     # Copy the token list
     new_tokens = tokens.copy()
+    token_index = None
 
     # Get candidate indices to remove. We do not remove adjectives, adverbs,
     # punctuation, determiners or numbers, as the resulting sentence will probably
@@ -969,14 +1151,20 @@ def delete(tokens: List[str], pos_tags: List[str]) -> Union[str, None]:
     # Get the random index
     rnd_idx = random.choice(indices)
 
+    original_token = new_tokens[rnd_idx]
+
     # Delete the token at the index
     new_tokens.pop(rnd_idx)
 
     # Join up the new tokens and return the string
-    return join_tokens(new_tokens)
+    if token_comparison:
+        return join_tokens(new_tokens), original_token, "<deleted>", rnd_idx
+    else:
+        return join_tokens(new_tokens)
 
 
-def flip_neighbours(tokens: List[str], pos_tags: List[str]) -> Union[str, None]:
+def flip_neighbours(tokens: List[str], pos_tags: List[str], token_comparison = False) -> None | tuple[
+    str, str, str, Literal[0]] | str:
     """Flip a pair of neighbouring tokens.
 
     The POS tags are used to prevent flipping of tokens which does not make the
@@ -1035,6 +1223,9 @@ def flip_neighbours(tokens: List[str], pos_tags: List[str]) -> Union[str, None]:
     else:
         rnd_snd_idx = rnd_fst_idx + 1
 
+    flipped_1 = new_tokens[rnd_fst_idx]
+    flipped_2 = new_tokens[rnd_snd_idx]
+
     # Flip the two indices
     new_tokens[rnd_fst_idx] = tokens[rnd_snd_idx]
     new_tokens[rnd_snd_idx] = tokens[rnd_fst_idx]
@@ -1049,12 +1240,13 @@ def flip_neighbours(tokens: List[str], pos_tags: List[str]) -> Union[str, None]:
             new_tokens[1] = new_tokens[1].lower()
 
     # Join up the new tokens and return the string
-    return join_tokens(new_tokens)
+    if token_comparison:
+        return join_tokens(new_tokens), flipped_1, flipped_2, rnd_fst_idx
+    else:
+        return join_tokens(new_tokens)
 
 
-def corrupt_basic(
-    tokens: List[str], pos_tags: List[str], num_corruptions: int = 1
-) -> List[Tuple[str, str]]:
+def corrupt_basic(tokens: List[str], pos_tags: List[str], num_corruptions: int = 1, token_comparison = False) -> List[Tuple[str, str]]:
     """Corrupt a list of tokens.
 
     This randomly either flips two neighbouring tokens or deletes a random token.
@@ -1071,22 +1263,43 @@ def corrupt_basic(
         The list of (corrupted_string, corruption_type)
     """
     # Define the list of corruptions
-    corruptions: List[Tuple[str, str]] = list()
+    corruptions: List[Tuple[str, ...]] = list()
+    corruption_functions = [flip_neighbours, delete]
 
     # Continue until we have achieved the desired number of corruptions
     while len(corruptions) < num_corruptions:
-        # Choose which corruption to perform, at random
-        corruption_fn = random.choice([flip_neighbours, delete])
+        corruption_added = False
 
-        # Corrupt the tokens
-        corruption = corruption_fn(tokens, pos_tags)
+        # Try both basic corruption strategies in random order. Some sentences
+        # cannot be neighbor-flipped, but can still be corrupted by deletion.
+        for corruption_fn in random.sample(corruption_functions, k=len(corruption_functions)):
+            # Corrupt the tokens. If token comparison is requested, then get also the affected tokens.
+            # if delete is used one will be the deleted token and the other will be "<deleted>"
+            # if flip_neighbours each will be one of the flipped tokens
+            if token_comparison:
+                corruption_result = corruption_fn(tokens, pos_tags, token_comparison=token_comparison)
+                if corruption_result is None:
+                    continue
+                corruption, token_1, token_2, token_index = corruption_result
+            else:
+                corruption = corruption_fn(tokens, pos_tags)
+                if corruption is None:
+                    continue
 
-        # If the corruption succeeded, and that we haven't already performed the same
-        # corruption, then add the corruption to the list of corruptions
-        if corruption not in corruptions and corruption is not None:
-            corruptions.append((corruption, corruption_fn.__name__))
+            # If the corruption succeeded, and that we haven't already performed the same
+            # corruption, then add the corruption to the list of corruptions
+            if corruption in [corruption_tuple[0] for corruption_tuple in corruptions]:
+                continue
+            if token_comparison:
+                corruptions.append((corruption, corruption_fn.__name__, token_1, token_2, token_index))
+            else:
+                corruptions.append((corruption, corruption_fn.__name__))
+            corruption_added = True
+            break
 
-    # Return the list of corruptions
+        if not corruption_added:
+            break
+
     return corruptions
 
 

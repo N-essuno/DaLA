@@ -89,8 +89,59 @@ At the top of the script, you can set some parameters for the dataset creation:
 
 The script will also save the dataset locally in a directory named `la_output` in CSV format.
 
+#### Running with a YAML config
+
+Instead of editing the constants, you can pass a YAML config. If `--config` is given, the constants are ignored; the DaLA filtering, splitting and corruption logic is the same in both modes.
+
+```bash
+cd dala
+python create_dala.py --config ../configs/dala_ud.yaml
+python create_dala.py --config ../configs/dala_wikipedia.yaml
+```
+
+```yaml
+name: dala_gen_v2          # used as is; files: la_output/dala_gen_v2/, HF: giannor/dala_gen_v2
+input:
+  type: wikipedia          # ud (default) | wikipedia
+  path: output/wikipedia/dawiki_new_20261020_20261124_sentences.parquet
+splits:                    # omit for the ScaLA split sizes (default)
+  train: 0.8
+  test: 0.15               # validation = the rest
+generative: true
+```
+
+- `input.type: wikipedia` reads a `*_sentences.parquet` file from `fetch_recent_wikipedia.py` and POS-tags it with spaCy (`da_core_news_md`). Optional keys:
+  - `only_candidates` (default `true`)
+  - `exclude_translations` (default `false`)
+  - `exclude_ai_declared` (default `false`)
+- Without `splits`, the ScaLA sizes are used, with the `full_train` split, as when `USE_SPLIT_PROPORTIONS = False`. The generative version without `splits` uses 0.8 / 0.15, as in the constants mode.
+- Optional keys:
+  - `push_to_hub` (default `true`; `false` only writes the CSVs and needs no `HF_TOKEN`). Pushing deletes an existing repo with the same name first, as before.
+  - `private` (default `true`; `false` makes the Hugging Face dataset public)
+  - `hf_namespace` (default `giannor`)
+  - `output_dir` (default `la_output`)
+- Outputs go to `la_output/<name>/`: one `<name>_<split>.csv` per split, plus `<name>_summary.md` with the settings, the split sizes, the error distribution of each split, and the distances between the train/val/test error distributions (as in `data_proportion.ipynb`).
+- Relative paths are resolved against the project root. See [configs/](configs/) for documented examples.
+
 The different corruption functions are implemented and briefly documented in `data/dala_corrupt.py`. There is one function for each type of corruption. We analyzed the corruption frequency for each error type in the dataset, and we fixed the order of the corruption functions application to ensure that each error is represented as best as possible in the dataset, considering the fact that some errors are intrinsically more frequent than others.
 
+
+### Contamination-free source sentences from new Danish Wikipedia articles
+
+`dala/fetch_recent_wikipedia.py` collects sentences from Danish Wikipedia articles **created** recently, so that their text cannot be part of the training data of models trained before the creation date. It walks the page-creation log back in time from `--end` (default: now) until `--target-sentences` unique candidate sentences have been collected (default: 10,000), and reports how many days of new articles this took. The date of the oldest article used is the contamination cutoff of the corpus.
+
+```bash
+python dala/fetch_recent_wikipedia.py                                   # 10k sentences back from now
+python dala/fetch_recent_wikipedia.py --end 2026-11-24 --exclude-translations --exclude-ai-declared
+python dala/fetch_recent_wikipedia.py --target-sentences 0 --days 7     # everything from a fixed window
+```
+
+- Only articles created in the main namespace are used. Redirects, disambiguation pages, deleted pages, and pages that received older history (merges, undeletions, imports) are dropped. Edits to old articles are ignored.
+- Only prose paragraphs are kept: no infoboxes, lists, tables, captions or references. Sentences are split with NLTK Danish Punkt.
+- Articles whose creation summary declares a translation (e.g. "Opretter artikel fra en:wiki") or the use of AI are flagged, and can be excluded with `--exclude-translations` / `--exclude-ai-declared`.
+- `is_candidate` marks sentences that pass the filters of `create_dala.py` that do not need POS tags.
+- Output goes to `output/wikipedia/`: one parquet file of articles, one of sentences, and a JSON file with the run statistics.
+- Wikimedia limits clients without contact info to 10 requests/min. Set `WIKIMEDIA_USER_AGENT="DaLA-wiki/0.1 (you@example.org)"` in `envs.env`, or pass `--user-agent`, to get 200 requests/min.
 
 ### Data Proportions
 In `data_proportion.ipynb`, you can find the code that calculates the proportions of each type of corruption in the dataset for each split, prints it and plots it. To ensure that the different splits have similar proportions, we also use calculate difference distribution distance measures between the splits.
