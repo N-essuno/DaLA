@@ -1,0 +1,30 @@
+# Original DaLA (https://huggingface.co/datasets/danish-foundation-models/dala, main):
+# Universal Dependencies Danish (UD_Danish-DDT) with the ScaLA split sizes.
+# Run from dala/:  python create_dala.py --config ../configs/dala.yaml
+#
+# Reproducibility: the same sentences are selected for every split, in the same order,
+# and the deterministic corruptions are identical. The random corruptions
+# (corrupt_genitive, delete, flip_neighbours; ~5% of the incorrect samples) differ,
+# because the published version was created with unseeded corruption code (June 2025).
+
+# Dataset name. Split names are appended automatically:
+#   Files:  <output_dir>/<name>/<name>_<split>.csv  (train, val, test, full_train)
+#           <output_dir>/<name>/<name>_summary.md   (settings, split sizes, error distribution)
+#   HF Hub: <hf_namespace>/<name>
+name: dala
+
+input:
+  type: ud
+
+# No `splits`: ScaLA split sizes, i.e. train 1024, val 256, test 2048 samples
+# (512 / 128 / 1024 sentences, each with a corrupted copy), plus a full_train split
+# with all remaining training sentences (5352 samples).
+
+generative: false
+
+# Keep false: giannor/dala redirects to danish-foundation-models/dala, and pushing
+# first DELETES the target repo. To push, change name or hf_namespace first.
+push_to_hub: false
+# private: true            # visibility of the HF dataset repo (false = public)
+# hf_namespace: giannor
+output_dir: la_output      # relative to the project root
