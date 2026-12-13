@@ -5,7 +5,10 @@ Example (see configs/ for complete files)::
     name: dala_wiki_v1            # files: la_output/<name>/, HF repo: <hf_namespace>/<name>
     input:
       type: wikipedia             # ud (default) | wikipedia
-      path: output/wikipedia/dawiki_new_20261020_20261124_sentences.parquet
+      path: output/wikipedia/dawiki_new_20261020_20261124_sentences.parquet  # or a list
+      exclude_machine_translations: true   # optional: drop Content Translation articles
+      created_before: 2026-12-01           # optional: articles created before (UTC)
+      exclude_titles: [Leapmotor]          # optional: article titles to drop
     splits:                       # omit for the ScaLA split sizes
       train: 0.8
       test: 0.15                  # validation = the rest
@@ -17,6 +20,7 @@ Example (see configs/ for complete files)::
 
 Relative paths are resolved against the project root.
 """
+import datetime as dt
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -28,23 +32,45 @@ INPUT_TYPES = {"ud", "wikipedia"}
 # version without explicit proportions (see create_dala.py).
 GENERATIVE_DEFAULT_SPLITS = (0.8, 0.15)
 
-TOP_LEVEL_KEYS = {"name", "input", "splits", "generative", "generative_sizes", "push_to_hub",
-                  "private", "hf_namespace", "output_dir"}
+TOP_LEVEL_KEYS = {"name", "input", "splits", "full_train", "generative", "generative_sizes",
+                  "push_to_hub", "private", "hf_namespace", "output_dir"}
 GENERATIVE_SIZE_KEYS = ("train", "val", "test")
 INPUT_KEYS = {
     "ud": {"type"},
     "wikipedia": {"type", "path", "only_candidates", "exclude_translations",
-                  "exclude_ai_declared"},
+                  "exclude_machine_translations", "exclude_ai_declared", "created_before",
+                  "exclude_titles"},
 }
 
 
 @dataclass
 class InputConfig:
     type: str = "ud"
-    path: Path | None = None
+    # One or more sentences parquet files (concatenated)
+    paths: list[Path] = field(default_factory=list)
     only_candidates: bool = True
     exclude_translations: bool = False
+    exclude_machine_translations: bool = False
     exclude_ai_declared: bool = False
+    created_before: dt.datetime | None = None
+    exclude_titles: list[str] = field(default_factory=list)
+
+    @property
+    def path(self) -> Path | None:
+        """The input file, if there is exactly one."""
+        return self.paths[0] if len(self.paths) == 1 else None
+
+    def describe(self) -> str:
+        if not self.paths:
+            return self.type
+        files = ", ".join(str(p) for p in self.paths)
+        filters = [key for key in ("exclude_translations", "exclude_machine_translations",
+                                   "exclude_ai_declared") if getattr(self, key)]
+        if self.created_before is not None:
+            filters.append(f"created_before {self.created_before.isoformat()}")
+        if self.exclude_titles:
+            filters.append(f"exclude_titles ({len(self.exclude_titles)})")
+        return f"{self.type} ({files})" + (f" [{', '.join(filters)}]" if filters else "")
 
 
 @dataclass
@@ -55,6 +81,8 @@ class DalaConfig:
     # i.e. twice as many samples, plus a full_train split).
     train_proportion: float | None = None
     test_proportion: float | None = None
+    # ScaLA split sizes only: also create the full_train split.
+    full_train: bool = True
     generative: bool = False
     # Generative only: number of samples drawn from each split after filtering
     # (missing split = keep all), as GEN_TRAIN_SIZE etc. in create_dala.py.
@@ -82,8 +110,8 @@ class DalaConfig:
             val = 1 - self.train_proportion - self.test_proportion
             splits = f"train {self.train_proportion:g} / test {self.test_proportion:g} / val {val:g}"
         else:
-            splits = "ScaLA sizes (1024 / 2048 / 256 samples + full_train)"
-        source = self.input.type if self.input.path is None else f"{self.input.type} ({self.input.path})"
+            splits = "ScaLA sizes (1024 / 2048 / 256 samples" + (" + full_train)" if self.full_train else ")")
+        source = self.input.describe()
         generative = str(self.generative)
         if self.generative_sizes:
             generative += " (sampled sizes: " + " / ".join(
@@ -132,14 +160,41 @@ def _parse_input(raw) -> InputConfig:
 
     config = InputConfig(type=input_type)
     if input_type == "wikipedia":
-        if not raw.get("path"):
-            raise ValueError("input.path is required for input.type 'wikipedia' "
-                             "(a *_sentences.parquet file from fetch_recent_wikipedia.py)")
-        config.path = resolve_path(raw["path"])
-        for key in ["only_candidates", "exclude_translations", "exclude_ai_declared"]:
+        paths = raw.get("path")
+        if isinstance(paths, str):
+            paths = [paths]
+        if not paths or not isinstance(paths, list) or not all(isinstance(p, str) and p for p in paths):
+            raise ValueError("input.path is required for input.type 'wikipedia': a "
+                             "*_sentences.parquet file from fetch_recent_wikipedia.py, or a list")
+        config.paths = [resolve_path(p) for p in paths]
+        for key in ["only_candidates", "exclude_translations", "exclude_machine_translations",
+                    "exclude_ai_declared"]:
             if key in raw:
                 setattr(config, key, _check_bool(f"input.{key}", raw[key]))
+        if "created_before" in raw:
+            config.created_before = _parse_datetime("input.created_before", raw["created_before"])
+        if "exclude_titles" in raw:
+            titles = raw["exclude_titles"]
+            if not isinstance(titles, list) or not all(isinstance(t, str) and t.strip() for t in titles):
+                raise ValueError("input.exclude_titles must be a list of article titles")
+            config.exclude_titles = [t.strip() for t in titles]
     return config
+
+
+def _parse_datetime(section: str, value) -> dt.datetime:
+    """An ISO date or datetime (YAML may already parse it), interpreted as UTC if naive."""
+    if isinstance(value, dt.datetime):
+        parsed = value
+    elif isinstance(value, dt.date):
+        parsed = dt.datetime(value.year, value.month, value.day)
+    elif isinstance(value, str):
+        try:
+            parsed = dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except ValueError:
+            raise ValueError(f"{section} must be an ISO date or datetime, got {value!r}") from None
+    else:
+        raise ValueError(f"{section} must be an ISO date or datetime, got {value!r}")
+    return parsed if parsed.tzinfo else parsed.replace(tzinfo=dt.timezone.utc)
 
 
 def _parse_splits(raw) -> tuple[float | None, float | None]:
@@ -192,6 +247,9 @@ def load_config(path: str | Path) -> DalaConfig:
 
         config = DalaConfig(name=name.strip(), input=_parse_input(raw.get("input")))
         config.train_proportion, config.test_proportion = _parse_splits(raw.get("splits"))
+        config.full_train = _check_bool("full_train", raw.get("full_train", True))
+        if "full_train" in raw and config.use_split_proportions:
+            raise ValueError("full_train is only used with the ScaLA split sizes (no `splits`)")
         config.generative = _check_bool("generative", raw.get("generative", False))
         config.generative_sizes = _parse_generative_sizes(raw.get("generative_sizes"))
         if config.generative_sizes and not config.generative:

@@ -1,44 +1,56 @@
-# DaLA from Danish Wikipedia articles created recently (contamination-free source).
-# 1. Collect sentences:  python dala/fetch_recent_wikipedia.py
+# DaLA from Danish Wikipedia articles created recently (contamination-free source),
+# without articles marked as translated (machine-translated or declared translations).
+# 1. Collect sentences:  python dala/fetch_recent_wikipedia.py --end 2026-11-24
+#                        python dala/fetch_recent_wikipedia.py --end 2026-12-11 --days 17 --target-sentences 0
 # 2. Run from dala/:     python create_dala.py --config ../configs/dala_gen_wikipedia.yaml
 
 # Dataset name. Split names are appended automatically:
 #   Files:  <output_dir>/<name>/<name>_<split>.csv  (train, val, test[, full_train])
 #           <output_dir>/<name>/<name>_summary.md   (settings, split sizes, error distribution)
 #   HF Hub: <hf_namespace>/<name>
-name: dala_gen_v4
+name: dala_gen_v2
 
 input:
   type: wikipedia
-  # *_sentences.parquet written by fetch_recent_wikipedia.py (relative to the project root)
-  path: output/wikipedia/dawiki_new_20261020_20261124_sentences.parquet
+  # *_sentences.parquet files written by fetch_recent_wikipedia.py (relative to the project root):
+  # two consecutive windows, 20 Oct - 24 Nov and 24 Nov - 11 Dec 2026.
+  path:
+    - output/wikipedia/dawiki_new_20261020_20261124_sentences.parquet
+    - output/wikipedia/dawiki_new_20261124_20261211_sentences.parquet
+  # Drop every article marked as translated: created with the Content Translation tool
+  # (machine translation pre-filled) or declared as a translation in the edit summary.
+  # This also drops Leapmotor, created by hand from a Content Translation draft with 95%
+  # unmodified machine translation (no contenttranslation tag on the creation).
+  exclude_translations: true
+  # Articles created up to 27 Nov 2026 (20 Oct - 27 Nov).
+  created_before: 2026-11-28
+  # Articles dropped by title: creation edit tagged by Wikipedia's Edit Check as containing
+  # pasted text that appeared AI-generated (editcheck-llm-paste / editcheck-llm-paste-shown).
+  # With these filters 7,639 candidate sentences remain.
+  exclude_titles:
+    - Kongres Liberalno-Demokratyczny
+    - Kristina aamand
+    - Gydeplads
+    - Madring
   # Optional (defaults shown):
-  # only_candidates: true        # only complete sentences passing the cheap DaLA filters
-  # exclude_translations: false  # drop articles declared as translations
-  # exclude_ai_declared: false   # drop articles declared as AI-generated
+  # only_candidates: true                # only complete sentences passing the cheap DaLA filters
+  # exclude_machine_translations: false  # drop only Content Translation articles
+  # exclude_ai_declared: false           # drop articles declared as AI-generated
 
-# Omit `splits` to use the ScaLA split sizes (train 1024, val 256, test 2048 samples, plus a full_train split). Here the whole corpus is split instead:
-
-# DaLA medium
-# splits:
-#   train: 0.6
-#   test: 0.35
-
-# DaLA large
-# splits:
-#   train: 0.8
-#   test: 0.15
+# Without `splits`, the generative version uses train 0.8 / test 0.15 (val = rest).
 
 generative: true
 # Samples kept per split after filtering out the basic errors (same sizes as dala_v2).
-# Omit to keep the whole splits.
 generative_sizes:
   train: 1024
   val: 256
   test: 2048
 
 # Optional (defaults shown)
-push_to_hub: true        # false = only write the CSVs (HF_TOKEN not needed)
+# Keep false: published as branch v2 of danish-foundation-models/dala_gen. Pushing creates
+# <hf_namespace>/<name> and first DELETES it if it exists (giannor/dala_gen_v2 redirects
+# to another repo).
+push_to_hub: false       # false = only write the CSVs (HF_TOKEN not needed)
 private: true            # visibility of the HF dataset repo (false = public)
 hf_namespace: giannor
 output_dir: la_output    # relative to the project root

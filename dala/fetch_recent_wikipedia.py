@@ -19,6 +19,9 @@ Pipeline
        namespace. Flags articles declared as translations (e.g. the edit
        summary "Opretter artikel fra en:wiki" or the Content Translation tag)
        or as AI-generated (e.g. "Udarbejdet med AI"); both can be excluded.
+       Articles created with the Content Translation tool, which pre-fills
+       machine translation, are also flagged on their own and can be excluded
+       while keeping the other translations (--exclude-machine-translations).
     3. Drops pages that may contain older text: targets of history merges,
        undeletions and imports since the window start (from the merge, delete
        and import logs).
@@ -254,6 +257,8 @@ def resolve_articles(api: WikiApi, events: list[dict], stats: dict[str, int]) ->
                 "is_translation": bool(
                     TRANSLATION_COMMENT_RE.search(summary) or TRANSLATION_TAGS & set(tags)
                 ),
+                # Created with the Content Translation tool, which pre-fills machine translation.
+                "is_machine_translation": bool(TRANSLATION_TAGS & set(tags)),
                 "is_ai_declared": bool(AI_COMMENT_RE.search(summary)),
             })
     return sorted(articles, key=lambda a: a["created_at"], reverse=True)
@@ -419,11 +424,13 @@ def collect(
     exclude_ai_declared: bool,
     min_words: int,
     max_chars: int,
+    exclude_machine_translations: bool = False,
 ) -> tuple[pd.DataFrame, pd.DataFrame, dict]:
     """Walk back from ``end`` until the target or ``limit`` is reached."""
     stats = dict.fromkeys(
         ["creations", "deleted", "redirect", "disambiguation", "not_main_namespace",
-         "translation", "ai_declared", "older_history", "fetch_error", "no_prose"], 0,
+         "translation", "machine_translation", "ai_declared", "older_history", "fetch_error",
+         "no_prose"], 0,
     )
     splitter = build_sentence_splitter()
     history = OlderHistoryTracker(api)
@@ -449,6 +456,10 @@ def collect(
             if article["is_translation"]:
                 stats["translation"] += 1
                 if exclude_translations:
+                    continue
+            if article["is_machine_translation"]:
+                stats["machine_translation"] += 1
+                if exclude_machine_translations:
                     continue
             if article["is_ai_declared"]:
                 stats["ai_declared"] += 1
@@ -487,6 +498,7 @@ def collect(
                         "sentence_idx": n_sentences,
                         "n_words": len(sentence.split()),
                         "is_translation": article["is_translation"],
+                        "is_machine_translation": article["is_machine_translation"],
                         "is_ai_declared": article["is_ai_declared"],
                         "is_candidate": is_candidate,
                         "is_duplicate": is_duplicate,
@@ -525,15 +537,20 @@ def collect(
 
 
 def print_summary(
-    sentences_df: pd.DataFrame, stats: dict, exclude_translations: bool, exclude_ai_declared: bool
+    sentences_df: pd.DataFrame, stats: dict, exclude_translations: bool, exclude_ai_declared: bool,
+    exclude_machine_translations: bool = False,
 ) -> float:
     """Print the collection statistics and return the window length in days."""
     print("\n=== Page creations examined ===")
     print(f"  creations in log:          {stats['creations']:>8,}")
     for key in ["deleted", "redirect", "disambiguation", "not_main_namespace"]:
         print(f"  - {key:<24}{stats[key]:>8,}")
-    for key, label, excluded in [("translation", "declared translations:  ", exclude_translations),
-                                 ("ai_declared", "declared AI-generated:  ", exclude_ai_declared)]:
+    for key, label, excluded in [
+        ("translation", "declared translations:  ", exclude_translations),
+        ("machine_translation", "  of which Content Transl.", exclude_machine_translations
+                                or exclude_translations),
+        ("ai_declared", "declared AI-generated:  ", exclude_ai_declared),
+    ]:
         note = " (excluded)" if excluded else " (kept, flagged)"
         print(f"  {label}   {stats[key]:>8,}{note}")
     for key in ["older_history", "fetch_error", "no_prose"]:
@@ -552,6 +569,7 @@ def print_summary(
         ("all sentences", sentences_df),
         ("candidate sentences (unique)", candidates),
         ("  of which non-translated", candidates[~candidates.is_translation]),
+        ("  of which no Content Transl.", candidates[~candidates.is_machine_translation]),
         ("  of which not AI-declared", candidates[~candidates.is_ai_declared]),
     ]
     print(f"\n=== Window: {stats['window_start']} -> {stats['window_end']} ({days:.1f} days) ===")
@@ -589,6 +607,9 @@ def parse_args(args: Sequence[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--lang", default="da", help="Wikipedia language code (default: da).")
     parser.add_argument("--exclude-translations", action="store_true",
                         help="Drop articles whose creation summary/tags declare a translation.")
+    parser.add_argument("--exclude-machine-translations", action="store_true",
+                        help="Drop only articles created with the Content Translation tool "
+                             "(contenttranslation tags), which pre-fills machine translation.")
     parser.add_argument("--exclude-ai-declared", action="store_true",
                         help="Drop articles whose creation summary declares the use of AI.")
     parser.add_argument("--min-words", type=int, default=5,
@@ -639,12 +660,15 @@ def main(args: Sequence[str] | None = None) -> None:
         exclude_ai_declared=parsed.exclude_ai_declared,
         min_words=parsed.min_words,
         max_chars=parsed.max_chars,
+        exclude_machine_translations=parsed.exclude_machine_translations,
     )
     stats["target"] = parsed.target_sentences
     stats["exclude_translations"] = parsed.exclude_translations
+    stats["exclude_machine_translations"] = parsed.exclude_machine_translations
     stats["exclude_ai_declared"] = parsed.exclude_ai_declared
     stats["days"] = print_summary(
-        sentences_df, stats, parsed.exclude_translations, parsed.exclude_ai_declared
+        sentences_df, stats, parsed.exclude_translations, parsed.exclude_ai_declared,
+        parsed.exclude_machine_translations,
     )
 
     if stats["window_start"] is None:

@@ -216,10 +216,13 @@ def main_from_config(
         from load_wikipedia import load_wikipedia_pos
 
         df = load_wikipedia_pos(
-            config.input.path,
+            config.input.paths,
             only_candidates=config.input.only_candidates,
             exclude_translations=config.input.exclude_translations,
+            exclude_machine_translations=config.input.exclude_machine_translations,
             exclude_ai_declared=config.input.exclude_ai_declared,
+            created_before=config.input.created_before,
+            exclude_titles=config.input.exclude_titles,
         )
 
     dataset = build_dala(
@@ -234,6 +237,7 @@ def main_from_config(
         gen_train_size=config.generative_sizes.get("train"),
         gen_val_size=config.generative_sizes.get("val"),
         gen_test_size=config.generative_sizes.get("test"),
+        include_full_train=config.full_train,
     )
     write_summary(
         dataset,
@@ -265,6 +269,7 @@ def build_dala(
     gen_train_size: int | None = GEN_TRAIN_SIZE,
     gen_val_size: int | None = GEN_VAL_SIZE,
     gen_test_size: int | None = GEN_TEST_SIZE,
+    include_full_train: bool = True,
 ) -> DatasetDict[str, Dataset]:
     """Filter, split and corrupt the source sentences into the DaLA splits.
 
@@ -273,6 +278,7 @@ def build_dala(
         gets the rest); otherwise use the ScaLA split sizes and add a `full_train` split.
     :param gen_train_size, gen_val_size, gen_test_size: Generative version only: number
         of samples to draw from each split after filtering (None = keep all).
+    :param include_full_train: With the ScaLA split sizes, also create the `full_train` split.
     :return: The DaLA splits.
     """
     if create_generative_version:
@@ -397,7 +403,7 @@ def build_dala(
         val = filter_and_sample_split(val, "val", gen_val_size)
         test = filter_and_sample_split(test, "test", gen_test_size)
 
-    if not use_split_proportions:
+    if not use_split_proportions and include_full_train:
         full_train = prepare_df(
             new_full_train_df,
             split="train",
