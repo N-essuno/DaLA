@@ -27,13 +27,15 @@ from pathlib import Path
 import yaml
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+# Same as dala_corrupt.CORRUPTION_ORDERS (not imported to keep this module light).
+CORRUPTION_ORDERS = ("ud", "wikipedia")
 INPUT_TYPES = {"ud", "wikipedia"}
 # Proportions used by the legacy configuration when creating the generative
 # version without explicit proportions (see create_dala.py).
 GENERATIVE_DEFAULT_SPLITS = (0.8, 0.15)
 
-TOP_LEVEL_KEYS = {"name", "input", "splits", "full_train", "generative", "generative_sizes",
-                  "push_to_hub", "private", "hf_namespace", "output_dir"}
+TOP_LEVEL_KEYS = {"name", "input", "splits", "full_train", "corruption_order", "generative",
+                  "generative_sizes", "push_to_hub", "private", "hf_namespace", "output_dir"}
 GENERATIVE_SIZE_KEYS = ("train", "val", "test")
 INPUT_KEYS = {
     "ud": {"type"},
@@ -83,6 +85,8 @@ class DalaConfig:
     test_proportion: float | None = None
     # ScaLA split sizes only: also create the full_train split.
     full_train: bool = True
+    # Order in which the corruption functions are tried (see dala_corrupt.CORRUPTION_ORDERS).
+    corruption_order: str = "ud"
     generative: bool = False
     # Generative only: number of samples drawn from each split after filtering
     # (missing split = keep all), as GEN_TRAIN_SIZE etc. in create_dala.py.
@@ -117,6 +121,7 @@ class DalaConfig:
             generative += " (sampled sizes: " + " / ".join(
                 f"{k} {v}" for k, v in self.generative_sizes.items()) + ")"
         return (f"name: {self.name}\ninput: {source}\nsplits: {splits}\n"
+                f"corruption order: {self.corruption_order}\n"
                 f"generative: {generative}\noutput: {self.dataset_dir}/\n"
                 f"push to hub: {self.hub_description}")
 
@@ -250,6 +255,10 @@ def load_config(path: str | Path) -> DalaConfig:
         config.full_train = _check_bool("full_train", raw.get("full_train", True))
         if "full_train" in raw and config.use_split_proportions:
             raise ValueError("full_train is only used with the ScaLA split sizes (no `splits`)")
+        config.corruption_order = raw.get("corruption_order", "ud")
+        if config.corruption_order not in CORRUPTION_ORDERS:
+            raise ValueError(f"corruption_order must be one of {list(CORRUPTION_ORDERS)}, "
+                             f"got {config.corruption_order!r}")
         config.generative = _check_bool("generative", raw.get("generative", False))
         config.generative_sizes = _parse_generative_sizes(raw.get("generative_sizes"))
         if config.generative_sizes and not config.generative:

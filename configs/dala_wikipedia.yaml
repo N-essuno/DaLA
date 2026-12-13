@@ -42,6 +42,11 @@ input:
 # No full_train split: the fixed-size splits are enough for evaluation.
 full_train: false
 
+# Order in which the corruption functions are tried (each sentence gets the first that applies):
+# rarest first by the proportion of sentences each can corrupt in this Wikipedia text, instead
+# of the original DaLA order from UD Danish (ud). See get_corruption_functions in dala_corrupt.py.
+corruption_order: wikipedia
+
 generative: false
 
 # Optional (defaults shown)

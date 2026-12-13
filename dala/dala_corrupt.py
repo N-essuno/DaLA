@@ -19,10 +19,27 @@ SPACY_MODEL_NAME = "da_core_news_md"
 _WORKER_DK_MODEL = None
 
 
-def get_corruption_functions():
-    return [corrupt_genitive, flip_som_der, flip_nogle_nogen, flip_ligge_laegge, corrupt_spelling,
-            flip_han_hun_to_det, corrupt_adjective_r, corrupt_verb_r, corrupt_ende_ene, corrupt_noun_r,
-            flip_far_for, flip_indefinite_article, flip_pronouns, flip_en_et_suffix, corrupt_basic]
+# Orders in which the corruption functions are tried: each sentence gets the first one that
+# applies. The specific corruptions are sorted by the proportion of sentences they can corrupt
+# in the source text, rarest first, so that rare corruptions are represented.
+CORRUPTION_ORDERS = ("ud", "wikipedia")
+
+
+def get_corruption_functions(order: str = "ud"):
+    if order == "ud":
+        # Proportions in Universal Dependencies Danish (UD_Danish-DDT), the original DaLA order.
+        return [corrupt_genitive, flip_som_der, flip_nogle_nogen, flip_ligge_laegge, corrupt_spelling,
+                flip_han_hun_to_det, corrupt_adjective_r, corrupt_verb_r, corrupt_ende_ene, corrupt_noun_r,
+                flip_far_for, flip_indefinite_article, flip_pronouns, flip_en_et_suffix, corrupt_basic]
+    if order == "wikipedia":
+        # Proportions in recent Danish Wikipedia articles (DaLA v2 input, 7,377 filtered sentences):
+        # nogle/nogen 0.7%, ligge/lægge 0.8%, som/der 1.0%, genitive 1.5%, spelling 2.8%,
+        # han/hun 3.6%, adjective -r 6.5%, verb -r 7.7%, -ende/-ene 14.5%, får/for 17.6%,
+        # noun -r 18.8%, pronouns 18.9%, indefinite article 32.4%, en/et suffix 57.8%.
+        return [flip_nogle_nogen, flip_ligge_laegge, flip_som_der, corrupt_genitive, corrupt_spelling,
+                flip_han_hun_to_det, corrupt_adjective_r, corrupt_verb_r, corrupt_ende_ene, flip_far_for,
+                corrupt_noun_r, flip_pronouns, flip_indefinite_article, flip_en_et_suffix, corrupt_basic]
+    raise ValueError(f"Unknown corruption order {order!r}, expected one of {CORRUPTION_ORDERS}")
 
 class SpacyModelSingleton:
     """
@@ -56,6 +73,7 @@ def corrupt_dala(
     num_workers: int = DEFAULT_CORRUPTION_NUM_WORKERS,
     chunk_size: int = DEFAULT_CORRUPTION_CHUNK_SIZE,
     random_seed: int = DEFAULT_CORRUPTION_RANDOM_SEED,
+    corruption_order: str = "ud",
 ) -> List[Tuple[str, str, str]]:
     """
     Corrupt the sentence dataframe passed as input with various types of errors.
@@ -67,32 +85,36 @@ def corrupt_dala(
     - for all other corruption types, the first token will be the original token and the second the corrupted one.
 
     :param df: A DataFrame in Danish Universal Dependencies format.
+    :param corruption_order: Order in which the corruption functions are tried (see CORRUPTION_ORDERS).
     :return: A Tuple containing the list of (corrupted_string, corruption_type, original_sentence, affected_token_1, affected_token_2).
     """
     num_workers = max(1, int(num_workers))
     chunk_size = max(1, int(chunk_size))
+    get_corruption_functions(corruption_order)  # validate before starting workers
 
     # Pre-download module if necessary so parallel workers don't clash downloading at the same time.
     _ = SpacyModelSingleton(SPACY_MODEL_NAME)
 
     if num_workers == 1:
-        return corrupt_dala_serial(df, random_seed=random_seed)
+        return corrupt_dala_serial(df, random_seed=random_seed, corruption_order=corruption_order)
 
     return corrupt_dala_parallel(
         df,
         num_workers=num_workers,
         chunk_size=chunk_size,
         random_seed=random_seed,
+        corruption_order=corruption_order,
     )
 
 
 def corrupt_dala_serial(
     df: pd.DataFrame,
     random_seed: int = DEFAULT_CORRUPTION_RANDOM_SEED,
+    corruption_order: str = "ud",
 ) -> List[Tuple[str, str, str]]:
     dk_model = SpacyModelSingleton(SPACY_MODEL_NAME)
     corrupted_sentences = []
-    row_payloads = iter_corruption_payloads(df, random_seed=random_seed)
+    row_payloads = iter_corruption_payloads(df, random_seed=random_seed, corruption_order=corruption_order)
 
     for payload in tqdm(row_payloads, total=df.shape[0], desc="Corrupting sentences"):
         _, corruption = corrupt_row_payload(payload, dk_model)
@@ -107,8 +129,9 @@ def corrupt_dala_parallel(
     num_workers: int,
     chunk_size: int,
     random_seed: int,
+    corruption_order: str = "ud",
 ) -> List[Tuple[str, str, str]]:
-    rows = iter_corruption_payloads(df, random_seed=random_seed)
+    rows = iter_corruption_payloads(df, random_seed=random_seed, corruption_order=corruption_order)
     chunks = chunked(rows, chunk_size)
     max_pending = max(num_workers * 2, 1)
     result_pairs = []
@@ -158,7 +181,8 @@ def submit_next_chunk(executor, pending: set, chunks: Iterator[list[tuple]]) -> 
 def iter_corruption_payloads(
     df: pd.DataFrame,
     random_seed: int,
-) -> Iterator[tuple[int, str, list[str], list[str], int]]:
+    corruption_order: str = "ud",
+) -> Iterator[tuple[int, str, list[str], list[str], int, str]]:
     for position, (doc, tokens, pos_tags) in enumerate(
         df[["doc", "tokens", "pos_tags"]].itertuples(index=False, name=None)
     ):
@@ -168,6 +192,7 @@ def iter_corruption_payloads(
             as_python_list(tokens),
             as_python_list(pos_tags),
             random_seed + position,
+            corruption_order,
         )
 
 
@@ -196,7 +221,7 @@ def corrupt_chunk(chunk: list[tuple]) -> tuple[int, list[tuple[int, tuple | None
 
 
 def corrupt_row_payload(payload: tuple, dk_model: Language) -> tuple[int, tuple | None]:
-    position, doc, tokens, pos_tags, row_seed = payload
+    position, doc, tokens, pos_tags, row_seed, corruption_order = payload
     if doc is None:
         return position, None
 
@@ -204,7 +229,7 @@ def corrupt_row_payload(payload: tuple, dk_model: Language) -> tuple[int, tuple 
 
     # Corruption function callables sorted by the proportion of sentences
     # corruptible in UD Danish, so lower-proportion corruptions get priority.
-    for func in get_corruption_functions():
+    for func in get_corruption_functions(corruption_order):
         if func.__name__ == "corrupt_basic":
             tuple_results = func(
                 tokens=tokens,

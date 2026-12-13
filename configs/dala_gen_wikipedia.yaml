@@ -39,6 +39,11 @@ input:
 
 # Without `splits`, the generative version uses train 0.8 / test 0.15 (val = rest).
 
+# Order in which the corruption functions are tried (each sentence gets the first that applies):
+# rarest first by the proportion of sentences each can corrupt in this Wikipedia text, instead
+# of the original DaLA order from UD Danish (ud). See get_corruption_functions in dala_corrupt.py.
+corruption_order: wikipedia
+
 generative: true
 # Samples kept per split after filtering out the basic errors (same sizes as dala_v2).
 generative_sizes:
